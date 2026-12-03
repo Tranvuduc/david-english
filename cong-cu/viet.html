@@ -133,12 +133,15 @@
     out.hidden = false;
     copyBtn.hidden = true;
     out.innerHTML = '<p>Đang chữa bài…</p>';
+    var ctrl = ('AbortController' in window) ? new AbortController() : null;
+    var timer = ctrl ? setTimeout(function () { ctrl.abort(); }, 45000) : null;
     fetch('/api/grade-writing', {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
+      signal: ctrl ? ctrl.signal : undefined,
       body: JSON.stringify({ essay: t, prompt: '', context: 'Bài viết tự do của người học Việt Nam, không có đề bài cụ thể. Chấm tiêu chí task theo mức độ phát triển ý chung của bài.' })
     })
-      .then(function (r) { return r.json().then(function (d) { return { status: r.status, d: d }; }); })
+      .then(function (r) { if (timer) { clearTimeout(timer); } return r.json().then(function (d) { return { status: r.status, d: d }; }); })
       .then(function (res) {
         var d = res.d || {};
         if (res.status === 200 && d.graded_by) {
@@ -165,7 +168,12 @@
           out.innerHTML = '<p>' + esc(d.message || 'Có lỗi xảy ra, mời thử lại sau.') + '</p>';
         }
       })
-      .catch(function () { out.innerHTML = '<p>Không kết nối được, thử lại sau.</p>'; });
+      .catch(function (e) {
+        if (timer) { clearTimeout(timer); }
+        out.innerHTML = (e && e.name === 'AbortError')
+          ? '<p>AI chấm hơi lâu, mời bấm gửi lại sau ít phút nhé.</p>'
+          : '<p>Không kết nối được, thử lại sau.</p>';
+      });
   });
 })();
 </script>
