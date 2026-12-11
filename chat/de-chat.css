@@ -1,21 +1,22 @@
 /* de-chat.css — Widget chat AI cho David English (thiết kế v2).
    Port từ chat/rv-chat.css của Reformed Vietnam (mẫu đã kiểm chứng live),
-   đổi tên class rv-chat-* -> de-chat-* và màu sang hệ navy/vàng/teal của David English.
+   đổi tên class rv-chat-* -> de-chat-* và màu sang hệ teal của David English
+   (bản xem trước David duyệt 2026-12-11).
    Nút chat ở góc dưới-phải. Không phụ thuộc file nào khác — biến màu tự chứa.
    Font nhập liệu giữ 16px (tránh iOS tự zoom). */
 
 :root {
-  --de-navy: #123a6d;
-  --de-navy-dark: #0c2a50;
-  --de-navy-deep: #081f3a;
-  --de-accent: #e8a020;
+  --de-navy: #0d5c57;
+  --de-navy-dark: #093f3c;
+  --de-navy-deep: #093f3c;
+  --de-accent: #ffd166;
   --de-gold-deep: #7a5200;
   --de-gold-soft: #fdf3d7;
-  --de-teal-dark: #0a5c50;
-  --de-sky: #eaf1f8;
+  --de-teal-dark: #0d5c57;
+  --de-sky: #e2efed;
   --de-ink: #1d2733;
   --de-muted: #5b6b7d; /* 5.46:1 trên trắng */
-  --de-bg: #f7f5ef;
+  --de-bg: #f4f8f7;
   --de-line: #dfe3e8;
   --de-foot-muted: #c9d6e6;
 }
@@ -27,14 +28,14 @@
   border: 0; border-radius: 999px; cursor: pointer;
   background: linear-gradient(135deg, var(--de-navy) 0%, var(--de-navy-dark) 100%);
   color: #fff;
-  box-shadow: 0 8px 30px rgba(12, 42, 80, 0.35);
+  box-shadow: 0 8px 30px rgba(9, 63, 60, 0.35);
   font-family: inherit;
   transition: transform 0.15s ease, box-shadow 0.15s ease;
 }
-.de-chat-fab:hover { transform: translateY(-2px); box-shadow: 0 12px 34px rgba(12, 42, 80, 0.42); }
+.de-chat-fab:hover { transform: translateY(-2px); box-shadow: 0 12px 34px rgba(9, 63, 60, 0.42); }
 .de-chat-fab svg { color: var(--de-accent); flex-shrink: 0; }
 .de-chat-fab-label { font-size: 15px; font-weight: 700; white-space: nowrap; }
-.de-chat-fab:focus-visible { outline: 3px solid var(--de-accent); outline-offset: 2px; }
+.de-chat-fab:focus-visible { outline: 3px solid var(--de-navy); outline-offset: 2px; }
 
 .de-chat-panel {
   position: fixed; z-index: 61;
@@ -43,7 +44,7 @@
   background: #fff; color: var(--de-ink);
   border-top: 1px solid var(--de-line);
   border-radius: 18px 18px 0 0;
-  box-shadow: 0 8px 30px rgba(12, 42, 80, 0.25);
+  box-shadow: 0 8px 30px rgba(9, 63, 60, 0.25);
   font-family: inherit;
   overflow: hidden;
 }
@@ -103,7 +104,7 @@
   transition: border-color 0.15s ease, background 0.15s ease;
 }
 .de-chat-chip:hover { border-color: var(--de-accent); background: var(--de-gold-soft); }
-.de-chat-chip:focus-visible { outline: 3px solid var(--de-accent); outline-offset: 2px; }
+.de-chat-chip:focus-visible { outline: 3px solid var(--de-navy); outline-offset: 2px; }
 
 .de-chat-msg { display: flex; flex-direction: column; max-width: 92%; }
 .de-chat-user { align-self: flex-end; align-items: flex-end; }
@@ -113,12 +114,12 @@
   white-space: pre-line; overflow-wrap: break-word;
 }
 .de-chat-user .de-chat-bubble {
-  background: var(--de-navy); color: #fff; /* trắng trên navy: 11.34:1 */
+  background: var(--de-navy); color: #fff; /* trắng trên teal: 7.82:1 */
   border-bottom-right-radius: 4px;
 }
 .de-chat-ai .de-chat-bubble {
-  background: var(--de-sky); color: var(--de-ink); /* 13.26:1 */
-  border: 1px solid #d3deea;
+  background: var(--de-sky); color: var(--de-ink); /* 12.81:1 */
+  border: 1px solid #c7ddd8;
   border-bottom-left-radius: 4px;
 }
 .de-chat-disclaimer {
@@ -151,7 +152,7 @@
   padding: 10px 12px; margin-top: 2px;
   transition: border-color 0.15s ease, box-shadow 0.15s ease;
 }
-.de-chat-card:hover { border-color: var(--de-accent); box-shadow: 0 2px 10px rgba(12, 42, 80, 0.10); }
+.de-chat-card:hover { border-color: var(--de-accent); box-shadow: 0 2px 10px rgba(9, 63, 60, 0.10); }
 .de-chat-card strong { display: block; font-size: 14.5px; color: var(--de-navy); }
 .de-chat-card span { display: block; font-size: 13px; color: var(--de-muted); margin-top: 2px; }
 
@@ -169,7 +170,7 @@
   min-height: 44px;
 }
 .de-chat-foot input:focus { border-color: var(--de-navy); outline: none; }
-.de-chat-foot input:focus-visible { outline: 3px solid var(--de-accent); outline-offset: 2px; }
+.de-chat-foot input:focus-visible { outline: 3px solid var(--de-navy); outline-offset: 2px; }
 .de-chat-foot input:disabled { opacity: .55; }
 .de-chat-send {
   font-family: inherit; font-size: 15px; font-weight: 700; cursor: pointer;
@@ -180,7 +181,7 @@
 }
 .de-chat-send:hover { background: var(--de-navy-dark); }
 .de-chat-send:disabled { opacity: .55; cursor: default; }
-.de-chat-send:focus-visible { outline: 3px solid var(--de-accent); outline-offset: 2px; }
+.de-chat-send:focus-visible { outline: 3px solid var(--de-navy); outline-offset: 2px; }
 
 .de-chat-links { padding: 0 16px 12px; font-size: 13.5px; background: #fff; }
 .de-chat-links a { color: var(--de-navy); text-decoration: none; }

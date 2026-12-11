@@ -65,6 +65,9 @@ ICON_SVG = {
     "trophy": _svg('<path d="M8 4h8v5a4 4 0 0 1-8 0V4z"/>'
                    '<path d="M8 5H4.5a3 3 0 0 0 3 4"/><path d="M16 5h3.5a3 3 0 0 1-3 4"/>'
                    '<path d="M12 13v4"/><path d="M8.5 20h7"/><path d="M10 17h4"/>'),
+    "users": _svg('<path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/>'
+                  '<circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/>'
+                  '<path d="M16 3.13a4 4 0 0 1 0 7.75"/>'),
 }
 
 
@@ -87,23 +90,27 @@ def guide_sections(body_html):
         out.append(f'<section class="{cls}">\n{head}\n{chunk}</section>')
     return "".join(out)
 
+# Nav rút gọn 4 mục (bản xem trước David duyệt 2026-12-11). 9 mục cũ vẫn tới
+# được qua thẻ trang chủ, trang hub và liên kết chân trang.
 NAV = [
-    ("Trang chủ", "/"),
-    ("Bài xếp lớp", "/bai-xep-lop.html"),
-    ("Theo trình độ", "/trinh-do/"),
-    ("Theo kỹ năng", "/ky-nang/"),
-    ("Luyện thi", "/luyen-thi/"),
-    ("Trẻ em", "/tre-em.html"),
-    ("Tiếng Anh công việc", "/cong-viec.html"),
-    ("Du học", "/du-hoc.html"),
-    ("Tài nguyên miễn phí", "/tai-nguyen.html"),
-    ("Sách học", "/sach/"),
-    ("Trò chơi & Công cụ", "/tro-choi/"),
-    ("Trò chuyện AI", "/tro-chuyen-ai.html"),
-    ("Học với David", "/hoc-voi-david.html"),
+    ("Học", "/"),
+    ("Ôn tập", "/tro-choi/flashcards.html"),
+    ("Công cụ AI", "/cong-cu/viet.html"),
+    ("Gia sư", "/hoc-voi-david.html"),
 ]
 
-STYLE = "/assets/style.css?v=20261124-tutor"  # versioned: busts stale phone caches (tutor-page CSS fix 24/11)
+
+def tabbar_html(active):
+    """Thanh tab dưới cùng cho điện thoại (4 mục, theo bản xem trước)."""
+    items = []
+    for label, href in NAV:
+        short = {"Công cụ AI": "AI"}.get(label, label)
+        cls = ' class="active" aria-current="page"' if href == active else ""
+        items.append(f'<a href="{href}"{cls}>{short}</a>')
+    return ('<nav class="tabbar" aria-label="Điều hướng nhanh">\n'
+            + "\n".join(items) + "\n</nav>")
+
+STYLE = "/assets/style.css?v=20261211-teal"  # versioned: busts stale phone caches (redesign teal 11/12)
 CHAT_CSS = "/chat/de-chat.css"
 CHAT_JS = "/chat/de-chat.js"
 PROGRESS_JS = "/assets/progress.js"
@@ -179,6 +186,16 @@ CRUMB_LABELS = {
     "/trinh-do/a2.html": "Trình độ A2",
 }
 
+# Hub trung gian cho breadcrumb JSON-LD, theo tiền tố đường dẫn.
+HUB_CRUMBS = {
+    "/luyen-thi/": ("Luyện thi", "/luyen-thi/"),
+    "/ky-nang/": ("Theo kỹ năng", "/ky-nang/"),
+    "/trinh-do/": ("Theo trình độ", "/trinh-do/"),
+    "/sach/": ("Sách học", "/sach/"),
+    "/tro-choi/": ("Trò chơi & Công cụ", "/tro-choi/"),
+    "/cong-cu/": ("Công cụ AI", "/cong-cu/viet.html"),
+}
+
 
 def _breadcrumb_jsonld(path, title, active):
     """BreadcrumbList JSON-LD: Trang chủ → hub (theo nav active) →
@@ -190,10 +207,16 @@ def _breadcrumb_jsonld(path, title, active):
                 + json.dumps(data, ensure_ascii=False) + '\n</script>')
     pretty = _pretty_url(path)
     items = [("Trang chủ", "/")]
-    for label, href in NAV:
-        if href == active and href != "/":
-            items.append((label, href))
-            break
+    # Hub trung gian theo tiền tố đường dẫn (không phụ thuộc NAV — NAV mới
+    # chỉ còn 4 mục, còn các hub cũ vẫn tồn tại và vẫn tới được).
+    if path.startswith("/hoc/"):
+        _lv = path.split("/")[2]
+        items.append((f"Trình độ {_lv.upper()}", f"/trinh-do/{_lv}.html"))
+    else:
+        for _prefix, (_label, _href) in HUB_CRUMBS.items():
+            if path.startswith(_prefix):
+                items.append((_label, _href))
+                break
     parent_page = os.path.dirname(pretty) + ".html"
     if parent_page in CRUMB_LABELS and all(u != parent_page for _, u in items):
         items.append((CRUMB_LABELS[parent_page], parent_page))
@@ -217,7 +240,7 @@ CONSENT_HEAD = """<script>
 </script>"""
 
 COOKIE_STYLE = """<style>
-.cookie-banner{position:fixed;left:0;right:0;bottom:0;z-index:100;background:#fff;color:#1a1a1a;border-top:3px solid #123a6d;box-shadow:0 -4px 24px rgba(0,0,0,.18);padding:16px 0}
+.cookie-banner{position:fixed;left:0;right:0;bottom:0;z-index:100;background:#fff;color:#1a1a1a;border-top:3px solid #0d5c57;box-shadow:0 -4px 24px rgba(0,0,0,.18);padding:16px 0}
 .cookie-banner p{margin:0 0 12px}
 .cookie-actions{display:flex;gap:12px;flex-wrap:wrap}
 .cookie-actions .btn{flex:1 1 160px;margin-top:0}
@@ -346,7 +369,7 @@ def page(path, title, h1, body_html, active="/", desc=None, eyebrow=None, hero=N
 <meta name="twitter:title" content="{title_esc} | David English">
 <meta name="twitter:image" content="{SITE_URL}/assets/og-default.png">
 <link rel="canonical" href="{SITE_URL}{pretty}">
-<meta name="theme-color" content="#123a6d">
+<meta name="theme-color" content="#0d5c57">
 <link rel="icon" href="/favicon.svg">
 <link rel="stylesheet" href="{STYLE}">
 <link rel="stylesheet" href="{CHAT_CSS}">
@@ -379,6 +402,7 @@ def page(path, title, h1, body_html, active="/", desc=None, eyebrow=None, hero=N
     <p class="muted">Bài học, trò chơi và sách học miễn phí — nội dung mới thêm dần.</p>
 {updated_html}  </div>
 </footer>
+{tabbar_html(active)}
 <script src="{CHAT_JS}" defer></script>
 <script src="{PROGRESS_JS}" defer></script>
 {COOKIE_BANNER}
@@ -441,11 +465,10 @@ def add(path, title, h1, body, active="/", desc=None, eyebrow=None, hero=None, n
 # ---------------- Trang chủ ----------------
 add("/", "Học tiếng Anh miễn phí", "Học tiếng Anh miễn phí, từ đầu tới giỏi",
     f"""
-<p>Trang đang được xây dựng dần: bài học A1–B2, trò chơi và sách học đã có — các mục còn lại sẽ thêm sau.</p>
 <div class="de-progress-box" data-de-progress-box></div>
 <section class="section">
 <div class="cards">
-  <article class="card card-tool">{card_icon("place")}<h2><a href="/bai-xep-lop.html">Bài xếp lớp</a></h2><p>Bản demo với 3 câu mẫu — thử giao diện xếp lớp rồi gợi ý lộ trình học phù hợp.</p></article>
+  <article class="card card-tool">{card_icon("place")}<h2><a href="/tro-choi/english-level-check.html">Bài xếp lớp</a></h2><p>Kiểm tra trình độ tự thích ứng khoảng 15 phút — ước lượng trình độ của bạn rồi gợi ý lộ trình học phù hợp.</p></article>
   <article class="card card-level">{card_icon("level")}<h2><a href="/trinh-do/">Theo trình độ (A1–C2)</a></h2><p>Đã có bài học A1, A2 kèm PDF + audio miễn phí, và B1, B2 (Kingdom English) kèm PDF + audio miễn phí, cùng hướng dẫn học cho các cấp C1–C2.</p></article>
   <article class="card card-skill">{card_icon("skill")}<h2><a href="/ky-nang/">Theo kỹ năng</a></h2><p>Nghe, nói, đọc, viết — luyện từng kỹ năng riêng, có giải thích tiếng Việt.</p></article>
   <article class="card card-exam">{card_icon("exam")}<h2><a href="/luyen-thi/">Luyện thi</a></h2><p>IELTS · TOEIC · PTE · TOEFL · VSTEP — cấu trúc bài thi, mẹo làm bài từng phần và bài luyện.</p></article>
@@ -459,6 +482,7 @@ add("/", "Học tiếng Anh miễn phí", "Học tiếng Anh miễn phí, từ �
 </div>
 </section>
 <section class="section section-alt">
+<section class="section" id="che-do-hoc"><div class="section-head"><h2>Chế độ học</h2></div><div class="cards"><article class="card card-tool"><span class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16M4 12h10M4 17h7"/></svg></span><h2><a href="/go-cau.html">Gõ câu</a></h2><p>Gõ lại từng câu từ nghĩa tiếng Việt, sai đâu sửa đó, câu đúng được hẹn ôn giãn cách.</p></article><article class="card card-tool"><span class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="5" width="16" height="14" rx="2"/><path d="M4 10h16"/></svg></span><h2><a href="/tro-choi/flashcards.html">Từ vựng</a></h2><p>Thẻ từ vựng của các bài học — học từ mới, ôn lại khi sắp quên.</p></article><article class="card card-tool"><span class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h14v16H5z"/><path d="M9 9h6M9 13h6"/></svg></span><h2><a href="/ngu-phap.html">Ngữ pháp</a></h2><p>Mọi điểm ngữ pháp A1–B2 xếp từng bước, giải thích tiếng Việt kèm ví dụ.</p></article><article class="card card-tool"><span class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="6"/><path d="M20 20l-3.5-3.5"/></svg></span><h2><a href="/cong-cu/tu-vung.html">Từ điển</a></h2><p>Tra nghĩa, phiên âm và ví dụ ngay trên trang; từ khó hơn thì hỏi AI.</p></article><article class="card card-tool"><span class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"/><path d="M4 19a2 2 0 0 1 2-2h13"/></svg></span><h2><a href="/doc-dich.html">Đọc & dịch</a></h2><p>Đọc bài B1–B2, chạm từ xem nghĩa, dịch từng câu và trả lời đọc hiểu.</p></article><article class="card card-tool"><span class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19c4 0 4-4 7-4s3 4 7 4"/><circle cx="5" cy="19" r="1.6"/><circle cx="19" cy="19" r="1.6"/></svg></span><h2><a href="/lo-trinh.html">Lộ trình</a></h2><p>Đi từng trạm A1 → B2: học bài, gõ câu, ôn từ — tiến độ hiện ngay trên trang.</p></article></div></section>
 <div class="section-head"><h2>Công cụ AI</h2></div>
 <div class="cards">
   <article class="card card-tool">{card_icon("chat")}<h2><a href="/tro-chuyen-ai.html">Trò chuyện AI</a></h2><p>Hỏi bất cứ gì về tiếng Anh — ngữ pháp, từ vựng, phát âm, luyện thi. Trả lời bằng tiếng Việt.</p></article>
@@ -471,79 +495,26 @@ add("/", "Học tiếng Anh miễn phí", "Học tiếng Anh miễn phí, từ �
     hero={
         "eyebrow": TAGLINE,
         "title_html": "Học tiếng Anh <strong>miễn phí</strong>, từ đầu tới giỏi",
-        "lead": "David English đang xây dựng thư viện học tiếng Anh miễn phí cho người Việt — không cần đăng ký, giải thích bằng tiếng Việt. Đã có bài học A1–B2, trò chơi và sách học; các mục còn lại đang được xây dựng dần.",
+        "lead": "Thư viện học tiếng Anh miễn phí cho người Việt — không cần đăng ký, giải thích bằng tiếng Việt. Đã có bài học A1–B2 kèm PDF + audio, trò chơi, công cụ AI và sách học.",
         "cta_primary": ("Bắt đầu học", "/trinh-do/"),
         "cta_secondary": ("Kiểm tra trình độ", "/tro-choi/english-level-check.html"),
     })
 
 # ---------------- Bài xếp lớp (stub tương tác) ----------------
 add("/bai-xep-lop.html", "Bài xếp lớp", "Bài xếp lớp",
-    """
-<p class="lead">Bản demo giao diện bài xếp lớp — 3 câu mẫu để thử, chưa phải bài kiểm tra thật. 3 câu hỏi không thể đo trình độ của bạn, vì vậy trang này không đưa ra kết quả xếp lớp.</p>
-<p>Muốn kiểm tra thật? Làm bài <a href="/tro-choi/english-level-check.html">English Level Check</a> — bài kiểm tra tự thích ứng, ước lượng trình độ A1–C2 (có ngữ pháp, từ vựng, đọc hiểu, nghe và một số bài viết ngắn được AI chấm; chưa có nói), rồi gợi ý lộ trình học phù hợp.</p>
-<p><span class="badge">Đang hoàn thiện</span> Đây là bản demo giao diện — bộ câu hỏi chính thức và cách chấm điểm thật chưa có. Kết quả dưới đây chỉ để thử giao diện, chưa dùng để xếp lớp thật.</p>
+    """<p class="lead">Kiểm tra trình độ tiếng Anh của bạn trong khoảng 15 phút — bài kiểm tra tự thích ứng theo câu trả lời của bạn, rồi gợi ý lộ trình học phù hợp.</p>
 <section class="section">
-<form id="placementForm">
-  <fieldset>
-    <legend>Câu 1 (mẫu) — Chọn câu đúng ngữ pháp:</legend>
-    <label><input type="radio" name="q1" value="0"> She don't like coffee.</label>
-    <label><input type="radio" name="q1" value="1"> She doesn't like coffee.</label>
-    <label><input type="radio" name="q1" value="0"> She not like coffee.</label>
-  </fieldset>
-  <fieldset>
-    <legend>Câu 2 (mẫu) — “Book” trong câu “I read a book every week” là:</legend>
-    <label><input type="radio" name="q2" value="0"> Động từ</label>
-    <label><input type="radio" name="q2" value="1"> Danh từ</label>
-    <label><input type="radio" name="q2" value="0"> Tính từ</label>
-  </fieldset>
-  <fieldset>
-    <legend>Câu 3 (mẫu) — Câu nào lịch sự nhất khi nhờ giúp đỡ?</legend>
-    <label><input type="radio" name="q3" value="0"> Help me now.</label>
-    <label><input type="radio" name="q3" value="0"> You help me.</label>
-    <label><input type="radio" name="q3" value="1"> Could you help me, please?</label>
-  </fieldset>
-  <button type="submit" class="btn">Xem kết quả demo</button>
-  <button type="button" class="btn ghost" id="placementReset">Làm lại từ đầu</button>
-</form>
-<div id="placementResult" class="result" hidden></div>
-</section>
-<p class="muted">Bộ câu hỏi chính thức sẽ có nhiều câu hơn, phủ nghe — nói — đọc — viết, và chấm theo khung CEFR. Khi đó kết quả sẽ dẫn thẳng tới lộ trình học của bạn.</p>
-<script>
-(function () {
-  var form = document.getElementById('placementForm');
-  var out = document.getElementById('placementResult');
-  form.addEventListener('submit', function (e) {
-    e.preventDefault();
-    var score = 0, answered = 0;
-    ['q1', 'q2', 'q3'].forEach(function (n) {
-      var sel = form.querySelector('input[name="' + n + '"]:checked');
-      if (sel) { answered += 1; score += Number(sel.value); }
-    });
-    if (answered < 3) {
-      out.hidden = false;
-      out.innerHTML = '<p>Vui lòng trả lời cả 3 câu mẫu.</p>';
-      return;
-    }
-    var expl = [
-      '<strong>Câu 1:</strong> “She doesn\\'t like coffee.” — ngôi thứ ba số ít (she) dùng <em>doesn\\'t</em> + động từ nguyên mẫu. “She don\\'t…” sai trợ động từ; “She not like…” thiếu trợ động từ.',
-      '<strong>Câu 2:</strong> “book” là <em>danh từ</em> — tên một vật, ở đây làm tân ngữ của động từ “read” (đọc sách).',
-      '<strong>Câu 3:</strong> “Could you help me, please?” là cách nhờ giúp đỡ lịch sự nhất — <em>could</em> + <em>please</em>. “Help me now.” là mệnh lệnh, nghe thô và thiếu lịch sự.'
-    ];
-    out.hidden = false;
-    out.innerHTML = '<p><strong>Kết quả demo: bạn trả lời đúng ' + score + '/3 câu mẫu.</strong></p>'
-      + '<p><strong>3 câu hỏi không thể đo trình độ của bạn.</strong> Đây không phải kết quả xếp lớp — chỉ là bản demo để thử giao diện. Bộ câu hỏi chính thức (nhiều câu, đủ 4 kỹ năng, chấm theo khung CEFR) đang được hoàn thiện.</p>'
-      + '<p><strong>Giải thích từng câu:</strong></p><ul><li>' + expl.join('</li><li>') + '</li></ul>'
-      + '<p><a href="/trinh-do/">Xem lộ trình theo trình độ →</a></p>';
-  });
-  var resetBtn = document.getElementById('placementReset');
-  resetBtn.addEventListener('click', function () {
-    form.reset();
-    out.hidden = true;
-    out.innerHTML = '';
-  });
-})();
-</script>
-""", active="/bai-xep-lop.html", eyebrow="Bài xếp lớp", desc="Bài xếp lớp demo: 3 câu mẫu để thử giao diện. Trang này không xếp lớp được — muốn kiểm tra thật, làm bài English Level Check.")
+<p><a class="btn btn-primary" href="/tro-choi/english-level-check.html">Làm bài kiểm tra trình độ</a></p>
+<h2>Bài kiểm tra gồm những gì?</h2>
+<ul>
+<li><strong>Tự thích ứng:</strong> câu hỏi khó dần hoặc dễ dần theo câu trả lời của bạn, khoảng 18–19 câu.</li>
+<li><strong>Ngữ pháp, từ vựng và đọc hiểu</strong> là phần chính; phần nghe dùng giọng đọc của trình duyệt, và một số bài có thêm phần viết ngắn được AI chấm.</li>
+<li><strong>Kết quả là khoảng ước lượng</strong> trình độ (theo khung CEFR A1–C2, hoặc quy đổi IELTS/TOEIC tùy bài bạn chọn) — không phải chứng chỉ chính thức.</li>
+<li><strong>Sau khi có kết quả:</strong> trang gợi ý cấp độ nên bắt đầu và bài học tiếp theo trong lộ trình A1 → B2.</li>
+</ul>
+<p class="muted">Bài kiểm tra không đo kỹ năng nói. Muốn chắc chắn hơn, hãy đối chiếu với một bài thi thử chính thức của kỳ thi bạn nhắm tới.</p>
+<p><a href="/ke-hoach-hoc.html">Xem kế hoạch học theo trình độ →</a></p>
+</section>""", active="/", eyebrow="Bài xếp lớp", desc="Bài xếp lớp tiếng Anh miễn phí: kiểm tra tự thích ứng khoảng 15 phút, ước lượng trình độ A1–C2 và gợi ý lộ trình học phù hợp.")
 
 
 # ETA "sắp bổ sung" cho 15 trang hướng dẫn đã có nội dung đầy đủ
@@ -606,13 +577,13 @@ for _lv, _fn in LESSON_FILES:
     with open(os.path.join(ROOT, "tai-lieu", "src", _fn), encoding="utf-8") as _f:
         _d = _json.load(_f)
     _d["_level"] = _lv
-    _d["_path"] = f"/trinh-do/{_lv}/{_d['slug']}.html"
+    _d["_path"] = f"/hoc/{_lv}/{_d['slug']}.html"
     _d["_pdf"] = f"/tai-lieu/{_lv}/{_d['slug']}.pdf"
     _d["_src"] = os.path.join(ROOT, "tai-lieu", "src", _fn)
     LESSONS.append(_d)
     LESSONS_BY_LEVEL[_lv].append(_d)
 
-AI_NOTE = ('<p><span class="badge">AI, chưa duyệt</span> Bài học do AI soạn thảo, '
+AI_NOTE = ('<p><span class="chip chip-ai">AI, chưa duyệt</span> Bài học do AI soạn thảo, '
            'chưa được giáo viên duyệt — hãy đối chiếu với sách và giáo viên của bạn.</p>')
 
 # Dòng giới thiệu English Level Check dùng chung ở các trang hub: trung thực —
@@ -637,6 +608,13 @@ def _esc(s):
 
 def _mmss(secs):
     return f"{int(secs) // 60}:{int(secs) % 60:02d}"
+
+
+def _audio_chip(d):
+    """Chip 'Có audio' trên trang bài học khi bài có audio nghe."""
+    if d.get("audio") or d.get("vocab_audio") or (d.get("listening") or {}).get("audio"):
+        return '<p><span class="chip chip-new">Có audio</span></p>'
+    return ""
 
 
 def lesson_body(d, prev_lesson, next_lesson):
@@ -689,6 +667,7 @@ def lesson_body(d, prev_lesson, next_lesson):
     return f"""
 <p class="lead">{_esc(d.get("subtitle", ""))}</p>
 {AI_NOTE}
+{_audio_chip(d)}
 {_done_button(d["_path"])}
 <section class="section">
 <div class="section-head"><h2>Mục tiêu bài học</h2></div>
@@ -718,7 +697,7 @@ for _i, _d in enumerate(LESSONS):
     _next = LESSONS[_i + 1] if _i < len(LESSONS) - 1 else None
     add(_d["_path"], _d["title"], _d["title"],
         lesson_body(_d, _prev, _next),
-        active="/trinh-do/", eyebrow=f"Trình độ {_d['_level'].upper()}",
+        active="/", eyebrow=f"Trình độ {_d['_level'].upper()}",
         desc=_d.get("subtitle", ""), updated=_date_vn(_d["_src"]))
 
 
@@ -738,7 +717,7 @@ for _fn in B1_FILES:
     with open(os.path.join(ROOT, "tai-lieu", "src", _fn), encoding="utf-8") as _f:
         _d = _json.load(_f)
     _d["_level"] = "b1"
-    _d["_path"] = f"/trinh-do/b1/{_d['slug']}.html"
+    _d["_path"] = f"/hoc/b1/{_d['slug']}.html"
     _d["_pdf"] = f"/tai-lieu/b1/{_d['slug']}.pdf"
     _d["_src"] = os.path.join(ROOT, "tai-lieu", "src", _fn)
     B1_LESSONS.append(_d)
@@ -865,7 +844,7 @@ def b1_lesson_body(d, prev_lesson, next_lesson):
     if prev_lesson:
         nav.append(f"<a href=\"{prev_lesson['_path']}\">← {prev_lesson['title']}</a>")
     else:
-        nav.append("<a href=\"/trinh-do/a2/thoi-tiet-va-mua.html\">← Ôn lại A2: Thời tiết và mùa</a>")
+        nav.append("<a href=\"/hoc/a2/thoi-tiet-va-mua.html\">← Ôn lại A2: Thời tiết và mùa</a>")
     if next_lesson:
         nav.append(f"<a href=\"{next_lesson['_path']}\">{next_lesson['title']} →</a>")
     else:
@@ -875,6 +854,7 @@ def b1_lesson_body(d, prev_lesson, next_lesson):
     return f"""
 <p class="lead">{_esc(d.get("subtitle", ""))}</p>
 {AI_NOTE}
+{_audio_chip(d)}
 {_done_button(d["_path"])}
 <section class="section">
 <div class="section-head"><h2>Mục tiêu bài học</h2><p class="section-sub">Mục tiêu rút từ chính nội dung bài: ngữ pháp, phát âm và đoạn Kinh Thánh của bài.</p></div>
@@ -913,7 +893,7 @@ for _i, _d in enumerate(B1_LESSONS):
     _next = B1_LESSONS[_i + 1] if _i < len(B1_LESSONS) - 1 else None
     add(_d["_path"], _d["title"], _d["title"],
         b1_lesson_body(_d, _prev, _next),
-        active="/trinh-do/", eyebrow="Trình độ B1 — Kingdom English",
+        active="/", eyebrow="Trình độ B1 — Kingdom English",
         desc=_d.get("subtitle", ""), updated=_date_vn(_d["_src"]))
 
 # ---------------- Bài học B2 — Kingdom English (tạo từ tai-lieu/src/b2-*.json) ----------------
@@ -929,7 +909,7 @@ for _fn in B2_FILES:
     with open(os.path.join(ROOT, "tai-lieu", "src", _fn), encoding="utf-8") as _f:
         _d = _json.load(_f)
     _d["_level"] = "b2"
-    _d["_path"] = f"/trinh-do/b2/{_d['slug']}.html"
+    _d["_path"] = f"/hoc/b2/{_d['slug']}.html"
     _d["_pdf"] = f"/tai-lieu/b2/{_d['slug']}.pdf"
     _d["_src"] = os.path.join(ROOT, "tai-lieu", "src", _fn)
     B2_LESSONS.append(_d)
@@ -1024,7 +1004,7 @@ def b2_lesson_body(d, prev_lesson, next_lesson):
     if prev_lesson:
         nav.append(f"<a href=\"{prev_lesson['_path']}\">← {prev_lesson['title']}</a>")
     else:
-        nav.append("<a href=\"/trinh-do/b1/b1-lesson-12-revelation-hope.html\">← Ôn lại B1: Khải Huyền và Hy Vọng</a>")
+        nav.append("<a href=\"/hoc/b1/b1-lesson-12-revelation-hope.html\">← Ôn lại B1: Khải Huyền và Hy Vọng</a>")
     if next_lesson:
         nav.append(f"<a href=\"{next_lesson['_path']}\">{next_lesson['title']} →</a>")
     else:
@@ -1034,6 +1014,7 @@ def b2_lesson_body(d, prev_lesson, next_lesson):
     return f"""
 <p class="lead">{_esc(d.get("subtitle", ""))}</p>
 {AI_NOTE}
+{_audio_chip(d)}
 {_done_button(d["_path"])}
 <section class="section">
 <div class="section-head"><h2>Mục tiêu bài học</h2><p class="section-sub">Mục tiêu rút từ chính nội dung bài: ngữ pháp, phát âm và đoạn Kinh Thánh của bài.</p></div>
@@ -1071,7 +1052,7 @@ for _i, _d in enumerate(B2_LESSONS):
     _next = B2_LESSONS[_i + 1] if _i < len(B2_LESSONS) - 1 else None
     add(_d["_path"], _d["title"], _d["title"],
         b2_lesson_body(_d, _prev, _next),
-        active="/trinh-do/", eyebrow="Trình độ B2 — Kingdom English",
+        active="/", eyebrow="Trình độ B2 — Kingdom English",
         desc=_d.get("subtitle", ""), updated=_date_vn(_d["_src"]))
 
 
@@ -1215,7 +1196,7 @@ add("/trinh-do/index.html", "Theo trình độ", "Học theo trình độ (A1–
 </ul>
 <p><a href="/sach/">Xem tất cả sách học →</a></p>
 </section>
-""", active="/trinh-do/", eyebrow="Theo trình độ", desc="Học tiếng Anh theo trình độ A1–C2: chọn cấp độ của bạn để xem lộ trình, từ vựng, ngữ pháp và bài tập — đã có bài học A1, A2, B1 và B2 kèm PDF + audio miễn phí.")
+""", active="/", eyebrow="Theo trình độ", desc="Học tiếng Anh theo trình độ A1–C2: chọn cấp độ của bạn để xem lộ trình, từ vựng, ngữ pháp và bài tập — đã có bài học A1, A2, B1 và B2 kèm PDF + audio miễn phí.")
 # ---------------- Kế hoạch học ----------------
 add("/ke-hoach-hoc.html", "Kế hoạch học", "Kế hoạch học tiếng Anh của bạn",
     guide_sections("""
@@ -1226,10 +1207,10 @@ add("/ke-hoach-hoc.html", "Kế hoạch học", "Kế hoạch học tiếng Anh 
 <h2>Bước 2 — Đọc kết quả, bắt đầu ở đâu</h2>
 <p>Tùy kết quả English Level Check, bạn bắt đầu ở đây:</p>
 <div class="table-wrap"><table><thead><tr><th>Kết quả kiểm tra</th><th>Bắt đầu ở đâu</th></tr></thead><tbody>
-<tr><td>A1</td><td><a href="/trinh-do/a1/chao-hoi-gioi-thieu.html">A1 Bài 1: Chào hỏi và giới thiệu bản thân</a></td></tr>
-<tr><td>A2</td><td>Ôn nhanh <a href="/trinh-do/a1.html">A1</a> rồi bắt đầu <a href="/trinh-do/a2/everyday-english.html">A2 Bài 1: Everyday English — Tiếng Anh hằng ngày</a></td></tr>
-<tr><td>B1</td><td><a href="/trinh-do/b1/b1-lesson-01-sermon-on-the-mount.html">B1 Bài 1: Bài Giảng Trên Núi</a></td></tr>
-<tr><td>B2</td><td><a href="/trinh-do/b2/b2-lesson-01-living-as-exiles.html">B2 Bài 1: Sống Như Khách Lạ Trên Đất</a></td></tr>
+<tr><td>A1</td><td><a href="/hoc/a1/chao-hoi-gioi-thieu.html">A1 Bài 1: Chào hỏi và giới thiệu bản thân</a></td></tr>
+<tr><td>A2</td><td>Ôn nhanh <a href="/trinh-do/a1.html">A1</a> rồi bắt đầu <a href="/hoc/a2/everyday-english.html">A2 Bài 1: Everyday English — Tiếng Anh hằng ngày</a></td></tr>
+<tr><td>B1</td><td><a href="/hoc/b1/b1-lesson-01-sermon-on-the-mount.html">B1 Bài 1: Bài Giảng Trên Núi</a></td></tr>
+<tr><td>B2</td><td><a href="/hoc/b2/b2-lesson-01-living-as-exiles.html">B2 Bài 1: Sống Như Khách Lạ Trên Đất</a></td></tr>
 <tr><td>C1 / C2</td><td><a href="/trinh-do/c1.html">Hướng dẫn tự học C1</a> và <a href="/trinh-do/c2.html">hướng dẫn tự học C2</a> — chưa có bài học theo bài, học theo lộ trình gợi ý trên các trang đó</td></tr>
 </tbody></table></div>
 <h2>Bước 3 — Thứ tự học</h2>
@@ -1247,13 +1228,13 @@ add("/ke-hoach-hoc.html", "Kế hoạch học", "Kế hoạch học tiếng Anh 
 <li><strong>Đánh dấu bài đã học:</strong> mỗi trang bài học (28 bài A1–B2) đều có nút “Đánh dấu đã học xong” ở đầu bài. Bấm một lần để đánh dấu, bấm lại để bỏ đánh dấu; bài đã học xong hiện dấu ✓.</li>
 <li><strong>Hộp “Tiến độ của bạn”:</strong> trên <a href="/">trang chủ</a> và <a href="/trinh-do/">trang Theo trình độ</a> — cho biết bạn đã học xong mấy trên 28 bài, từng trình độ được mấy bài, chuỗi ngày học của bạn, và bài tiếp theo nên học (“Tiếp tục”).</li>
 <li><strong>Chuỗi ngày học:</strong> mỗi ngày bạn đánh dấu xong một bài, chuỗi tăng thêm 1; bỏ cách một ngày thì chuỗi tính lại từ đầu.</li>
-<li><strong>Ôn từ vựng:</strong> dùng <a href="/tro-choi/flashcards.html">Flashcards — ôn từ vựng</a> để ôn lại từ của các bài đã học; từ nào bạn đã thuộc hay chưa thuộc cũng được lưu cùng một chỗ với tiến độ bài học.</li>
+<li><strong>Ôn từ vựng:</strong> dùng <a href="/tro-choi/flashcards.html">Flashcards — ôn từ vựng</a> để ôn lại từ của các bài đã học; mỗi từ được hẹn ngày ôn lại theo lịch giãn dần, bấm “Ôn từ đến hạn hôm nay” để ôn đúng lịch. Tiến độ từ vựng được lưu cùng một chỗ với tiến độ bài học.</li>
 </ul>
 <p>Xóa dữ liệu trình duyệt là xóa luôn tiến độ — trang không giữ bản sao nào trên máy chủ.</p>
 <h2>Kiểm tra lại</h2>
 <p>Học xong một trình độ (ví dụ hết 5 bài A1), làm lại bài <a href="/tro-choi/english-level-check.html">English Level Check</a> để xem mình có lên trình độ mới chưa, rồi bắt đầu Bài 1 của trình độ tiếp theo theo bảng ở Bước 2.</p>
 <p><a href="/trinh-do/">← Tất cả trình độ</a> · <a href="/tro-choi/english-level-check.html">Làm bài English Level Check →</a> · <a href="/">← Về trang chủ</a></p>
-"""), active="/trinh-do/", eyebrow="Theo trình độ",
+"""), active="/", eyebrow="Theo trình độ",
     desc="Kế hoạch học tiếng Anh: làm bài English Level Check trước, bắt đầu đúng trình độ, học theo thứ tự A1 → A2 → B1 → B2, và theo dõi tiến độ ngay trên trang.")
 
 # ---------------- Học với David (học 1 kèm 1) ----------------
@@ -1291,6 +1272,8 @@ add("/hoc-voi-david.html", "Học với David", "Học tiếng Anh 1 kèm 1 vớ
 <article class="card"><h3>03 · Thực hành chủ động</h3><p>Thời lượng học dành cho giao tiếp, bài tập và phản hồi — vì chỉ có một học viên, bạn được nói nhiều.</p></article>
 <article class="card"><h3>04 · Theo dõi tiến bộ</h3><p>Đánh giá định kỳ theo tiến độ của bạn; kết quả tùy nền tảng đầu vào và mức độ luyện tập.</p></article>
 </div>
+<h2>Học thử trước khi quyết định</h2>
+<p>Chưa chắc lớp có phù hợp? Bạn có thể học thử miễn phí <strong>2 buổi, mỗi buổi 60 phút, online qua Zoom</strong> để làm quen với cách dạy và được đánh giá trình độ trước khi đăng ký chính thức. Liên hệ qua Zalo để xếp lịch học thử.</p>
 <h2>Lịch học</h2>
 <p>Lịch học trao đổi qua Zalo — sau khi đánh giá trình độ và thống nhất mục tiêu, bạn và David xếp lịch phù hợp với thời gian của bạn. Không có khung giờ cố định chung.</p>
 <h2>Học phí minh bạch</h2>
@@ -1584,7 +1567,7 @@ for i, (slug, name, desc) in enumerate(LEVELS):
         # Ngày cập nhật = ngày mới nhất của các JSON bài học trong cấp độ.
         add(f"/trinh-do/{slug}.html", name, name,
             level_hub_body(slug, name, desc),
-            active="/trinh-do/", eyebrow="Theo trình độ", desc=desc,
+            active="/", eyebrow="Theo trình độ", desc=desc,
             updated=_newest_date([_d["_src"] for _d in LESSONS_BY_LEVEL[slug]]))
         continue
     _body = guide_sections(LEVEL_BODIES[slug])
@@ -1598,7 +1581,7 @@ for i, (slug, name, desc) in enumerate(LEVELS):
         _body + _eta_html(f"/trinh-do/{slug}.html") + _guide_nav(
             prev, next_, ("Tất cả trình độ", "/trinh-do/"),
             f"Cho tôi lộ trình học tiếng Anh trình độ {slug.upper()}."),
-        active="/trinh-do/", eyebrow="Theo trình độ", desc=desc,
+        active="/", eyebrow="Theo trình độ", desc=desc,
         updated=_newest_date([_d["_src"] for _d in LESSONS_BY_LEVEL[slug]])
         if slug in ("b1", "b2") else None)
 
@@ -1622,7 +1605,7 @@ add("/ky-nang/index.html", "Theo kỹ năng", "Luyện từng kỹ năng",
 </div>
 </section>
 <p>Muốn AI chữa bài viết? <a href="/cong-cu/viet.html">Dùng công cụ chữa bài viết →</a></p>
-""", active="/ky-nang/", eyebrow="Theo kỹ năng", desc="Luyện từng kỹ năng nghe, nói, đọc, viết tiếng Anh với bài tập và giải thích bằng tiếng Việt.")
+""", active="/", eyebrow="Theo kỹ năng", desc="Luyện từng kỹ năng nghe, nói, đọc, viết tiếng Anh với bài tập và giải thích bằng tiếng Việt.")
 
 SKILL_BODIES = {
 "nghe": """
@@ -1789,7 +1772,7 @@ for i, (slug, name, desc) in enumerate(SKILLS):
         guide_sections(SKILL_BODIES[slug]) + _eta_html(f"/ky-nang/{slug}.html") + _guide_nav(
             prev, next_, ("Tất cả kỹ năng", "/ky-nang/"),
             f"Làm sao để luyện {name.lower()} tiếng Anh hiệu quả?"),
-        active="/ky-nang/", eyebrow="Theo kỹ năng", desc=desc)
+        active="/", eyebrow="Theo kỹ năng", desc=desc)
 
 # ---------------- Luyện thi ----------------
 # Hướng dẫn sử dụng sách đã có sẵn cho IELTS và TOEIC — gắn vào trang luyện thi.
@@ -1817,7 +1800,7 @@ add("/luyen-thi/index.html", "Luyện thi", "Luyện thi tiếng Anh",
 </div>
 </section>
 <p>Đã có hướng dẫn học với sách cho hai kỳ thi: <a href="/sach/barrons-toeic.html">học TOEIC với sách Barron's</a> · <a href="/sach/mindset-for-ielts.html">học IELTS với sách Mindset for IELTS</a>.</p>
-""", active="/luyen-thi/", eyebrow="Luyện thi", desc="Luyện thi IELTS, TOEIC, PTE, TOEFL và VSTEP: bài tập tự biên soạn, mẹo làm bài từng phần, giải thích bằng tiếng Việt.")
+""", active="/", eyebrow="Luyện thi", desc="Luyện thi IELTS, TOEIC, PTE, TOEFL và VSTEP: bài tập tự biên soạn, mẹo làm bài từng phần, giải thích bằng tiếng Việt.")
 
 TEST_BODIES = {
 "ielts": """
@@ -2076,7 +2059,7 @@ for i, (slug, name, desc) in enumerate(TESTS):
         guide_sections(TEST_BODIES[slug]) + (f"<section class=\"section\">{extra}</section>\n" if extra else "") + _eta_html(f"/luyen-thi/{slug}.html") + _guide_nav(
             prev, next_, ("Tất cả kỳ thi", "/luyen-thi/"),
             f"Lộ trình luyện thi {name} như thế nào?"),
-        active="/luyen-thi/", eyebrow="Luyện thi", desc=desc)
+        active="/", eyebrow="Luyện thi", desc=desc)
 
 # ---------------- Các mục còn lại ----------------
 add("/tre-em.html", "Trẻ em", "Tiếng Anh cho trẻ em",
@@ -2126,7 +2109,7 @@ add("/tre-em.html", "Trẻ em", "Tiếng Anh cho trẻ em",
 <h2>Học tiếp ở đâu?</h2>
 <p>Chơi cùng con: <a href="/tro-choi/grade-4-quest.html">Grade 4 Quest — từ vựng, ngữ pháp theo sách lớp 4</a>, <a href="/tro-choi/starter-quest.html">Starter Quest — trò chơi cho người mới bắt đầu</a>. Học theo sách giáo khoa trên lớp: <a href="/sach/global-success.html">hướng dẫn học với sách Global Success</a> (lớp 3–12). Khi con lớn hơn và cần học có hệ thống, xem <a href="/trinh-do/a1.html">trình độ A1 — mới bắt đầu</a> và <a href="/trinh-do/a2.html">trình độ A2 — sơ cấp</a>.</p>
 """) + _eta_html("/tre-em.html") + _guide_nav(None, ("Tiếng Anh công việc", "/cong-viec.html"), None, "Cho tôi lộ trình dạy tiếng Anh cho trẻ em."),
-    active="/tre-em.html", eyebrow="Trẻ em",
+    active="/", eyebrow="Trẻ em",
     desc="Tiếng Anh cho trẻ em: từ vựng theo chủ đề, bài hát, truyện ngắn và trò chơi — bài học ngắn, hình ảnh lớn.")
 
 add("/cong-viec.html", "Tiếng Anh công việc", "Tiếng Anh cho công việc",
@@ -2187,7 +2170,7 @@ Hoa</em></p>
 <h2>Học tiếp ở đâu?</h2>
 <p>Muốn luyện tiếng Anh công việc qua trò chơi? Chơi <a href="/tro-choi/workplace-english-arcade.html">Workplace English Arcade — tiếng Anh công việc trình độ B2</a>. Cần chứng chỉ TOEIC để xin việc? Xem <a href="/luyen-thi/toeic.html">luyện thi TOEIC</a> (mục tiêu 600–750 cho đa số vị trí). Muốn luyện viết email tốt hơn? Xem <a href="/ky-nang/viet.html">hướng dẫn luyện viết</a> và dùng <a href="/cong-cu/viet.html">công cụ chữa bài viết bằng AI</a> để kiểm tra email của bạn trước khi gửi. Chưa vững ngữ pháp nền tảng? Xem <a href="/trinh-do/b1.html">trình độ B1</a> và <a href="/trinh-do/b2.html">trình độ B2</a>.</p>
 """) + _eta_html("/cong-viec.html") + _guide_nav(("Trẻ em", "/tre-em.html"), ("Du học", "/du-hoc.html"), None, "Tôi muốn học tiếng Anh cho công việc, bắt đầu từ đâu?"),
-    active="/cong-viec.html", eyebrow="Tiếng Anh công việc",
+    active="/", eyebrow="Tiếng Anh công việc",
     desc="Tiếng Anh cho công việc theo từng ngành nghề: mẫu email, họp, thuyết trình và phỏng vấn xin việc bằng tiếng Anh.")
 
 add("/du-hoc.html", "Du học", "Chuẩn bị tiếng Anh đi du học",
@@ -2241,7 +2224,7 @@ add("/du-hoc.html", "Du học", "Chuẩn bị tiếng Anh đi du học",
 <h2>Học tiếp ở đâu?</h2>
 <p>Chọn kỳ thi: <a href="/luyen-thi/ielts.html">luyện thi IELTS</a>, <a href="/luyen-thi/toefl.html">luyện thi TOEFL iBT</a>, <a href="/luyen-thi/pte.html">luyện thi PTE Academic</a>. Học theo sách: <a href="/sach/mindset-for-ielts.html">hướng dẫn học với sách Mindset for IELTS</a> (tới band 7.5). Nâng trình độ nền tảng: <a href="/trinh-do/b2.html">trình độ B2</a> và <a href="/trinh-do/c1.html">trình độ C1</a>. Luyện nói và viết: <a href="/ky-nang/noi.html">hướng dẫn luyện nói</a>, <a href="/ky-nang/viet.html">hướng dẫn luyện viết</a>. Sau khi đi du học, bạn vẫn cần <a href="/cong-viec.html">tiếng Anh công việc</a> — học trước cũng không thừa.</p>
 """) + _eta_html("/du-hoc.html") + _guide_nav(("Tiếng Anh công việc", "/cong-viec.html"), None, None, "Tôi muốn đi du học, cần chuẩn bị tiếng Anh như thế nào?"),
-    active="/du-hoc.html", eyebrow="Du học",
+    active="/", eyebrow="Du học",
     desc="Chuẩn bị tiếng Anh đi du học: thi IELTS/TOEFL/PTE, học bổng toàn phần, phỏng vấn visa và đời sống ở nước ngoài.")
 
 add("/tai-nguyen.html", "Tài nguyên miễn phí", "Tài nguyên học tiếng Anh miễn phí",
@@ -2267,7 +2250,7 @@ add("/tai-nguyen.html", "Tài nguyên miễn phí", "Tài nguyên học tiếng 
 </ul>
 <p><a href="/">← Về trang chủ</a> · <a href="/tro-chuyen-ai.html?q={quote("Có những tài nguyên miễn phí nào để học tiếng Anh?", safe="")}">Hỏi AI về tài nguyên học tiếng Anh →</a></p>
 </section>
-""", active="/tai-nguyen.html", eyebrow="Tài nguyên miễn phí",
+""", active="/", eyebrow="Tài nguyên miễn phí",
     desc="Tài nguyên học tiếng Anh miễn phí: British Council LearnEnglish, BBC Learning English, Cambridge, USA Learns, VOA Learning English.")
 
 # ---------------- Trò chuyện AI (trang riêng) ----------------
@@ -2283,7 +2266,7 @@ _TRO_CHUYEN_AI_CHIPS = " ".join(
 add("/tro-chuyen-ai.html", "Trò chuyện AI", "Trò chuyện AI",
     f"""
 <p class="lead">Hỏi bất cứ gì về tiếng Anh — ngữ pháp, từ vựng, phát âm, luyện thi, lộ trình học. AI trả lời bằng tiếng Việt.</p>
-<p><span class="badge">AI, chưa duyệt</span> Mọi câu trả lời do AI soạn, chưa được giáo viên duyệt — hãy đối chiếu với sách và giáo viên của bạn.</p>
+<p><span class="chip chip-ai">AI, chưa duyệt</span> Mọi câu trả lời do AI soạn, chưa được giáo viên duyệt — hãy đối chiếu với sách và giáo viên của bạn.</p>
 <section class="section">
 <div class="section-head"><h2>AI có thể giúp gì</h2></div>
 <ul>
@@ -2299,14 +2282,34 @@ add("/tro-chuyen-ai.html", "Trò chuyện AI", "Trò chuyện AI",
 <div id="deChatPage"><noscript><p>Trò chuyện AI cần bật JavaScript để hiển thị. Bạn vẫn có thể xem các mục khác của trang, hoặc bật JavaScript rồi tải lại trang.</p></noscript></div>
 </section>
 <p class="muted">Chat dùng cùng hệ thống với khung chat góc màn hình. Nếu tính năng chưa sẵn sàng (chưa có key hoặc đã hết lượt miễn phí trong ngày), khung chat sẽ báo rõ — bạn vẫn có thể dùng các mục khác của trang trong lúc chờ.</p>
-""", active="/tro-chuyen-ai.html", eyebrow="Công cụ AI",
+""", active="/cong-cu/viet.html", eyebrow="Công cụ AI",
     desc="Trò chuyện với AI về tiếng Anh: ngữ pháp, từ vựng, phát âm, luyện thi và lộ trình học — trả lời bằng tiếng Việt.")
 
 # ---------------- Công cụ AI ----------------
 add("/cong-cu/tu-vung.html", "Tra từ bằng AI", "Tra từ bằng AI",
     """
 <p class="lead">Gõ một từ hoặc cụm từ tiếng Anh — AI giải nghĩa bằng tiếng Việt, kèm ví dụ, cách phát âm và từ đồng nghĩa.</p>
-<p><span class="badge">AI, chưa duyệt</span> Nghĩa do AI đưa ra, chưa được giáo viên duyệt.</p>
+<section class="section" id="de-dict"><div class="section-head"><h2>Tra nhanh trong kho từ của trang</h2></div>
+<p>Kho từ lấy từ tất cả bài học A1–B2 — tra ngay, không cần chờ AI. Từ chưa có trong kho thì dùng công cụ AI bên dưới.</p>
+<input class="mode-input" id="dictQ" type="search" placeholder="Gõ từ tiếng Anh hoặc nghĩa tiếng Việt…" aria-label="Tra từ" style="width:100%;box-sizing:border-box;padding:14px;font-size:1.05rem;border:2px solid #c7ddd8;border-radius:10px;margin:10px 0">
+<div id="dictRes"></div></section>
+<script>
+(function(){
+var V=[];
+function esc(t){return String(t||'').replace(/&/g,'&amp;').replace(/</g,'&lt;')}
+fetch('/assets/hoc-data.json').then(function(r){return r.json()}).then(function(d){V=d.vocab});
+document.getElementById('dictQ').addEventListener('input',function(){
+ var q=this.value.trim().toLowerCase(),box=document.getElementById('dictRes');
+ if(q.length<2){box.innerHTML='';return}
+ var hits=V.filter(function(v){return v.word.toLowerCase().indexOf(q)>=0||v.vi.toLowerCase().indexOf(q)>=0}).slice(0,12);
+ box.innerHTML=hits.length?hits.map(function(v){
+  return '<div style="background:#fff;border:1px solid #c7ddd8;border-radius:12px;padding:12px 16px;margin:8px 0"><b style="color:#0d5c57">'+esc(v.word)+'</b> <span style="color:#7a5200">'+esc(v.ipa)+'</span> <i>'+esc(v.pos)+'</i> — '+esc(v.vi)+(v.ex?'<br><span style="color:#555">'+esc(v.ex)+'</span>':'')+'<br><span style="color:#888;font-size:.85rem">'+esc(v.level)+' · '+esc(v.lesson)+'</span></div>';
+ }).join(''):'<p>Chưa có từ này trong kho — thử công cụ AI bên dưới nhé.</p>';
+});
+})();
+</script>
+
+<p><span class="chip chip-ai">AI, chưa duyệt</span> Nghĩa do AI đưa ra, chưa được giáo viên duyệt.</p>
 <section class="section">
 <form id="vocabForm">
   <label for="vocabWord">Từ hoặc cụm từ tiếng Anh:</label>
@@ -2356,17 +2359,17 @@ add("/cong-cu/tu-vung.html", "Tra từ bằng AI", "Tra từ bằng AI",
   });
 })();
 </script>
-""", active=None, eyebrow="Công cụ AI", desc="Tra từ tiếng Anh bằng AI: giải nghĩa bằng tiếng Việt, kèm ví dụ, cách phát âm và từ đồng nghĩa.")
+""", active="/cong-cu/viet.html", eyebrow="Công cụ AI", desc="Tra từ tiếng Anh bằng AI: giải nghĩa bằng tiếng Việt, kèm ví dụ, cách phát âm và từ đồng nghĩa.")
 
 add("/cong-cu/viet.html", "Chữa bài viết bằng AI", "Chữa bài viết bằng AI",
-    """
-<p class="lead">Dán đoạn văn tiếng Anh của bạn (tối đa 350 ký tự) — AI chỉ ra lỗi ngữ pháp, từ vựng và gợi ý cách viết hay hơn, giải thích bằng tiếng Việt.</p>
-<p><span class="badge">AI, chưa duyệt</span> Góp ý do AI đưa ra, chưa được giáo viên duyệt.</p>
+    """<p class="lead">Dán bài viết tiếng Anh của bạn (tối đa 3.000 ký tự, khoảng 500 từ) — AI chấm ước lượng theo 4 tiêu chí, chỉ ra điểm mạnh, chỗ cần cải thiện và ví dụ sửa lỗi, giải thích bằng tiếng Việt.</p>
+
+<p><span class="chip chip-ai">AI, chưa duyệt</span> Góp ý do AI đưa ra, chưa được giáo viên duyệt.</p>
 <section class="section">
 <form id="writingForm">
-  <label for="writingText">Đoạn văn tiếng Anh của bạn:</label>
-  <textarea id="writingText" rows="6" maxlength="350" placeholder="VD: Yesterday I go to school and meet my friend. We was very happy…"></textarea>
-  <p class="muted" id="writingCount">0/350 ký tự</p>
+  <label for="writingText">Bài viết tiếng Anh của bạn:</label>
+  <textarea id="writingText" rows="10" maxlength="3000" placeholder="VD: Yesterday I go to school and meet my friend. We was very happy…"></textarea>
+  <p class="muted" id="writingCount">0/3.000 ký tự</p>
   <button type="submit" class="btn">Nhờ AI chữa bài</button>
 </form>
 <div id="writingResult" class="result" hidden></div>
@@ -2393,41 +2396,75 @@ add("/cong-cu/viet.html", "Chữa bài viết bằng AI", "Chữa bài viết b�
       navigator.clipboard.writeText(text).then(done, function () { fallbackCopy(); });
     } else { fallbackCopy(); }
   });
+  function esc(s) {
+    return String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+  }
   input.addEventListener('input', function () {
-    count.textContent = input.value.length + '/350 ký tự';
+    count.textContent = input.value.length + '/3.000 ký tự';
   });
   form.addEventListener('submit', function (e) {
     e.preventDefault();
     var t = input.value.trim();
     if (!t) {
       out.hidden = false;
-      out.innerHTML = '<p>Vui lòng nhập đoạn văn tiếng Anh trước đã nhé.</p>';
+      out.innerHTML = '<p>Vui lòng nhập bài viết tiếng Anh trước đã nhé.</p>';
+      input.focus();
+      return;
+    }
+    if (t.length < 20) {
+      out.hidden = false;
+      out.innerHTML = '<p>Bài viết cần ít nhất 20 ký tự để AI chấm được — hãy viết thêm một chút nhé.</p>';
       input.focus();
       return;
     }
     out.hidden = false;
     copyBtn.hidden = true;
     out.innerHTML = '<p>Đang chữa bài…</p>';
-    fetch('/api/chat', {
+    var ctrl = ('AbortController' in window) ? new AbortController() : null;
+    var timer = ctrl ? setTimeout(function () { ctrl.abort(); }, 45000) : null;
+    fetch('/api/grade-writing', {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ question: 'Chữa đoạn văn tiếng Anh sau đây. Liệt kê lỗi ngữ pháp và từ vựng, sửa từng lỗi, giải thích bằng tiếng Việt, rồi gợi ý bản viết lại hay hơn: ' + t, mode: 'writing' })
+      signal: ctrl ? ctrl.signal : undefined,
+      body: JSON.stringify({ essay: t, prompt: '', context: 'Bài viết tự do của người học Việt Nam, không có đề bài cụ thể. Chấm tiêu chí task theo mức độ phát triển ý chung của bài.' })
     })
-      .then(function (r) { return r.json().then(function (d) { return { status: r.status, d: d }; }); })
+      .then(function (r) { if (timer) { clearTimeout(timer); } return r.json().then(function (d) { return { status: r.status, d: d }; }); })
       .then(function (res) {
         var d = res.d || {};
-        if (res.status === 200 && d.answer) {
-          out.innerHTML = '<p>' + d.answer.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/\\n/g, '<br>') + '</p><p class="muted">AI, chưa duyệt.</p>';
+        if (res.status === 200 && d.graded_by) {
+          var html = '<p><strong>Điểm tổng thể ước lượng: ' + esc(d.overall) + '/9</strong></p>';
+          if (d.graded_by === 'ai' && d.task != null && d.coherence != null && d.lexical != null && d.grammar != null) {
+            html += '<ul>'
+              + '<li>Phát triển ý: ' + esc(d.task) + '/9</li>'
+              + '<li>Mạch lạc, liên kết ý: ' + esc(d.coherence) + '/9</li>'
+              + '<li>Từ vựng: ' + esc(d.lexical) + '/9</li>'
+              + '<li>Ngữ pháp: ' + esc(d.grammar) + '/9</li>'
+              + '</ul>';
+            if (d.strengths) { html += '<p><strong>Điểm mạnh:</strong> ' + esc(d.strengths) + '</p>'; }
+            if (d.improvements) { html += '<p><strong>Cần cải thiện:</strong> ' + esc(d.improvements) + '</p>'; }
+            if (d.examples && d.examples.length) {
+              html += '<p><strong>Ví dụ sửa lỗi:</strong></p><ul><li>' + d.examples.map(esc).join('</li><li>') + '</li></ul>';
+            }
+          } else {
+            html += '<p>Đây là ước lượng từ kiểm tra tự động đơn giản (AI chưa chấm được lúc này), chỉ để tham khảo.</p>';
+          }
+          html += '<p class="muted">Điểm là ước lượng của AI theo thang 3–9, không phải điểm thi chính thức. AI, chưa duyệt.</p>';
+          out.innerHTML = html;
           copyBtn.hidden = false;
         } else {
-          out.innerHTML = '<p>' + (d.message || 'Có lỗi xảy ra, mời thử lại sau.') + '</p>';
+          out.innerHTML = '<p>' + esc(d.message || 'Có lỗi xảy ra, mời thử lại sau.') + '</p>';
         }
       })
-      .catch(function () { out.innerHTML = '<p>Không kết nối được, thử lại sau.</p>'; });
+      .catch(function (e) {
+        if (timer) { clearTimeout(timer); }
+        out.innerHTML = (e && e.name === 'AbortError')
+          ? '<p>AI chấm hơi lâu, mời bấm gửi lại sau ít phút nhé.</p>'
+          : '<p>Không kết nối được, thử lại sau.</p>';
+      });
   });
 })();
 </script>
-""", active=None, eyebrow="Công cụ AI", desc="Chữa bài viết tiếng Anh bằng AI: chỉ ra lỗi ngữ pháp, từ vựng và gợi ý cách viết hay hơn, giải thích bằng tiếng Việt.")
+""", active="/cong-cu/viet.html", eyebrow="Công cụ AI", desc="Chữa bài viết tiếng Anh bằng AI (tối đa 3.000 ký tự): chấm ước lượng 4 tiêu chí, chỉ ra điểm mạnh, chỗ cần cải thiện và ví dụ sửa lỗi, giải thích bằng tiếng Việt.")
 
 # ---------------- Sách học (hướng dẫn sử dụng sách) ----------------
 # Nội dung các trang dưới đây được chuyển nguyên văn từ các bản thảo
@@ -2451,7 +2488,7 @@ add("/sach/index.html", "Sách học", "Hướng dẫn sử dụng sách học",
 </ul>
 </section>
 <p class="muted">Sẽ bổ sung thêm hướng dẫn cho các sách khác — hiện mới có 4 cuốn trên đây.</p>
-""", active="/sach/", eyebrow="Sách học",
+""", active="/", eyebrow="Sách học",
     desc="Hướng dẫn tự học với các sách tiếng Anh phổ biến: Global Success, American English File, Barron's TOEIC, Mindset for IELTS.")
 add("/sach/global-success.html", "Hướng dẫn học với sách Global Success", "Học tiếng Anh với sách Global Success",
     guide_sections("""
@@ -2505,7 +2542,7 @@ add("/sach/global-success.html", "Hướng dẫn học với sách Global Succes
 <h2>Chưa kiểm chứng được</h2>
 <ul><li><strong>Số unit của lớp 1, 2, 4, 5 và lớp 11:</strong> chúng tôi chưa kiểm chứng riêng từng lớp này nên không ghi con số cụ thể trong bài. Chỉ ghi những lớp đã có nguồn xác nhận (lớp 3: 20 unit; lớp 6–9: 12 unit; lớp 10 và 12: 10 unit).</li><li><strong>Nền tảng hanhtrangso.nxbgd.vn:</strong> một nguồn thứ cấp cho biết đây là nền tảng sách điện tử chính thức, mở bằng mã kích hoạt dưới tem cào trong sách in. Chúng tôi đã thử mở trang này ngày 23/11/2026 nhưng trang không tải được (hết thời gian chờ), nên chưa xác nhận trực tiếp được và không đưa làm link đã kiểm chứng.</li><li><strong>Cửa hàng trực tuyến edubook.com.vn:</strong> được chính bài viết của NXB nêu là cửa hàng online, nhưng chúng tôi đã thử mở ngày 23/11/2026 và trang không tải được, nên không đưa làm link mua hàng đã kiểm chứng.</li><li><strong>Giá bán từng cuốn và giá sách điện tử:</strong> giá thay đổi theo thời điểm và nhà sách; chúng tôi không ghi giá cụ thể. Hãy xem giá tại nhà sách nơi bạn mua.</li><li><strong>Danh sách nhà sách cụ thể bán sách chính hãng (ví dụ Fahasa):</strong> chưa kiểm chứng từng nhà sách nên không liệt kê; hãy mua ở nhà sách lớn, uy tín và kiểm tra tem, mã kích hoạt.</li><li><strong>Ứng dụng di động riêng của bộ sách:</strong> chúng tôi chưa tìm thấy và chưa kiểm chứng được có ứng dụng chính thức nào mang tên Global Success trên kho ứng dụng; học liệu số chính thức hiện nay dùng qua web (hoclieu.vn, sachmem.vn).</li><li><strong>Mức độ tương ứng với khung năng lực (CEFR) của từng lớp:</strong> chưa kiểm chứng được con số chính thức cho từng lớp nên không ghi trong bài.</li></ul>
 <p><a href="/sach/">← Tất cả sách học</a> · <a href="/">← Về trang chủ</a> · <a href="/tro-chuyen-ai.html?q=H%C6%B0%E1%BB%9Bng%20d%E1%BA%ABn%20t%C3%B4i%20h%E1%BB%8Dc%20v%E1%BB%9Bi%20s%C3%A1ch%20Global%20Success">Hỏi AI về sách này →</a></p>
-"""), active="/sach/", eyebrow="Sách học",
+"""), active="/", eyebrow="Sách học",
     desc="Cách tự học hiệu quả với sách giáo khoa tiếng Anh Global Success (lớp 3–12): cấu trúc sách, cách học từng unit, kế hoạch theo tuần.")
 add("/sach/american-english-file.html", "Hướng dẫn học với sách American English File", "Học tiếng Anh với sách American English File",
     guide_sections("""
@@ -2559,7 +2596,7 @@ add("/sach/american-english-file.html", "Hướng dẫn học với sách Americ
 <h2>Chưa kiểm chứng được</h2>
 <ul><li><strong>Đường dẫn chính xác của trang giới thiệu bộ sách trên elt.oup.com:</strong> chúng tôi đã tìm kiếm nhưng không lấy được đường dẫn trang series <em>American English File</em> trên tên miền elt.oup.com để mở trực tiếp, nên không đưa liên kết này vào bài. Bạn có thể tự tìm trên trang Oxford ELT theo tên bộ sách.</li><li><strong>Đường dẫn đăng nhập trực tiếp của Oxford English Hub:</strong> chúng tôi chỉ mở được trang trợ giúp support.englishhub.oup.com; địa chỉ trang đăng nhập chính của Hub chưa được mở trực tiếp để kiểm chứng, nên không đưa vào bài.</li><li><strong>Số File chính xác trong từng cuốn bản 3 và bản 4:</strong> số File khác nhau theo trình độ và bản; chúng tôi chưa kiểm chứng được con số chính xác cho từng cuốn nên không ghi con số cụ thể trong bài.</li><li><strong>Mức CEFR chính xác của từng trình độ:</strong> các nguồn ghi hơi khác nhau ở ranh giới (ví dụ Level 1 là A1 hay A1–A2; Level 2 là A2 hay A2–B1). Bảng trong bài là mức ước chừng để định hướng, không phải công bố chính thức của Oxford cho từng cuốn.</li><li><strong>Tình trạng phát hành đầy đủ của bản 4:</strong> một số nhà sách ghi chú rằng trải nghiệm số đầy đủ cho Level 4 và 5 sẽ có vào đầu năm 2027; thông tin này mới chỉ thấy trên trang của nhà sách, chưa được đối chiếu với thông báo chính thức của Oxford, nên không khẳng định trong bài.</li><li><strong>Giá bán tại Việt Nam và tình trạng còn hàng:</strong> giá và hàng tồn thay đổi liên tục theo nhà sách và thời điểm; bài này không ghi giá cụ thể. Hãy kiểm tra trực tiếp trên trang nhà sách trước khi mua.</li><li><strong>Tính năng cụ thể của ứng dụng Say It ở thời điểm hiện tại:</strong> ứng dụng được nhắc trong tài liệu của Oxford, nhưng chúng tôi chưa kiểm tra ứng dụng trực tiếp nên không mô tả chi tiết tính năng của nó.</li></ul>
 <p><a href="/sach/">← Tất cả sách học</a> · <a href="/">← Về trang chủ</a> · <a href="/tro-chuyen-ai.html?q=H%C6%B0%E1%BB%9Bng%20d%E1%BA%ABn%20t%C3%B4i%20h%E1%BB%8Dc%20v%E1%BB%9Bi%20s%C3%A1ch%20American%20English%20File">Hỏi AI về sách này →</a></p>
-"""), active="/sach/", eyebrow="Sách học",
+"""), active="/", eyebrow="Sách học",
     desc="Hướng dẫn tự học American English File (Oxford) từ A1 đến C1: chọn đúng trình độ, học từng File, luyện nghe–nói và mua sách chính hãng.")
 add("/sach/barrons-toeic.html", "Hướng dẫn học với sách Barron's TOEIC", "Học TOEIC với sách Barron's",
     guide_sections("""
@@ -2611,7 +2648,7 @@ add("/sach/barrons-toeic.html", "Hướng dẫn học với sách Barron's TOEIC
 <h2>Chưa kiểm chứng được</h2>
 <ul><li>Trang chính thức riêng của Barron&#x27;s tại barronseduc.com cho các cuốn TOEIC: tìm kiếm theo tên miền không trả kết quả và không mở được trang chính thức để xác nhận, nên hướng dẫn này không đưa link barronseduc.com. Các trang Simon &amp; Schuster ở trên là kênh chính thức của nhà phân phối và đã được mở kiểm chứng.</li><li>Cấu trúc chi tiết bên trong cuốn TOEIC tổng hợp (tên từng chương ôn tập, số bài luyện trong mỗi phần review): mục lục đầy đủ của cuốn này chưa được mở xem trực tiếp, nên hướng dẫn chỉ mô tả cấu trúc ở mức chung (tổng quan, ôn tập, đề thi thử) theo mô tả của nhà xuất bản.</li><li>Giá bán và nơi bán cụ thể tại Việt Nam, cũng như có hay không bản dịch/bản quyền tiếng Việt của bộ sách: chưa kiểm chứng được từ nguồn chính thức, nên không ghi giá hay tên nhà sách cụ thể trong hướng dẫn này.</li><li>Cách truy cập audio trực tuyến đi kèm từng ấn bản (đường link, mã kích hoạt hay ứng dụng): thông tin này nằm trong sách chính hãng, chưa kiểm chứng được từ nguồn công khai nên không ghi chi tiết.</li><li>Bất kỳ con số nào về tỉ lệ đậu, điểm trung bình của người dùng sách, hay lời chứng thực về hiệu quả của sách: không có nguồn đáng tin cậy nào xác nhận, nên hướng dẫn này không đưa ra các con số đó.</li></ul>
 <p><a href="/sach/">← Tất cả sách học</a> · <a href="/">← Về trang chủ</a> · <a href="/tro-chuyen-ai.html?q=H%C6%B0%E1%BB%9Bng%20d%E1%BA%ABn%20t%C3%B4i%20h%E1%BB%8Dc%20v%E1%BB%9Bi%20s%C3%A1ch%20Barron%27s%20TOEIC">Hỏi AI về sách này →</a></p>
-"""), active="/sach/", eyebrow="Sách học",
+"""), active="/", eyebrow="Sách học",
     desc="Hướng dẫn học TOEIC với bộ sách Barron's của Lin Lougheed: chọn đúng cuốn, học theo tuần và luyện đề hiệu quả.")
 add("/sach/mindset-for-ielts.html", "Hướng dẫn học với sách Mindset for IELTS", "Học IELTS với sách Mindset for IELTS",
     guide_sections("""
@@ -2674,7 +2711,7 @@ add("/sach/mindset-for-ielts.html", "Hướng dẫn học với sách Mindset fo
 <h2>Chưa kiểm chứng được</h2>
 <ul><li><strong>Band mục tiêu của Foundation:</strong> Sơ đồ chính thức của Cambridge chỉ ghi band mục tiêu cho Level 1 (5.5), Level 2 (6.5) và Level 3 (7.5), không ghi con số cho Foundation. Con số &quot;khoảng 4.5&quot; trong bài này lấy từ các nguồn thứ cấp (ví dụ PrepEdu, YesLearn), chưa được kiểm chứng từ Cambridge. Vì vậy hãy coi Foundation là cấp độ &quot;làm quen với IELTS ở trình độ A2&quot; thay vì tin chắc vào một con số cụ thể.</li><li><strong>CEFR của Level 3:</strong> Một số nguồn thứ cấp ghi Level 3 là B2–C1. Chúng tôi chưa kiểm chứng được con số này từ trang chính thức của Cambridge trong lần nghiên cứu này.</li><li><strong>Tác giả của Level 2 và Level 3:</strong> Chưa kiểm chứng được đầy đủ từ nguồn chính thức của Cambridge. Một nguồn thứ cấp (Open Library) ghi Level 3 gồm Greg Archer và Claire Wijayatilake, nhưng đây chưa phải nguồn chính thức nên chúng tôi không đưa vào phần chính của bài.</li><li><strong>Số unit chính xác của Level 2 và Level 3:</strong> Foundation có 10 unit và Level 1 có 8 unit đã được kiểm chứng từ tài liệu của Cambridge. Số unit của Level 2 và Level 3 (các nguồn thứ cấp ghi là 8 unit mỗi cấp độ) chưa được kiểm chứng trực tiếp từ tài liệu chính thức trong lần nghiên cứu này.</li><li><strong>Liên kết mua sách tại Việt Nam:</strong> Chưa kiểm chứng được liên kết của nhà sách cụ thể nào tại Việt Nam (ví dụ Fahasa hay các nhà sách khác), nên bài này không liệt kê. Người đọc nên tự kiểm tra nhà sách uy tín và xác nhận sách có mã Digital Pack còn nguyên trước khi mua.</li><li><strong>Liên kết trực tiếp tới nền tảng Cambridge One:</strong> Chưa kiểm chứng được URL đăng nhập/kích hoạt cụ thể của Cambridge One trong lần nghiên cứu này, nên bài này không đưa liên kết đó. Thông tin duy nhất đã kiểm chứng là: mã trong sách cho quyền truy cập Digital Pack trên Cambridge One (theo trang Cambridge Tây Ban Nha và cửa hàng Cambridge).</li><li><strong>Giá bán:</strong> Giá bán thay đổi theo thời gian, khu vực và nhà sách, nên bài này không ghi giá cụ thể. Giá 79.50 USD cho Student&#x27;s Book và 47.75 USD cho Teacher&#x27;s Book xuất hiện trên cửa hàng Cambridge tại thời điểm kiểm tra, nhưng đó là giá của cửa hàng quốc tế, chưa chắc áp dụng tại Việt Nam.</li><li><strong>Không có nội dung nào trong bài này được sao chép từ sách:</strong> Chúng tôi không tải, không đọc toàn văn và không trích dẫn bài tập, đề thi hay đoạn văn nào từ bộ sách. Mọi lời khuyên học tập trong bài đều do chúng tôi tự viết.</li></ul>
 <p><a href="/sach/">← Tất cả sách học</a> · <a href="/">← Về trang chủ</a> · <a href="/tro-chuyen-ai.html?q=H%C6%B0%E1%BB%9Bng%20d%E1%BA%ABn%20t%C3%B4i%20h%E1%BB%8Dc%20v%E1%BB%9Bi%20s%C3%A1ch%20Mindset%20for%20IELTS">Hỏi AI về sách này →</a></p>
-"""), active="/sach/", eyebrow="Sách học",
+"""), active="/", eyebrow="Sách học",
     desc="Hướng dẫn tự học bộ sách Mindset for IELTS theo từng cấp độ, từ Foundation đến Level 3, kèm kế hoạch tuần và mẹo thi.")
 
 # ---------------- Trò chơi & Công cụ (batch 2) ----------------
@@ -2727,6 +2764,8 @@ TRO_CHOI = [
     ("class-quiz-games", "Class Quiz Games", "tool",
      "Trò chơi trắc nghiệm trực tiếp kiểu Kahoot cho cả lớp: tạo phòng, vào bằng mã, thi đua theo bảng xếp hạng và bục vinh danh."),
 ]
+# Icon riêng cho vài thẻ trò chơi (khác kind mặc định của thẻ).
+TRO_CHOI_ICONS = {"class-quiz-games": "users"}
 add("/tro-choi/index.html", "Trò chơi & Công cụ", "Trò chơi & Công cụ",
     """
 <p class="lead">Học tiếng Anh bằng trò chơi và công cụ tương tác — miễn phí, chơi ngay trên trình duyệt, tiến độ được lưu trên máy của bạn.</p>
@@ -2734,13 +2773,13 @@ add("/tro-choi/index.html", "Trò chơi & Công cụ", "Trò chơi & Công cụ"
 <section class="section">
 <div class="cards">
 """ + "".join(
-        f'<article class="card card-{kind}">{card_icon(kind)}<h2><a href="/tro-choi/{slug}.html">{name}</a></h2><p>{desc}</p></article>'
+        f'<article class="card card-{kind}">{card_icon(TRO_CHOI_ICONS.get(slug, kind))}<h2><a href="/tro-choi/{slug}.html">{name}</a></h2><p>{desc}</p></article>'
         for slug, name, kind, desc in TRO_CHOI
     ) + """
 </div>
 </section>
 <p>Chưa biết mình ở đâu? <a href="/tro-choi/english-level-check.html">Làm bài kiểm tra trình độ →</a> · <a href="/tro-choi/level-map.html">Xem bản đồ công cụ theo trình độ →</a></p>
-""", active="/tro-choi/", eyebrow="Trò chơi & Công cụ",
+""", active="/tro-choi/flashcards.html", eyebrow="Trò chơi & Công cụ",
     desc="Trò chơi và công cụ học tiếng Anh miễn phí: luyện TOEIC, PTE, IELTS, kiểm tra trình độ, trò chơi theo lớp 4, 9, 10 và công cụ cho giáo viên.")
 
 # ---------------- Quyền riêng tư ----------------
@@ -2778,7 +2817,8 @@ add("/quyen-rieng-tu.html", "Quyền riêng tư", "Quyền riêng tư",
 </section>
 <section class="section section-alt">
 <div class="section-head"><h2>Yêu cầu xóa dữ liệu</h2></div>
-<p>Hiện trang chưa có hộp thư liên hệ riêng, nên cách nhanh nhất để yêu cầu dừng và xóa dữ liệu phân tích liên quan tới bạn là dùng liên kết “Cài đặt cookie” ở chân trang như hướng dẫn ở trên — có hiệu lực ngay, không cần chờ ai xử lý. Địa chỉ liên hệ để gửi yêu cầu xóa dữ liệu sẽ được bổ sung tại đây khi trang có hộp thư liên hệ chính thức.</p>
+<p>Cách nhanh nhất để yêu cầu dừng và xóa dữ liệu phân tích liên quan tới bạn là dùng liên kết “Cài đặt cookie” ở chân trang như hướng dẫn ở trên — có hiệu lực ngay, không cần chờ ai xử lý.</p>
+<p>Nếu bạn muốn gửi yêu cầu xóa dữ liệu hoặc hỏi về quyền riêng tư, hãy viết thư tới <a href="mailto:david.english.min@gmail.com">david.english.min@gmail.com</a> với tiêu đề “Yêu cầu xóa dữ liệu”. Chúng tôi sẽ xác nhận đã nhận thư và xử lý yêu cầu của bạn; dữ liệu phân tích đã gửi trước đó được ẩn danh và tự xóa sau tối đa 14 tháng như nêu ở trên.</p>
 </section>
 """, active="/", eyebrow="David English",
     desc="Chính sách quyền riêng tư của David English: Google Analytics thu thập gì, dữ liệu gửi cho nhà cung cấp AI (Groq, Google Gemini) gồm những gì, lưu bao lâu, và cách rút lại sự đồng ý.")
@@ -2797,10 +2837,14 @@ if __name__ == "__main__":
              '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
     for u in indexed:
         lines.append(f"  <url><loc>{SITE_URL}{_pretty_url(u)}</loc></url>")
+    # Trang làm tay (không qua page()): thêm cuối, không thụt đầu dòng —
+    # giữ đúng thứ tự + định dạng sitemap đang live.
+    for u in ("/go-cau.html", "/doc-dich.html", "/lo-trinh.html", "/ngu-phap.html"):
+        lines.append(f"<url><loc>{SITE_URL}{_pretty_url(u)}</loc></url>")
     lines.append("</urlset>")
     with open(os.path.join(ROOT, "sitemap.xml"), "w", encoding="utf-8") as f:
         f.write("\n".join(lines) + "\n")
-    print("sitemap urls:", len(indexed),
+    print("sitemap urls:", len(indexed) + 4,
           "(noindex excluded:", sum(1 for p in PAGES if p[8]), ")")
     # site-manifest.json + api/site-context.js: nguồn dữ liệu chung về các mục
     # của trang, sinh từ dữ liệu thật (sitemap + số bài học) để AI chat
@@ -2839,3 +2883,12 @@ if __name__ == "__main__":
                 "// chat.js import danh sách này để AI luôn biết mục nào đã có.\n"
                 "export const SITE_SECTIONS = " + _json.dumps(manifest_sections, ensure_ascii=False, indent=2) + ";\n")
     print("site-manifest sections:", len(manifest_sections))
+    # _redirects (Cloudflare Pages honours _redirects; Vercel không):
+    # mọi đường dẫn bài học cũ /trinh-do/<lv>/<slug>.html -> /hoc/<lv>/<slug>.html
+    redirects = []
+    for _d in LESSONS + B1_LESSONS + B2_LESSONS:
+        _old = f"/trinh-do/{_d['_level']}/{_d['slug']}.html"
+        redirects.append(f"{_old} {_d['_path']} 301")
+    with open(os.path.join(ROOT, "_redirects"), "w", encoding="utf-8") as f:
+        f.write("\n".join(redirects) + "\n")
+    print("_redirects entries:", len(redirects))

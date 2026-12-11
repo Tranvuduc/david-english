@@ -1,45 +1,56 @@
 # David English — Design System v2
 
 > "Page design is too simple, make it professional and interesting."
-> Thiết kế v2: giữ neo thương hiệu navy + vàng, thêm chiều sâu (gradient, bóng,
-> vạch màu, chip icon), font serif hệ thống cho tiêu đề. Không font ngoài,
-> không ảnh ngoài, không tracker — chi phí $0.
+> Thiết kế v2: neo thương hiệu teal + vàng nhạt (đổi từ navy + vàng ngày
+> 2026-12-11 — David đã duyệt bản xem trước "All good"), thêm chiều sâu
+> (gradient, bóng, vạch màu, chip icon), font serif hệ thống cho tiêu đề.
+> Không font ngoài, không ảnh ngoài, không tracker — chi phí $0.
 
 ## 1. Palette
 
+> Cập nhật 2026-12-11 (David đã duyệt): navy `#123a6d` → teal `#0d5c57`
+> (chính), navy-dark/deep `#0c2a50`/`#081f3a` → `#093f3c`, nền kem `#f7f5ef`
+> → mint `#f4f8f7`, vàng điểm nhấn `#e8a020` → vàng nhạt `#ffd166` (chỉ
+> làm nền/highlight, không làm chữ trên nền sáng). Teal phụ `#0e7c6b` thống
+> nhất về `#0d5c57`. `--gold-deep` giữ nguyên làm chữ vàng trên nền sáng.
+
 | Token | Hex | Dùng cho | Tương phản (nền) |
 |---|---|---|---|
-| `--navy` | `#123a6d` | Neo thương hiệu, link, nút chính, chip B1 | trắng trên navy **11.34:1**; navy trên kem **10.40:1** |
-| `--navy-dark` | `#0c2a50` | Tiêu đề, hover nút/link, footer | trắng trên navy-dark **14.36:1**; navy-dark trên kem **13.17:1** |
-| `--navy-deep` | `#081f3a` | Đầu gradient hero | trắng **16.57:1**; vàng **7.48:1** |
-| `--sky` | `#eaf1f8` | Dải nền xen kẽ (`.section-alt`), bong bóng AI | mực trên sky **13.26:1**; muted trên sky **4.80:1** |
-| `--sky-line` | `#d3deea` | Viền dải sky | trang trí |
-| `--accent` | `#e8a020` | Vàng điểm nhấn — nền badge, vạch header/footer, CTA hero | mực trên vàng **6.82:1**; vàng trên navy **5.12:1** |
+| `--navy` | `#0d5c57` | Neo thương hiệu (teal), link, nút chính, chip A2/B1 | trắng trên teal **7.82:1**; teal trên mint **7.30:1** |
+| `--navy-dark` | `#093f3c` | Tiêu đề, hover nút/link, footer, panel "Tiếp tục học" | trắng trên dark **11.75:1**; dark trên mint **10.97:1** |
+| `--navy-deep` | `#093f3c` | Đầu gradient hero (hợp nhất với `--navy-dark`) | trắng **11.75:1**; vàng nhạt **8.15:1** |
+| `--sky` | `#e2efed` | Dải nền xen kẽ (`.section-alt`), bong bóng AI | mực trên sky **12.81:1**; muted trên sky **4.63:1** |
+| `--sky-line` | `#c7ddd8` | Viền dải sky | trang trí |
+| `--accent` | `#ffd166` | Vàng nhạt điểm nhấn — CHỈ làm nền/highlight (vạch tiến trình, nút "Học tiếp" chữ mực), không làm chữ trên nền sáng | mực trên vàng nhạt **10.48:1**; vàng nhạt trên teal **5.42:1** |
 | `--accent-dark` | `#b97d0d` | **Chỉ trang trí** (viền, gạch) — KHÔNG làm chữ: 3.50:1 trên trắng | — |
-| `--gold-deep` | `#7a5200` | Chữ vàng / icon vàng / chip C1 trên nền sáng | trên trắng **6.92:1**; trên tint vàng **6.25:1** |
+| `--gold-deep` | `#7a5200` | Chữ vàng / icon vàng / chip C1 trên nền sáng | trên trắng **6.92:1**; trên mint **6.46:1**; trên tint vàng **6.25:1** |
 | `--gold-soft` | `#fdf3d7` | Nền tint vàng (badge thẻ, chip hover) | mực trên tint **13.65:1** |
 | `--gold-line` | `#ecd28a` | Viền tint vàng | trang trí |
-| `--teal` | `#0e7c6b` | Màu phụ 1 (kỹ năng, chip A2) | trắng trên teal **5.10:1** |
-| `--teal-dark` | `#0a5c50` | Chữ teal / icon teal trên nền sáng | trên trắng **7.90:1**; trên tint teal **6.85:1** |
-| `--teal-soft` | `#e3f2ef` | Nền tint teal | mực trên tint **13.10:1** |
+| `--teal` | `#0d5c57` | Màu chính (thống nhất từ `#0e7c6b`): kỹ năng, chip A2 | trắng trên teal **7.82:1** |
+| `--teal-dark` | `#0d5c57` | Chữ teal / icon teal trên nền sáng | trên trắng **7.82:1**; trên tint teal **6.63:1** |
+| `--teal-soft` | `#e2efed` | Nền tint teal | mực trên tint **12.81:1** |
 | `--green` / `--green-soft` | `#177245` / `#e6f3ec` | Sách, chip A1 | trắng trên green **5.95:1**; green trên tint **5.21:1** |
 | `--plum` / `--plum-soft` | `#6d4a8f` / `#efe9f5` | Công cụ | trắng **6.94:1**; plum trên tint **5.83:1** |
 | `--coral` / `--coral-soft` | `#b3382e` / `#fbeae7` | Trẻ em | trắng **5.96:1**; coral trên tint **5.12:1** |
 | `--indigo` / `--indigo-soft` | `#444a8a` / `#e9eaf4` | Công việc, chip B2 | trắng **8.10:1**; indigo trên tint **6.77:1** |
 | `--steel` / `--steel-soft` | `#2f6da3` / `#e7f0f8` | Du học | trắng **5.47:1**; steel trên tint **4.75:1** |
 | `--maroon` / `--maroon-soft` | `#7c2128` / `#f9e9ea` | Địa điểm, chip C2 | trắng **9.98:1**; maroon trên tint **8.49:1** |
-| `--ink` | `#1d2733` | Chữ chính | trên kem **13.86:1**; trên trắng **15.11:1** |
-| `--muted` | `#5b6b7d` | Chữ phụ | trên kem **5.01:1**; trên trắng **5.46:1** |
+| `--ink` | `#1d2733` | Chữ chính | trên mint **14.11:1**; trên trắng **15.11:1** |
+| `--muted` | `#5b6b7d` | Chữ phụ | trên mint **5.10:1**; trên trắng **5.46:1** |
 | `--slate` / `--slate-soft` | `#3d4f63` / `#e8edf2` | Badge "Sắp có" | slate trên tint **7.14:1** |
-| `--bg` | `#f7f5ef` | Nền trang (kem, giữ v1) | — |
+| `--bg` | `#f4f8f7` | Nền trang (mint, đổi từ kem `#f7f5ef`) | — |
 | `--card` | `#ffffff` | Nền thẻ | — |
 | `--line` | `#dfe3e8` | Viền | — |
 | `--ok` | `#1a7f4b` | Thành công | — |
+| `.chip-ok` | `#2e5d27` trên `#e3efe0` | Nhãn "Đã duyệt" | **6.52:1** |
+| `.chip-ai` | `#7a5410` trên `#fdf0d5` | Nhãn "AI, chưa duyệt" | **5.99:1** |
+| `.chip-new` | `#0d5c57` trên `#e2efed` | Nhãn "Mới" / "Có audio" | **6.63:1** |
 
 ### Quy tắc vàng
-- `--accent` (`#e8a020`) và `--accent-dark` (`#b97d0d`) **không bao giờ làm màu chữ
-  trên nền sáng** (3.50:1 / 3.21:1 — rớt AA). Chữ vàng dùng `--gold-deep`.
-- Chữ vàng trên nền tối thì được: vàng trên navy **5.12:1**, trên navy-dark **6.48:1**.
+- `--accent` (`#ffd166`) **không bao giờ làm màu chữ trên nền sáng**
+  (1.44:1 trên trắng — rớt AA). Chữ vàng dùng `--gold-deep`.
+- Chữ vàng nhạt trên nền tối thì được: vàng nhạt trên teal **5.42:1**, trên
+  dark teal **8.15:1**. Nút highlight dùng nền vàng nhạt + chữ mực (**10.48:1**).
 
 ## 2. Kiểu chữ (Type)
 

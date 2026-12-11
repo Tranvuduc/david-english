@@ -16,34 +16,34 @@
   /* Thứ tự học thật: A1 Bài 1–5 → A2 Bài 1–5 → B1 Bài 1–12 → B2 Bài 1–6.
      Đường dẫn + tên bài lấy từ tai-lieu/src/*.json (không bịa slug). */
   var LESSON_ORDER = [
-    { path: '/trinh-do/a1/chao-hoi-gioi-thieu.html', title: 'Chào hỏi và giới thiệu bản thân', level: 'a1' },
-    { path: '/trinh-do/a1/so-dem-ngay-gio.html', title: 'Số đếm, ngày và giờ', level: 'a1' },
-    { path: '/trinh-do/a1/gia-dinh-cua-toi.html', title: 'Gia đình của tôi — My Family', level: 'a1' },
-    { path: '/trinh-do/a1/mon-an-va-do-uong.html', title: 'Món ăn và đồ uống — Food and Drink', level: 'a1' },
-    { path: '/trinh-do/a1/nha-cua-toi.html', title: 'Nhà của tôi — My Home', level: 'a1' },
-    { path: '/trinh-do/a2/everyday-english.html', title: 'Everyday English — Tiếng Anh hằng ngày', level: 'a2' },
-    { path: '/trinh-do/a2/mua-sam-hoi-gia.html', title: 'Đi mua sắm và hỏi giá', level: 'a2' },
-    { path: '/trinh-do/a2/du-lich-va-ky-nghi.html', title: 'Du lịch và kỳ nghỉ — Travel and Holidays', level: 'a2' },
-    { path: '/trinh-do/a2/suc-khoe-va-co-the.html', title: 'Sức khỏe và cơ thể — Health and Body', level: 'a2' },
-    { path: '/trinh-do/a2/thoi-tiet-va-mua.html', title: 'Thời tiết và các mùa — Weather and Seasons', level: 'a2' },
-    { path: '/trinh-do/b1/b1-lesson-01-sermon-on-the-mount.html', title: 'Bài 1: Bài Giảng Trên Núi', level: 'b1' },
-    { path: '/trinh-do/b1/b1-lesson-02-life-of-david.html', title: 'Bài 2: Cuộc Đời Đa-vít', level: 'b1' },
-    { path: '/trinh-do/b1/b1-lesson-03-prophets-isaiah.html', title: 'Bài 3: Các Tiên Tri: Ê-sai', level: 'b1' },
-    { path: '/trinh-do/b1/b1-lesson-04-wisdom-proverbs-psalms.html', title: 'Bài 4: Sự Khôn Ngoan: Châm Ngôn & Thi Thiên', level: 'b1' },
-    { path: '/trinh-do/b1/b1-lesson-05-romans-justification.html', title: 'Bài 5: Rô-ma: Được Xưng Công Chính Bởi Đức Tin', level: 'b1' },
-    { path: '/trinh-do/b1/b1-lesson-06-parables-kingdom.html', title: 'Bài 6: Các Dụ Ngôn Về Nước Thiên Đàng', level: 'b1' },
-    { path: '/trinh-do/b1/b1-lesson-07-holy-spirit-acts.html', title: 'Bài 7: Đức Thánh Linh Trong Sách Công Vụ Các Sứ Đồ', level: 'b1' },
-    { path: '/trinh-do/b1/b1-lesson-08-prayer-worship.html', title: 'Bài 8: Cầu Nguyện Và Thờ Phượng', level: 'b1' },
-    { path: '/trinh-do/b1/b1-lesson-09-church-one-body.html', title: 'Bài 9: Hội Thánh: Một Thân Thể', level: 'b1' },
-    { path: '/trinh-do/b1/b1-lesson-10-money-work-contentment.html', title: 'Bài 10: Tiền Bạc, Công Việc & Sự Thỏa Lòng', level: 'b1' },
-    { path: '/trinh-do/b1/b1-lesson-11-mission-nations.html', title: 'Bài 11: Sứ Mạng Đến Với Muôn Dân', level: 'b1' },
-    { path: '/trinh-do/b1/b1-lesson-12-revelation-hope.html', title: 'Bài 12: Khải Huyền và Hy Vọng Sống Động — Ôn Tập Tổng Kết', level: 'b1' },
-    { path: '/trinh-do/b2/b2-lesson-01-living-as-exiles.html', title: 'Bài 1: Sống Như Khách Lạ Trên Đất', level: 'b2' },
-    { path: '/trinh-do/b2/b2-lesson-02-suffering-and-hope.html', title: 'Bài 2: Đau Khổ và Hy Vọng', level: 'b2' },
-    { path: '/trinh-do/b2/b2-lesson-03-wisdom-for-decisions.html', title: 'Bài 3: Sự Khôn Ngoan Cho Quyết Định', level: 'b2' },
-    { path: '/trinh-do/b2/b2-lesson-04-the-christian-mind.html', title: 'Bài 4: Tâm Trí Của Cơ Đốc Nhân', level: 'b2' },
-    { path: '/trinh-do/b2/b2-lesson-05-leadership-and-serving.html', title: 'Bài 5: Lãnh Đạo và Phục Vụ', level: 'b2' },
-    { path: '/trinh-do/b2/b2-lesson-06-evangelism-in-a-pluralist-world.html', title: 'Bài 6: Truyền Giáo Trong Thế Giới Đa Nguyên', level: 'b2' }
+    { path: '/hoc/a1/chao-hoi-gioi-thieu.html', title: 'Chào hỏi và giới thiệu bản thân', level: 'a1' },
+    { path: '/hoc/a1/so-dem-ngay-gio.html', title: 'Số đếm, ngày và giờ', level: 'a1' },
+    { path: '/hoc/a1/gia-dinh-cua-toi.html', title: 'Gia đình của tôi — My Family', level: 'a1' },
+    { path: '/hoc/a1/mon-an-va-do-uong.html', title: 'Món ăn và đồ uống — Food and Drink', level: 'a1' },
+    { path: '/hoc/a1/nha-cua-toi.html', title: 'Nhà của tôi — My Home', level: 'a1' },
+    { path: '/hoc/a2/everyday-english.html', title: 'Everyday English — Tiếng Anh hằng ngày', level: 'a2' },
+    { path: '/hoc/a2/mua-sam-hoi-gia.html', title: 'Đi mua sắm và hỏi giá', level: 'a2' },
+    { path: '/hoc/a2/du-lich-va-ky-nghi.html', title: 'Du lịch và kỳ nghỉ — Travel and Holidays', level: 'a2' },
+    { path: '/hoc/a2/suc-khoe-va-co-the.html', title: 'Sức khỏe và cơ thể — Health and Body', level: 'a2' },
+    { path: '/hoc/a2/thoi-tiet-va-mua.html', title: 'Thời tiết và các mùa — Weather and Seasons', level: 'a2' },
+    { path: '/hoc/b1/b1-lesson-01-sermon-on-the-mount.html', title: 'Bài 1: Bài Giảng Trên Núi', level: 'b1' },
+    { path: '/hoc/b1/b1-lesson-02-life-of-david.html', title: 'Bài 2: Cuộc Đời Đa-vít', level: 'b1' },
+    { path: '/hoc/b1/b1-lesson-03-prophets-isaiah.html', title: 'Bài 3: Các Tiên Tri: Ê-sai', level: 'b1' },
+    { path: '/hoc/b1/b1-lesson-04-wisdom-proverbs-psalms.html', title: 'Bài 4: Sự Khôn Ngoan: Châm Ngôn & Thi Thiên', level: 'b1' },
+    { path: '/hoc/b1/b1-lesson-05-romans-justification.html', title: 'Bài 5: Rô-ma: Được Xưng Công Chính Bởi Đức Tin', level: 'b1' },
+    { path: '/hoc/b1/b1-lesson-06-parables-kingdom.html', title: 'Bài 6: Các Dụ Ngôn Về Nước Thiên Đàng', level: 'b1' },
+    { path: '/hoc/b1/b1-lesson-07-holy-spirit-acts.html', title: 'Bài 7: Đức Thánh Linh Trong Sách Công Vụ Các Sứ Đồ', level: 'b1' },
+    { path: '/hoc/b1/b1-lesson-08-prayer-worship.html', title: 'Bài 8: Cầu Nguyện Và Thờ Phượng', level: 'b1' },
+    { path: '/hoc/b1/b1-lesson-09-church-one-body.html', title: 'Bài 9: Hội Thánh: Một Thân Thể', level: 'b1' },
+    { path: '/hoc/b1/b1-lesson-10-money-work-contentment.html', title: 'Bài 10: Tiền Bạc, Công Việc & Sự Thỏa Lòng', level: 'b1' },
+    { path: '/hoc/b1/b1-lesson-11-mission-nations.html', title: 'Bài 11: Sứ Mạng Đến Với Muôn Dân', level: 'b1' },
+    { path: '/hoc/b1/b1-lesson-12-revelation-hope.html', title: 'Bài 12: Khải Huyền và Hy Vọng Sống Động — Ôn Tập Tổng Kết', level: 'b1' },
+    { path: '/hoc/b2/b2-lesson-01-living-as-exiles.html', title: 'Bài 1: Sống Như Khách Lạ Trên Đất', level: 'b2' },
+    { path: '/hoc/b2/b2-lesson-02-suffering-and-hope.html', title: 'Bài 2: Đau Khổ và Hy Vọng', level: 'b2' },
+    { path: '/hoc/b2/b2-lesson-03-wisdom-for-decisions.html', title: 'Bài 3: Sự Khôn Ngoan Cho Quyết Định', level: 'b2' },
+    { path: '/hoc/b2/b2-lesson-04-the-christian-mind.html', title: 'Bài 4: Tâm Trí Của Cơ Đốc Nhân', level: 'b2' },
+    { path: '/hoc/b2/b2-lesson-05-leadership-and-serving.html', title: 'Bài 5: Lãnh Đạo và Phục Vụ', level: 'b2' },
+    { path: '/hoc/b2/b2-lesson-06-evangelism-in-a-pluralist-world.html', title: 'Bài 6: Truyền Giáo Trong Thế Giới Đa Nguyên', level: 'b2' }
   ];
   var TOTAL = LESSON_ORDER.length; /* 28 */
   var LEVEL_TOTALS = { a1: 5, a2: 5, b1: 12, b2: 6 };
@@ -52,13 +52,25 @@
     return { done: [], words: {}, streak: { last: null, days: 0 } };
   }
 
+  /* Di chuyển 2026-12-11: bài học chuyển /trinh-do/<lv>/<slug>.html ->
+     /hoc/<lv>/<slug>.html. Đổi đường dẫn cũ đã lưu một lần để không mất
+     tiến độ của người dùng cũ (done + lesson của từng từ). */
+  function migrateLessonPath(path) {
+    if (typeof path !== 'string') { return path; }
+    if (path.indexOf('/trinh-do/a1/') === 0 || path.indexOf('/trinh-do/a2/') === 0 ||
+        path.indexOf('/trinh-do/b1/') === 0 || path.indexOf('/trinh-do/b2/') === 0) {
+      return '/hoc/' + path.slice('/trinh-do/'.length);
+    }
+    return path;
+  }
+
   function load() {
     try {
       var raw = localStorage.getItem(KEY);
       if (!raw) { return emptyState(); }
       var data = JSON.parse(raw);
       if (!data || typeof data !== 'object') { return emptyState(); }
-      return {
+      var state = {
         done: Array.isArray(data.done) ? data.done.filter(function (p) { return typeof p === 'string'; }) : [],
         words: (data.words && typeof data.words === 'object') ? data.words : {},
         streak: (data.streak && typeof data.streak === 'object')
@@ -66,6 +78,21 @@
               days: parseInt(data.streak.days, 10) || 0 }
           : { last: null, days: 0 }
       };
+      var changed = false;
+      state.done = state.done.map(function (p) {
+        var q = migrateLessonPath(p);
+        if (q !== p) { changed = true; }
+        return q;
+      }).filter(function (p, i, a) { return a.indexOf(p) === i; });
+      Object.keys(state.words).forEach(function (k) {
+        var w = state.words[k];
+        if (w && typeof w.lesson === 'string') {
+          var q = migrateLessonPath(w.lesson);
+          if (q !== w.lesson) { w.lesson = q; changed = true; }
+        }
+      });
+      if (changed) { save(state); }
+      return state;
     } catch (e) {
       return emptyState();
     }
@@ -151,7 +178,7 @@
   }
 
   /* API từ vựng cho trang flashcards (cùng khóa localStorage):
-     setWord('apple', true, '/trinh-do/a1/...html', 'a1'). */
+     setWord('apple', true, '/hoc/a1/...html', 'a1'). */
   function setWord(word, known, lesson, level) {
     var key = String(word || '').trim().toLowerCase();
     if (!key) { return; }
@@ -199,9 +226,14 @@
       + ' · A2 ' + stats.perLevel.a2 + '/' + LEVEL_TOTALS.a2
       + ' · B1 ' + stats.perLevel.b1 + '/' + LEVEL_TOTALS.b1
       + ' · B2 ' + stats.perLevel.b2 + '/' + LEVEL_TOTALS.b2 + '</p>';
+    var pct = Math.round(stats.totalDone / TOTAL * 100);
+    html += '<div class="de-progress-bar" role="progressbar" aria-valuenow="'
+      + stats.totalDone + '" aria-valuemin="0" aria-valuemax="' + TOTAL
+      + '" aria-label="Tiến độ học"><i class="de-progress-fill" style="width:'
+      + pct + '%"></i></div>';
     html += '<p>Chuỗi ngày học: ' + stats.streakDays + ' ngày</p>';
     if (stats.nextLesson) {
-      html += '<p>Tiếp tục: <a href="' + esc(stats.nextLesson.path) + '">'
+      html += '<p><a class="btn-highlight" href="' + esc(stats.nextLesson.path) + '">Học tiếp: '
         + esc(stats.nextLesson.level.toUpperCase()) + ' — '
         + esc(stats.nextLesson.title) + ' →</a></p>';
     } else {

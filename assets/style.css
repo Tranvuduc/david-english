@@ -6,23 +6,23 @@
    ========================================================================== */
 :root {
   color-scheme: light;  /* trang chỉ thiết kế nền sáng — ngăn trình duyệt tự tối màu (lỗi David báo 24/11) */
-  /* --- Neo thương hiệu (giữ nguyên từ v1) --- */
-  --navy: #123a6d;
-  --navy-dark: #0c2a50;
-  /* --- Mở rộng quanh navy --- */
-  --navy-deep: #081f3a;          /* đầu gradient hero, tối nhất */
-  --sky: #eaf1f8;                /* dải nền xen kẽ (section-alt) */
-  --sky-line: #d3deea;           /* viền dải sky */
-  /* --- Vàng (giữ nguyên) --- */
-  --accent: #e8a020;             /* vàng điểm nhấn — chỉ dùng làm nền/nét, KHÔNG làm chữ */
+  /* --- Neo thương hiệu: teal (bản xem trước David duyệt 2026-12-11, thay navy/vàng) --- */
+  --navy: #0d5c57;
+  --navy-dark: #093f3c;
+  /* --- Mở rộng quanh teal --- */
+  --navy-deep: #093f3c;          /* đầu gradient hero, tối nhất */
+  --sky: #e2efed;                /* dải nền xen kẽ (section-alt) */
+  --sky-line: #c7ddd8;           /* viền dải sky */
+  /* --- Vàng highlight (mới #ffd166 — chỉ dùng làm nền/nét, KHÔNG làm chữ) --- */
+  --accent: #ffd166;             /* vàng điểm nhấn — chỉ dùng làm nền/nét, KHÔNG làm chữ */
   --accent-dark: #b97d0d;        /* chỉ dùng trang trí (viền, gạch) — chữ trên nền sáng chỉ 3.50:1 */
   --gold-deep: #7a5200;          /* vàng đậm — chữ/nút/icon vàng trên nền sáng (6.92:1 trên trắng) */
   --gold-soft: #fdf3d7;          /* nền tint vàng */
   --gold-line: #ecd28a;          /* viền tint vàng */
   /* --- Xanh lá mòng (màu phụ 1) --- */
-  --teal: #0e7c6b;
-  --teal-dark: #0a5c50;          /* chữ teal trên nền sáng (7.90:1 trên trắng) */
-  --teal-soft: #e3f2ef;
+  --teal: #0d5c57;
+  --teal-dark: #0d5c57;          /* chữ teal trên nền sáng (7.82:1 trên trắng) */
+  --teal-soft: #e2efed;
   /* --- Các tông phụ cho thẻ theo loại --- */
   --green: #177245;
   --green-soft: #e6f3ec;
@@ -38,10 +38,10 @@
   --maroon-soft: #f9e9ea;
   /* --- Chữ / nền / viền --- */
   --ink: #1d2733;
-  --muted: #5b6b7d;              /* 5.01:1 trên nền kem, 5.46:1 trên trắng */
+  --muted: #5b6b7d;              /* ~5.3:1 trên nền mint, 5.46:1 trên trắng */
   --slate: #3d4f63;              /* chữ badge "Sắp có" */
   --slate-soft: #e8edf2;
-  --bg: #f7f5ef;
+  --bg: #f4f8f7;
   --card: #ffffff;
   --line: #dfe3e8;
   --ok: #1a7f4b;
@@ -49,8 +49,8 @@
   --font-display: Georgia, 'Palatino Linotype', 'Book Antiqua', 'Times New Roman', serif;
   --font-body: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
   /* --- Bóng --- */
-  --shadow-card: 0 1px 2px rgba(12, 42, 80, 0.07), 0 4px 16px rgba(12, 42, 80, 0.08);
-  --shadow-card-hover: 0 2px 4px rgba(12, 42, 80, 0.08), 0 12px 28px rgba(12, 42, 80, 0.16);
+  --shadow-card: 0 1px 2px rgba(9, 63, 60, 0.07), 0 4px 16px rgba(9, 63, 60, 0.08);
+  --shadow-card-hover: 0 2px 4px rgba(9, 63, 60, 0.08), 0 12px 28px rgba(9, 63, 60, 0.16);
   --radius: 14px;
 }
 * { box-sizing: border-box; }
@@ -69,7 +69,7 @@ a { color: var(--navy); }
 a:hover { color: var(--navy-dark); text-decoration: underline; }
 
 /* Chỉ báo focus rõ ràng cho bàn phím (WCAG 2.4.7) — giữ nguyên v1. */
-:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+:focus-visible { outline: 3px solid var(--navy); outline-offset: 2px; }
 
 /* ==========================================================================
    Header + nav
@@ -123,8 +123,8 @@ a:hover { color: var(--navy-dark); text-decoration: underline; }
   background-color: var(--navy-dark);
   background-image:
     url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='72' height='72'%3E%3Ccircle cx='6' cy='6' r='1.5' fill='%23ffffff' fill-opacity='0.09'/%3E%3Ccircle cx='42' cy='42' r='1.5' fill='%23ffffff' fill-opacity='0.09'/%3E%3C/svg%3E"),
-    radial-gradient(900px 320px at 88% -10%, rgba(232, 160, 32, 0.30), transparent 60%),
-    radial-gradient(560px 300px at 0% 115%, rgba(14, 124, 107, 0.38), transparent 55%),
+    radial-gradient(900px 320px at 88% -10%, rgba(255, 209, 102, 0.30), transparent 60%),
+    radial-gradient(560px 300px at 0% 115%, rgba(13, 92, 87, 0.38), transparent 55%),
     linear-gradient(135deg, var(--navy) 0%, var(--navy-dark) 62%, var(--navy-deep) 100%);
 }
 .hero-eyebrow {
@@ -142,7 +142,7 @@ a:hover { color: var(--navy-dark); text-decoration: underline; }
 .hero-title strong { color: var(--accent); font-weight: 700; }
 .hero-lead {
   font-size: 18px; line-height: 1.6;
-  color: #dbe6f2; /* 8.97:1 trên navy, 11.36:1 trên navy-dark */
+  color: #dbe6f2; /* 6.19:1 trên teal #0d5c57, 9.29:1 trên #093f3c */
   max-width: 56ch;
   margin: 0 0 22px;
 }
@@ -156,7 +156,7 @@ a:hover { color: var(--navy-dark); text-decoration: underline; }
 .page-eyebrow {
   display: block;
   font-size: 13px; font-weight: 800; letter-spacing: 0.12em; text-transform: uppercase;
-  color: var(--gold-deep); /* 6.92:1 trên nền kem */
+  color: var(--gold-deep); /* ~6.8:1 trên nền mint */
 }
 .page-head .lead { margin-bottom: 0; }
 
@@ -185,12 +185,23 @@ h3 { font-size: 19px; margin: 20px 0 6px; }
 .section-alt {
   margin-inline: calc(50% - 50vw);
   padding: 32px max(20px, calc(50vw - 50%));
-  background: linear-gradient(180deg, var(--sky), #e3edf6);
+  background: linear-gradient(180deg, var(--sky), #dcebe8);
   border-block: 1px solid var(--sky-line);
 }
 .section-head { margin: 0 0 18px; }
 .section-head h2 { margin: 0 0 6px; font-size: 26px; }
 .section-sub { color: var(--muted); font-size: 16px; margin: 0; max-width: 62ch; }
+
+/* ==========================================================================
+   Nhãn trạng thái (bản xem trước): Đã duyệt / AI — chưa duyệt / Mới–Có audio.
+   ========================================================================== */
+.chip {
+  display: inline-block; padding: 4px 10px; border-radius: 999px;
+  font-size: 13px; font-weight: 700;
+}
+.chip-ok { color: #2e5d27; background: #e3efe0; }
+.chip-ai { color: #7a5410; background: #fdf0d5; }
+.chip-new { color: #0d5c57; background: #e2efed; }
 
 /* ==========================================================================
    Badge
@@ -271,8 +282,8 @@ h3 { font-size: 19px; margin: 20px 0 6px; }
 }
 a.level-chip:hover { color: #fff; text-decoration: none; filter: brightness(1.08); }
 .lv-a1 { background: #177245; }
-.lv-a2 { background: #0e7c6b; }
-.lv-b1 { background: #123a6d; }
+.lv-a2 { background: #0d5c57; }
+.lv-b1 { background: #093f3c; }
 .lv-b2 { background: #444a8a; }
 .lv-c1 { background: #7a5200; }
 .lv-c2 { background: #7c2128; }
@@ -294,10 +305,10 @@ a.level-chip:hover { color: #fff; text-decoration: none; filter: brightness(1.08
   background: transparent; color: var(--navy);
   border-color: var(--navy);
 }
-.btn-ghost:hover { background: rgba(18, 58, 109, 0.07); color: var(--navy-dark); }
+.btn-ghost:hover { background: rgba(13, 92, 87, 0.07); color: var(--navy-dark); }
 /* Nút trong hero: CTA chính vàng trên nền navy, ghost viền trắng. */
 .hero .btn-primary { background: var(--accent); color: var(--ink); border-color: transparent; }
-.hero .btn-primary:hover { background: #f0b13e; color: var(--ink); }
+.hero .btn-primary:hover { background: #ffe08a; color: var(--ink); }
 .hero .btn-ghost { border-color: rgba(255, 255, 255, 0.75); color: #fff; }
 .hero .btn-ghost:hover { background: rgba(255, 255, 255, 0.12); color: #fff; }
 
@@ -330,10 +341,10 @@ th {
   font-family: var(--font-display); font-weight: 700; white-space: nowrap;
 }
 td { background: #fff; }
-tbody tr:nth-child(even) td { background: #fbfaf6; }
+tbody tr:nth-child(even) td { background: #f2f7f6; }
 
 /* ==========================================================================
-   Footer — giữ chữ muted #c9d6e6 trên #0c2a50 = 9.74:1.
+   Footer — giữ chữ muted #c9d6e6 trên #093f3c = 7.97:1.
    ========================================================================== */
 .site-footer {
   background: var(--navy-dark); color: #c9d6e6;
@@ -342,12 +353,27 @@ tbody tr:nth-child(even) td { background: #fbfaf6; }
 }
 .site-footer .muted { color: #c9d6e6; }
 .site-footer a { color: #fff; }
-.site-footer a:hover { color: var(--accent); text-decoration: underline; } /* vàng trên navy-dark: 6.48:1 */
+.site-footer a:hover { color: var(--accent); text-decoration: underline; } /* #ffd166 trên #093f3c: 8.15:1 */
 .site-footer strong { color: #fff; }
 .site-footer p { margin: 6px 0; }
 /* Nút "Hỏi AI" cố định (56px + cách đáy 18px) che liên kết footer trên mobile — chừa chỗ ở cuối footer. */
 @media (max-width: 720px) {
   .site-footer { padding-bottom: 96px; }
+}
+
+/* ==========================================================================
+   Thanh tab dưới cùng — chỉ hiện trên điện thoại (≤400px), 4 mục nav.
+   Footer đã chừa 96px ở cuối trên mobile nên tab không che nội dung.
+   ========================================================================== */
+.tabbar { display: none; }
+@media (max-width: 400px) {
+  .tabbar {
+    display: flex; position: fixed; left: 0; right: 0; bottom: 0; z-index: 70;
+    background: var(--card); border-top: 1px solid var(--line);
+    box-shadow: 0 -2px 12px rgba(9, 63, 60, 0.10);
+  }
+  .tabbar a { flex: 1; text-align: center; padding: 10px 0; color: var(--navy); text-decoration: none; font-weight: 700; font-size: 13px; }
+  .tabbar a.active { color: var(--navy-dark); background: var(--teal-soft); }
 }
 
 /* ==========================================================================
@@ -363,31 +389,48 @@ tbody tr:nth-child(even) td { background: #fbfaf6; }
 
 /* ==========================================================================
    Tiến độ học (assets/progress.js) — hộp "Tiến độ của bạn" + nút đánh dấu.
-   Hộp chỉ hiện khi JS chạy (container rỗng trong HTML, JS điền nội dung).
+   Bản xem trước: panel tối #093f3c, thanh tiến độ fill #ffd166, nút "Học tiếp"
+   highlight #ffd166. Hộp chỉ hiện khi JS chạy (container rỗng trong HTML,
+   JS điền nội dung).
    ========================================================================== */
 .de-progress-box {
-  background: var(--gold-soft);
-  border: 1px solid var(--gold-line);
+  background: var(--navy-dark);
+  color: #fff;
+  border: 1px solid var(--navy-dark);
   border-radius: var(--radius);
   padding: 16px 18px;
   margin: 16px 0;
 }
-.de-progress-box h2 { margin-top: 0; }
+.de-progress-box h2 { margin-top: 0; color: #fff; }
 .de-progress-box p { margin: 8px 0; }
 .de-progress-box p:last-child { margin-bottom: 0; }
+.de-progress-box a { color: var(--accent); }
+.de-progress-box a:hover { color: #fff; }
+.de-progress-bar { height: 8px; background: rgba(255, 255, 255, 0.25); border-radius: 4px; margin: 12px 0; overflow: hidden; }
+.de-progress-fill { display: block; height: 8px; background: var(--accent); border-radius: 4px; }
+/* Nút highlight #ffd166 + chữ ink — dùng cho "Học tiếp" trong hộp tiến độ. */
+.btn-highlight {
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+  min-height: 44px; padding: 12px 22px;
+  border-radius: 10px; border: 2px solid transparent;
+  background: var(--accent); color: var(--ink);
+  font-family: inherit; font-size: 16px; font-weight: 700; line-height: 1.4;
+  text-decoration: none; cursor: pointer; margin-top: 8px;
+}
+.btn-highlight:hover { background: #ffe08a; color: var(--ink); text-decoration: none; }
 .de-done-btn.is-done { background: var(--ok); }
 .de-done-btn.is-done:hover { background: var(--green); }
 
 /* ==========================================================================
-   Học với David (/hoc-voi-david.html) — tokens từ bản mockup thiết kế
-   (navy #102d3a / teal #1b827c / lime #c9e5a6 / mint #dff2eb).
+   Học với David (/hoc-voi-david.html) — tokens thống nhất theo bản xem trước
+   teal (dark #093f3c / teal #0d5c57 / highlight #ffd166 / mint #e2efed).
    ========================================================================== */
 :root {
-  --tutor-navy: #102d3a;
-  --tutor-teal: #1b827c;
-  --tutor-lime: #c9e5a6;
-  --tutor-mint: #dff2eb;
-  --tutor-muted: #687b7d;
+  --tutor-navy: #093f3c;
+  --tutor-teal: #0d5c57;
+  --tutor-lime: #ffd166;
+  --tutor-mint: #e2efed;
+  --tutor-muted: #5b6b7d;          /* 5.46:1 trên trắng (cũ #687b7d chỉ 4.45:1) */
   --tutor-line: #e2eae7;
 }
 .hero-title .tutor-lime { color: var(--tutor-lime); }
@@ -402,7 +445,7 @@ tbody tr:nth-child(even) td { background: #fbfaf6; }
 .tutor-cta h3 { color: #fff; margin-top: 0; font-size: 26px; }
 .tutor-cta p { color: #c5d6d5; }
 .tutor-cta .btn { background: var(--tutor-lime); color: var(--tutor-navy); border-color: transparent; }
-.tutor-cta .btn:hover { background: #d8efc0; color: var(--tutor-navy); }
+.tutor-cta .btn:hover { background: #ffe08a; color: var(--tutor-navy); }
 .tutor-cta a:focus-visible, .tutor-faq summary:focus-visible { outline: 2px solid var(--tutor-lime); outline-offset: 2px; }
 .tutor-chips { display: flex; flex-wrap: wrap; gap: 8px; margin: 16px 0; }
 .tutor-chips span { background: #fff; border: 1px solid var(--tutor-line); border-radius: 99px; padding: 7px 11px; font-size: 12px; color: var(--tutor-navy); }

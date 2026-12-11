@@ -8,10 +8,10 @@ export const SITE_SECTIONS = [
     "status": "available"
   },
   {
-    "name": "Bài xếp lớp (bản demo 3 câu mẫu)",
+    "name": "Bài xếp lớp",
     "url": "/bai-xep-lop.html",
     "status": "available",
-    "note": "demo, không phải bài kiểm tra thật"
+    "note": "giới thiệu và dẫn vào bài kiểm tra trình độ thật"
   },
   {
     "name": "English Level Check — kiểm tra trình độ",
@@ -104,7 +104,7 @@ export const SITE_SECTIONS = [
     "name": "Trò chơi & Công cụ",
     "url": "/tro-choi/",
     "status": "available",
-    "tools": 20
+    "tools": 21
   },
   {
     "name": "Trò chuyện AI",
