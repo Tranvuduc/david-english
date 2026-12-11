@@ -521,7 +521,6 @@ add("/bai-xep-lop.html", "Bài xếp lớp", "Bài xếp lớp",
 # (lead đã có trên cả 15 trang; ETA là kế hoạch cập nhật tiếp theo, không phải ngày ra mắt).
 GUIDE_ETA = {
     "/trinh-do/b2.html": ("bài tập ôn B2 theo chủ đề và đề thi thử ngắn", "15/12/2026"),
-    "/trinh-do/c1.html": ("bài tập nâng cao C1 và đề thi thử ngắn", "18/12/2026"),
     "/trinh-do/c2.html": ("bài đọc nâng cao và đề thi thử ngắn", "20/12/2026"),
     "/ky-nang/nghe.html": ("bài nghe mới có phụ đề và bài tập nghe – điền từ", "12/12/2026"),
     "/ky-nang/noi.html": ("mẫu câu giao tiếp theo tình huống và bài luyện nói có ghi âm", "14/12/2026"),
@@ -1056,6 +1055,240 @@ for _i, _d in enumerate(B2_LESSONS):
         desc=_d.get("subtitle", ""), updated=_date_vn(_d["_src"]))
 
 
+# ---------------- Bài học C1/C2 (tạo từ tai-lieu/src/c1-lesson-*.json, c2-lesson-*.json) ----------------
+# Nhịp AEF Level 5 / Cambridge C2 Proficiency: đọc → từ vựng → ngữ pháp →
+# phát âm → nói → viết → quiz. Nội dung tự biên soạn, không sao chép sách.
+# Schema + quy ước: goals/muse-team-hub/hidden_files/david-english-expansion/c1-c2-schema.md
+# Không có PDF/audio ở C1/C2 nên không có nút tải PDF hay chip audio.
+
+def _load_c_lessons(level):
+    out = []
+    for _fn in sorted(
+            os.path.basename(p) for p in _glob.glob(
+                os.path.join(ROOT, "tai-lieu", "src", f"{level}-lesson-*.json"))):
+        with open(os.path.join(ROOT, "tai-lieu", "src", _fn), encoding="utf-8") as _f:
+            _d = _json.load(_f)
+        _d["_level"] = level
+        _d["_path"] = f"/hoc/{level}/{_d['slug']}.html"
+        _d["_src"] = os.path.join(ROOT, "tai-lieu", "src", _fn)
+        out.append(_d)
+    out.sort(key=lambda x: x.get("lesson_no", 0))
+    return out
+
+
+C1_LESSONS = _load_c_lessons("c1")
+C2_LESSONS = _load_c_lessons("c2")
+LESSONS_BY_LEVEL["c1"] = C1_LESSONS
+LESSONS_BY_LEVEL["c2"] = C2_LESSONS
+
+
+def _c_quiz_html(questions, start=1):
+    out = ""
+    for i, q in enumerate(questions, start):
+        opts = "".join(f"<li>{chr(65 + j)}. {_esc(o)}</li>"
+                       for j, o in enumerate(q["options"]))
+        correct = f"{chr(65 + q['answer'])}. {_esc(q['options'][q['answer']])}"
+        out += (f"<details><summary><strong>Câu {i}.</strong> "
+                f"{_esc(q['q'])}</summary><ul>{opts}</ul>"
+                f"<p>Đáp án: <strong>{correct}</strong></p>"
+                f"<p>{_esc(q.get('explain', ''))}</p></details>\n")
+    return out
+
+
+def c_lesson_body(d, prev_lesson, next_lesson):
+    vocab_rows = "".join(
+        f"<tr><td><strong>{_esc(v['word'])}</strong></td>"
+        f"<td>{_esc(v.get('pos', ''))}</td>"
+        f"<td>/{_esc(v.get('ipa', ''))}/</td>"
+        f"<td>{_esc(v.get('vi', ''))}</td>"
+        f"<td><em>{_esc(v.get('ex', ''))}</em></td></tr>"
+        for v in d.get("vocabulary", []))
+    grammar_html = ""
+    for g in d.get("grammar", []):
+        exs = "".join(f"<li><em>{_esc(e)}</em></li>" for e in g.get("examples", []))
+        grammar_html += (f"<h3>{_esc(g['title'])}</h3>\n"
+                         f"<p>{_esc(g['explain'])}</p>\n<ul>{exs}</ul>\n")
+    reading = d.get("reading") or {}
+    reading_html = ""
+    if reading:
+        paras = "".join(f"<p>{_esc(p)}</p>" for p in reading.get("paragraphs", []))
+        qs = "".join(f"<li>{_esc(q)}</li>" for q in reading.get("questions", []))
+        reading_html = (f'<section class="section section-alt">\n'
+                        f"<div class=\"section-head\"><h2>1. Đọc — {_esc(reading.get('title', ''))}</h2>"
+                        f"<p class=\"section-sub\">Đọc đoạn văn dưới đây (do David English tự viết). "
+                        f"Sau đó trả lời các câu hỏi bên dưới bằng lời của bạn.</p></div>\n"
+                        f"{paras}<h3>Hiểu bài đọc</h3>\n<ol>{qs}</ol></section>\n")
+    pron = d.get("pronunciation") or {}
+    pron_html = ""
+    if pron:
+        exs = "".join(f"<li><em>{_esc(e)}</em></li>" for e in pron.get("examples", []))
+        pron_html = (f'<section class="section">\n'
+                     f"<div class=\"section-head\"><h2>4. Phát âm</h2></div>\n"
+                     f"<p>{_esc(pron.get('explain', ''))}</p>\n<ul>{exs}</ul></section>\n")
+    speaking = d.get("speaking") or {}
+    speak_html = ""
+    if speaking:
+        steps = "".join(f"<li>{_esc(s)}</li>" for s in speaking.get("steps", []))
+        speak_html = (f'<section class="section section-alt">\n'
+                      f"<div class=\"section-head\"><h2>5. Nói — {_esc(speaking.get('title', ''))}</h2></div>\n"
+                      f"<p><strong>Tình huống:</strong> {_esc(speaking.get('scenario', ''))}</p>\n"
+                      f"<ol>{steps}</ol></section>\n")
+    writing = d.get("writing") or {}
+    write_html = ""
+    if writing:
+        write_html = (f'<section class="section">\n'
+                      f"<div class=\"section-head\"><h2>6. Viết ngắn</h2></div>\n"
+                      f"<p>{_esc(writing.get('task', ''))}</p>\n"
+                      f"<p><em>{_esc(writing.get('starter', ''))}</em></p></section>\n")
+    review = d.get("review_check")
+    review_html = ""
+    if review:
+        review_html = (f'<section class="section section-alt">\n'
+                       f"<div class=\"section-head\"><h2>{_esc(review.get('title', 'Review & Check'))}</h2>"
+                       f"<p class=\"section-sub\">{_esc(review.get('intro', ''))}</p></div>\n"
+                       f"{_c_quiz_html(review.get('questions', []))}</section>\n")
+    mistakes = "".join(f"<li>{_esc(m)}</li>" for m in d.get("common_mistakes", []))
+    nav = []
+    if prev_lesson:
+        nav.append(f'<a href="{prev_lesson["_path"]}">← {prev_lesson["title"]}</a>')
+    if next_lesson:
+        nav.append(f'<a href="{next_lesson["_path"]}">{next_lesson["title"]} →</a>')
+    nav.append(f'<a href="/trinh-do/{d["_level"]}.html">← Về trình độ {d["_level"].upper()}</a>')
+    nav.append('<a href="/">← Về trang chủ</a>')
+    return f"""
+<p class="lead">{_esc(d.get("subtitle", ""))}</p>
+{AI_NOTE}
+{_done_button(d["_path"])}
+<p class="muted">Lộ trình 60 phút: Đọc 10' → Từ vựng 10' → Ngữ pháp 12' → Phát âm 5' → Nói 12' → Viết 6' → Quiz 5'</p>
+<section class="section">
+<div class="section-head"><h2>Mục tiêu bài học</h2></div>
+<ul>{''.join(f"<li>{_esc(o)}</li>" for o in d.get("objectives", []))}</ul>
+</section>
+{reading_html}<section class="section">
+<div class="section-head"><h2>2. Từ vựng — Collocation</h2><p class="section-sub">Học theo cụm, không học từ đơn. Đọc to mỗi cụm 2 lần, chú ý trọng âm.</p></div>
+<div class="table-wrap"><table><thead><tr><th>Cụm từ</th><th>Loại</th><th>IPA</th><th>Nghĩa</th><th>Ví dụ</th></tr></thead><tbody>{vocab_rows}</tbody></table></div>
+</section>
+<section class="section section-alt">
+<div class="section-head"><h2>3. Ngữ pháp</h2><p class="section-sub">Giải thích bằng tiếng Việt, ví dụ song ngữ Anh – Việt.</p></div>
+{grammar_html}</section>
+{pron_html}{speak_html}{write_html}<section class="section">
+<div class="section-head"><h2>7. Quiz — Kiểm tra nhanh (8 câu)</h2><p class="section-sub">Chọn đáp án đúng. Bấm vào từng câu để xem đáp án và giải thích.</p></div>
+{_c_quiz_html(d.get("quiz", []))}</section>
+<section class="section section-alt">
+<div class="section-head"><h2>Lỗi thường gặp</h2><p class="section-sub">Những lỗi người Việt hay mắc ở bài này — tránh ngay từ đầu.</p></div>
+<ul>{mistakes}</ul>
+</section>
+{review_html}<p>{' · '.join(nav)}</p>
+"""
+
+
+def _c_prev_next(lessons, i, level):
+    if i > 0:
+        prev = lessons[i - 1]
+    elif level == "c1":
+        prev = {"_path": "/hoc/b2/b2-lesson-06-evangelism-in-a-pluralist-world.html",
+                "title": "Ôn lại B2: Truyền Giáo Trong Thế Giới Đa Nguyên"}
+    else:
+        prev = {"_path": "/hoc/c1/on-tap-thuyet-trinh-cuoi-cap.html",
+                "title": "Ôn lại C1: Ôn tập + thuyết trình cuối cấp"}
+    if i < len(lessons) - 1:
+        nxt = lessons[i + 1]
+    else:
+        nxt = {"_path": f"/hoc/{level}/kiem-tra-cuoi-cap.html",
+               "title": f"Bài kiểm tra cuối cấp {level.upper()}"}
+    return prev, nxt
+
+
+for _i, _d in enumerate(C1_LESSONS):
+    _prev, _next = _c_prev_next(C1_LESSONS, _i, "c1")
+    add(_d["_path"], _d["title"], _d["title"],
+        c_lesson_body(_d, _prev, _next),
+        active="/", eyebrow="Trình độ C1",
+        desc=_d.get("subtitle", ""), updated=_date_vn(_d["_src"]))
+
+for _i, _d in enumerate(C2_LESSONS):
+    _prev, _next = _c_prev_next(C2_LESSONS, _i, "c2")
+    add(_d["_path"], _d["title"], _d["title"],
+        c_lesson_body(_d, _prev, _next),
+        active="/", eyebrow="Trình độ C2",
+        desc=_d.get("subtitle", ""), updated=_date_vn(_d["_src"]))
+
+
+# ---------------- Bài kiểm tra cuối cấp C1/C2 ----------------
+# JSON: tai-lieu/src/<level>-final-quiz.json (15 câu: 5 ngữ pháp, 5 từ vựng,
+# 5 đọc hiểu). Chấm bằng assets/final-quiz.js, lưu de-quiz-v1, đạt 12/15.
+
+def _load_final_quiz(level):
+    p = os.path.join(ROOT, "tai-lieu", "src", f"{level}-final-quiz.json")
+    if not os.path.exists(p):
+        return None
+    with open(p, encoding="utf-8") as _f:
+        _d = _json.load(_f)
+    _d["_src"] = p
+    return _d
+
+
+def final_quiz_body(d, level):
+    reading = d.get("reading") or {}
+    paras = "".join(f"<p>{_esc(p)}</p>" for p in reading.get("paragraphs", []))
+    qs = ""
+    for i, q in enumerate(d.get("questions", [])):
+        opts = "".join(
+            f'<label><input type="radio" name="q{i}" value="{j}"> '
+            f"{chr(65 + j)}. {_esc(o)}</label><br>"
+            for j, o in enumerate(q["options"]))
+        correct = f"{chr(65 + q['answer'])}. {_esc(q['options'][q['answer']])}"
+        qs += (f'<div class="fq-q" data-answer="{q["answer"]}">\n'
+               f"<p><strong>Câu {i + 1}.</strong> {_esc(q['q'])}</p>\n"
+               f"{opts}"
+               f'<p class="fq-explain" hidden>Đáp án: <strong>{correct}</strong> — '
+               f"{_esc(q.get('explain', ''))}</p></div>\n")
+    return f"""
+<p class="lead">{_esc(d.get("subtitle", ""))}</p>
+{AI_NOTE}
+<p class="muted">Làm bài trong khoảng 20 phút, không tra cứu. Bấm "Chấm bài" để xem điểm ngay — làm lại được không giới hạn số lần, chỉ lưu lần làm gần nhất.</p>
+<section class="section section-alt">
+<div class="section-head"><h2>Đọc hiểu — { _esc(reading.get('title', ''))}</h2><p class="section-sub">Đọc đoạn văn dưới đây (do David English tự viết), rồi làm 5 câu đọc hiểu (câu 11–15).</p></div>
+{paras}</section>
+<div id="final-quiz" data-level="{level}" data-pass="{d.get('pass_score', 12)}" data-total="{len(d.get('questions', []))}">
+<section class="section">
+<div class="section-head"><h2>15 câu trắc nghiệm</h2><p class="section-sub">Câu 1–5: ngữ pháp · Câu 6–10: từ vựng/collocation · Câu 11–15: đọc hiểu.</p></div>
+{qs}
+<p><button type="button" class="btn btn-primary" id="fq-grade">Chấm bài</button> <button type="button" class="btn" id="fq-reset">Làm lại</button></p>
+<div id="fq-result" aria-live="polite"></div>
+</section>
+</div>
+<p><a href="/trinh-do/{level}.html">← Về trình độ {level.upper()}</a> · <a href="/">← Về trang chủ</a></p>
+<script src="/assets/final-quiz.js" defer></script>
+"""
+
+
+for _lv in ("c1", "c2"):
+    _fq = _load_final_quiz(_lv)
+    if _fq:
+        add(f"/hoc/{_lv}/kiem-tra-cuoi-cap.html", _fq["title"], _fq["title"],
+            final_quiz_body(_fq, _lv),
+            active="/", eyebrow=f"Trình độ {_lv.upper()}",
+            desc=_fq.get("subtitle", ""), updated=_date_vn(_fq["_src"]))
+
+
+def c_hub_lessons_html(level, lessons, final_quiz_path, final_quiz_title):
+    items = "".join(
+        f"<li><a href=\"{l['_path']}\">Bài {l['lesson_no']}: {l['title']}</a> — "
+        f"{l.get('subtitle', '')}</li>" for l in lessons)
+    total_vocab = sum(len(l.get("vocabulary", [])) for l in lessons)
+    return f"""
+<section class="section">
+<div class="section-head"><h2>Bài học {level.upper()}</h2><p class="section-sub">{len(lessons)} bài học theo nhịp American English File Level 5 — mỗi bài có bài đọc, collocation, ngữ pháp, phát âm, nói, viết và quiz.</p></div>
+{AI_NOTE}
+<p>Tổng cộng: {len(lessons)} bài · {total_vocab} collocation. Học theo thứ tự từ Bài 1 tới Bài {len(lessons)}.</p>
+<ol>{items}</ol>
+<p><strong>Bài kiểm tra cuối cấp:</strong> <a href="{final_quiz_path}">{final_quiz_title}</a> — 15 câu, đạt 12/15 (80%) trở lên mới đủ điều kiện nhận chứng chỉ {level.upper()}.</p>
+<p>{LEVEL_CHECK_LINE}</p>
+</section>
+"""
+
+
 def b2_hub_lessons_html():
     items = "".join(
         f"<li><a href=\"{l['_path']}\">Bài {l['lesson_no']}: {l['title_en']}</a> — "
@@ -1115,6 +1348,14 @@ def level_cards():
         elif slug == "b2":
             badge = ""
             note = " Đã có 6 bài học Kingdom English kèm PDF + audio miễn phí."
+        elif slug == "c1":
+            badge = ""
+            note = (" Đã có 8 bài học kèm bài kiểm tra cuối cấp."
+                    if C1_LESSONS else " Đã có hướng dẫn học đầy đủ.")
+        elif slug == "c2":
+            badge = ""
+            note = (" Đã có 8 bài học kèm bài kiểm tra cuối cấp."
+                    if C2_LESSONS else " Đã có hướng dẫn học đầy đủ.")
         else:
             badge = ""
             note = " Đã có hướng dẫn học đầy đủ."
@@ -1225,8 +1466,8 @@ add("/ke-hoach-hoc.html", "Kế hoạch học", "Kế hoạch học tiếng Anh 
 <h2>Cách theo dõi tiến độ</h2>
 <p>Trang này không cần tài khoản — tiến độ chỉ lưu trên chính trình duyệt của bạn:</p>
 <ul>
-<li><strong>Đánh dấu bài đã học:</strong> mỗi trang bài học (28 bài A1–B2) đều có nút “Đánh dấu đã học xong” ở đầu bài. Bấm một lần để đánh dấu, bấm lại để bỏ đánh dấu; bài đã học xong hiện dấu ✓.</li>
-<li><strong>Hộp “Tiến độ của bạn”:</strong> trên <a href="/">trang chủ</a> và <a href="/trinh-do/">trang Theo trình độ</a> — cho biết bạn đã học xong mấy trên 28 bài, từng trình độ được mấy bài, chuỗi ngày học của bạn, và bài tiếp theo nên học (“Tiếp tục”).</li>
+<li><strong>Đánh dấu bài đã học:</strong> mỗi trang bài học (36 bài A1–C1) đều có nút “Đánh dấu đã học xong” ở đầu bài. Bấm một lần để đánh dấu, bấm lại để bỏ đánh dấu; bài đã học xong hiện dấu ✓.</li>
+<li><strong>Hộp “Tiến độ của bạn”:</strong> trên <a href="/">trang chủ</a> và <a href="/trinh-do/">trang Theo trình độ</a> — cho biết bạn đã học xong mấy trên 36 bài, từng trình độ được mấy bài, chuỗi ngày học của bạn, và bài tiếp theo nên học (“Tiếp tục”).</li>
 <li><strong>Chuỗi ngày học:</strong> mỗi ngày bạn đánh dấu xong một bài, chuỗi tăng thêm 1; bỏ cách một ngày thì chuỗi tính lại từ đầu.</li>
 <li><strong>Ôn từ vựng:</strong> dùng <a href="/tro-choi/flashcards.html">Flashcards — ôn từ vựng</a> để ôn lại từ của các bài đã học; mỗi từ được hẹn ngày ôn lại theo lịch giãn dần, bấm “Ôn từ đến hạn hôm nay” để ôn đúng lịch. Tiến độ từ vựng được lưu cùng một chỗ với tiến độ bài học.</li>
 </ul>
@@ -1577,13 +1818,23 @@ for i, (slug, name, desc) in enumerate(LEVELS):
     if slug == "b2":
         # B2 đã có bài học thật: đặt danh sách bài lên đầu trang hướng dẫn.
         _body = b2_hub_lessons_html() + _body
+    if slug == "c1" and C1_LESSONS:
+        # C1 đã có bài học thật: đặt danh sách bài lên đầu trang hướng dẫn.
+        _body = c_hub_lessons_html(
+            "c1", C1_LESSONS, "/hoc/c1/kiem-tra-cuoi-cap.html",
+            "Bài kiểm tra cuối cấp C1") + _body
+    if slug == "c2" and C2_LESSONS:
+        # C2 đã có bài học thật: đặt danh sách bài lên đầu trang hướng dẫn.
+        _body = c_hub_lessons_html(
+            "c2", C2_LESSONS, "/hoc/c2/kiem-tra-cuoi-cap.html",
+            "Bài kiểm tra cuối cấp C2") + _body
     add(f"/trinh-do/{slug}.html", name, name,
         _body + _eta_html(f"/trinh-do/{slug}.html") + _guide_nav(
             prev, next_, ("Tất cả trình độ", "/trinh-do/"),
             f"Cho tôi lộ trình học tiếng Anh trình độ {slug.upper()}."),
         active="/", eyebrow="Theo trình độ", desc=desc,
         updated=_newest_date([_d["_src"] for _d in LESSONS_BY_LEVEL[slug]])
-        if slug in ("b1", "b2") else None)
+        if slug in ("b1", "b2", "c1", "c2") else None)
 
 # ---------------- Theo kỹ năng ----------------
 SKILLS = [
@@ -2858,6 +3109,7 @@ if __name__ == "__main__":
         {"name": "Trình độ A2", "url": "/trinh-do/a2.html", "status": "available", "lessons": len(LESSONS_BY_LEVEL["a2"])},
         {"name": "Trình độ B1", "url": "/trinh-do/b1.html", "status": "available", "lessons": len(B1_LESSONS)},
         {"name": "Trình độ B2", "url": "/trinh-do/b2.html", "status": "available", "lessons": len(B2_LESSONS)},
+        {"name": "Trình độ C1", "url": "/trinh-do/c1.html", "status": "available", "lessons": len(C1_LESSONS)} if C1_LESSONS else
         {"name": "Trình độ C1 (hướng dẫn học)", "url": "/trinh-do/c1.html", "status": "available", "note": "hướng dẫn học, chưa có bài học theo bài"},
         {"name": "Trình độ C2 (hướng dẫn học)", "url": "/trinh-do/c2.html", "status": "available", "note": "hướng dẫn học, chưa có bài học theo bài"},
         {"name": "Kế hoạch học", "url": "/ke-hoach-hoc.html", "status": "available"},

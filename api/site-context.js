@@ -43,10 +43,10 @@ export const SITE_SECTIONS = [
     "lessons": 6
   },
   {
-    "name": "Trình độ C1 (hướng dẫn học)",
+    "name": "Trình độ C1",
     "url": "/trinh-do/c1.html",
     "status": "available",
-    "note": "hướng dẫn học, chưa có bài học theo bài"
+    "lessons": 8
   },
   {
     "name": "Trình độ C2 (hướng dẫn học)",

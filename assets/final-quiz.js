@@ -1,0 +1,123 @@
+/* assets/final-quiz.js — Chấm bài kiểm tra cuối cấp C1/C2.
+   Trang bài kiểm tra render câu hỏi dạng tĩnh (radio + đáp án ẩn);
+   file này chỉ chấm điểm, hiện giải thích và lưu kết quả vào
+   localStorage khóa "de-quiz-v1" = {"c1": {"score": n, "total": 15,
+   "date": "YYYY-MM-DD"}, ...}. Đạt từ data-pass trở lên mới đủ điều
+   kiện nhận chứng chỉ (xem /chung-chi/).
+   CERT_ENABLED: false = trang chứng chỉ chưa mở — chỉ báo đủ điều kiện;
+   true = hiện link nhận chứng chỉ. */
+(function () {
+  'use strict';
+
+  var CERT_ENABLED = false;
+  var QUIZ_KEY = 'de-quiz-v1';
+
+  function pad(n) { return (n < 10 ? '0' : '') + n; }
+
+  function todayStr() {
+    var d = new Date();
+    return d.getFullYear() + '-' + pad(d.getMonth() + 1) + '-' + pad(d.getDate());
+  }
+
+  function loadQuiz() {
+    try {
+      var raw = localStorage.getItem(QUIZ_KEY);
+      if (!raw) { return {}; }
+      var data = JSON.parse(raw);
+      return (data && typeof data === 'object') ? data : {};
+    } catch (e) { return {}; }
+  }
+
+  function saveQuiz(level, score, total) {
+    try {
+      var data = loadQuiz();
+      data[level] = { score: score, total: total, date: todayStr() };
+      localStorage.setItem(QUIZ_KEY, JSON.stringify(data));
+    } catch (e) { /* Bộ nhớ đầy hoặc bị chặn: điểm chỉ không lưu được. */ }
+  }
+
+  function init() {
+    var box = document.getElementById('final-quiz');
+    if (!box) { return; }
+    var level = box.getAttribute('data-level') || '';
+    var pass = parseInt(box.getAttribute('data-pass'), 10) || 12;
+    var gradeBtn = document.getElementById('fq-grade');
+    var resetBtn = document.getElementById('fq-reset');
+    var result = document.getElementById('fq-result');
+    var questions = box.querySelectorAll('.fq-q');
+
+    function grade() {
+      var score = 0;
+      var answered = 0;
+      for (var i = 0; i < questions.length; i++) {
+        var q = questions[i];
+        var correct = parseInt(q.getAttribute('data-answer'), 10);
+        var checked = q.querySelector('input[type="radio"]:checked');
+        var explain = q.querySelector('.fq-explain');
+        if (explain) { explain.hidden = false; }
+        q.classList.remove('fq-right', 'fq-wrong');
+        if (checked) {
+          answered += 1;
+          if (parseInt(checked.value, 10) === correct) {
+            score += 1;
+            q.classList.add('fq-right');
+          } else {
+            q.classList.add('fq-wrong');
+          }
+        } else {
+          q.classList.add('fq-wrong');
+        }
+      }
+      var total = questions.length;
+      if (answered < total) {
+        result.innerHTML = '<p><strong>Bạn mới làm ' + answered + '/' + total
+          + ' câu.</strong> Hãy làm đủ 15 câu rồi bấm "Chấm bài".</p>';
+        return;
+      }
+      saveQuiz(level, score, total);
+      var pct = Math.round(score / total * 100);
+      var html = '<h3>Kết quả: ' + score + '/' + total + ' (' + pct + '%)</h3>';
+      if (score >= pass) {
+        html += '<p><strong>Đạt!</strong> Bạn đã đủ điều kiện về điểm kiểm tra cuối cấp '
+          + level.toUpperCase() + ' (cần ' + pass + '/' + total + ').</p>';
+        if (CERT_ENABLED) {
+          html += '<p><a class="btn btn-primary" href="/chung-chi/?level=' + level
+            + '">Nhận chứng chỉ ' + level.toUpperCase() + ' →</a></p>';
+        } else {
+          html += '<p>Trang cấp chứng chỉ ' + level.toUpperCase()
+            + ' sẽ mở ở giai đoạn tiếp theo — điểm của bạn đã được lưu, '
+            + 'quay lại trang này sau để nhận chứng chỉ.</p>';
+        }
+        html += '<p>Nhớ: để nhận chứng chỉ bạn còn cần đánh dấu đã học xong cả 8 bài '
+          + level.toUpperCase() + ' (xem <a href="/trinh-do/' + level + '.html">trình độ '
+          + level.toUpperCase() + '</a>).</p>';
+      } else {
+        html += '<p><strong>Chưa đạt.</strong> Bạn cần ít nhất ' + pass + '/' + total
+          + ' (80%) để đủ điều kiện nhận chứng chỉ. Ôn lại các bài '
+          + level.toUpperCase() + ' rồi làm lại — không giới hạn số lần làm.</p>';
+      }
+      result.innerHTML = html;
+      result.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+    }
+
+    function reset() {
+      var inputs = box.querySelectorAll('input[type="radio"]');
+      for (var i = 0; i < inputs.length; i++) { inputs[i].checked = false; }
+      var explains = box.querySelectorAll('.fq-explain');
+      for (var j = 0; j < explains.length; j++) { explains[j].hidden = true; }
+      for (var k = 0; k < questions.length; k++) {
+        questions[k].classList.remove('fq-right', 'fq-wrong');
+      }
+      result.innerHTML = '';
+    }
+
+    if (gradeBtn) { gradeBtn.addEventListener('click', grade); }
+    if (resetBtn) { resetBtn.addEventListener('click', reset); }
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', init);
+  } else {
+    init();
+  }
+})();
