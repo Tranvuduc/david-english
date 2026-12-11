@@ -1,14 +1,13 @@
-/* functions/api/certificate.js — Cấp chứng chỉ hoàn thành khóa học (David English).
-   POST {name, email, level, lessonsDone:[...paths], quiz:{score,total,date}}
-   -> {ok, code, verifyUrl, email_status} | {ok:false, error, message}
-   Ràng buộc (plan §5.2): đủ 8 bài của cấp trong de-progress-v1 + final quiz
-   >= 80% (de-quiz-v1). Mã: DE-<LEVEL>-<NĂM>-<6 ký tự Crockford base32>.
-   Một email chỉ 1 mã mỗi cấp; xin lại trả về mã cũ.
+/* _worker.js — David English Pages Worker (advanced mode).
+   Cloudflare Direct Upload KHÔNG biên dịch thư mục functions/ (đã kiểm chứng
+   2026-12-12: /api/ping trả về HTML trang chủ), nhưng hỗ trợ _worker.js.
+   File này là nguồn duy nhất cho logic chứng chỉ; thư mục functions/ đã gỡ.
+   Route /api/* -> logic chứng chỉ; còn lại forward sang static assets
+   (env.ASSETS.fetch) để toàn site tĩnh chạy như cũ.
    KV binding: env.DE_CERTS (namespace "de-certs"). Chưa bind KV -> 503 rõ ràng.
    Email: SendGrid Free qua env.SENDGRID_API_KEY + env.SENDGRID_FROM.
    Chưa cấu hình key -> vẫn cấp mã, email_status "not_configured" (không chặn
-   người học). Gửi lỗi -> vẫn trả mã + link xác minh, email_status "failed".
-   Rate-limit: tối đa 3 lần cấp/ngày cho mỗi email. */
+   người học). Gửi lỗi -> vẫn trả mã + link xác minh, email_status "failed". */
 const CROCKFORD = "0123456789ABCDEFGHJKMNPQRSTVWXYZ";
 
 /* Danh sách bài thật của từng cấp — PHẢI khớp assets/progress.js LESSON_ORDER.
@@ -67,7 +66,22 @@ function isEmail(s) {
   return typeof s === "string" && /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(s.trim());
 }
 
-export async function onRequestPost({ request, env }) {
+/* GET /api/ping -> {ok:true, functions:"live", time}.
+   Probe kiểm chứng worker có chạy không. */
+function handlePing() {
+  return new Response(
+    JSON.stringify({ ok: true, functions: "live", time: new Date().toISOString() }),
+    { headers: { "Content-Type": "application/json; charset=utf-8" } },
+  );
+}
+
+/* POST /api/certificate {name, email, level, lessonsDone:[...paths], quiz:{score,total,date}}
+   -> {ok, code, verifyUrl, email_status} | {ok:false, error, message}
+   Ràng buộc (plan §5.2): đủ 8 bài của cấp trong de-progress-v1 + final quiz
+   >= 80% (de-quiz-v1). Mã: DE-<LEVEL>-<NĂM>-<6 ký tự Crockford base32>.
+   Một email chỉ 1 mã mỗi cấp; xin lại trả về mã cũ.
+   Rate-limit: tối đa 3 lần cấp/ngày cho mỗi email. */
+async function handleCertificatePost(request, env) {
   const kv = env.DE_CERTS;
   if (!kv) {
     return json(503, {
@@ -213,7 +227,65 @@ export async function onRequestPost({ request, env }) {
   });
 }
 
-export async function onRequest({ request, env }) {
-  if (request.method === "POST") return onRequestPost({ request, env });
-  return json(405, { ok: false, error: "method_not_allowed" });
+/* GET /api/verify?id=DE-C1-2026-XXXXXX
+   -> {ok, name, level, levelName, score, total, date, code}
+   hoặc 404 {ok:false, error:"not_found"}. KHÔNG trả email (riêng tư). */
+async function handleVerifyGet(request, env) {
+  const kv = env.DE_CERTS;
+  if (!kv) {
+    return json(503, {
+      ok: false,
+      error: "kv_not_configured",
+      message: "Hệ thống xác minh chưa bật (KV chưa cấu hình). Hãy thử lại sau.",
+    });
+  }
+  const url = new URL(request.url);
+  const id = (url.searchParams.get("id") || "").trim().toUpperCase();
+  if (!/^DE-[A-Z][0-9]-\d{4}-[0-9A-HJKMNP-TV-Z]{6}$/.test(id)) {
+    return json(400, { ok: false, error: "bad_id", message: "Mã chứng chỉ chưa đúng định dạng." });
+  }
+  const rec = await kv.get(`cert:${id}`, "json");
+  if (!rec) {
+    return json(404, { ok: false, error: "not_found", message: "Không tìm thấy chứng chỉ với mã này." });
+  }
+  return json(200, {
+    ok: true,
+    code: rec.code,
+    name: rec.name,
+    level: rec.level,
+    levelName: rec.levelName,
+    score: rec.score,
+    total: rec.total,
+    date: rec.date,
+  });
 }
+
+export default {
+  async fetch(request, env, ctx) {
+    const url = new URL(request.url);
+    const path = url.pathname;
+    if (path === "/api/ping") {
+      if (request.method !== "GET") {
+        return json(405, { ok: false, error: "method_not_allowed" });
+      }
+      return handlePing();
+    }
+    if (path === "/api/certificate") {
+      if (request.method !== "POST") {
+        return json(405, { ok: false, error: "method_not_allowed" });
+      }
+      return handleCertificatePost(request, env);
+    }
+    if (path === "/api/verify") {
+      if (request.method !== "GET") {
+        return json(405, { ok: false, error: "method_not_allowed" });
+      }
+      return handleVerifyGet(request, env);
+    }
+    if (path.startsWith("/api/")) {
+      return json(404, { ok: false, error: "not_found", message: "Không có endpoint này." });
+    }
+    // Mọi request khác: phục vụ file tĩnh của site như Pages vẫn làm.
+    return env.ASSETS.fetch(request);
+  },
+};

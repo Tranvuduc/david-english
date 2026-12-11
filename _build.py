@@ -246,6 +246,28 @@ COOKIE_STYLE = """<style>
 .cookie-actions .btn{flex:1 1 160px;margin-top:0}
 </style>"""
 
+# CSS riêng cho trang chủ tối giản (lộ trình 4 bước + link nhỏ dưới hero).
+# Chỉ chèn vào <head> của trang chủ (page() khi path == "/") — style.css
+# không được sửa (contrast đã kiểm chứng ở đợt redesign).
+HOME_STYLE = """<style>
+.de-path{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.de-step{display:flex;gap:14px;align-items:flex-start;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:16px 18px}
+.de-step-num{flex:0 0 36px;width:36px;height:36px;border-radius:50%;background:var(--navy);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:17px}
+.de-step.is-locked .de-step-num{background:var(--muted)}
+.de-step-body{flex:1;min-width:0}
+.de-step-body h3{margin:0 0 4px;font-size:19px}
+.de-step-body h3 a{color:var(--navy-dark);text-decoration:none}
+.de-step-body h3 a:hover{color:var(--navy);text-decoration:underline}
+.de-step-body p{margin:0 0 4px}
+.de-step-body p:last-child{margin-bottom:0}
+.de-step-note{color:var(--muted);font-size:15px}
+.de-step-state{flex:0 0 auto}
+.hero-link{margin:14px 0 0}
+.hero-link a{color:#dbe6f2}
+.hero-link a:hover{color:#fff}
+@media (max-width:480px){.de-step{padding:14px}.de-step-num{flex-basis:32px;width:32px;height:32px;font-size:16px}}
+</style>"""
+
 COOKIE_BANNER = """<div id="cookie-banner" class="cookie-banner" role="dialog" aria-label="Thông báo về cookie" hidden>
   <div class="wrap">
     <p>Trang này dùng Google Analytics để biết nội dung nào hữu ích cho bạn — chỉ khi bạn đồng ý. Không có cookie quảng cáo, không bán dữ liệu. Bạn có thể đổi ý bất cứ lúc nào qua “Cài đặt cookie” ở chân trang. Xem <a href="/quyen-rieng-tu.html">Chính sách quyền riêng tư</a>.</p>
@@ -309,7 +331,7 @@ COOKIE_SCRIPT = """<script>
 </script>"""
 
 
-def page(path, title, h1, body_html, active="/", desc=None, eyebrow=None, hero=None, noindex=False, updated=None):
+def page(path, title, h1, body_html, active="/", desc=None, eyebrow=None, hero=None, noindex=False, updated=None, slim_footer=False):
     d = desc or derive_desc(body_html)
     desc_esc = htmlmod.escape(d, quote=True)
     title_esc = htmlmod.escape(title, quote=True)
@@ -320,17 +342,34 @@ def page(path, title, h1, body_html, active="/", desc=None, eyebrow=None, hero=N
                     if updated else "")
     breadcrumb = _breadcrumb_jsonld(path, title, active)
     cookie_script = COOKIE_SCRIPT.replace("__GA4_ID__", GA4_ID)
+    # Chân trang gọn cho trang chủ tối giản: chỉ brand + quyền riêng tư +
+    # cài đặt cookie (bỏ hàng 8 link). Các trang khác giữ nguyên.
+    footer_links = ('<p><a href="/quyen-rieng-tu.html">Quyền riêng tư</a> · '
+                    '<a href="#" id="cookie-settings">Cài đặt cookie</a></p>'
+                    if slim_footer else
+                    '<p><a href="/">Trang chủ</a> · <a href="/tro-chuyen-ai.html">Trò chuyện AI</a> · <a href="/bai-xep-lop.html">Bài xếp lớp</a> · <a href="/tai-nguyen.html">Tài nguyên miễn phí</a> · <a href="/cong-cu/tu-vung.html">Tra từ</a> · <a href="/cong-cu/viet.html">Chữa bài viết</a> · <a href="/quyen-rieng-tu.html">Quyền riêng tư</a> · <a href="#" id="cookie-settings">Cài đặt cookie</a></p>\n'
+                    '    <p class="muted">Bài học, trò chơi và sách học miễn phí — nội dung mới thêm dần.</p>')
     if hero is not None:
-        # Trang chủ: hero full-bleed, con trực tiếp của <main class="wrap">.
+        # Hero full-bleed, con trực tiếp của <main class="wrap">.
+        # cta_secondary tùy chọn (trang chủ tối giản chỉ có 1 nút chính);
+        # cta_link là link chữ nhỏ dưới hàng nút (vd: "Xem tất cả trình độ").
+        cta_row = (f'<a class="btn btn-primary" id="hero-cta" href="{hero["cta_primary"][1]}">'
+                   f'{hero["cta_primary"][0]}</a>')
+        if hero.get("cta_secondary"):
+            cta_row += (f'<a class="btn btn-ghost" href="{hero["cta_secondary"][1]}">'
+                        f'{hero["cta_secondary"][0]}</a>')
+        link_row = (f'<p class="hero-link"><a href="{hero["cta_link"][1]}">'
+                    f'{hero["cta_link"][0]} →</a></p>') if hero.get("cta_link") else ""
         head_html = (
             '<section class="hero"><div class="wrap">'
             f'<p class="hero-eyebrow">{hero["eyebrow"]}</p>'
             f'<h1 class="hero-title">{hero["title_html"]}</h1>'
             f'<p class="hero-lead">{hero["lead"]}</p>'
             '<div class="hero-cta">'
-            f'<a class="btn btn-primary" href="{hero["cta_primary"][1]}">{hero["cta_primary"][0]}</a>'
-            f'<a class="btn btn-ghost" href="{hero["cta_secondary"][1]}">{hero["cta_secondary"][0]}</a>'
-            "</div></div></section>"
+            + cta_row +
+            "</div>"
+            + link_row +
+            "</div></section>"
         )
     else:
         # Trang con: dời <p class="lead"> đầu tiên vào trong .page-head
@@ -358,6 +397,7 @@ def page(path, title, h1, body_html, active="/", desc=None, eyebrow=None, hero=N
 {CONSENT_HEAD}
 {breadcrumb}
 {COOKIE_STYLE}
+{HOME_STYLE if path == "/" else ""}
 <title>{title_esc} | David English</title>
 <meta name="description" content="{desc_esc}">
 {robots_meta}<meta property="og:title" content="{title_esc} | David English">
@@ -398,8 +438,7 @@ def page(path, title, h1, body_html, active="/", desc=None, eyebrow=None, hero=N
   <div class="wrap">
     <p><strong>David English</strong> — Học tiếng Anh miễn phí cho người Việt.</p>
     <p>Mọi câu trả lời của AI đều ghi rõ “AI, chưa duyệt” — chưa được giáo viên duyệt.</p>
-    <p><a href="/">Trang chủ</a> · <a href="/tro-chuyen-ai.html">Trò chuyện AI</a> · <a href="/bai-xep-lop.html">Bài xếp lớp</a> · <a href="/tai-nguyen.html">Tài nguyên miễn phí</a> · <a href="/cong-cu/tu-vung.html">Tra từ</a> · <a href="/cong-cu/viet.html">Chữa bài viết</a> · <a href="/quyen-rieng-tu.html">Quyền riêng tư</a> · <a href="#" id="cookie-settings">Cài đặt cookie</a></p>
-    <p class="muted">Bài học, trò chơi và sách học miễn phí — nội dung mới thêm dần.</p>
+    {footer_links}
 {updated_html}  </div>
 </footer>
 {tabbar_html(active)}
@@ -458,8 +497,8 @@ def soon(title, lines, extra="", parent=None, prev=None, next=None, ai_question=
 PAGES = []
 
 
-def add(path, title, h1, body, active="/", desc=None, eyebrow=None, hero=None, noindex=False, updated=None):
-    PAGES.append((path, title, h1, body, active, desc, eyebrow, hero, noindex, updated))
+def add(path, title, h1, body, active="/", desc=None, eyebrow=None, hero=None, noindex=False, updated=None, slim_footer=False):
+    PAGES.append((path, title, h1, body, active, desc, eyebrow, hero, noindex, updated, slim_footer))
 
 
 # ---------------- Trang chủ ----------------
@@ -1274,7 +1313,7 @@ for _lv in ("c1", "c2"):
 
 # ---------------- Trang chứng chỉ /chung-chi/ ----------------
 # Nhận chứng chỉ (đủ 8 bài + final quiz >= 80%) và xác minh mã (?id=).
-# Logic ở assets/certificate.js; cấp/xác minh ở functions/api/*.js (KV).
+# Logic ở assets/certificate.js; cấp/xác minh ở _worker.js (KV, DE_CERTS).
 # Mẫu thiết kế: mau-chung-chi-c1.html, đã đổi sang identity teal.
 
 def certificate_page_body():
@@ -3162,8 +3201,8 @@ add("/quyen-rieng-tu.html", "Quyền riêng tư", "Quyền riêng tư",
     desc="Chính sách quyền riêng tư của David English: Google Analytics thu thập gì, dữ liệu gửi cho nhà cung cấp AI (Groq, Google Gemini) gồm những gì, lưu bao lâu, và cách rút lại sự đồng ý.")
 
 if __name__ == "__main__":
-    for path, title, h1, body, active, desc, eyebrow, hero, noindex, updated in PAGES:
-        full = page(path, title, h1, body, active, desc, eyebrow, hero, noindex, updated)
+    for path, title, h1, body, active, desc, eyebrow, hero, noindex, updated, slim_footer in PAGES:
+        full = page(path, title, h1, body, active, desc, eyebrow, hero, noindex, updated, slim_footer)
         print("wrote", path, os.path.getsize(full), "B")
     print("total pages:", len(PAGES))
     # Sitemap: chỉ các trang được index (không noindex), trang chủ trước.
