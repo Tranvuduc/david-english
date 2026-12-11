@@ -9,7 +9,7 @@
 (function () {
   'use strict';
 
-  var CERT_ENABLED = false;
+  var CERT_ENABLED = true;
   var QUIZ_KEY = 'de-quiz-v1';
 
   function pad(n) { return (n < 10 ? '0' : '') + n; }

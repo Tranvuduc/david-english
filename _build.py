@@ -1272,6 +1272,93 @@ for _lv in ("c1", "c2"):
             desc=_fq.get("subtitle", ""), updated=_date_vn(_fq["_src"]))
 
 
+# ---------------- Trang chứng chỉ /chung-chi/ ----------------
+# Nhận chứng chỉ (đủ 8 bài + final quiz >= 80%) và xác minh mã (?id=).
+# Logic ở assets/certificate.js; cấp/xác minh ở functions/api/*.js (KV).
+# Mẫu thiết kế: mau-chung-chi-c1.html, đã đổi sang identity teal.
+
+def certificate_page_body():
+    # Chỉ mở chứng chỉ cho cấp đã có bài kiểm tra cuối cấp (hiện chỉ C1;
+    # C2 tự mở ở giai đoạn 4 khi c2-final-quiz.json xuất hiện).
+    _cert_levels = [lv for lv in ("c1", "c2") if _load_final_quiz(lv)]
+    _opts = "".join(
+        f'<option value="{lv}">{lv.upper()} — '
+        f"{'Nâng cao' if lv == 'c1' else 'Thành thạo'}</option>"
+        for lv in _cert_levels)
+    return """
+<p class="lead">Hoàn thành đủ 8 bài học và bài kiểm tra cuối cấp (đạt 12/15 trở lên) để nhận chứng chỉ — xác minh được bằng mã riêng. Ai có mã cũng xác minh được tại trang này.</p>
+<style>
+.cert-wrap{font-family:Georgia,'Times New Roman',serif}
+.cert-wrap .toolbar{max-width:900px;margin:0 auto 8px;font-family:system-ui,sans-serif;display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+.cert-wrap .toolbar button{padding:10px 18px;border:0;border-radius:8px;background:#0d5c57;color:#fff;font-size:15px;cursor:pointer;font-family:Georgia,serif}
+.cert-wrap .toolbar button:hover{background:#093f3c}
+.cert-wrap .toolbar a{color:#0d5c57;font-size:14px}
+.cert-wrap .cert{max-width:900px;margin:18px auto 40px;background:#f4f8f7;border:3px solid #0d5c57;outline:1px solid #ffd166;outline-offset:-12px;padding:56px 64px 44px;text-align:center;box-shadow:0 8px 30px rgba(0,0,0,.18)}
+.cert-wrap .seal{width:74px;height:74px;border:2px solid #ffd166;border-radius:50%;display:flex;align-items:center;justify-content:center;margin:0 auto 8px;color:#0d5c57;font-size:11px;letter-spacing:1px;text-align:center;line-height:1.3}
+.cert-wrap .brand{font-size:15px;letter-spacing:4px;color:#0d5c57;font-weight:700}
+.cert-wrap .brand span{color:#093f3c}
+.cert-wrap .cert-title{font-size:34px;color:#0d5c57;margin:14px 0 4px;letter-spacing:1px}
+.cert-wrap .subtitle{font-size:17px;color:#5a5a5a;margin:0 0 26px;font-style:italic}
+.cert-wrap .label{font-family:system-ui,sans-serif;font-size:13px;letter-spacing:3px;text-transform:uppercase;color:#5a5a5a;margin:22px 0 4px}
+.cert-wrap .name{font-size:40px;color:#0d5c57;margin:0;line-height:1.2}
+.cert-wrap .level{font-size:24px;margin:6px 0 0}
+.cert-wrap .level b{color:#0d5c57}
+.cert-wrap .level-sub{font-size:17px;color:#5a5a5a}
+.cert-wrap .desc{max-width:560px;margin:14px auto 0;font-size:16px;line-height:1.6}
+.cert-wrap .row{display:flex;justify-content:space-between;gap:20px;margin-top:40px;text-align:left;flex-wrap:wrap}
+.cert-wrap .sig{flex:1 1 220px}
+.cert-wrap .sig .line{border-top:1px solid #1a1a1a;padding-top:6px;font-size:15px}
+.cert-wrap .sig .role{font-family:system-ui,sans-serif;font-size:12px;color:#5a5a5a}
+.cert-wrap .codebox{margin-top:30px;border-top:1px solid #d5e2dd;padding-top:16px;font-family:system-ui,sans-serif;font-size:14px;color:#333}
+.cert-wrap .codebox code{font-size:17px;letter-spacing:2px;background:#fff;border:1px solid #d5e2dd;border-radius:6px;padding:4px 10px;color:#0d5c57}
+.cert-wrap .codebox a{color:#0d5c57;word-break:break-all}
+.cert-wrap .limit{margin-top:18px;font-family:system-ui,sans-serif;font-size:12.5px;color:#5a5a5a;line-height:1.5}
+.check-list{list-style:none;padding:0}
+.check-list li{padding:4px 0}
+.cert-form label{display:block;margin:12px 0 4px;font-weight:600}
+.cert-form input,.cert-form select{width:100%;max-width:420px;padding:10px 12px;border:1px solid #c9d8d2;border-radius:8px;font-size:16px;background:#fff}
+.status-box{border:1px solid #c9d8d2;border-left:4px solid #0d5c57;background:#f4f8f7;border-radius:8px;padding:12px 16px;margin:16px 0}
+.status-box:empty{display:none}
+.status-error{border-left-color:#a33}
+@media (max-width:640px){.cert-wrap .cert{padding:40px 22px}.cert-wrap .cert-title{font-size:26px}.cert-wrap .name{font-size:30px}}
+@media print{
+  header,footer,.site-nav,.nav-toggle,.tabbar,#cert-issue,.cert-wrap .toolbar{display:none !important}
+  body{background:#fff}
+  .cert-wrap .cert{box-shadow:none;margin:0;max-width:none;border-width:2px}
+}
+</style>
+<div class="cert-wrap">
+<div id="cert-status" aria-live="polite"></div>
+<div id="cert-issue">
+<div id="cert-checklist"></div>
+<form id="cert-form" class="cert-form">
+<label for="cert-name">Tên hiển thị trên chứng chỉ</label>
+<input id="cert-name" name="name" type="text" maxlength="100" required placeholder="Ví dụ: Nguyễn Văn An">
+<label for="cert-email">Email nhận chứng chỉ</label>
+<input id="cert-email" name="email" type="email" required placeholder="ban@example.com">
+<label for="cert-level">Trình độ</label>
+<select id="cert-level" name="level">
+__CERT_OPTIONS__
+</select>
+<p><button type="submit" class="btn btn-primary">Nhận chứng chỉ</button></p>
+</form>
+<p class="muted">Một email chỉ nhận 1 chứng chỉ cho mỗi trình độ — xin lại sẽ trả về mã cũ. Tối đa 3 lần xin mỗi ngày.</p>
+</div>
+<div id="cert-result" hidden></div>
+</div>
+<p class="limit-note">Chứng chỉ hoàn thành khóa học trên David English — không phải chứng chỉ chính thức của Cambridge, ETS hay Pearson. Chứng chỉ này xác nhận người học đã hoàn thành các bài học và bài kiểm tra cuối cấp của chính trang David English; không có giá trị thi cử hay tuyển dụng chính thức.</p>
+<p class="muted">Chứng chỉ do David Tran, giáo viên, David English ký và cấp — mỗi mã chứng chỉ xác minh được tại trang này.</p>
+<p><a href="/">← Về trang chủ</a></p>
+<script src="/assets/certificate.js" defer></script>
+""".replace("__CERT_OPTIONS__", _opts)
+
+
+add("/chung-chi/index.html", "Chứng chỉ hoàn thành khóa học", "Chứng chỉ hoàn thành khóa học",
+    certificate_page_body(),
+    active="/", eyebrow="Chứng chỉ",
+    desc="Nhận chứng chỉ hoàn thành khóa học C1/C2 và xác minh mã chứng chỉ.")
+
+
 def c_hub_lessons_html(level, lessons, final_quiz_path, final_quiz_title):
     items = "".join(
         f"<li><a href=\"{l['_path']}\">Bài {l['lesson_no']}: {l['title']}</a> — "

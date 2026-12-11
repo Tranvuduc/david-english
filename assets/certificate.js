@@ -1,0 +1,249 @@
+/* assets/certificate.js — Trang /chung-chi/ (David English).
+   Hai chế độ, theo ?id= và ?level= trên URL:
+   - Xác minh (?id=DE-...): GET /api/verify?id= -> vẽ chứng chỉ thật, hoặc báo
+     "không tìm thấy mã này".
+   - Nhận chứng chỉ (không ?id=): kiểm tra điều kiện trên chính trình duyệt
+     (de-progress-v1: đủ 8 bài của cấp; de-quiz-v1: final quiz >= 80%),
+     rồi POST /api/certificate. Máy chủ kiểm tra lại và cấp mã duy nhất
+     DE-<LEVEL>-<NĂM>-<6 ký tự>; một email chỉ 1 mã mỗi cấp, xin lại trả mã cũ.
+   Nếu Functions chưa chạy (fetch lỗi / 503), báo rõ ràng, không bịa mã.
+   Tiến độ/điểm sống trên trình duyệt người học nên chứng chỉ này là xác nhận
+   tự học, không phải chứng chỉ thi cử — dòng giới hạn (§5.1) in trên chứng chỉ
+   và hiển thị trên trang. */
+(function () {
+  'use strict';
+
+  var SITE = 'https://david-english-5w4.pages.dev';
+  var LIMIT = 'Chứng chỉ hoàn thành khóa học trên David English — không phải chứng chỉ chính thức của Cambridge, ETS hay Pearson.';
+  var LEVEL_LESSONS = {
+    c1: [
+      '/hoc/c1/dam-phan-trong-cong-viec.html',
+      '/hoc/c1/dan-dat-cuoc-hop.html',
+      '/hoc/c1/doc-so-lieu-va-xu-huong.html',
+      '/hoc/c1/thuyet-phuc-va-tranh-luan.html',
+      '/hoc/c1/thay-doi-trong-cong-ty.html',
+      '/hoc/c1/van-hoa-va-truyen-thong.html',
+      '/hoc/c1/tien-bac-va-tuong-lai.html',
+      '/hoc/c1/on-tap-thuyet-trinh-cuoi-cap.html'
+    ],
+    c2: [
+      '/hoc/c2/viet-hoc-thuat-chinh-xac.html',
+      '/hoc/c2/tranh-luan-tinh-te.html',
+      '/hoc/c2/hai-huoc-cham-biem-va-ham-y.html',
+      '/hoc/c2/nghien-cuu-va-bang-chung.html',
+      '/hoc/c2/dam-phan-cap-cao.html',
+      '/hoc/c2/dien-thuyet-truoc-dam-dong.html',
+      '/hoc/c2/van-ban-phuc-tap.html',
+      '/hoc/c2/on-tap-bai-noi-cuoi-cap.html'
+    ]
+  };
+  var LEVEL_NAMES = { c1: 'C1 — Nâng cao', c2: 'C2 — Thành thạo' };
+  var LEVEL_SUB = { c1: 'Advanced · CEFR C1', c2: 'Proficiency · CEFR C2' };
+
+  function $(id) { return document.getElementById(id); }
+  function esc(s) {
+    return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) {
+      return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
+    });
+  }
+  function loadJSON(key) {
+    try {
+      var d = JSON.parse(localStorage.getItem(key) || '{}');
+      return (d && typeof d === 'object') ? d : {};
+    } catch (e) { return {}; }
+  }
+  function fmtDate(iso) {
+    var m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(iso || '');
+    if (!m) { return esc(iso || ''); }
+    return 'Ngày ' + parseInt(m[3], 10) + ' tháng ' + parseInt(m[2], 10)
+      + ' năm ' + m[1];
+  }
+
+  function certHTML(rec) {
+    var verifyUrl = SITE + '/chung-chi/?id=' + encodeURIComponent(rec.code);
+    var levelName = rec.levelName || LEVEL_NAMES[rec.level] || rec.level.toUpperCase();
+    var sub = LEVEL_SUB[rec.level] || '';
+    return '<div class="toolbar">'
+      + '<button type="button" onclick="window.print()">In / Lưu PDF</button> '
+      + '<a href="/trinh-do/' + esc(rec.level) + '.html">← Quay lại trang '
+      + esc(rec.level.toUpperCase()) + '</a></div>'
+      + '<div class="cert">'
+      + '<div class="seal">DAVID<br>ENGLISH</div>'
+      + '<div class="brand">DAVID <span>ENGLISH</span></div>'
+      + '<h2 class="cert-title">CHỨNG CHỈ HOÀN THÀNH KHÓA HỌC</h2>'
+      + '<p class="subtitle">Certificate of Course Completion</p>'
+      + '<p class="label">Chứng nhận rằng</p>'
+      + '<p class="name">' + esc(rec.name) + '</p>'
+      + '<p class="label">Đã hoàn thành trình độ</p>'
+      + '<p class="level"><b>' + esc(levelName) + '</b> '
+      + '<span class="level-sub">(' + esc(sub) + ')</span></p>'
+      + '<p class="desc">Hoàn thành 8 bài học và bài kiểm tra cuối cấp (đạt '
+      + esc(rec.score) + '/' + esc(rec.total) + ' — '
+      + Math.round(rec.score / rec.total * 100)
+      + '%), theo chương trình tiếng Anh miễn phí của David English, giải thích bằng tiếng Việt.</p>'
+      + '<div class="row"><div class="sig"><div class="line">David Tran</div>'
+      + '<div class="role">Giáo viên · David English</div></div>'
+      + '<div class="sig" style="text-align:right"><div class="line">'
+      + fmtDate(rec.date) + '</div><div class="role">Ngày hoàn thành</div></div></div>'
+      + '<div class="codebox">Mã chứng chỉ: <code>' + esc(rec.code) + '</code><br>'
+      + 'Xác minh tại: <a href="' + verifyUrl + '">' + verifyUrl + '</a></div>'
+      + '<p class="limit">' + esc(LIMIT) + ' Chứng chỉ này xác nhận người học đã hoàn thành '
+      + 'các bài học và bài kiểm tra cuối cấp của chính trang David English; không có giá trị thi cử hay tuyển dụng chính thức.</p>'
+      + '</div>';
+  }
+
+  function showStatus(html, isError) {
+    var box = $('cert-status');
+    if (!box) { return; }
+    box.innerHTML = html;
+    box.className = isError ? 'status-box status-error' : 'status-box';
+  }
+
+  function checklistHTML(level) {
+    var done = loadJSON('de-progress-v1').done || [];
+    var quiz = loadJSON('de-quiz-v1')[level];
+    var lessons = LEVEL_LESSONS[level] || [];
+    var doneCount = lessons.filter(function (p) { return done.indexOf(p) !== -1; }).length;
+    var items = lessons.map(function (p, i) {
+      var ok = done.indexOf(p) !== -1;
+      return '<li>' + (ok ? '✓ ' : '○ ') + '<a href="' + p + '">Bài ' + (i + 1) + '</a>'
+        + (ok ? ' — đã học xong' : ' — chưa đánh dấu xong') + '</li>';
+    }).join('');
+    var quizLine;
+    if (quiz && typeof quiz.score === 'number') {
+      var passed = quiz.score >= 12 && quiz.total === 15;
+      quizLine = '<li>' + (passed ? '✓ ' : '○ ')
+        + 'Bài kiểm tra cuối cấp: ' + quiz.score + '/' + quiz.total
+        + (passed ? ' — đạt (cần 12/15)' : ' — chưa đạt, cần 12/15 trở lên')
+        + ' <a href="/hoc/' + level + '/kiem-tra-cuoi-cap.html">Làm lại →</a></li>';
+    } else {
+      quizLine = '<li>○ Bài kiểm tra cuối cấp: chưa làm '
+        + '<a href="/hoc/' + level + '/kiem-tra-cuoi-cap.html">Làm bài →</a></li>';
+    }
+    return '<h2>Điều kiện nhận chứng chỉ ' + level.toUpperCase() + '</h2>'
+      + '<ul class="check-list">' + items + quizLine + '</ul>'
+      + '<p>Đã học xong ' + doneCount + '/' + lessons.length + ' bài '
+      + level.toUpperCase() + '. Tiến độ lưu trên trình duyệt của bạn — học trên máy '
+      + 'khác thì đánh dấu lại trên máy đó.</p>';
+  }
+
+  function renderChecklist(level) {
+    var box = $('cert-checklist');
+    if (box) { box.innerHTML = checklistHTML(level); }
+  }
+
+  function verifyMode(code) {
+    var issue = $('cert-issue');
+    if (issue) { issue.hidden = true; }
+    showStatus('<p>Đang xác minh mã <code>' + esc(code) + '</code>…</p>', false);
+    fetch('/api/verify?id=' + encodeURIComponent(code))
+      .then(function (r) { return r.json().then(function (d) { return { status: r.status, d: d }; }); })
+      .then(function (res) {
+        if (!res.d.ok) {
+          showStatus('<p><strong>Không tìm thấy chứng chỉ với mã này.</strong> '
+            + esc(res.d.message || 'Hãy kiểm tra lại mã (định dạng DE-C1-2026-XXXXXX).')
+            + '</p><p><a href="/chung-chi/">Nhận chứng chỉ của bạn →</a></p>', true);
+          return;
+        }
+        var box = $('cert-result');
+        box.innerHTML = certHTML(res.d);
+        box.hidden = false;
+        showStatus('<p><strong>Chứng chỉ hợp lệ.</strong> Mã '
+          + esc(res.d.code) + ' cấp ngày ' + fmtDate(res.d.date) + '.</p>', false);
+      })
+      .catch(function () {
+        showStatus('<p><strong>Hệ thống xác minh chưa phản hồi.</strong> Máy chủ chứng chỉ '
+          + 'hiện không chạy — hãy thử lại sau.</p>', true);
+      });
+  }
+
+  function issueMode(level) {
+    var select = $('cert-level');
+    if (select) {
+      select.value = level;
+      select.addEventListener('change', function () { renderChecklist(select.value); });
+    }
+    renderChecklist(level);
+    var form = $('cert-form');
+    if (!form) { return; }
+    form.addEventListener('submit', function (ev) {
+      ev.preventDefault();
+      var name = $('cert-name').value.trim();
+      var email = $('cert-email').value.trim();
+      var lv = $('cert-level').value;
+      if (!name) {
+        showStatus('<p><strong>Hãy nhập tên</strong> hiển thị trên chứng chỉ.</p>', true);
+        return;
+      }
+      if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) {
+        showStatus('<p><strong>Email chưa đúng định dạng.</strong></p>', true);
+        return;
+      }
+      showStatus('<p>Đang cấp chứng chỉ…</p>', false);
+      var done = loadJSON('de-progress-v1').done || [];
+      var quiz = loadJSON('de-quiz-v1')[lv] || {};
+      fetch('/api/certificate', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          name: name, email: email, level: lv,
+          lessonsDone: done, quiz: { score: quiz.score, total: quiz.total }
+        })
+      })
+        .then(function (r) { return r.json().then(function (d) { return { status: r.status, d: d }; }); })
+        .then(function (res) {
+          var d = res.d;
+          if (!d.ok) {
+            showStatus('<p><strong>Chưa cấp được chứng chỉ.</strong> '
+              + esc(d.message || 'Hãy thử lại sau.') + '</p>', true);
+            return;
+          }
+          var rec = {
+            code: d.code, name: name, level: lv,
+            levelName: LEVEL_NAMES[lv],
+            score: quiz.score, total: quiz.total,
+            date: d.issuedDate || new Date().toISOString().slice(0, 10)
+          };
+          var box = $('cert-result');
+          box.innerHTML = certHTML(rec);
+          box.hidden = false;
+          var mailNote = {
+            sent: 'Chứng chỉ đã gửi tới email của bạn.',
+            not_configured: 'Hệ thống email đang được cấu hình — chứng chỉ của bạn vẫn có hiệu lực tại link xác minh trên; hãy lưu lại mã.',
+            failed: 'Gửi email thất bại — chứng chỉ của bạn vẫn có hiệu lực tại link xác minh trên; hãy lưu lại mã.',
+            already_issued: 'Bạn đã nhận chứng chỉ này trước đây — đây là mã gốc của bạn.'
+          }[d.email_status] || '';
+          showStatus('<p><strong>Đã cấp chứng chỉ ' + esc(d.code) + '.</strong> ' + esc(mailNote)
+            + ' Xác minh tại: <a href="' + esc(d.verifyUrl) + '">' + esc(d.verifyUrl) + '</a></p>', false);
+          var issue = $('cert-issue');
+          if (issue) { issue.hidden = true; }
+          box.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+        })
+        .catch(function () {
+          showStatus('<p><strong>Hệ thống cấp chứng chỉ chưa phản hồi.</strong> Máy chủ chứng chỉ '
+            + 'hiện không chạy — điểm và tiến độ của bạn đã được lưu trên trình duyệt, hãy thử lại sau.</p>', true);
+        });
+    });
+  }
+
+  function init() {
+    var params = new URLSearchParams(location.search);
+    var id = (params.get('id') || '').trim();
+    if (id) { verifyMode(id); return; }
+    // Chỉ mở các trình độ mà trang đang cung cấp (option trong <select> do
+    // _build.py sinh theo bài kiểm tra cuối cấp đã có — hiện chỉ C1; C2 mở ở
+    // giai đoạn 4). Không tin ?level= mù: level không có trong select thì
+    // dùng option đầu tiên.
+    var select = $('cert-level');
+    var offered = select
+      ? Array.prototype.map.call(select.options, function (o) { return o.value; })
+      : ['c1'];
+    var level = (params.get('level') || '').toLowerCase();
+    if (offered.indexOf(level) === -1) { level = offered[0] || 'c1'; }
+    issueMode(level);
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', init);
+  } else { init(); }
+})();
