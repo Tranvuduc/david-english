@@ -249,7 +249,8 @@ COOKIE_STYLE = """<style>
 # CSS riêng cho trang chủ tối giản (lộ trình 4 bước + link nhỏ dưới hero).
 # Chỉ chèn vào <head> của trang chủ (page() khi path == "/") — style.css
 # không được sửa (contrast đã kiểm chứng ở đợt redesign).
-HOME_STYLE = """<style>
+HOME_STYLE = """
+<style>
 .de-path{list-style:none;margin:0;padding:0;display:grid;gap:12px}
 .de-step{display:flex;gap:14px;align-items:flex-start;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:16px 18px}
 .de-step-num{flex:0 0 36px;width:36px;height:36px;border-radius:50%;background:var(--navy);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:17px}
@@ -396,8 +397,7 @@ def page(path, title, h1, body_html, active="/", desc=None, eyebrow=None, hero=N
 <meta name="viewport" content="width=device-width, initial-scale=1">
 {CONSENT_HEAD}
 {breadcrumb}
-{COOKIE_STYLE}
-{HOME_STYLE if path == "/" else ""}
+{COOKIE_STYLE}{HOME_STYLE if path == "/" else ""}
 <title>{title_esc} | David English</title>
 <meta name="description" content="{desc_esc}">
 {robots_meta}<meta property="og:title" content="{title_esc} | David English">
@@ -505,39 +505,56 @@ def add(path, title, h1, body, active="/", desc=None, eyebrow=None, hero=None, n
 add("/", "Học tiếng Anh miễn phí", "Học tiếng Anh miễn phí, từ đầu tới giỏi",
     f"""
 <div class="de-progress-box" data-de-progress-box></div>
-<section class="section">
-<div class="cards">
-  <article class="card card-tool">{card_icon("place")}<h2><a href="/tro-choi/english-level-check.html">Bài xếp lớp</a></h2><p>Kiểm tra trình độ tự thích ứng khoảng 15 phút — ước lượng trình độ của bạn rồi gợi ý lộ trình học phù hợp.</p></article>
-  <article class="card card-level">{card_icon("level")}<h2><a href="/trinh-do/">Theo trình độ (A1–C2)</a></h2><p>Đã có bài học A1, A2 kèm PDF + audio miễn phí, và B1, B2 (Kingdom English) kèm PDF + audio miễn phí, cùng hướng dẫn học cho các cấp C1–C2.</p></article>
-  <article class="card card-skill">{card_icon("skill")}<h2><a href="/ky-nang/">Theo kỹ năng</a></h2><p>Nghe, nói, đọc, viết — luyện từng kỹ năng riêng, có giải thích tiếng Việt.</p></article>
-  <article class="card card-exam">{card_icon("exam")}<h2><a href="/luyen-thi/">Luyện thi</a></h2><p>IELTS · TOEIC · PTE · TOEFL · VSTEP — cấu trúc bài thi, mẹo làm bài từng phần và bài luyện.</p></article>
-  <article class="card card-kids">{card_icon("kids")}<h2><a href="/tre-em.html">Trẻ em</a></h2><p>Tiếng Anh cho trẻ em: từ vựng theo chủ đề, bài hát, trò chơi, truyện ngắn.</p></article>
-  <article class="card card-work">{card_icon("work")}<h2><a href="/cong-viec.html">Tiếng Anh công việc</a></h2><p>Tiếng Anh cho từng ngành nghề: kinh doanh, y tế, công nghệ, du lịch, và hơn nữa.</p></article>
-  <article class="card card-abroad">{card_icon("abroad")}<h2><a href="/du-hoc.html">Du học</a></h2><p>Chuẩn bị tiếng Anh đi du học: học bổng, hồ sơ, phỏng vấn, đời sống ở nước ngoài.</p></article>
-  <article class="card card-resource">{card_icon("resource")}<h2><a href="/tai-nguyen.html">Tài nguyên miễn phí</a></h2><p>Link tới tài nguyên học tiếng Anh miễn phí chất lượng cao trên mạng (British Council, BBC, Cambridge…).</p></article>
-  <article class="card card-book">{card_icon("book")}<h2><a href="/sach/">Sách học</a></h2><p>Hướng dẫn tự học với các sách tiếng Anh phổ biến: Global Success, American English File, Barron's TOEIC, Mindset for IELTS.</p></article>
-  <article class="card card-tool">{card_icon("dice")}<h2><a href="/tro-choi/">Trò chơi &amp; Công cụ</a></h2><p>Học tiếng Anh bằng trò chơi: luyện TOEIC, PTE, IELTS, kiểm tra trình độ, trò chơi theo lớp 4, 9, 10 và công cụ cho giáo viên.</p></article>
-  <article class="card card-skill">{card_icon("cap")}<h2><a href="/hoc-voi-david.html">Học với David</a></h2><p>Học tiếng Anh 1 kèm 1 với David — giao tiếp, tiếng Anh công việc, IELTS / TOEIC, trình độ A1–B1, học online qua Zoom.</p></article>
-</div>
+<section class="section" id="lo-trinh">
+<div class="section-head"><h2>Lộ trình của bạn</h2><p class="section-sub">Học từng bước một — xong bước này rồi tới bước sau, không cần nghĩ xem học gì tiếp.</p></div>
+<ol class="de-path">
+  <li class="de-step is-current">
+    <span class="de-step-num" aria-hidden="true">1</span>
+    <div class="de-step-body">
+      <h3><a href="/tro-choi/english-level-check.html">Kiểm tra trình độ</a></h3>
+      <p>Bài kiểm tra tự thích ứng khoảng 15 phút — biết mình đang ở đâu rồi mới học.</p>
+      <p class="de-step-note" data-step-note="1">Chưa biết mình ở trình độ nào? Làm bài kiểm tra trước.</p>
+    </div>
+    <span class="de-step-state chip-new" data-step-state="1">Bước hiện tại</span>
+  </li>
+  <li class="de-step is-locked">
+    <span class="de-step-num" aria-hidden="true">2</span>
+    <div class="de-step-body">
+      <h3><a href="/trinh-do/">Học từng bài</a></h3>
+      <p>Đi theo cấp A1 → C2, mỗi lần một bài — đọc, từ vựng, ngữ pháp, phát âm rồi luyện nói, viết.</p>
+      <p class="de-step-note" data-step-note="2">Học từng bài theo thứ tự A1 → C2, mỗi lần một bài.</p>
+    </div>
+    <span class="de-step-state muted" data-step-state="2">Chưa mở</span>
+  </li>
+  <li class="de-step is-locked">
+    <span class="de-step-num" aria-hidden="true">3</span>
+    <div class="de-step-body">
+      <h3><a href="/hoc/c1/kiem-tra-cuoi-cap.html">Thi cuối cấp</a></h3>
+      <p>Bài kiểm tra cuối cấp C1 — đạt 12/15 trở lên để đủ điều kiện nhận chứng chỉ.</p>
+      <p class="de-step-note" data-step-note="3">Mở khi bạn học xong 8 bài C1.</p>
+    </div>
+    <span class="de-step-state muted" data-step-state="3">Chưa mở</span>
+  </li>
+  <li class="de-step is-locked">
+    <span class="de-step-num" aria-hidden="true">4</span>
+    <div class="de-step-body">
+      <h3><a href="/chung-chi/">Nhận chứng chỉ</a></h3>
+      <p>Chứng chỉ hoàn thành khóa học — có mã xác minh, in hoặc lưu PDF được.</p>
+      <p class="de-step-note" data-step-note="4">Sắp mở — cần xong 8 bài C1 + thi cuối cấp ≥80%.</p>
+    </div>
+    <span class="de-step-state badge badge-soon" data-step-state="4">Sắp có</span>
+  </li>
+</ol>
 </section>
-<section class="section section-alt">
-<section class="section" id="che-do-hoc"><div class="section-head"><h2>Chế độ học</h2></div><div class="cards"><article class="card card-tool"><span class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16M4 12h10M4 17h7"/></svg></span><h2><a href="/go-cau.html">Gõ câu</a></h2><p>Gõ lại từng câu từ nghĩa tiếng Việt, sai đâu sửa đó, câu đúng được hẹn ôn giãn cách.</p></article><article class="card card-tool"><span class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="5" width="16" height="14" rx="2"/><path d="M4 10h16"/></svg></span><h2><a href="/tro-choi/flashcards.html">Từ vựng</a></h2><p>Thẻ từ vựng của các bài học — học từ mới, ôn lại khi sắp quên.</p></article><article class="card card-tool"><span class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h14v16H5z"/><path d="M9 9h6M9 13h6"/></svg></span><h2><a href="/ngu-phap.html">Ngữ pháp</a></h2><p>Mọi điểm ngữ pháp A1–B2 xếp từng bước, giải thích tiếng Việt kèm ví dụ.</p></article><article class="card card-tool"><span class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="6"/><path d="M20 20l-3.5-3.5"/></svg></span><h2><a href="/cong-cu/tu-vung.html">Từ điển</a></h2><p>Tra nghĩa, phiên âm và ví dụ ngay trên trang; từ khó hơn thì hỏi AI.</p></article><article class="card card-tool"><span class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"/><path d="M4 19a2 2 0 0 1 2-2h13"/></svg></span><h2><a href="/doc-dich.html">Đọc & dịch</a></h2><p>Đọc bài B1–B2, chạm từ xem nghĩa, dịch từng câu và trả lời đọc hiểu.</p></article><article class="card card-tool"><span class="card-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19c4 0 4-4 7-4s3 4 7 4"/><circle cx="5" cy="19" r="1.6"/><circle cx="19" cy="19" r="1.6"/></svg></span><h2><a href="/lo-trinh.html">Lộ trình</a></h2><p>Đi từng trạm A1 → B2: học bài, gõ câu, ôn từ — tiến độ hiện ngay trên trang.</p></article></div></section>
-<div class="section-head"><h2>Công cụ AI</h2></div>
-<div class="cards">
-  <article class="card card-tool">{card_icon("chat")}<h2><a href="/tro-chuyen-ai.html">Trò chuyện AI</a></h2><p>Hỏi bất cứ gì về tiếng Anh — ngữ pháp, từ vựng, phát âm, luyện thi. Trả lời bằng tiếng Việt.</p></article>
-  <article class="card card-tool">{card_icon("tool")}<h2><a href="/cong-cu/tu-vung.html">Tra từ bằng AI</a></h2><p>Gõ một từ tiếng Anh, AI giải nghĩa bằng tiếng Việt, kèm ví dụ và cách phát âm.</p></article>
-  <article class="card card-tool">{card_icon("tool")}<h2><a href="/cong-cu/viet.html">Chữa bài viết bằng AI</a></h2><p>Dán đoạn văn tiếng Anh của bạn, AI sửa lỗi và gợi ý cách viết hay hơn.</p></article>
-</div>
-</section>
-<p class="muted">Mọi câu trả lời của AI đều ghi rõ “AI, chưa duyệt”.</p>
-""", desc="David English đang xây dựng thư viện học tiếng Anh miễn phí cho người Việt, giải thích bằng tiếng Việt — đã có bài học A1–B2, trò chơi và sách học; các mục còn lại đang được xây dựng dần.",
+<script src="/assets/home.js" defer></script>
+""", desc="David English đang xây dựng thư viện học tiếng Anh miễn phí cho người Việt, giải thích bằng tiếng Việt — đã có bài học A1–C1, trò chơi và sách học; các mục còn lại đang được xây dựng dần.",
     hero={
         "eyebrow": TAGLINE,
         "title_html": "Học tiếng Anh <strong>miễn phí</strong>, từ đầu tới giỏi",
-        "lead": "Thư viện học tiếng Anh miễn phí cho người Việt — không cần đăng ký, giải thích bằng tiếng Việt. Đã có bài học A1–B2 kèm PDF + audio, trò chơi, công cụ AI và sách học.",
-        "cta_primary": ("Bắt đầu học", "/trinh-do/"),
-        "cta_secondary": ("Kiểm tra trình độ", "/tro-choi/english-level-check.html"),
-    })
+        "lead": "Thư viện học tiếng Anh miễn phí cho người Việt — không cần đăng ký, giải thích bằng tiếng Việt. Đã có bài học A1–C1 kèm PDF + audio, trò chơi, công cụ AI và sách học.",
+        "cta_primary": ("Kiểm tra trình độ", "/tro-choi/english-level-check.html"),
+        "cta_link": ("Xem tất cả trình độ", "/trinh-do/"),
+    }, slim_footer=True)
 
 # ---------------- Bài xếp lớp (stub tương tác) ----------------
 add("/bai-xep-lop.html", "Bài xếp lớp", "Bài xếp lớp",
