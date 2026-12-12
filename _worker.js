@@ -5,7 +5,8 @@
    Route /api/* -> logic chứng chỉ; còn lại forward sang static assets
    (env.ASSETS.fetch) để toàn site tĩnh chạy như cũ.
    KV binding: env.DE_CERTS (namespace "de-certs"). Chưa bind KV -> 503 rõ ràng.
-   Email: SendGrid Free qua env.SENDGRID_API_KEY + env.SENDGRID_FROM.
+   Email: SendGrid Free qua env.SENDGRID_API_KEY + env.SENDGRID_FROM
+   (dự phòng: env.Sendgrid + env.Sendgridfrom).
    Chưa cấu hình key -> vẫn cấp mã, email_status "not_configured" (không chặn
    người học). Gửi lỗi -> vẫn trả mã + link xác minh, email_status "failed". */
 const CROCKFORD = "0123456789ABCDEFGHJKMNPQRSTVWXYZ";
@@ -313,8 +314,10 @@ async function handleCertificatePost(request, env) {
   await kv.put(rateKey, String(rateCount + 1), { expirationTtl: 86400 });
   // Gửi email (nếu đã cấu hình SendGrid; chưa thì không chặn).
   let emailStatus = "not_configured";
-  const apiKey = env.SENDGRID_API_KEY;
-  const from = env.SENDGRID_FROM;
+  // Tên chuẩn SENDGRID_API_KEY/SENDGRID_FROM; nhận thêm tên dự phòng
+  // Sendgrid/Sendgridfrom (tên David đã đặt trong Cloudflare 2026-12-12).
+  const apiKey = env.SENDGRID_API_KEY || env.Sendgrid;
+  const from = env.SENDGRID_FROM || env.Sendgridfrom;
   if (apiKey && from) {
     try {
       const verifyUrl = `https://david-english-5w4.pages.dev/chung-chi/?id=${code}`;
