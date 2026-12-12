@@ -1,0 +1,362 @@
+{
+ "common_mistakes": [
+  "Xin lỗi mở đầu: Sai: Sorry, I'm not a good speaker… Đúng: mở đầu thẳng bằng câu hỏi hoặc câu chuyện.",
+  "Phá song song: Sai: clarity, honesty and being brief. Đúng: clarity, honesty and brevity.",
+  "Đọc slide nguyên văn: slide là bản đồ, không phải bài nói; hãy speak off the cuff quanh các ý chính.",
+  "Kết thúc mờ nhạt: Sai: So, yeah, that's it. Đúng: một call to action cụ thể, nhỏ và làm được."
+ ],
+ "grammar": [
+  {
+   "examples": [
+    "What matters is not speed but accuracy. — Điều quan trọng không phải tốc độ mà là độ chính xác.",
+    "It was her honesty that won over the audience. — Chính sự chân thành của cô đã chinh phục khán giả.",
+    "What I am asking for is one question a week. — Điều tôi đề nghị là một câu hỏi mỗi tuần."
+   ],
+   "explain": "Câu chẻ tách thông tin để nhấn mạnh: What patients remember is whether we listened. It was the question, not the slides, that woke the room. Dùng một hai câu chẻ ở điểm then chốt; dùng mọi câu sẽ mệt.",
+   "title": "6.1 Câu chẻ (cleft sentences): What… is… / It is… that…"
+  },
+  {
+   "examples": [
+    "We came to listen, to learn and to act. — Chúng ta đến để lắng nghe, học hỏi và hành động.",
+    "She promised clarity, honesty and brevity. — Cô hứa sự rõ ràng, chân thành và ngắn gọn.",
+    "Ask the question. Hear the answer. Remember the person. — Hãy hỏi. Hãy nghe câu trả lời. Hãy nhớ con người ấy."
+   ],
+   "explain": "Các thành phần song song phải cùng dạng: to listen, to learn, to act. Bộ ba tạo nhịp dễ nhớ: three surprises, three lessons, one request. Phá song song là lỗi khiến bài nói nghe nghiệp dư ngay.",
+   "title": "6.2 Song song (parallelism) và bộ ba (rule of three)"
+  },
+  {
+   "examples": [
+    "Let me turn to the second lesson. — Hãy chuyển sang bài học thứ hai.",
+    "That brings me to my final request. — Điều đó dẫn tôi đến đề nghị cuối cùng."
+   ],
+   "explain": "First…, That brings me to…, Let me turn to…, To sum up… giúp khán giả theo dõi mà không cần slide. Signpost rõ ràng là tôn trọng người nghe, không phải yếu đuối.",
+   "title": "6.3 Signposting: dẫn đường cho người nghe"
+  }
+ ],
+ "lesson_no": 6,
+ "level": "C2",
+ "objectives": [
+  "Phân tích cách một bài nói mở đầu, signpost và kết thúc bằng call to action.",
+  "Dùng câu chẻ (cleft sentences) để nhấn mạnh đúng thông tin quan trọng.",
+  "Dùng song song (parallelism) và câu hỏi tu từ để tạo nhịp diễn thuyết.",
+  "Trình bày một bài nói ngắn có mở đầu, ba ý chính và kết thúc đáng nhớ."
+ ],
+ "pronunciation": {
+  "examples": [
+   "When did a patient last SURPRISE you? (ngừng)",
+   "What patients remember is whether we LISTENED.",
+   "Ask one question. Hear the whole answer."
+  ],
+  "explain": "Diễn thuyết sống bằng nhịp ngừng: ngừng 2–3 giây sau câu hỏi tu từ và trước câu chẻ then chốt. Nói chậm hơn hội thoại khoảng một phần ba, nhấn động từ và danh từ chính, hạ giọng ở cuối câu khẳng định để nghe chắc chắn thay vì hỏi ý kiến."
+ },
+ "quiz": [
+  {
+   "answer": 2,
+   "explain": "What matters is + phần nhấn mạnh là cấu trúc câu chẻ chuẩn.",
+   "options": [
+    "It matters what is accuracy.",
+    "Accuracy what matters is.",
+    "What matters is accuracy, not speed.",
+    "What matters accuracy is not speed."
+   ],
+   "q": "Choose the correct cleft sentence."
+  },
+  {
+   "answer": 0,
+   "explain": "Câu hỏi tu từ đặt ra để tạo hiệu ứng, không chờ trả lời.",
+   "options": [
+    "A question asked for effect, not for an answer",
+    "A rude question",
+    "A question in a survey",
+    "A question expecting a detailed answer"
+   ],
+   "q": "What is a rhetorical question?"
+  },
+  {
+   "answer": 1,
+   "explain": "Ba thành phần song song phải cùng dạng to + V.",
+   "options": [
+    "to listen, learning and act",
+    "to listen, to learn and to act",
+    "listening, to learn and acted",
+    "to listen, learn and acting"
+   ],
+   "q": "Choose the parallel structure."
+  },
+  {
+   "answer": 3,
+   "explain": "Call to action là lời kêu gọi hành động cụ thể.",
+   "options": [
+    "a rhetorical question",
+    "rapport",
+    "a standing ovation",
+    "a call to action"
+   ],
+   "q": "Choose the best collocation: 'She ended with ___: try it this week.'"
+  },
+  {
+   "answer": 0,
+   "explain": "Signposting dẫn đường để khán giả theo dõi cấu trúc.",
+   "options": [
+    "Shows where the talk is going",
+    "Replaces content",
+    "Shortens the talk automatically",
+    "Hides the structure"
+   ],
+   "q": "What does signposting do for an audience?"
+  },
+  {
+   "answer": 2,
+   "explain": "Speak off the cuff = nói ứng khẩu.",
+   "options": [
+    "a point home",
+    "over the audience",
+    "off the cuff",
+    "for effect"
+   ],
+   "q": "Choose the correct phrase: 'He spoke ___, without a prepared text.'"
+  },
+  {
+   "answer": 3,
+   "explain": "Câu hỏi gợi nhớ đánh thức khán giả và build rapport.",
+   "options": [
+    "I have ninety slides.",
+    "Please do not sleep.",
+    "Sorry, this may be boring.",
+    "When did a patient last surprise you?"
+   ],
+   "q": "Which opening is strongest after lunch?"
+  },
+  {
+   "answer": 1,
+   "explain": "Win over the audience = chinh phục khán giả.",
+   "options": [
+    "held",
+    "won",
+    "drove",
+    "delivered"
+   ],
+   "q": "Choose the best verb: 'Her honesty ___ over the audience.'"
+  }
+ ],
+ "reading": {
+  "paragraphs": [
+   "When Dr Lan was invited to deliver the keynote at a conference of young doctors, she knew the danger. Four hundred people, straight after lunch, in a warm hall: the perfect conditions for a roomful of polite sleep. She began without slides. 'I have one question,' she said, and paused. 'When did a patient last surprise you?' The silence that followed was not empty. It was four hundred people remembering.",
+   "That rhetorical question did three jobs at once. It built rapport, because every doctor in the room had an answer. It promised a story rather than a lecture. And it gave the audience a reason to listen for the next twenty minutes. Lan then signposted her talk plainly: three surprises, three lessons, one request. Nobody had to guess where the speech was going, so nobody spent energy wondering how long it would last.",
+   "She spoke largely off the cuff, glancing at notes only for figures. When she reached her central claim, she slowed down and drove the point home with a cleft sentence: 'What patients remember is not our brilliance; it is whether we listened.' She paused for effect, letting the sentence settle, then repeated its key word — listened — in three short parallel clauses. The room, by now, was entirely awake.",
+   "Her closing was a call to action, small enough to be possible: 'This week, ask one patient one question you do not need for the diagnosis. Then listen to the whole answer.' There was no standing ovation; medical conferences are restrained places. But at the coffee break, a queue formed — not for coffee, but for Lan. She had held the audience's attention not by performing, but by respecting it: one question, a clear map, and a request worth carrying home."
+  ],
+  "questions": [
+   "Why did Dr Lan begin with a question instead of slides?",
+   "How did signposting help the audience?",
+   "Why was her call to action effective?"
+  ],
+  "title": "The speech that emptied no chairs"
+ },
+ "review_check": {
+  "intro": "Ôn lại bài 5 (đàm phán cấp cao) và bài 6 (diễn thuyết trước đám đông). Mười câu mới.",
+  "questions": [
+   {
+    "answer": 1,
+    "explain": "Should you wish… là điều kiện lịch sự trong thư thương mại.",
+    "options": [
+     "Would",
+     "Should",
+     "Were",
+     "Had"
+    ],
+    "q": "Choose the correct form: '___ you wish to proceed, please sign below.'"
+   },
+   {
+    "answer": 3,
+    "explain": "Common ground là nền tảng đồng thuận chung.",
+    "options": [
+     "A battlefield",
+     "A final offer",
+     "A legal clause",
+     "A shared basis of agreement"
+    ],
+    "q": "What is common ground?"
+   },
+   {
+    "answer": 2,
+    "explain": "What won over… was… là câu chẻ chuẩn.",
+    "options": [
+     "It what",
+     "That what",
+     "What",
+     "Which thing"
+    ],
+    "q": "Choose the correct cleft: '___ won over the audience was her honesty.'"
+   },
+   {
+    "answer": 0,
+    "explain": "Needn't have + V3 = lẽ ra không cần đã làm.",
+    "options": [
+     "needn't have",
+     "must have yesterday",
+     "can't to have",
+     "should to have"
+    ],
+    "q": "Choose the modal perfect: 'We ___ conceded so early; it weakened our position.'"
+   },
+   {
+    "answer": 2,
+    "explain": "Ba danh từ song song: clarity, honesty, brevity.",
+    "options": [
+     "clarity, honesty and being brief",
+     "clarity, honest and brevity",
+     "clarity, honesty and brevity",
+     "clear, honesty and brief"
+    ],
+    "q": "Which structure is parallel?"
+   },
+   {
+    "answer": 0,
+    "explain": "Sticking point là điểm vướng trong đàm phán.",
+    "options": [
+     "a sticking point",
+     "a keynote",
+     "rapport",
+     "a call to action"
+    ],
+    "q": "Choose the best phrase: 'Control of the brand remained ___.'"
+   },
+   {
+    "answer": 3,
+    "explain": "Ngừng có chủ đích để ý thấm vào khán giả.",
+    "options": [
+     "End the talk early",
+     "Speak faster",
+     "Stop because you forgot",
+     "Pause deliberately to let a point land"
+    ],
+    "q": "What does 'pause for effect' mean?"
+   },
+   {
+    "answer": 1,
+    "explain": "Provided that = với điều kiện là.",
+    "options": [
+     "trade",
+     "provided",
+     "in exchange",
+     "seal"
+    ],
+    "q": "Choose the correct concession: 'We can accept X, ___ that Y is guaranteed.'"
+   },
+   {
+    "answer": 0,
+    "explain": "Lời kêu gọi hành động cụ thể, làm được ngay.",
+    "options": [
+     "This week, ask one patient one extra question.",
+     "Slides are available online.",
+     "Any questions at all?",
+     "Thank you, that is all."
+    ],
+    "q": "Which ending is a call to action?"
+   },
+   {
+    "answer": 2,
+    "explain": "Iron out the details = gỡ rối các chi tiết còn lại.",
+    "options": [
+     "Raise the price",
+     "Press clothes",
+     "Resolve the remaining small issues",
+     "Cancel the agreement"
+    ],
+    "q": "What does 'iron out the details' mean?"
+   }
+  ],
+  "title": "Review & Check — Ôn tập sau bài 6"
+ },
+ "slug": "dien-thuyet-truoc-dam-dong",
+ "speaking": {
+  "scenario": "Bạn nói ba phút về một thay đổi nhỏ bạn muốn đội áp dụng. Mở đầu bằng câu hỏi tu từ, signpost ba ý, kết thúc bằng call to action cụ thể trong một tuần.",
+  "steps": [
+   "Mở đầu bằng câu hỏi hoặc câu chuyện 20 giây, không xin lỗi dài dòng.",
+   "Signpost rõ: ba ý, nói trước cấu trúc.",
+   "Dùng một câu chẻ ở ý quan trọng nhất và pause for effect.",
+   "Kết thúc bằng call to action nhỏ, làm được trong một tuần."
+  ],
+  "title": "Đóng vai: bài nói ba phút trước đồng nghiệp"
+ },
+ "subtitle": "Bài 6 — Trình độ C2: giữ một căn phòng đông người bằng cấu trúc, nhịp ngừng và một lời kêu gọi hành động rõ ràng.",
+ "title": "Diễn thuyết trước đám đông",
+ "title_en": "Public Speaking",
+ "vocabulary": [
+  {
+   "ex": "A story held the audience's attention better than slides.",
+   "ipa": "hoʊld ði ˈɔːdiənsɪz əˈtenʃn",
+   "pos": "cụm từ",
+   "vi": "giữ sự chú ý của khán giả",
+   "word": "hold the audience's attention"
+  },
+  {
+   "ex": "She delivered the keynote to four hundred doctors.",
+   "ipa": "dɪˈlɪvər ə ˈkiːnoʊt",
+   "pos": "cụm từ",
+   "vi": "trình bày bài diễn thuyết chính",
+   "word": "deliver a keynote"
+  },
+  {
+   "ex": "He opened with a rhetorical question.",
+   "ipa": "ə rɪˈtɔːrɪkl ˈkwestʃən",
+   "pos": "cụm từ",
+   "vi": "câu hỏi tu từ (không chờ trả lời)",
+   "word": "a rhetorical question"
+  },
+  {
+   "ex": "A shared story builds rapport quickly.",
+   "ipa": "bɪld ræˈpɔːr",
+   "pos": "cụm từ",
+   "vi": "xây dựng sự gắn kết/thiện cảm",
+   "word": "build rapport"
+  },
+  {
+   "ex": "Pause for effect before the key sentence.",
+   "ipa": "pɔːz fər ɪˈfekt",
+   "pos": "cụm từ",
+   "vi": "ngừng lại để tạo hiệu ứng",
+   "word": "pause for effect"
+  },
+  {
+   "ex": "End with a call to action, not a summary alone.",
+   "ipa": "ə kɔːl tuː ˈækʃn",
+   "pos": "cụm từ",
+   "vi": "lời kêu gọi hành động",
+   "word": "a call to action"
+  },
+  {
+   "ex": "She spoke off the cuff, using notes only for figures.",
+   "ipa": "spiːk ɔːf ðə kʌf",
+   "pos": "cụm từ",
+   "vi": "nói ứng khẩu, không đọc bài soạn sẵn",
+   "word": "speak off the cuff"
+  },
+  {
+   "ex": "Honesty won over the audience.",
+   "ipa": "wɪn ˈoʊvər ði ˈɔːdiəns",
+   "pos": "cụm từ",
+   "vi": "chinh phục khán giả",
+   "word": "win over the audience"
+  },
+  {
+   "ex": "The speech earned a standing ovation.",
+   "ipa": "ə ˈstændɪŋ oʊˈveɪʃn",
+   "pos": "cụm từ",
+   "vi": "màn vỗ tay đứng dậy tán thưởng",
+   "word": "a standing ovation"
+  },
+  {
+   "ex": "Repeat the key word to drive the point home.",
+   "ipa": "draɪv ə pɔɪnt hoʊm",
+   "pos": "cụm từ",
+   "vi": "nhấn mạnh cho thấm ý",
+   "word": "drive a point home"
+  }
+ ],
+ "writing": {
+  "starter": "When did English last embarrass you at work? I ask because every person in this room has a story, and…",
+  "task": "Viết dàn ý + đoạn mở đầu và kết thúc (tổng 5–8 câu) cho một bài nói về học tiếng Anh khi đi làm. Có một câu hỏi tu từ, một câu chẻ và một call to action."
+ }
+}

@@ -1,0 +1,248 @@
+{
+ "common_mistakes": [
+  "Tin nghĩa đen của châm biếm: Sai: hiểu 'Lovely weather' khi mưa như trút là khen thật. Đúng: kiểm tra ngữ cảnh và giọng điệu trước.",
+  "Đùa về người khác: Sai: poke fun at a colleague's accent. Đúng: poke fun at the situation, or at yourself.",
+  "Tỉnh lược trong văn trang trọng: Sai: 'Report ready. Send tomorrow.' trong email chính thức. Đúng: viết câu đầy đủ.",
+  "Giải thích trò đùa quá dài: nếu phải giải thích ba phút, hàm ý đã mất — hãy chọn câu đùa đơn giản hơn."
+ ],
+ "grammar": [
+  {
+   "examples": [
+    "'Ready?' 'Almost.' — 'Sẵn sàng chưa?' 'Gần xong.'",
+    "'I never get the joke.' 'Neither do I.' — 'Tôi chẳng bao giờ hiểu trò đùa đó.' 'Tôi cũng vậy.'",
+    "'She laughed.' 'So did everyone else.' — 'Cô ấy bật cười.' 'Mọi người còn lại cũng vậy.'"
+   ],
+   "explain": "Hội thoại tự nhiên lược bỏ phần đã rõ: 'Coming?' 'In a minute.' 'You liked it?' 'Loved it.' So, neither, do/does thay cho cả mệnh đề: 'I found it funny.' 'So did I.' Tỉnh lược đúng chỗ làm câu gọn và có nhịp; lược quá tay trong văn viết trang trọng thì cẩu thả.",
+   "title": "3.1 Tỉnh lược (ellipsis) và thay thế (substitution)"
+  },
+  {
+   "examples": [
+    "Lovely weather we're having. — Thời tiết 'đẹp' quá nhỉ. (châm biếm)",
+    "A genius, he is not. — Thiên tài thì anh ta không phải.",
+    "Never again, she promised herself. — Không bao giờ nữa, cô tự hứa."
+   ],
+   "explain": "Đưa tính từ/trạng từ lên đầu câu tạo nhấn mạnh hoặc nhịp hài: 'Lovely weather we're having.' 'Brilliant, that was.' Cấu trúc này thường gặp trong khẩu ngữ và châm biếm; trong văn trang trọng hãy dùng tiết chế.",
+   "title": "3.2 Đảo trật tự và đưa thành phần lên đầu (fronting) để tạo hiệu ứng"
+  },
+  {
+   "examples": [
+    "'Great, another meeting.' (hàm ý: không hề vui) — 'Tuyệt, lại họp nữa.'",
+    "'It's… interesting.' (hàm ý: chưa thuyết phục) — 'Nó… thú vị đấy.'",
+    "Should I take that literally, or are you joking? — Tôi nên hiểu theo nghĩa đen hay bạn đang đùa?"
+   ],
+   "explain": "Người nghe suy ra hàm ý vì tin rằng người nói vẫn đang hợp tác: câu khen quá mức trong ngữ cảnh tệ thường là châm biếm; câu trả lời vòng vo thường là từ chối khéo. Khi không chắc, hỏi lại nhẹ nhàng: 'Should I take that literally?'",
+   "title": "3.3 Hàm ý và nguyên tắc hợp tác: nói ít hơn nhưng hiểu nhiều hơn"
+  }
+ ],
+ "lesson_no": 3,
+ "level": "C2",
+ "objectives": [
+  "Phân biệt nghĩa đen, hàm ý (implicature) và châm biếm (irony) trong hội thoại.",
+  "Nhận diện dry wit, deadpan delivery và understatement qua ngữ điệu và ngữ cảnh.",
+  "Dùng tỉnh lược (ellipsis) và đảo trật tự để tạo nhịp hài hước tự nhiên.",
+  "Viết một đoạn ngắn 5–8 câu có một câu đùa tongue-in-cheek lịch sự."
+ ],
+ "pronunciation": {
+  "examples": [
+   "LOVELY weather we're having. (mưa như trút)",
+   "Well, that could have gone BETTER. (thất bại nặng)",
+   "He is not EXACTLY famous for punctuality. (luôn đi muộn)"
+  ],
+  "explain": "Châm biếm thường đi với giọng phẳng, chậm hơn bình thường và nhấn quá mức vào từ khen: 'LOVELY weather.' Understatement thì ngược lại: giọng nhẹ, gần như thờ ơ. Nếu giọng và nội dung 'không khớp', hãy nghi ngờ hàm ý trước khi tin nghĩa đen."
+ },
+ "quiz": [
+  {
+   "answer": 2,
+   "explain": "Nói ngược nghĩa thật trong ngữ cảnh rõ ràng là irony (châm biếm).",
+   "options": [
+    "a weather forecast",
+    "a literal description",
+    "irony",
+    "a formal complaint"
+   ],
+   "q": "Your colleague, drenched by rain, says 'Lovely weather.' She is using…"
+  },
+  {
+   "answer": 3,
+   "explain": "Take at face value = tin nghĩa bề mặt; ở đây không nên tin ngay.",
+   "options": [
+    "tongue in cheek",
+    "the point",
+    "between the lines",
+    "at face value"
+   ],
+   "q": "Choose the best phrase: 'Do not take his praise ___; he was joking.'"
+  },
+  {
+   "answer": 1,
+   "explain": "'In a minute' lược bỏ phần đã rõ từ câu hỏi, rất tự nhiên trong hội thoại.",
+   "options": [
+    "I am coming to the meeting at nine o'clock.",
+    "In a minute.",
+    "I come yesterday.",
+    "Coming is me."
+   ],
+   "q": "Which reply uses ellipsis naturally? 'Are you coming?'"
+  },
+  {
+   "answer": 2,
+   "explain": "Deadpan là nói tỉnh bơ, mặt không biểu cảm, để tương phản tạo hài.",
+   "options": [
+    "Speaking in rhyme",
+    "Speaking very loudly",
+    "Speaking with a flat, expressionless manner",
+    "Speaking very fast"
+   ],
+   "q": "What is deadpan delivery?"
+  },
+  {
+   "answer": 0,
+   "explain": "So did I = tôi cũng vậy (quá khứ).",
+   "options": [
+    "So did",
+    "Neither did",
+    "So do yesterday",
+    "Also I did love"
+   ],
+   "q": "Choose the correct substitution: 'I loved the film.' '___ I.'"
+  },
+  {
+   "answer": 1,
+   "explain": "Đùa về khó khăn chung hoặc bản thân an toàn hơn đùa về người khác.",
+   "options": [
+    "A colleague's accent",
+    "Your own shared frustrations",
+    "A client's mistake",
+    "Someone's appearance"
+   ],
+   "q": "Which target is safest for workplace humour?"
+  },
+  {
+   "answer": 3,
+   "explain": "Running joke là trò đùa lặp lại lâu ngày trong nhóm.",
+   "options": [
+    "dry wit",
+    "the point",
+    "a double meaning",
+    "a running joke"
+   ],
+   "q": "Choose the best phrase: 'His lost keys are ___ in the office.'"
+  },
+  {
+   "answer": 0,
+   "explain": "Đọc hàm ý ẩn sau câu chữ.",
+   "options": [
+    "Understand the implied meaning",
+    "Skip the text",
+    "Read aloud",
+    "Read very slowly"
+   ],
+   "q": "What does 'read between the lines' mean?"
+  }
+ ],
+ "reading": {
+  "paragraphs": [
+   "It had rained for six days when Khanh arrived at the office, soaked despite his umbrella, and announced to nobody in particular: 'Lovely weather we're having.' His British colleague burst out laughing. A new intern, however, looked out of the window in genuine confusion. She had taken the remark at face value. Khanh had meant the opposite, and everyone who knew him understood instantly: this was irony, saying one thing while meaning another, and trusting the listener to read between the lines.",
+   "Much English humour works this way. Dry wit delivers an absurd or critical observation in a flat, serious tone, so the joke hides inside the contrast. Deadpan delivery is its close cousin: the speaker's face gives nothing away. Understatement does similar work by shrinking a disaster to a mild inconvenience. When a manager whose project has just collapsed says, 'Well, that could have gone better,' colleagues smile because the gap between the words and the reality is exactly the point.",
+   "Humour also carries risk. A double meaning that delights one audience may confuse or offend another, and poking fun at a colleague's mistake is very different from poking fun at the weather. The safest targets are shared frustrations and oneself. Khanh, for instance, often jokes about his own legendary lateness; it has become a running joke in the team, and because he laughs first, others can laugh with him rather than at him.",
+   "For advanced learners, the goal is not to become a comedian. It is to miss the point less often: to notice when a flat tone, an exaggerated compliment or a suspiciously mild word signals that the real meaning lies elsewhere. Once you hear implication, meetings, films and friendships all become clearer — and occasionally, much funnier."
+  ],
+  "questions": [
+   "Why did the intern look out of the window?",
+   "What do dry wit, deadpan delivery and understatement have in common?",
+   "Why is Khanh's joke about his own lateness safe?"
+  ],
+  "title": "Lovely weather"
+ },
+ "review_check": null,
+ "slug": "hai-huoc-cham-biem-va-ham-y",
+ "speaking": {
+  "scenario": "Đồng nghiệp mới nghe sếp nói 'Wonderful, another deadline' và tưởng sếp vui thật. Bạn giải thích hàm ý, rồi kể một running joke an toàn của đội.",
+  "steps": [
+   "Giải thích vì sao câu nói là châm biếm, không phải nghĩa đen.",
+   "Đưa một ví dụ understatement và nói rõ nghĩa thật.",
+   "Kể running joke của đội và vì sao nó không xúc phạm ai.",
+   "Hỏi đồng nghiệp một câu đùa tương tự trong tiếng Việt."
+  ],
+  "title": "Đóng vai: giải thích một câu đùa cho đồng nghiệp mới"
+ },
+ "subtitle": "Bài 3 — Trình độ C2: nghe được điều người nói không nói thẳng — và đùa tinh tế mà không làm ai tổn thương.",
+ "title": "Hài hước, châm biếm và hàm ý",
+ "title_en": "Humour, Irony and Implication",
+ "vocabulary": [
+  {
+   "ex": "Her dry wit kept the long meeting bearable.",
+   "ipa": "draɪ wɪt",
+   "pos": "cụm từ",
+   "vi": "hài hước khô, tỉnh bơ mà sắc",
+   "word": "dry wit"
+  },
+  {
+   "ex": "He said it tongue in cheek, so do not take offence.",
+   "ipa": "tʌŋ ɪn tʃiːk",
+   "pos": "cụm từ",
+   "vi": "đùa cợt, không nghiêm túc (nói chơi)",
+   "word": "tongue in cheek"
+  },
+  {
+   "ex": "Reading between the lines, she wants a transfer.",
+   "ipa": "riːd bɪˈtwiːn ðə laɪnz",
+   "pos": "cụm từ",
+   "vi": "đọc hàm ý giữa dòng",
+   "word": "read between the lines"
+  },
+  {
+   "ex": "Do not take his compliment at face value.",
+   "ipa": "teɪk ˈsʌmθɪŋ ət feɪs ˈvæljuː",
+   "pos": "cụm từ",
+   "vi": "tin ngay nghĩa bề mặt",
+   "word": "take something at face value"
+  },
+  {
+   "ex": "The slogan has an unfortunate double meaning.",
+   "ipa": "ə ˈdʌbl ˈmiːnɪŋ",
+   "pos": "cụm từ",
+   "vi": "nghĩa hai lớp, chơi chữ",
+   "word": "a double meaning"
+  },
+  {
+   "ex": "The show pokes fun at office jargon.",
+   "ipa": "poʊk fʌn ət",
+   "pos": "cụm từ",
+   "vi": "trêu chọc, giễu nhẹ ai/cái gì",
+   "word": "poke fun at"
+  },
+  {
+   "ex": "His deadpan delivery made the line funnier.",
+   "ipa": "ˈdedpæn dɪˈlɪvəri",
+   "pos": "cụm từ",
+   "vi": "cách nói tỉnh bơ, mặt không biểu cảm",
+   "word": "deadpan delivery"
+  },
+  {
+   "ex": "To call it 'a small problem' understates the case.",
+   "ipa": "ˌʌndərˈsteɪt ðə keɪs",
+   "pos": "cụm từ",
+   "vi": "nói giảm nhẹ mức độ thật",
+   "word": "understate the case"
+  },
+  {
+   "ex": "His lost umbrella is a running joke at work.",
+   "ipa": "ə ˈrʌnɪŋ dʒoʊk",
+   "pos": "cụm từ",
+   "vi": "trò đùa lặp lại lâu ngày trong nhóm",
+   "word": "a running joke"
+  },
+  {
+   "ex": "If you check the weather, you miss the point.",
+   "ipa": "mɪs ðə pɔɪnt",
+   "pos": "cụm từ",
+   "vi": "không hiểu ý chính/hàm ý",
+   "word": "miss the point"
+  }
+ ],
+ "writing": {
+  "starter": "The printer chose the morning of our biggest presentation to retire, which was, of course, perfect timing…",
+  "task": "Viết một đoạn 5–8 câu kể một tình huống công việc nhỏ có một câu tongue-in-cheek, một understatement và một câu tỉnh lược. Đùa về tình huống hoặc bản thân, không đùa về người khác."
+ }
+}

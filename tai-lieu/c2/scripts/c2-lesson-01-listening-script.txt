@@ -1,0 +1,9 @@
+Narrator: When Phong submitted his first research report at work, he was quietly confident. The final sentence read: 'This proves that customers hate the new app.' His manager returned the report with one word circled in red: proves. In the margin she had written a question: 'All customers? Everywhere? Forever?'
+Friend: That sounds harsh. Was his research actually bad?
+Narrator: Not at all. He had interviewed thirty users in one city, and most of them disliked one screen of the app. The problem was not the work; it was the claim. His manager taught him to draw a distinction between what his evidence showed and what he wished it showed. Thirty interviews could suggest a problem. They could not prove a universal truth.
+Friend: So how did he rewrite the sentence?
+Narrator: He learned to qualify a claim. The new version said: 'The interviews suggest that many users in this sample found the payment screen confusing.' Every change mattered. Suggest replaced proves. In this sample limited the scope. And 'found confusing' described exactly what people had said, instead of the much larger word hate.
+Friend: But does qualifying not make the writing sound weak?
+Narrator: That is what Phong feared. In fact, the opposite happened. When he began to cite evidence precisely, naming how many users said what, his argument became harder to attack. A second survey, run by another team, lent weight to his findings, and together the two studies shed light on a design flaw nobody had noticed. In light of that evidence, the company redesigned the screen.
+Friend: And did the redesign work?
+Narrator: Complaints fell within a month. Phong still tells new colleagues the lesson: a precise claim is not a timid claim. It tells the reader exactly how far the evidence reaches. If you account for the limits honestly, people trust the part you are sure about. Accuracy, not loudness, is what persuades.

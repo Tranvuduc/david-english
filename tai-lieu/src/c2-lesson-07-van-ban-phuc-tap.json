@@ -1,0 +1,247 @@
+{
+ "common_mistakes": [
+  "Nhầm may với must: Sai: hiểu 'may terminate' là bắt buộc chấm dứt. Đúng: may = được phép, shall/must = nghĩa vụ.",
+  "Dangling participle: Sai: Having read the clause, the phone rang. Đúng: Having read the clause, Tuan picked up the phone.",
+  "Bỏ qua fine print: điều khoản quyết định thường nằm ở trang cuối và phụ lục, không phải trang đầu.",
+  "Dịch từng chữ notwithstanding thành 'không đứng vững': đây là giới từ trang trọng nghĩa 'bất chấp'."
+ ],
+ "grammar": [
+  {
+   "examples": [
+    "Fees paid in advance are not refundable. — Phí đã trả trước không được hoàn lại.",
+    "Having read the clause, Tuan called the landlord. — Sau khi đọc điều khoản, Tuan gọi cho chủ nhà.",
+    "The index set forth in Appendix C applies. — Chỉ số nêu trong Phụ lục C được áp dụng."
+   ],
+   "explain": "Damage arising from use = damage which arises from use. Reports submitted late will not be considered. Rút gọn giúp văn bản gọn nhưng chủ ngữ của phân từ phải khớp chủ ngữ câu chính, nếu không sẽ thành dangling participle gây hiểu lầm.",
+   "title": "7.1 Mệnh đề phân từ rút gọn (reduced relative/participle clauses)"
+  },
+  {
+   "examples": [
+    "The procedure set out in clause nine applies annually. — Quy trình nêu ở điều khoản chín áp dụng hằng năm.",
+    "Any notice given under this agreement must be in writing. — Mọi thông báo theo thỏa thuận này phải bằng văn bản."
+   ],
+   "explain": "Văn bản phức tạp nén thông tin vào cụm danh từ dài: the annual rent review procedure set out in clause nine. Cách đọc: tìm danh từ chính (procedure), rồi gỡ từng lớp bổ nghĩa. Cách viết rõ ràng: tách thành hai câu ngắn khi người đọc không phải luật sư.",
+   "title": "7.2 Cụm danh từ phức tạp và cách tách câu dài"
+  },
+  {
+   "examples": [
+    "The tenant shall pay rent monthly. — Bên thuê phải trả tiền thuê hằng tháng.",
+    "Either party may terminate with six months' notice. — Mỗi bên có thể chấm dứt với thông báo trước sáu tháng.",
+    "The landlord is entitled to inspect the premises. — Chủ nhà có quyền kiểm tra mặt bằng."
+   ],
+   "explain": "Trong hợp đồng, shall/must = nghĩa vụ, may = được phép, is entitled to = có quyền, is liable for = chịu trách nhiệm. Nhầm may với must là nhầm quyền với nghĩa vụ — lỗi đắt giá.",
+   "title": "7.3 Ngôn ngữ nghĩa vụ: shall, must, may, is entitled to"
+  }
+ ],
+ "lesson_no": 7,
+ "level": "C2",
+ "objectives": [
+  "Tách một câu dài thành chủ ngữ, động từ chính và các mệnh đề phụ để hiểu đúng.",
+  "Nhận diện ngôn ngữ pháp lý thường gặp: subject to, in accordance with, notwithstanding.",
+  "Dùng mệnh đề phân từ rút gọn và cụm danh từ phức tạp đúng chủ ngữ.",
+  "Viết một đoạn tóm tắt điều khoản 5–8 câu bằng tiếng Anh rõ ràng cho đồng nghiệp."
+ ],
+ "pronunciation": {
+  "examples": [
+   "The offer is SUBJECT TO approval.",
+   "Prior to SIGNING, list every obligation.",
+   "Either party MAY terminate — with SIX months' notice."
+  ],
+  "explain": "Đọc văn bản phức tạp thành tiếng theo cụm nghĩa, ngừng ở dấu phẩy và trước mệnh đề điều kiện: 'In the event of late payment — a fee applies.' Nhấn vào động từ nghĩa vụ (shall, must, may) và con số/thời hạn, vì đó là phần ràng buộc thật."
+ },
+ "quiz": [
+  {
+   "answer": 0,
+   "explain": "Be subject to approval = phụ thuộc vào phê duyệt.",
+   "options": [
+    "subject to",
+    "liable for",
+    "on behalf",
+    "prior of"
+   ],
+   "q": "Choose the correct phrase: 'The offer is ___ approval by the board.'"
+  },
+  {
+   "answer": 1,
+   "explain": "Notwithstanding = bất chấp/mặc dù có, văn pháp lý trang trọng.",
+   "options": [
+    "Because of",
+    "Despite",
+    "Before",
+    "Instead of"
+   ],
+   "q": "What does 'notwithstanding' mean?"
+  },
+  {
+   "answer": 3,
+   "explain": "Reports submitted late = reports which are submitted late (rút gọn bị động).",
+   "options": [
+    "submitting yesterday",
+    "submit",
+    "submission",
+    "submitted"
+   ],
+   "q": "Choose the correct reduced clause: 'Reports ___ late will not be considered.'"
+  },
+  {
+   "answer": 0,
+   "explain": "May = được phép; must/shall mới là nghĩa vụ.",
+   "options": [
+    "is permitted to terminate",
+    "will certainly terminate",
+    "cannot terminate",
+    "must terminate"
+   ],
+   "q": "In a contract, 'may terminate' means the party…"
+  },
+  {
+   "answer": 2,
+   "explain": "In the event of + danh từ = trong trường hợp xảy ra.",
+   "options": [
+    "On behalf of",
+    "Prior to of",
+    "In the event of",
+    "With regard"
+   ],
+   "q": "Choose the best phrase: '___ late payment, a fee of two percent applies.'"
+  },
+  {
+   "answer": 3,
+   "explain": "Having read the clause phải bổ nghĩa cho người đọc, không phải the phone.",
+   "options": [
+    "Tuan, having read the clause, called the landlord.",
+    "After reading the clause, Tuan called.",
+    "Having read the clause, Tuan called the landlord.",
+    "Having read the clause, the phone rang."
+   ],
+   "q": "Which sentence has a dangling participle?"
+  },
+  {
+   "answer": 1,
+   "explain": "On behalf of = thay mặt cho.",
+   "options": [
+    "liable for of",
+    "on behalf of",
+    "in accordance",
+    "subject to of"
+   ],
+   "q": "Choose the correct phrase: 'She signed ___ the company.'"
+  },
+  {
+   "answer": 2,
+   "explain": "Tìm động từ chính và ai phải làm gì, điều kiện nào.",
+   "options": [
+    "Translate every word",
+    "Read it faster",
+    "Find the main verb and who must do what",
+    "Skip the conditions"
+   ],
+   "q": "What is the first step in unpacking a long contract sentence?"
+  }
+ ],
+ "reading": {
+  "paragraphs": [
+   "When Tuan's company rented new office space, everyone celebrated the rent, the location and the view. Nobody celebrated page nine. There, in small print, a clause stipulated that the rent would be reviewed annually 'in accordance with the index set forth in Appendix C', and that the tenant would be liable for repairs to the air-conditioning system 'notwithstanding any prior understanding to the contrary'. The fine print, as usual, was where the money lived.",
+   "Tuan, who had taken this course, read the document the slow way. First he found the main verb in each long sentence, then asked who was obliged to do what, by when, and under which conditions. Phrases such as 'subject to approval' and 'in the event of late payment' stopped being decoration and became switches: they turned obligations on or off. Prior to signing, he listed every duty the contract imposed on his company, and every right it quietly reserved for the landlord.",
+   "Two clauses deserved a phone call. One allowed the landlord to terminate the agreement with thirty days' notice if the building were sold; the other made Tuan's company liable for damage 'arising from use', a phrase wide enough to cover almost anything. With regard to the first, they negotiated six months' notice. On the second, the landlord agreed to limit liability to damage caused by negligence, set out in plain words on page nine itself.",
+   "The rent did not change, and neither did the view. What changed was that Tuan's company signed with its eyes open. Complex texts are not written to be enjoyed; they are written to allocate risk. The reader who can unpack a dense sentence — subject, verb, conditions, exceptions — is the reader who knows exactly which risks are theirs, before the ink makes it official."
+  ],
+  "questions": [
+   "What did the clause on page nine actually say?",
+   "How did Tuan read the contract 'the slow way'?",
+   "Which two clauses did he renegotiate, and with what result?"
+  ],
+  "title": "The clause on page nine"
+ },
+ "review_check": null,
+ "slug": "van-ban-phuc-tap",
+ "speaking": {
+  "scenario": "Đồng nghiệp sắp ký hợp đồng thuê văn phòng và chỉ đọc trang đầu. Bạn giải thích ba điều khoản ở trang cuối bằng tiếng Anh đơn giản và đề xuất hai điểm cần đàm phán lại.",
+  "steps": [
+   "Tóm tắt nghĩa vụ chính của mỗi bên trong hai câu.",
+   "Giải thích một điều khoản subject to và một điều khoản in the event of.",
+   "Chỉ ra một rủi ro ẩn trong fine print.",
+   "Đề xuất wording rõ ràng hơn cho điều khoản đó."
+  ],
+  "title": "Đóng vai: giải thích hợp đồng cho đồng nghiệp"
+ },
+ "subtitle": "Bài 7 — Trình độ C2: đọc hợp đồng, điều khoản và văn bản dày đặc mà không bỏ sót điều khoản quyết định.",
+ "title": "Văn bản phức tạp",
+ "title_en": "Complex Texts",
+ "vocabulary": [
+  {
+   "ex": "Always read the fine print before signing.",
+   "ipa": "ðə faɪn prɪnt",
+   "pos": "cụm từ",
+   "vi": "chữ nhỏ/điều khoản ẩn trong hợp đồng",
+   "word": "the fine print"
+  },
+  {
+   "ex": "The offer is subject to approval.",
+   "ipa": "bi ˈsʌbdʒɪkt tuː",
+   "pos": "cụm từ",
+   "vi": "phụ thuộc vào, phải chịu (điều kiện/phê duyệt)",
+   "word": "be subject to"
+  },
+  {
+   "ex": "Rent is reviewed in accordance with the index.",
+   "ipa": "ɪn əˈkɔːrdəns wɪð",
+   "pos": "cụm từ",
+   "vi": "theo đúng, phù hợp với (quy định)",
+   "word": "in accordance with"
+  },
+  {
+   "ex": "Notwithstanding the delay, the contract stands.",
+   "ipa": "ˌnɑːtwɪðˈstændɪŋ",
+   "pos": "giới từ",
+   "vi": "bất chấp, mặc dù có (văn pháp lý)",
+   "word": "notwithstanding"
+  },
+  {
+   "ex": "Prior to signing, list every obligation.",
+   "ipa": "ˈpraɪər tuː",
+   "pos": "cụm từ",
+   "vi": "trước khi (trang trọng hơn before)",
+   "word": "prior to"
+  },
+  {
+   "ex": "She signed on behalf of the company.",
+   "ipa": "ɑːn bɪˈhæf əv",
+   "pos": "cụm từ",
+   "vi": "thay mặt cho",
+   "word": "on behalf of"
+  },
+  {
+   "ex": "With regard to repairs, the tenant is liable.",
+   "ipa": "wɪð rɪˈɡɑːrd tuː",
+   "pos": "cụm từ",
+   "vi": "liên quan đến, về việc",
+   "word": "with regard to"
+  },
+  {
+   "ex": "In the event of late payment, a fee applies.",
+   "ipa": "ɪn ði ɪˈvent əv",
+   "pos": "cụm từ",
+   "vi": "trong trường hợp (xảy ra việc gì)",
+   "word": "in the event of"
+  },
+  {
+   "ex": "The tenant is liable for damage caused by negligence.",
+   "ipa": "bi ˈlaɪəbl fɔːr",
+   "pos": "cụm từ",
+   "vi": "chịu trách nhiệm pháp lý/tài chính về",
+   "word": "be liable for"
+  },
+  {
+   "ex": "Either side may terminate the agreement with notice.",
+   "ipa": "ˈtɜːrmɪneɪt ən əˈɡriːmənt",
+   "pos": "cụm từ",
+   "vi": "chấm dứt một thỏa thuận",
+   "word": "terminate an agreement"
+  }
+ ],
+ "writing": {
+  "starter": "Clause nine deals with repairs, and it matters more than it first appears. In plain terms, our company is liable for…",
+  "task": "Viết một đoạn 5–8 câu tóm tắt một điều khoản hợp đồng tưởng tượng cho đồng nghiệp không chuyên luật. Dùng ít nhất ba cụm của bài và một mệnh đề phân từ rút gọn."
+ }
+}

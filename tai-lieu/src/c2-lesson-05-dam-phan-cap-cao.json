@@ -1,0 +1,247 @@
+{
+ "common_mistakes": [
+  "Nhượng bộ vô điều kiện: Sai: We accept your terms. (khi chưa đổi lại gì) Đúng: We can accept X, provided that Y.",
+  "Đe dọa thay vì nêu red line: Sai: Accept this or we walk out now. Đúng: Our board cannot accept unaudited accounts; that is a red line for us.",
+  "Sai cấu trúc Were we to: Sai: Were we extend… Đúng: Were we to extend…",
+  "Nhầm must have với should have: must have = chắc hẳn đã; should have = lẽ ra nên đã."
+ ],
+ "grammar": [
+  {
+   "examples": [
+    "Were we to offer a longer term, would you accept joint audits? — Nếu chúng tôi đề xuất thời hạn dài hơn, phía bạn có chấp nhận kiểm toán chung không?",
+    "Should you wish to proceed, please sign and return one copy. — Nếu quý vị muốn tiếp tục, xin ký và gửi lại một bản.",
+    "Had we known the cost, we would have budgeted differently. — Nếu biết chi phí, chúng tôi đã dự trù ngân sách khác."
+   ],
+   "explain": "Were + chủ ngữ + to V thay If…were to: Were we to extend the contract, we would expect… Should you wish to proceed… là điều kiện lịch sự trong thư thương mại. Hai cấu trúc này đưa đề xuất thăm dò mà không cam kết.",
+   "title": "5.1 Điều kiện giả định trang trọng: Were we to…, Should you…"
+  },
+  {
+   "examples": [
+    "They must have consulted their board before replying. — Chắc hẳn họ đã hỏi ý kiến hội đồng trước khi trả lời.",
+    "We needn't have conceded so early. — Lẽ ra chúng ta không cần nhượng bộ sớm như vậy.",
+    "She can't have meant that as a final offer. — Cô ấy không thể có ý đó là đề nghị cuối cùng được."
+   ],
+   "explain": "Must have / can't have + V3 suy đoán về quá khứ; should have / needn't have đánh giá quyết định đã qua. Trong đàm phán, modal perfect giúp nói về phía kia mà không buộc tội trực tiếp.",
+   "title": "5.2 Modal perfect: suy đoán và nhìn lại"
+  },
+  {
+   "examples": [
+    "We can accept joint audits, provided that reports appear in both languages. — Chúng tôi có thể chấp nhận kiểm toán chung, với điều kiện báo cáo có cả hai ngôn ngữ.",
+    "In exchange for a longer contract, they offered stronger exit rights. — Đổi lại hợp đồng dài hơn, họ đề xuất quyền rút lui mạnh hơn."
+   ],
+   "explain": "Nhượng bộ cấp cao luôn kèm điều kiện: We can accept X, provided that Y. In exchange for + danh từ/V-ing nêu rõ cái được đánh đổi, tránh nhượng bộ một chiều.",
+   "title": "5.3 Nhượng bộ có điều kiện: provided that, on condition that, in exchange for"
+  }
+ ],
+ "lesson_no": 5,
+ "level": "C2",
+ "objectives": [
+  "Nhận diện red line, sticking point và common ground trong một đàm phán phức tạp.",
+  "Dùng điều kiện giả định trang trọng (Were we to…, Should you…) để đưa đề xuất thăm dò.",
+  "Dùng modal perfect để suy đoán và nhìn lại quyết định trong đàm phán.",
+  "Viết một email đề xuất 5–8 câu có nhượng bộ có điều kiện rõ ràng."
+ ],
+ "pronunciation": {
+  "examples": [
+   "Were we to EXTEND the term, what would you offer in return?",
+   "That is a RED LINE for our board.",
+   "Nothing is agreed until EVERYTHING is agreed."
+  ],
+  "explain": "Giọng đàm phán cấp cao chậm, đều, ngừng trước con số và điều kiện: 'We could accept joint audits — PROVIDED that reports are bilingual.' Nhấn vào điều kiện, không nhấn vào lời đe dọa. Câu hỏi thăm dò lên giọng nhẹ ở cuối để mời phản hồi, không dồn ép."
+ },
+ "quiz": [
+  {
+   "answer": 1,
+   "explain": "Were we to… là điều kiện giả định trang trọng thay If we were to…",
+   "options": [
+    "Be",
+    "Were",
+    "Was",
+    "Are"
+   ],
+   "q": "Choose the correct form: '___ we to extend the contract, we would expect stronger guarantees.'"
+  },
+  {
+   "answer": 2,
+   "explain": "Red line là giới hạn không thể nhượng bộ.",
+   "options": [
+    "A written contract",
+    "A deadline",
+    "A limit that cannot be crossed",
+    "A first offer"
+   ],
+   "q": "What is a red line in negotiation?"
+  },
+  {
+   "answer": 0,
+   "explain": "Must have + V3 suy đoán chắc chắn về quá khứ.",
+   "options": [
+    "must have",
+    "must",
+    "should to have",
+    "can have yesterday"
+   ],
+   "q": "Choose the correct modal perfect: 'They ___ consulted their board; the reply was too detailed to be improvised.'"
+  },
+  {
+   "answer": 1,
+   "explain": "Sticking point là điểm vướng gây bế tắc.",
+   "options": [
+    "common ground",
+    "a sticking point",
+    "a binding agreement",
+    "a concession"
+   ],
+   "q": "Choose the best phrase: 'Price is settled; control of the brand is still ___.'"
+  },
+  {
+   "answer": 3,
+   "explain": "Provided that = với điều kiện là.",
+   "options": [
+    "in exchange",
+    "trade off",
+    "seal that",
+    "provided that"
+   ],
+   "q": "Choose the correct conditional concession: 'We can accept audits, ___ reports are bilingual.'"
+  },
+  {
+   "answer": 0,
+   "explain": "Should you wish to proceed là điều kiện lịch sự trong thư thương mại.",
+   "options": [
+    "Should you wish to proceed, please return one copy.",
+    "You must sign immediately.",
+    "Sign, and maybe we agree.",
+    "If you sign now or else."
+   ],
+   "q": "Which sentence is a polite commercial conditional?"
+  },
+  {
+   "answer": 2,
+   "explain": "Iron out the details = gỡ rối các chi tiết còn lại.",
+   "options": [
+    "traded",
+    "broke",
+    "ironed out",
+    "sealed"
+   ],
+   "q": "Choose the best collocation: 'After two days, lawyers finally ___ the details.'"
+  },
+  {
+   "answer": 3,
+   "explain": "Nguyên tắc này ngăn một phía giữ phần thắng rồi mở lại phần còn lại.",
+   "options": [
+    "Translation errors",
+    "High prices",
+    "Slow meetings",
+    "One side pocketing wins and reopening the rest"
+   ],
+   "q": "What does 'nothing is agreed until everything is agreed' protect against?"
+  }
+ ],
+ "reading": {
+  "paragraphs": [
+   "For three months, a Vietnamese logistics firm and its European partner had negotiated a joint venture. The money, surprisingly, was settled early. What remained was harder: who would appoint the finance director, whose name would appear first on the building, and what would happen if either side wanted to leave. Each issue looked small on paper. Together they formed a sticking point that no spreadsheet could dissolve, because they were really questions of trust and control.",
+   "The turning point came when the Vietnamese director stopped arguing about titles and named the fear underneath: 'We are afraid of becoming a branch office in our own country.' Her counterpart paused, then admitted his own red line: his board would never accept accounts it could not audit. Once the real concerns were on the table, the lawyers could finally work. Common ground, it turned out, was wide: both sides wanted a company that would still exist in twenty years.",
+   "They ironed out the details over two long days. The finance director would be appointed jointly; audits would follow international standards, with reports in both languages; either side could exit after year five, at a price set by an independent valuation. Every concession was traded, none was surrendered: a longer contract in exchange for stronger exit rights, a shared brand in exchange for local hiring commitments. Nothing was agreed until everything was agreed, so neither side could pocket a win and reopen the rest.",
+   "When they finally sealed the deal, nobody claimed victory. That, the director later said, was how she knew it was a good agreement. A binding agreement is not a trophy; it is a machine for solving future disagreements. The best negotiators design a relationship sturdy enough to create more value, long after the signatures have dried."
+  ],
+  "questions": [
+   "Why was money not the main obstacle in the negotiation?",
+   "What changed when each side named its real fear or red line?",
+   "Why did they agree that 'nothing was agreed until everything was agreed'?"
+  ],
+  "title": "The contract neither side could sign"
+ },
+ "review_check": null,
+ "slug": "dam-phan-cap-cao",
+ "speaking": {
+  "scenario": "Bạn đại diện phía Việt Nam; đối tác muốn bổ nhiệm giám đốc tài chính một mình. Red line của bạn là quyền kiểm toán chung; bạn có thể nhượng bộ về tên thương hiệu.",
+  "steps": [
+   "Nêu common ground trước khi vào điểm tranh chấp.",
+   "Đặt một đề xuất thăm dò bằng Were we to…",
+   "Nhượng bộ một điểm kèm điều kiện provided that…",
+   "Tóm tắt các điều khoản đã thống nhất và bước tiếp theo."
+  ],
+  "title": "Đóng vai: đàm phán liên doanh"
+ },
+ "subtitle": "Bài 5 — Trình độ C2: khi tiền không còn là vấn đề duy nhất: nguyên tắc, thể diện và những điều không thể nhượng bộ.",
+ "title": "Đàm phán cấp cao",
+ "title_en": "High-Level Negotiation",
+ "vocabulary": [
+  {
+   "ex": "A private conversation broke the deadlock.",
+   "ipa": "breɪk ðə ˈdedlɑːk",
+   "pos": "cụm từ",
+   "vi": "phá thế bế tắc",
+   "word": "break the deadlock"
+  },
+  {
+   "ex": "Control of the brand remained a sticking point.",
+   "ipa": "ə ˈstɪkɪŋ pɔɪnt",
+   "pos": "cụm từ",
+   "vi": "điểm vướng mắc gây bế tắc",
+   "word": "a sticking point"
+  },
+  {
+   "ex": "Each side made a concession on timing.",
+   "ipa": "meɪk ə kənˈseʃn",
+   "pos": "cụm từ",
+   "vi": "nhượng bộ (một điểm cụ thể)",
+   "word": "make a concession"
+  },
+  {
+   "ex": "The letter sets out the terms of the offer.",
+   "ipa": "set aʊt ðə tɜːrmz",
+   "pos": "cụm từ",
+   "vi": "trình bày rõ các điều khoản",
+   "word": "set out the terms"
+  },
+  {
+   "ex": "A binding agreement protects both parties.",
+   "ipa": "ə ˈbaɪndɪŋ əˈɡriːmənt",
+   "pos": "cụm từ",
+   "vi": "thỏa thuận có hiệu lực ràng buộc",
+   "word": "a binding agreement"
+  },
+  {
+   "ex": "We traded off speed against reliability.",
+   "ipa": "treɪd ɔːf",
+   "pos": "cụm động từ",
+   "vi": "đánh đổi, cân bằng được-mất",
+   "word": "trade off"
+  },
+  {
+   "ex": "Unaudited accounts were a red line for the board.",
+   "ipa": "ə red laɪn",
+   "pos": "cụm từ",
+   "vi": "giới hạn không thể vượt qua",
+   "word": "a red line"
+  },
+  {
+   "ex": "They found common ground on long-term goals.",
+   "ipa": "ˈkɑːmən ɡraʊnd",
+   "pos": "cụm từ",
+   "vi": "điểm chung, nền tảng đồng thuận",
+   "word": "common ground"
+  },
+  {
+   "ex": "Lawyers ironed out the details over two days.",
+   "ipa": "ˈaɪərn aʊt ðə ˈdiːteɪlz",
+   "pos": "cụm từ",
+   "vi": "gỡ rối các chi tiết còn lại",
+   "word": "iron out the details"
+  },
+  {
+   "ex": "They sealed the deal with a handshake and signatures.",
+   "ipa": "siːl ə diːl",
+   "pos": "cụm từ",
+   "vi": "chốt thỏa thuận",
+   "word": "seal a deal"
+  }
+ ],
+ "writing": {
+  "starter": "Thank you for a constructive discussion yesterday. It was encouraging to find so much common ground, particularly on…",
+  "task": "Viết email 5–8 câu gửi đối tác sau buổi đàm phán: xác nhận common ground, một nhượng bộ có điều kiện, một red line lịch sự và đề xuất buổi làm việc tiếp theo để iron out the details."
+ }
+}

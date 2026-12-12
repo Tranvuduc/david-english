@@ -1,0 +1,362 @@
+{
+ "common_mistakes": [
+  "Nhầm albeit với although: Sai: Albeit it was late, we stayed. Đúng: Although it was late… / It was late, albeit not very late.",
+  "Quên đảo ngữ: Sai: Never I have seen… Đúng: Never have I seen…",
+  "Dùng beg the question sai nghĩa gốc: nghĩa gốc là lập luận vòng tròn né chứng minh, không chỉ đơn thuần 'đặt ra câu hỏi' — trong văn học thuật hãy dùng đúng nghĩa gốc.",
+  "Nhượng bộ giả: Sai: Granted that you are wrong… Đúng: Granted that costs matter, … (nhượng bộ phải thừa nhận điều đúng thật của phía kia)."
+ ],
+ "grammar": [
+  {
+   "examples": [
+    "Much as I respect her work, I cannot accept this conclusion. — Dù rất tôn trọng công trình của bà, tôi không thể chấp nhận kết luận này.",
+    "The plan is ambitious, albeit expensive. — Kế hoạch đầy tham vọng, mặc dù tốn kém.",
+    "Granted that costs are rising, the service must continue. — Thừa nhận chi phí đang tăng, dịch vụ vẫn phải tiếp tục."
+   ],
+   "explain": "Much as + mệnh đề = dù rất…; albeit + tính từ/cụm = mặc dù (văn viết); granted that = thừa nhận rằng… rồi phản biện. Ba cấu trúc này cho thấy bạn hiểu phía kia trước khi bất đồng — dấu hiệu của tranh luận C2.",
+   "title": "2.1 Mệnh đề nhượng bộ nâng cao: much as, albeit, granted that"
+  },
+  {
+   "examples": [
+    "Rarely has a single meeting changed so much. — Hiếm khi một cuộc họp duy nhất thay đổi nhiều đến vậy.",
+    "Not only did the roof leak, but the wiring was unsafe. — Không chỉ mái dột, hệ thống điện còn không an toàn.",
+    "Only then did both sides start to listen. — Chỉ đến lúc đó hai phía mới bắt đầu lắng nghe."
+   ],
+   "explain": "Sau never, rarely, seldom, not only, little, only then… đặt trợ động từ trước chủ ngữ: Rarely have we seen…; Not only did costs rise, but quality fell. Dùng tiết chế để nhấn mạnh, tránh biến mọi câu thành khẩu hiệu.",
+   "title": "2.2 Đảo ngữ sau trạng từ phủ định/giới hạn"
+  },
+  {
+   "examples": [
+    "The longer we delay, the more expensive repairs become. — Càng trì hoãn, việc sửa chữa càng đắt.",
+    "While the mall offers convenience, the market offers community. — Trung tâm thương mại mang lại tiện lợi, trong khi chợ mang lại cộng đồng."
+   ],
+   "explain": "The more evidence we gather, the clearer the picture becomes. While/whereas đặt hai thực tế cạnh nhau mà không phán xét vội — rất hợp khi trình bày hai phía trước khi kết luận on balance.",
+   "title": "2.3 Cấu trúc cân bằng: the more…, the more… và while/whereas"
+  }
+ ],
+ "lesson_no": 2,
+ "level": "C2",
+ "objectives": [
+  "Nhận diện lập trường, nhượng bộ và phản biện trong một bài tranh luận mẫu.",
+  "Dùng mệnh đề nhượng bộ nâng cao (much as, albeit, granted that) để lập luận nhiều lớp.",
+  "Dùng đảo ngữ sau trạng từ phủ định để nhấn mạnh mà không khoa trương.",
+  "Viết một đoạn tranh luận 5–8 câu có nhượng bộ và kết luận cân bằng (on balance)."
+ ],
+ "pronunciation": {
+  "examples": [
+   "Much as I AGREE with the aim, I question the METHOD.",
+   "That said, the COST cannot be ignored.",
+   "On BALANCE, the evidence favours reform."
+  ],
+  "explain": "Khi nhượng bộ, giọng thường hạ xuống ở mệnh đề nhượng bộ rồi nhấn rõ ở mệnh đề chính: 'Granted, it is EXPENSIVE — but it WORKS.' Ngừng ngắn sau that said / on balance để người nghe kịp chuyển hướng lập luận. Tránh nhấn mọi từ: nhấn chọn lọc mới tạo sức nặng."
+ },
+ "quiz": [
+  {
+   "answer": 0,
+   "explain": "Much as + mệnh đề = dù rất…; albeit đi với tính từ/cụm, despite đi với danh từ/V-ing.",
+   "options": [
+    "Much as",
+    "Albeit as",
+    "Granted as",
+    "Despite of"
+   ],
+   "q": "Choose the correct concession: '___ I admire the design, I doubt we can afford it.'"
+  },
+  {
+   "answer": 2,
+   "explain": "Sau rarely phải đảo trợ động từ lên trước chủ ngữ: Rarely have we heard…",
+   "options": [
+    "did we heard",
+    "we have heard",
+    "have we heard",
+    "we heard have"
+   ],
+   "q": "Choose the correct inversion: 'Rarely ___ such a clear explanation.'"
+  },
+  {
+   "answer": 3,
+   "explain": "On balance = xét tổng thể sau khi cân nhắc hai phía.",
+   "options": [
+    "That said the",
+    "A moot water",
+    "By the same token",
+    "On balance"
+   ],
+   "q": "Which phrase introduces a balanced conclusion?"
+  },
+  {
+   "answer": 1,
+   "explain": "Hold water = lập luận đứng vững; ở đây số liệu bác bỏ nên lập luận không vững.",
+   "options": [
+    "take a stance",
+    "hold water",
+    "beg the question",
+    "concede a point"
+   ],
+   "q": "Choose the best collocation: 'Her argument does not ___; the figures contradict it.'"
+  },
+  {
+   "answer": 2,
+   "explain": "Albeit + tính từ (muddy) là cấu trúc văn viết chuẩn.",
+   "options": [
+    "We went albeit rain.",
+    "Albeit it was raining, we went out.",
+    "The walk was pleasant, albeit muddy.",
+    "Albeit of the rain, we went."
+   ],
+   "q": "Which sentence uses albeit correctly?"
+  },
+  {
+   "answer": 0,
+   "explain": "Not only + đảo ngữ quá khứ đơn: Not only did costs rise…",
+   "options": [
+    "did",
+    "does",
+    "has",
+    "was"
+   ],
+   "q": "Choose the correct form: 'Not only ___ costs rise, but quality also fell.'"
+  },
+  {
+   "answer": 1,
+   "explain": "Moot point là điểm còn tranh cãi, chưa ngã ngũ.",
+   "options": [
+    "A point everyone agrees on",
+    "A point still open to debate",
+    "A point proven by data",
+    "A rude point"
+   ],
+   "q": "What does 'a moot point' mean?"
+  },
+  {
+   "answer": 3,
+   "explain": "That said đưa ý đối lập nhẹ sau khi thừa nhận ý trước.",
+   "options": [
+    "By balance",
+    "Much as said",
+    "Hold water",
+    "That said"
+   ],
+   "q": "Choose the best phrase: 'The scheme is expensive. ___, doing nothing may cost more.'"
+  }
+ ],
+ "reading": {
+  "paragraphs": [
+   "At a community meeting in Da Lat, residents debated whether the old market should be replaced by a modern shopping centre. The developer spoke first, and his case was not weak: the roof leaked, the wiring was unsafe, and younger shoppers had drifted to the malls. Much as the stallholders loved the market, none of them could deny that the building was falling apart.",
+   "Then an elderly spice seller stood up. She conceded the developer's point about safety, but she countered his larger argument. A market, she said, is not merely a place to buy things; it is where neighbours meet and credit is given on trust. Replace it with a mall, and the town would gain clean floors but lose what made people come. Her argument held water because she had first taken the other side seriously.",
+   "The developer, to his credit, did not dismiss her. Granted that the market had social value, he replied, the town still had to pay for repairs somehow. By the same token, the stallholders could not expect the public to fund a building that served fewer people each year. That said, he offered a compromise: a rebuilt market hall with modern wiring, and rents protected for existing traders for ten years.",
+   "No vote was taken that night, and the local paper called the meeting inconclusive. Yet something important had happened. Each side had weighed up the evidence, conceded what was true in the other's case, and narrowed the disagreement to answerable questions: How much would repairs cost? Who would pay? On balance, the town was closer to a decision than a shouting match would have brought it. A nuanced argument, it turned out, does not end with a winner. It ends with a better question."
+  ],
+  "questions": [
+   "What points did each side concede to the other?",
+   "Why did the spice seller's argument 'hold water'?",
+   "Why does the writer say the meeting was not a failure?"
+  ],
+  "title": "The debate nobody won"
+ },
+ "review_check": {
+  "intro": "Ôn lại bài 1 (viết học thuật chính xác) và bài 2 (tranh luận tinh tế). Mười câu mới, không lặp câu quiz của hai bài.",
+  "questions": [
+   {
+    "answer": 3,
+    "explain": "Demonstrate thể hiện bằng chứng mạnh; claim hàm ý còn nghi ngờ.",
+    "options": [
+     "guesses",
+     "hopes",
+     "claims",
+     "demonstrates"
+    ],
+    "q": "Which verb best reports a well-supported finding?"
+   },
+   {
+    "answer": 1,
+    "explain": "Be consistent with là cụm cố định.",
+    "options": [
+     "consistency",
+     "consistent",
+     "consisting",
+     "consist"
+    ],
+    "q": "Choose the correct phrase: 'The two results are ___ with each other.'"
+   },
+   {
+    "answer": 0,
+    "explain": "May indicate là hedging đúng mức.",
+    "options": [
+     "The data may indicate a trend.",
+     "Obviously everyone agrees.",
+     "It is a fact that all cases…",
+     "This certainly proves the theory."
+    ],
+    "q": "Which sentence hedges appropriately?"
+   },
+   {
+    "answer": 2,
+    "explain": "Albeit + tính từ/cụm tính từ.",
+    "options": [
+     "granted that",
+     "despite of",
+     "albeit",
+     "much as"
+    ],
+    "q": "Choose the correct concession: 'The hotel was comfortable, ___ a little noisy.'"
+   },
+   {
+    "answer": 1,
+    "explain": "Only then + đảo ngữ: did we understand.",
+    "options": [
+     "we understood",
+     "did we understand",
+     "we did understood",
+     "understood we did"
+    ],
+    "q": "Choose the correct inversion: 'Only then ___ the scale of the problem.'"
+   },
+   {
+    "answer": 3,
+    "explain": "Lend weight to = tăng sức nặng cho lập luận.",
+    "options": [
+     "give rise to",
+     "draw a distinction",
+     "shed light on",
+     "lend weight to"
+    ],
+    "q": "Which collocation means 'increase the credibility of an argument'?"
+   },
+   {
+    "answer": 2,
+    "explain": "Nhượng bộ điểm đúng làm phản biện đáng tin hơn.",
+    "options": [
+     "Change the subject",
+     "Ignore their strongest point",
+     "Concede any point of theirs that is true",
+     "Repeat their words louder"
+    ],
+    "q": "What should a writer do before countering an opponent?"
+   },
+   {
+    "answer": 0,
+    "explain": "The sharp rise in prices là danh từ hóa chuẩn.",
+    "options": [
+     "The sharp rise in prices reduced demand.",
+     "Prices rising sharp demand fell.",
+     "The rise sharply of prices demand.",
+     "Demand fell because price rise sharp."
+    ],
+    "q": "Choose the best nominalisation: 'Because prices rose sharply, demand fell.'"
+   },
+   {
+    "answer": 2,
+    "explain": "By the same token = theo cùng logic đó.",
+    "options": [
+     "on balance",
+     "that said",
+     "by the same token",
+     "a moot point"
+    ],
+    "q": "Which phrase means 'by the same logic'?"
+   },
+   {
+    "answer": 0,
+    "explain": "Associated with chỉ nêu liên hệ, không khẳng định nhân quả.",
+    "options": [
+     "Training was associated with higher loyalty.",
+     "Training proves loyalty will rise.",
+     "Loyalty gives rise to training always.",
+     "Training causes loyalty in all staff."
+    ],
+    "q": "Choose the sentence that avoids a causal claim."
+   }
+  ],
+  "title": "Review & Check — Ôn tập sau bài 2"
+ },
+ "slug": "tranh-luan-tinh-te",
+ "speaking": {
+  "scenario": "Bạn và đồng nghiệp tranh luận: công ty có nên thử tuần làm việc bốn ngày không? Mỗi người phải concede một điểm thật của phía kia trước khi counter.",
+  "steps": [
+   "Nêu stance của bạn trong hai câu, kèm lý do mạnh nhất.",
+   "Nhượng bộ một điểm đúng của phía kia bằng much as hoặc granted that.",
+   "Phản biện điểm chính của phía kia bằng bằng chứng cụ thể.",
+   "Kết luận on balance và đề xuất một phép thử có thể kiểm chứng."
+  ],
+  "title": "Đóng vai: tranh luận về tuần làm việc bốn ngày"
+ },
+ "subtitle": "Bài 2 — Trình độ C2: nhượng bộ đúng chỗ, phản biện đúng điểm, và giữ lập trường mà không đóng sập cuộc trò chuyện.",
+ "title": "Tranh luận tinh tế",
+ "title_en": "Nuanced Argument",
+ "vocabulary": [
+  {
+   "ex": "The journal took a stance against the proposal.",
+   "ipa": "teɪk ə stæns",
+   "pos": "cụm từ",
+   "vi": "giữ/đưa ra lập trường rõ ràng",
+   "word": "take a stance"
+  },
+  {
+   "ex": "He conceded the point about cost, then moved on.",
+   "ipa": "kənˈsiːd ə pɔɪnt",
+   "pos": "cụm từ",
+   "vi": "nhượng bộ/thừa nhận một điểm của phía kia",
+   "word": "concede a point"
+  },
+  {
+   "ex": "She countered the argument with local evidence.",
+   "ipa": "ˈkaʊntər ən ˈɑːrɡjumənt",
+   "pos": "cụm từ",
+   "vi": "phản biện một lập luận",
+   "word": "counter an argument"
+  },
+  {
+   "ex": "Weigh up the evidence before you decide.",
+   "ipa": "weɪ ʌp ði ˈevɪdəns",
+   "pos": "cụm từ",
+   "vi": "cân nhắc kỹ bằng chứng hai phía",
+   "word": "weigh up the evidence"
+  },
+  {
+   "ex": "On balance, the benefits outweigh the risks.",
+   "ipa": "ɑːn ˈbæləns",
+   "pos": "cụm từ",
+   "vi": "xét tổng thể, sau khi cân nhắc mọi mặt",
+   "word": "on balance"
+  },
+  {
+   "ex": "By the same token, drivers should expect stricter checks.",
+   "ipa": "baɪ ðə seɪm ˈtoʊkən",
+   "pos": "cụm từ",
+   "vi": "tương tự như vậy, theo cùng logic đó",
+   "word": "by the same token"
+  },
+  {
+   "ex": "The plan is costly. That said, it may save money later.",
+   "ipa": "ðæt sed",
+   "pos": "cụm từ",
+   "vi": "nói vậy nhưng (đưa ý đối lập nhẹ)",
+   "word": "that said"
+  },
+  {
+   "ex": "His excuse simply does not hold water.",
+   "ipa": "hoʊld ˈwɔːtər",
+   "pos": "cụm từ",
+   "vi": "(lập luận) vững, đứng vững khi kiểm tra",
+   "word": "hold water"
+  },
+  {
+   "ex": "Whether it will work is a moot point.",
+   "ipa": "ə muːt pɔɪnt",
+   "pos": "cụm từ",
+   "vi": "điểm còn tranh cãi/chưa ngã ngũ",
+   "word": "a moot point"
+  },
+  {
+   "ex": "Saying it works because it is effective begs the question.",
+   "ipa": "beɡ ðə ˈkwestʃən",
+   "pos": "cụm từ",
+   "vi": "né tránh vấn đề cần chứng minh (nghĩa gốc); đặt ra câu hỏi",
+   "word": "beg the question"
+  }
+ ],
+ "writing": {
+  "starter": "Much as I value clean air in the city centre, I am not yet persuaded that an outright ban is the answer, because…",
+  "task": "Viết một đoạn tranh luận 5–8 câu về việc cấm xe máy ở trung tâm thành phố. Bắt buộc có một mệnh đề nhượng bộ, một câu đảo ngữ và kết luận bắt đầu bằng On balance."
+ }
+}

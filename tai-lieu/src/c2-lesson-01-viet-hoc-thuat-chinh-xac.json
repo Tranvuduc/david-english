@@ -1,0 +1,248 @@
+{
+ "common_mistakes": [
+  "Khẳng định quá tay: Sai: This proves that… (với mẫu nhỏ) Đúng: The findings suggest that… (mức chắc chắn phải khớp dữ liệu).",
+  "Nhầm liên hệ với nhân quả: Sai: Coffee causes productivity. Đúng: Coffee consumption was associated with higher productivity.",
+  "Danh từ hóa quá mức: Sai: The implementation of the utilisation of the method… Đúng: Using the method… (giữ động từ khi câu cần rõ hành động).",
+  "Hedging hai lần thừa: Sai: It might possibly perhaps be… Đúng: It may be… (một lớp hedging là đủ)."
+ ],
+ "grammar": [
+  {
+   "examples": [
+    "The committee decided to postpone the vote. → The committee's decision to postpone the vote surprised observers. — Quyết định hoãn bỏ phiếu của ủy ban khiến giới quan sát bất ngờ.",
+    "Accuracy matters more than speed in this analysis. — Trong phân tích này, độ chính xác quan trọng hơn tốc độ.",
+    "A failure to distinguish the two groups weakens the study. — Việc không phân biệt hai nhóm làm nghiên cứu yếu đi."
+   ],
+   "explain": "Danh từ hóa biến động từ/tính từ thành danh từ (decide → decision, accurate → accuracy), giúp văn học thuật cô đọng và khách quan. Nhưng lạm dụng sẽ làm câu nặng nề: hãy danh từ hóa khi khái niệm là chủ đề của câu, giữ động từ khi cần rõ ai làm gì.",
+   "title": "1.1 Danh từ hóa (nominalisation): nén hành động thành khái niệm"
+  },
+  {
+   "examples": [
+    "The results suggest that training may reduce errors. — Kết quả gợi ý rằng đào tạo có thể làm giảm lỗi.",
+    "Remote staff tend to report higher satisfaction. — Nhân viên làm từ xa thường báo cáo mức hài lòng cao hơn.",
+    "This is arguably the strongest evidence available. — Có thể lập luận đây là bằng chứng mạnh nhất hiện có."
+   ],
+   "explain": "Hedging dùng may, might, tend to, appears to, is likely to, arguably để khẳng định không vượt quá bằng chứng. Thiếu hedging thì ngạo mạn; thừa hedging thì mơ hồ. Nguyên tắc: mức độ chắc chắn của câu phải bằng mức độ chắc chắn của dữ liệu.",
+   "title": "1.2 Hedging: nói đúng mức chắc chắn"
+  },
+  {
+   "examples": [
+    "The data demonstrate a clear seasonal pattern. — Dữ liệu cho thấy rõ một mô hình theo mùa.",
+    "The author claims that costs will fall, but offers no figures. — Tác giả khẳng định chi phí sẽ giảm nhưng không đưa số liệu.",
+    "Critics argue that the sample was too small. — Giới phê bình lập luận rằng mẫu quá nhỏ."
+   ],
+   "explain": "Mỗi động từ tường thuật mang một thái độ: show/demonstrate (bằng chứng mạnh), suggest/indicate (gợi ý), claim (người viết chưa chắc tin), argue/contend (lập luận có chủ đích). Chọn sai động từ là bóp méo nguồn.",
+   "title": "1.3 Động từ tường thuật: show, suggest, claim, argue"
+  }
+ ],
+ "lesson_no": 1,
+ "level": "C2",
+ "objectives": [
+  "Phân biệt khẳng định (claim), bằng chứng (evidence) và mức độ chắc chắn trong một đoạn văn học thuật.",
+  "Dùng danh từ hóa (nominalisation) để nén thông tin mà vẫn giữ câu rõ nghĩa.",
+  "Dùng cách nói giảm (hedging) và động từ tường thuật để qualify một nhận định cho đúng mức.",
+  "Viết một đoạn tóm tắt nghiên cứu 5–8 câu với collocation học thuật chuẩn C2."
+ ],
+ "pronunciation": {
+  "examples": [
+   "The findings SUGGEST an association; they do not PROVE a cause.",
+   "In LIGHT of the evidence, the claim needs qualifying.",
+   "This is CONSISTENT with earlier work, not identical to it."
+  ],
+  "explain": "Trong văn học thuật nói thành tiếng, trọng âm câu rơi vào từ mang thông tin mới hoặc đối lập: 'The data SUGGEST, they do not PROVE.' Các từ chức năng (of, to, a, the) thường đọc yếu và nối âm. Đọc chậm ở con số và thuật ngữ, nhanh hơn ở phần nối quen thuộc."
+ },
+ "quiz": [
+  {
+   "answer": 3,
+   "explain": "Suggest + associated with + in this sample giới hạn khẳng định đúng mức bằng chứng; các câu còn lại khẳng định tuyệt đối hoặc nhân quả chưa được chứng minh.",
+   "options": [
+    "Everyone knows homework is good for grades.",
+    "Homework definitely causes better grades for all students.",
+    "This proves that homework always improves grades.",
+    "The findings suggest that homework was associated with higher grades in this sample."
+   ],
+   "q": "Which sentence is the most academically precise?"
+  },
+  {
+   "answer": 0,
+   "explain": "Shed light on = làm sáng tỏ. Give rise to = gây ra; lend weight to = tăng sức nặng cho lập luận; draw a distinction = phân biệt.",
+   "options": [
+    "shed light",
+    "lent weight",
+    "drew a distinction",
+    "gave rise"
+   ],
+   "q": "Choose the best collocation: 'The new interviews ___ on why experienced nurses were resigning.'"
+  },
+  {
+   "answer": 2,
+   "explain": "Claim thường hàm ý người viết chưa xác nhận tính đúng; demonstrate/show/confirm thể hiện bằng chứng mạnh.",
+   "options": [
+    "demonstrates",
+    "shows",
+    "claims",
+    "confirms"
+   ],
+   "q": "Which reporting verb shows the writer doubts the claim?"
+  },
+  {
+   "answer": 3,
+   "explain": "Failure to check là danh từ hóa đúng cấu trúc; các câu còn lại sai ngữ pháp hoặc sai nghĩa.",
+   "options": [
+    "The team failing check figures delayed report.",
+    "Failure team checking figures was delay.",
+    "The figures' failure of the team delayed checking.",
+    "The team's failure to check the figures delayed the report."
+   ],
+   "q": "Choose the best nominalisation: 'Because the team failed to check the figures, the report was delayed.'"
+  },
+  {
+   "answer": 1,
+   "explain": "Mẫu nhỏ một công ty chỉ cho phép may và giới hạn phạm vi at least in this setting.",
+   "options": [
+    "This proves beyond doubt that…",
+    "It may be that, at least in this setting,…",
+    "Clearly, in every workplace,…",
+    "Without question, all staff…"
+   ],
+   "q": "Which hedge is appropriate for a small, one-company survey?"
+  },
+  {
+   "answer": 2,
+   "explain": "In light of = xét đến bằng chứng mới. Các cụm còn lại sai giới từ hoặc sai cấu trúc.",
+   "options": [
+    "Account for",
+    "Rise to",
+    "In light of",
+    "Consistent of"
+   ],
+   "q": "Choose the correct phrase: '___ the new evidence, the committee reversed its decision.'"
+  },
+  {
+   "answer": 0,
+   "explain": "Associated with chỉ nêu mối liên hệ, không khẳng định nhân quả như cause/give rise to.",
+   "options": [
+    "Higher stress was associated with more errors.",
+    "Stress proves that errors will rise.",
+    "Stress causes every error in the office.",
+    "Errors gave rise to stress in every worker."
+   ],
+   "q": "Which sentence avoids implying causation?"
+  },
+  {
+   "answer": 1,
+   "explain": "Call into question = làm lung lay niềm tin vào; một lỗi chính tả không đủ để nghi ngờ toàn bộ báo cáo.",
+   "options": [
+    "be consistent with",
+    "call into question",
+    "shed light on",
+    "account for"
+   ],
+   "q": "Choose the best word: 'One spelling mistake does not ___ the whole report.'"
+  }
+ ],
+ "reading": {
+  "paragraphs": [
+   "When Linh finished the first draft of her master's thesis, she was proud of one sentence above all others: 'This proves that flexible working always increases productivity.' Her supervisor read it, paused, and asked a simple question: 'Always? For every worker, in every job, in every country?' Linh laughed, then went quiet. Her data came from forty workers in one company. It suggested something interesting, but proved no universal law.",
+   "The supervisor did not ask her to weaken the thesis; she asked her to make it precise. Precision, she explained, begins with drawing a distinction between what the evidence shows and what the writer wishes it showed. Linh rewrote the sentence: 'The findings suggest that, in this sample, flexible working was associated with higher self-reported productivity.' Every word now earned its place. 'Suggest' replaced 'prove'; 'in this sample' limited the claim; 'associated with' avoided implying a cause she had not established.",
+   "Next, Linh learned to cite evidence rather than merely mention it. Instead of writing 'many studies agree', she named what each study had done and where its limits lay. One survey lent weight to her argument; another, based on a single questionnaire, shed far less light than its abstract claimed. In light of these differences, her literature review became shorter but considerably stronger.",
+   "By the final draft, Linh no longer feared qualifying a claim. A qualified claim is not a timid one: it tells the reader how far the evidence reaches and where it stops. Her examiner praised the thesis for its judgement. At the highest level, academic writing is not about sounding certain, but about being accurate, and letting the argument, not the adjectives, persuade."
+  ],
+  "questions": [
+   "Why did the supervisor object to Linh's favourite sentence?",
+   "How did Linh change the sentence, and what did each change do?",
+   "Why did the examiner praise the final thesis?"
+  ],
+  "title": "The sentence that said too much"
+ },
+ "review_check": null,
+ "slug": "viet-hoc-thuat-chinh-xac",
+ "speaking": {
+  "scenario": "Bạn trình bày kết quả khảo sát nhỏ của mình. Một thành viên hội đồng chất vấn: 'Your sample is tiny. Why should we believe any of this?' Bạn phải thừa nhận giới hạn mà không tự hạ thấp công trình.",
+  "steps": [
+   "Tóm tắt phát hiện chính trong một câu đã qualify đúng mức.",
+   "Thừa nhận hai giới hạn cụ thể và nói bạn đã xử lý chúng ra sao.",
+   "Nêu bằng chứng bên ngoài lend weight to lập luận của bạn.",
+   "Kết thúc bằng hướng nghiên cứu tiếp theo mà dữ liệu gợi mở."
+  ],
+  "title": "Đóng vai: bảo vệ luận văn trước hội đồng"
+ },
+ "subtitle": "Bài 1 — Trình độ C2: nói đúng mức bằng chứng cho phép — không khẳng định quá tay, cũng không yếu ớt né tránh.",
+ "title": "Viết học thuật chính xác",
+ "title_en": "Precise Academic Writing",
+ "vocabulary": [
+  {
+   "ex": "We must draw a distinction between correlation and causation.",
+   "ipa": "drɔː ə dɪˈstɪŋkʃn",
+   "pos": "cụm từ",
+   "vi": "phân biệt rõ hai điều dễ nhầm",
+   "word": "draw a distinction"
+  },
+  {
+   "ex": "She qualified her claim by limiting it to urban schools.",
+   "ipa": "ˈkwɑːlɪfaɪ ə kleɪm",
+   "pos": "cụm từ",
+   "vi": "giới hạn/điều chỉnh một khẳng định cho đúng mức",
+   "word": "qualify a claim"
+  },
+  {
+   "ex": "A strong essay cites evidence for every major point.",
+   "ipa": "saɪt ˈevɪdəns",
+   "pos": "cụm từ",
+   "vi": "trích dẫn bằng chứng cụ thể",
+   "word": "cite evidence"
+  },
+  {
+   "ex": "The interviews shed light on why staff were leaving.",
+   "ipa": "ʃed laɪt ɑːn",
+   "pos": "cụm từ",
+   "vi": "làm sáng tỏ (một vấn đề)",
+   "word": "shed light on"
+  },
+  {
+   "ex": "The second dataset lends weight to her argument.",
+   "ipa": "lend weɪt tuː",
+   "pos": "cụm từ",
+   "vi": "tăng sức nặng/độ tin cậy cho (lập luận)",
+   "word": "lend weight to"
+  },
+  {
+   "ex": "The error calls into question the whole analysis.",
+   "ipa": "kɔːl ˈɪntuː ˈkwestʃən",
+   "pos": "cụm từ",
+   "vi": "đặt dấu hỏi về, làm lung lay niềm tin vào",
+   "word": "call into question"
+  },
+  {
+   "ex": "Age may account for part of the difference.",
+   "ipa": "əˈkaʊnt fɔːr",
+   "pos": "cụm động từ",
+   "vi": "giải thích nguyên nhân của; chiếm tỉ lệ",
+   "word": "account for"
+  },
+  {
+   "ex": "The results are consistent with earlier findings.",
+   "ipa": "bi kənˈsɪstənt wɪð",
+   "pos": "cụm từ",
+   "vi": "nhất quán/phù hợp với",
+   "word": "be consistent with"
+  },
+  {
+   "ex": "Ambiguous wording gave rise to confusion.",
+   "ipa": "ɡɪv raɪz tuː",
+   "pos": "cụm từ",
+   "vi": "gây ra, làm phát sinh",
+   "word": "give rise to"
+  },
+  {
+   "ex": "In light of the new data, we revised our conclusion.",
+   "ipa": "ɪn laɪt əv",
+   "pos": "cụm từ",
+   "vi": "xét đến, căn cứ vào (thông tin mới)",
+   "word": "in light of"
+  }
+ ],
+ "writing": {
+  "starter": "This small survey set out to examine how working adults practise English outside the classroom, and its findings suggest that…",
+  "task": "Viết một đoạn 5–8 câu tóm tắt một khảo sát tưởng tượng về thói quen học tiếng Anh của người đi làm. Dùng ít nhất ba collocation của bài, một câu hedging và một danh từ hóa. Không khẳng định điều dữ liệu tưởng tượng không cho phép."
+ }
+}

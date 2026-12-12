@@ -503,8 +503,8 @@ add("/", "Học tiếng Anh miễn phí", "Học tiếng Anh miễn phí, từ �
     <span class="de-step-num" aria-hidden="true">2</span>
     <div class="de-step-body">
       <h3><a href="/trinh-do/">Học từng bài</a></h3>
-      <p>Đi theo cấp A1 → C1, mỗi lần một bài — đọc, từ vựng, ngữ pháp, phát âm rồi luyện nói, viết.</p>
-      <p class="de-step-note" data-step-note="2">Học từng bài theo thứ tự A1 → C1, mỗi lần một bài (C2 hiện có hướng dẫn tự học).</p>
+      <p>Đi theo cấp A1 → C2, mỗi lần một bài — đọc, từ vựng, ngữ pháp, phát âm rồi luyện nói, viết.</p>
+      <p class="de-step-note" data-step-note="2">Học từng bài theo thứ tự A1 → C2, mỗi lần một bài.</p>
     </div>
     <span class="de-step-state muted" data-step-state="2">Bước sau</span>
   </li>
@@ -530,11 +530,11 @@ add("/", "Học tiếng Anh miễn phí", "Học tiếng Anh miễn phí, từ �
 </section>
 {TRIAL_CTA}
 {TRUST_COMPACT}<script src="/assets/home.js" defer></script>
-""", desc="David English đang xây dựng thư viện học tiếng Anh miễn phí cho người Việt, giải thích bằng tiếng Việt — đã có bài học A1–C1, trò chơi và sách học; các mục còn lại đang được xây dựng dần.",
+""", desc="David English đang xây dựng thư viện học tiếng Anh miễn phí cho người Việt, giải thích bằng tiếng Việt — đã có bài học A1–C2, trò chơi và sách học; các mục còn lại đang được xây dựng dần.",
     hero={
         "eyebrow": TAGLINE,
         "title_html": "Học tiếng Anh <strong>miễn phí</strong>, từ đầu tới giỏi",
-        "lead": "Thư viện học tiếng Anh miễn phí cho người Việt — không cần đăng ký, giải thích bằng tiếng Việt. Đã có bài học A1–C1 kèm PDF + audio, trò chơi, công cụ AI và sách học.",
+        "lead": "Thư viện học tiếng Anh miễn phí cho người Việt — không cần đăng ký, giải thích bằng tiếng Việt. Đã có bài học A1–C2 kèm PDF + audio, trò chơi, công cụ AI và sách học.",
         "cta_primary": ("Kiểm tra trình độ", "/tro-choi/english-level-check.html"),
         "cta_link": ("Xem tất cả trình độ", "/trinh-do/"),
     }, slim_footer=True)
@@ -549,7 +549,7 @@ add("/bai-xep-lop.html", "Bài xếp lớp", "Bài xếp lớp",
 <li><strong>Tự thích ứng:</strong> câu hỏi khó dần hoặc dễ dần theo câu trả lời của bạn, khoảng 18–19 câu.</li>
 <li><strong>Ngữ pháp, từ vựng và đọc hiểu</strong> là phần chính; phần nghe dùng giọng đọc của trình duyệt, và một số bài có thêm phần viết ngắn được AI chấm.</li>
 <li><strong>Kết quả là khoảng ước lượng</strong> trình độ (theo khung CEFR A1–C2, hoặc quy đổi IELTS/TOEIC tùy bài bạn chọn) — không phải chứng chỉ chính thức.</li>
-<li><strong>Sau khi có kết quả:</strong> trang gợi ý cấp độ nên bắt đầu và bài học tiếp theo trong lộ trình A1 → C1.</li>
+<li><strong>Sau khi có kết quả:</strong> trang gợi ý cấp độ nên bắt đầu và bài học tiếp theo trong lộ trình A1 → C2.</li>
 </ul>
 <p class="muted">Bài kiểm tra không đo kỹ năng nói. Muốn chắc chắn hơn, hãy đối chiếu với một bài thi thử chính thức của kỳ thi bạn nhắm tới.</p>
 <h2>Sau khi có kết quả thì sao?</h2>
@@ -557,7 +557,7 @@ add("/bai-xep-lop.html", "Bài xếp lớp", "Bài xếp lớp",
 <li><strong>A1–A2:</strong> bắt đầu từ Bài 1 của cấp đó trong <a href="/lo-trinh.html">lộ trình học</a> — mỗi bài có từ vựng, ngữ pháp, hội thoại và bài tập.</li>
 <li><strong>B1–B2:</strong> học theo lộ trình B1/B2 kèm PDF + audio, song song luyện kỹ năng còn yếu.</li>
 <li><strong>C1:</strong> 8 bài nâng cao + bài kiểm tra cuối cấp để nhận chứng chỉ hoàn thành.</li>
-<li><strong>C2:</strong> hiện có <a href="/trinh-do/c2.html">hướng dẫn tự học C2</a> (chưa có bài học theo bài).</li>
+<li><strong>C2:</strong> 8 bài thành thạo + bài kiểm tra cuối cấp để nhận chứng chỉ hoàn thành — xem <a href="/trinh-do/c2.html">trình độ C2</a>.</li>
 </ul>
 <p><a href="/lo-trinh.html">Xem lộ trình học theo trình độ →</a></p>
 </section>""", active="/", eyebrow="Bài xếp lớp", desc="Bài xếp lớp tiếng Anh miễn phí: kiểm tra tự thích ứng khoảng 15 phút, ước lượng trình độ A1–C2 và gợi ý lộ trình học phù hợp.")
@@ -1094,7 +1094,7 @@ for _i, _d in enumerate(B2_LESSONS):
 # Nhịp AEF Level 5 / Cambridge C2 Proficiency: đọc → từ vựng → ngữ pháp →
 # phát âm → nói → viết → quiz. Nội dung tự biên soạn, không sao chép sách.
 # Schema + quy ước: goals/muse-team-hub/hidden_files/david-english-expansion/c1-c2-schema.md
-# Không có PDF/audio ở C1/C2 nên không có nút tải PDF hay chip audio.
+# C1/C2 đều có PDF + audio nghe (tai-lieu/<level>-audio-meta.json).
 
 def _load_c_lessons(level):
     out = []
@@ -1106,9 +1106,9 @@ def _load_c_lessons(level):
         _d["_level"] = level
         _d["_path"] = f"/hoc/{level}/{_d['slug']}.html"
         _d["_src"] = os.path.join(ROOT, "tai-lieu", "src", _fn)
-        if level == "c1":
-            # Phase 1 mục 7: audio + transcript + PDF cho C1 (chuẩn B1/B2).
-            _meta_p = os.path.join(ROOT, "tai-lieu", "c1-audio-meta.json")
+        if level in ("c1", "c2"):
+            # Phase 1 mục 7 (C1) + Phase 2 stage 1 (C2): audio + transcript + PDF.
+            _meta_p = os.path.join(ROOT, "tai-lieu", f"{level}-audio-meta.json")
             if os.path.exists(_meta_p):
                 with open(_meta_p, encoding="utf-8") as _mf:
                     _meta = _json.load(_mf).get(_fn, {})
@@ -1120,7 +1120,7 @@ def _load_c_lessons(level):
                         "words": _meta.get("words", 0),
                     }
                     _d["listening_questions"] = _meta.get("questions", [])
-            _d["_pdf"] = f"/tai-lieu/c1/{_d['slug']}.pdf"
+            _d["_pdf"] = f"/tai-lieu/{level}/{_d['slug']}.pdf"
         out.append(_d)
     out.sort(key=lambda x: x.get("lesson_no", 0))
     return out
@@ -1428,7 +1428,7 @@ __CERT_OPTIONS__
 add("/chung-chi/index.html", "Chứng chỉ hoàn thành khóa học", "Chứng chỉ hoàn thành khóa học",
     certificate_page_body(),
     active="/", eyebrow="Chứng chỉ",
-    desc="Nhận chứng chỉ hoàn thành khóa học C1 và xác minh mã chứng chỉ.")
+    desc="Nhận chứng chỉ hoàn thành khóa học C1/C2 và xác minh mã chứng chỉ.")
 
 
 def c_hub_lessons_html(level, lessons, final_quiz_path, final_quiz_title):
@@ -1438,7 +1438,7 @@ def c_hub_lessons_html(level, lessons, final_quiz_path, final_quiz_title):
     total_vocab = sum(len(l.get("vocabulary", [])) for l in lessons)
     return f"""
 <section class="section">
-<div class="section-head"><h2>Bài học {level.upper()}</h2><p class="section-sub">{len(lessons)} bài học theo nhịp American English File Level 5 — mỗi bài có bài đọc, collocation, ngữ pháp, phát âm, nói, viết và quiz.</p></div>
+<div class="section-head"><h2>Bài học {level.upper()}</h2><p class="section-sub">{len(lessons)} bài học theo nhịp {"American English File Level 5 — mỗi bài có bài đọc, collocation, ngữ pháp, phát âm, nói, viết và quiz" if level == "c1" else "Cambridge C2 Proficiency — mỗi bài có bài đọc, collocation, ngữ pháp, phát âm, nói, viết, bài nghe (audio + transcript), PDF và quiz"}.</p></div>
 {AI_NOTE}
 <p>Tổng cộng: {len(lessons)} bài · {total_vocab} collocation. Học theo thứ tự từ Bài 1 tới Bài {len(lessons)}.</p>
 <ol>{items}</ol>
@@ -1596,7 +1596,7 @@ add("/trinh-do/index.html", "Theo trình độ", "Học theo trình độ (A1–
 </ul>
 <p><a href="/sach/">Xem tất cả sách học →</a></p>
 </section>
-""", active="/", eyebrow="Theo trình độ", desc="Học tiếng Anh theo trình độ A1–C2: chọn cấp độ của bạn để xem lộ trình, từ vựng, ngữ pháp và bài tập — đã có bài học A1–C1 (C2 có hướng dẫn tự học, chưa có bài học theo bài).")
+""", active="/", eyebrow="Theo trình độ", desc="Học tiếng Anh theo trình độ A1–C2: chọn cấp độ của bạn để xem lộ trình, từ vựng, ngữ pháp và bài tập — đã có bài học A1–C2 kèm PDF + audio.")
 # ---------------- Kế hoạch học ----------------
 # (Trang ke-hoach-hoc đã gộp vào /lo-trinh.html ở Phase 1 — 301 ở _redirects.)
 
@@ -3286,8 +3286,9 @@ if __name__ == "__main__":
         {"name": "Trình độ B2", "url": "/trinh-do/b2.html", "status": "available", "lessons": len(B2_LESSONS)},
         {"name": "Trình độ C1", "url": "/trinh-do/c1.html", "status": "available", "lessons": len(C1_LESSONS)} if C1_LESSONS else
         {"name": "Trình độ C1 (hướng dẫn học)", "url": "/trinh-do/c1.html", "status": "available", "note": "hướng dẫn học, chưa có bài học theo bài"},
+        {"name": "Trình độ C2", "url": "/trinh-do/c2.html", "status": "available", "lessons": len(C2_LESSONS)} if C2_LESSONS else
         {"name": "Trình độ C2 (hướng dẫn học)", "url": "/trinh-do/c2.html", "status": "available", "note": "hướng dẫn học, chưa có bài học theo bài"},
-        {"name": "Lộ trình học (bắt đầu ở đây)", "url": "/lo-trinh.html", "status": "available", "note": "trang bắt đầu duy nhất: kiểm tra trình độ, bắt đầu đúng cấp, thứ tự học A1-C1 và theo dõi tiến độ"},
+        {"name": "Lộ trình học (bắt đầu ở đây)", "url": "/lo-trinh.html", "status": "available", "note": "trang bắt đầu duy nhất: kiểm tra trình độ, bắt đầu đúng cấp, thứ tự học A1-C2 và theo dõi tiến độ"},
         {"name": "Học với David (học 1 kèm 1)", "url": "/hoc-voi-david.html", "status": "available", "note": "lớp học 1 kèm 1 với David; học phí và lịch học trao đổi sau khi đánh giá trình độ"},
         {"name": "Theo kỹ năng (Nghe, Nói, Đọc, Viết)", "url": "/ky-nang/", "status": "available"},
         {"name": "Luyện thi (IELTS, TOEIC, PTE, TOEFL, VSTEP)", "url": "/luyen-thi/", "status": "available"},

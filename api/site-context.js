@@ -49,16 +49,16 @@ export const SITE_SECTIONS = [
     "lessons": 8
   },
   {
-    "name": "Trình độ C2 (hướng dẫn học)",
+    "name": "Trình độ C2",
     "url": "/trinh-do/c2.html",
     "status": "available",
-    "note": "hướng dẫn học, chưa có bài học theo bài"
+    "lessons": 8
   },
   {
     "name": "Lộ trình học (bắt đầu ở đây)",
     "url": "/lo-trinh.html",
     "status": "available",
-    "note": "trang bắt đầu duy nhất: kiểm tra trình độ, bắt đầu đúng cấp, thứ tự học A1-C1 và theo dõi tiến độ"
+    "note": "trang bắt đầu duy nhất: kiểm tra trình độ, bắt đầu đúng cấp, thứ tự học A1-C2 và theo dõi tiến độ"
   },
   {
     "name": "Học với David (học 1 kèm 1)",

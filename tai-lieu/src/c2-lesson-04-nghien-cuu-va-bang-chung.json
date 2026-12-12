@@ -1,0 +1,362 @@
+{
+ "common_mistakes": [
+  "Nhầm tương quan với nhân quả: Sai: Coffee makes people live longer. Đúng: Coffee drinking was associated with longer life in this sample.",
+  "Đảo ngữ trong mệnh đề gián tiếp: Sai: It is unclear how far did income matter. Đúng: …how far income mattered.",
+  "Coi ý nghĩa thống kê là độ lớn: significant không có nghĩa là lớn hay quan trọng trong thực tế.",
+  "Tin headline thay vì nghiên cứu: luôn đọc mẫu, phương pháp và giới hạn trước khi trích dẫn."
+ ],
+ "grammar": [
+  {
+   "examples": [
+    "It is thought that sleep affects memory consolidation. — Người ta cho rằng giấc ngủ ảnh hưởng đến việc củng cố trí nhớ.",
+    "The treatment is believed to be safe at this dose. — Liệu pháp được cho là an toàn ở liều này.",
+    "The results are expected to be published next year. — Kết quả dự kiến được công bố năm tới."
+   ],
+   "explain": "Văn nghiên cứu thường tránh nêu người tin: It is widely believed that…; The effect is thought to be small. Cấu trúc này nghe khách quan nhưng vẫn phải qualify: ai tin, dựa trên bằng chứng nào?",
+   "title": "4.1 Cấu trúc tường thuật bị động: It is thought that… / is believed to…"
+  },
+  {
+   "examples": [
+    "We examined whether training reduced errors. — Chúng tôi xem xét liệu đào tạo có làm giảm lỗi không.",
+    "It remains unclear to what extent diet explains the gap. — Vẫn chưa rõ chế độ ăn giải thích khoảng cách đến mức nào.",
+    "The study asked how far income shaped the results. — Nghiên cứu đặt câu hỏi thu nhập ảnh hưởng kết quả đến đâu."
+   ],
+   "explain": "Whether, how far, to what extent mở đầu mệnh đề danh từ giúp đặt câu hỏi nghiên cứu chính xác: We examined whether…; It remains unclear how far… Tránh đảo ngữ trong mệnh đề gián tiếp.",
+   "title": "4.2 Mệnh đề danh từ và câu hỏi gián tiếp trong báo cáo"
+  },
+  {
+   "examples": [
+    "The evidence for exercise rests on firmer ground. — Bằng chứng về vận động đứng trên nền vững hơn.",
+    "Early trials yielded mixed results. — Các thử nghiệm đầu cho kết quả trái chiều."
+   ],
+   "explain": "Tính từ đánh giá bằng chứng: robust (vững), preliminary (sơ bộ), mixed (trái chiều), modest (khiêm tốn). Chọn tính từ đúng mức quan trọng không kém chọn động từ đúng.",
+   "title": "4.3 So sánh mức độ bằng chứng: firmer ground, modest, mixed"
+  }
+ ],
+ "lesson_no": 4,
+ "level": "C2",
+ "objectives": [
+  "Đánh giá một nghiên cứu qua mẫu, phương pháp và yếu tố gây nhiễu (confounding factor).",
+  "Phân biệt tương quan, nhân quả và ý nghĩa thống kê (statistical significance).",
+  "Dùng cấu trúc tường thuật bị động (It is thought that…, is believed to…) đúng mức.",
+  "Viết một đoạn đánh giá nghiên cứu 5–8 câu với giới hạn nêu rõ."
+ ],
+ "pronunciation": {
+  "examples": [
+   "The effect was MODEST, though statistically SIGNIFICANT.",
+   "No CAUSAL link has been established.",
+   "It remains UNCLEAR how far diet explains the gap."
+  ],
+  "explain": "Số liệu và thuật ngữ cần đọc chậm, tách cụm rõ: 'a margin of ERROR of three percentage POINTS'. Nhấn vào từ giới hạn (only, modest, preliminary) vì đó là nơi nghĩa thật nằm. Đọc headline nhanh, đọc giới hạn chậm — ngược với thói quen của truyền thông."
+ },
+ "quiz": [
+  {
+   "answer": 3,
+   "explain": "Confounding factor là yếu tố gây nhiễu, có thể tạo ra hoặc che giấu mối liên hệ.",
+   "options": [
+    "The main result of a study",
+    "A type of questionnaire",
+    "The funding source",
+    "A factor that hides or distorts a relationship"
+   ],
+   "q": "What is a confounding factor?"
+  },
+  {
+   "answer": 1,
+   "explain": "Is thought to be là cấu trúc tường thuật bị động chuẩn.",
+   "options": [
+    "thoughts",
+    "is thought",
+    "thinks",
+    "is think"
+   ],
+   "q": "Choose the correct reporting structure: 'The effect ___ to be small.'"
+  },
+  {
+   "answer": 2,
+   "explain": "Ý nghĩa thống kê nói về khả năng do ngẫu nhiên, không nói độ lớn hay tính chắc chắn tuyệt đối.",
+   "options": [
+    "Everyone agrees with it",
+    "The effect is large",
+    "The result is unlikely to be pure chance",
+    "The study is certainly true"
+   ],
+   "q": "What does 'statistically significant' mean?"
+  },
+  {
+   "answer": 0,
+   "explain": "Replicate findings = lặp lại nghiên cứu để kiểm chứng.",
+   "options": [
+    "replicate",
+    "yield",
+    "draw",
+    "conduct"
+   ],
+   "q": "Choose the best phrase: 'Later teams could not ___ the findings.'"
+  },
+  {
+   "answer": 1,
+   "explain": "Mệnh đề gián tiếp không đảo ngữ: how far income shaped…",
+   "options": [
+    "How far income shaped it remains unclear results.",
+    "It remains unclear how far income shaped the results.",
+    "It remains unclear how far did income shape the results.",
+    "Remains unclear it how far income shaped."
+   ],
+   "q": "Which sentence is correctly formed?"
+  },
+  {
+   "answer": 3,
+   "explain": "Representative sample = mẫu đại diện cho tổng thể.",
+   "options": [
+    "statistical",
+    "confounding",
+    "causal",
+    "representative"
+   ],
+   "q": "Choose the best collocation: 'The survey used a ___ sample of all regions.'"
+  },
+  {
+   "answer": 0,
+   "explain": "Peer review là bộ lọc chuyên gia, không phải bảo chứng tuyệt đối.",
+   "options": [
+    "Has experts check work before publication",
+    "Replaces the need for data",
+    "Writes the headline",
+    "Guarantees a study is correct"
+   ],
+   "q": "What does peer review do?"
+  },
+  {
+   "answer": 2,
+   "explain": "Kết luận thận trọng nêu độ lớn khiêm tốn và nhân quả chưa được chứng minh.",
+   "options": [
+    "One study settles the question.",
+    "Coffee makes everyone live longer.",
+    "The association is modest and causation is unproven.",
+    "Headlines are always evidence."
+   ],
+   "q": "Choose the most careful conclusion."
+  }
+ ],
+ "reading": {
+  "paragraphs": [
+   "A headline announced that drinking coffee 'makes people live longer'. Mai, who ran a small clinic, clicked through to the study itself. The researchers had followed several thousand adults for a decade and found that coffee drinkers, on average, outlived non-drinkers. The sample was large and the follow-up long, which lent the finding some weight. But Mai kept reading, because a headline is not evidence; it is an advertisement for evidence.",
+   "The details mattered. Coffee drinkers in the study also tended to exercise more and smoke less, so a confounding factor might explain part of the gap. The authors had adjusted for these differences statistically, and the association remained, though smaller. It was statistically significant, meaning unlikely to be pure chance, but significance says nothing about size: the actual difference was modest, and the margin of error left room for a smaller effect still.",
+   "Mai also checked whether other teams had tried to replicate the findings. Two later studies, in different countries, reported similar associations; a third, with stricter measures of diet, found almost none. Peer review had caught errors in all of them before publication, yet peer review is a filter, not a guarantee. No single study, however careful, establishes a causal link on its own.",
+   "So what should Mai tell her patients? Not that coffee extends life — the evidence did not support that claim. She could say that moderate coffee drinking appears consistent with a healthy lifestyle, that the question remains open, and that sleep, exercise and not smoking rest on far firmer ground. Drawing careful inferences, she reflected, is slower than repeating headlines. It is also the only honest way to use research."
+  ],
+  "questions": [
+   "Why did Mai not simply repeat the headline to her patients?",
+   "What is a confounding factor in this study, and how did the authors deal with it?",
+   "What does 'statistically significant' not tell us?"
+  ],
+  "title": "The study behind the headline"
+ },
+ "review_check": {
+  "intro": "Ôn lại bài 3 (hài hước, châm biếm và hàm ý) và bài 4 (nghiên cứu và bằng chứng). Mười câu mới.",
+  "questions": [
+   {
+    "answer": 0,
+    "explain": "Nói ngược/khiêm tốn quá mức trong ngữ cảnh thất bại là châm biếm giảm nhẹ.",
+    "options": [
+     "understatement through irony",
+     "a literal report",
+     "a forecast",
+     "an apology"
+    ],
+    "q": "A manager whose launch failed says, 'That went well.' This is…"
+   },
+   {
+    "answer": 2,
+    "explain": "Tongue in cheek = nói đùa, không nghiêm túc.",
+    "options": [
+     "the point",
+     "at face value",
+     "tongue in cheek",
+     "between the lines"
+    ],
+    "q": "Choose the best phrase: 'She said it ___, so do not be offended.'"
+   },
+   {
+    "answer": 1,
+    "explain": "Neither do I là thay thế chuẩn cho phủ định.",
+    "options": [
+     "Me neither do.",
+     "Neither do I.",
+     "So do I never.",
+     "I also never do it."
+    ],
+    "q": "Which reply is natural? 'I never understand his jokes.'"
+   },
+   {
+    "answer": 3,
+    "explain": "Mẫu đại diện mới cho phép khái quát.",
+    "options": [
+     "Famous",
+     "Expensive",
+     "Tiny",
+     "Representative"
+    ],
+    "q": "What must a sample be to generalise safely?"
+   },
+   {
+    "answer": 2,
+    "explain": "It is widely believed that… là cấu trúc tường thuật bị động.",
+    "options": [
+     "is believe",
+     "widely belief",
+     "is widely believed",
+     "believes widely"
+    ],
+    "q": "Choose the correct structure: 'It ___ that exercise improves mood.'"
+   },
+   {
+    "answer": 0,
+    "explain": "Yield results = cho ra kết quả.",
+    "options": [
+     "yield results",
+     "draw inferences",
+     "peer review",
+     "causal link"
+    ],
+    "q": "Which phrase means 'produce results'?"
+   },
+   {
+    "answer": 2,
+    "explain": "Khó khăn chung là mục tiêu đùa an toàn.",
+    "options": [
+     "Someone's family",
+     "A client's accent",
+     "Shared frustrations",
+     "A junior's mistake"
+    ],
+    "q": "What is the safest humour target at work?"
+   },
+   {
+    "answer": 0,
+    "explain": "Mệnh đề whether không đảo ngữ.",
+    "options": [
+     "We examined whether training helped.",
+     "Whether training helped we examined it.",
+     "Examined we whether training helped.",
+     "We examined whether did training help."
+    ],
+    "q": "Choose the correct sentence."
+   },
+   {
+    "answer": 3,
+    "explain": "Miss the point = không hiểu ý chính/hàm ý.",
+    "options": [
+     "Lose a document",
+     "Speak quietly",
+     "Arrive late",
+     "Fail to understand the main idea"
+    ],
+    "q": "What does 'miss the point' mean?"
+   },
+   {
+    "answer": 1,
+    "explain": "Khẳng định chứng minh cho mọi người vượt quá bằng chứng.",
+    "options": [
+     "Causation remains unproven.",
+     "This proves the treatment works for everyone.",
+     "More replication is needed.",
+     "The effect appears modest."
+    ],
+    "q": "Which conclusion overstates the evidence?"
+   }
+  ],
+  "title": "Review & Check — Ôn tập sau bài 4"
+ },
+ "slug": "nghien-cuu-va-bang-chung",
+ "speaking": {
+  "scenario": "Khách hàng gửi bạn một headline gây sốc về sản phẩm của đối thủ và muốn phản ứng ngay. Bạn giải thích nghiên cứu thật sự nói gì và đề xuất cách trả lời điềm tĩnh.",
+  "steps": [
+   "Tóm tắt nghiên cứu: mẫu, phương pháp, kết quả chính.",
+   "Chỉ ra một confounding factor và một giới hạn của mẫu.",
+   "Nói rõ điều nghiên cứu không chứng minh được.",
+   "Đề xuất phản hồi công khai đúng mức bằng chứng."
+  ],
+  "title": "Đóng vai: giải thích một nghiên cứu cho khách hàng"
+ },
+ "subtitle": "Bài 4 — Trình độ C2: đọc một nghiên cứu như người trong nghề: mẫu, phương pháp, giới hạn và kết luận thật sự được phép rút ra.",
+ "title": "Nghiên cứu và bằng chứng",
+ "title_en": "Research and Evidence",
+ "vocabulary": [
+  {
+   "ex": "They conducted a study of night-shift workers.",
+   "ipa": "kənˈdʌkt ə ˈstʌdi",
+   "pos": "cụm từ",
+   "vi": "tiến hành một nghiên cứu",
+   "word": "conduct a study"
+  },
+  {
+   "ex": "A representative sample includes all age groups.",
+   "ipa": "ə ˌreprɪˈzentətɪv ˈsæmpl",
+   "pos": "cụm từ",
+   "vi": "mẫu đại diện (cho tổng thể)",
+   "word": "a representative sample"
+  },
+  {
+   "ex": "The trial yielded mixed results.",
+   "ipa": "jiːld rɪˈzʌlts",
+   "pos": "cụm từ",
+   "vi": "cho ra kết quả",
+   "word": "yield results"
+  },
+  {
+   "ex": "The margin of error is three percentage points.",
+   "ipa": "ə ˈmɑːrdʒɪn əv ˈerər",
+   "pos": "cụm từ",
+   "vi": "sai số cho phép/biên sai số",
+   "word": "a margin of error"
+  },
+  {
+   "ex": "Other teams failed to replicate the findings.",
+   "ipa": "ˈreplɪkeɪt ˈfaɪndɪŋz",
+   "pos": "cụm từ",
+   "vi": "lặp lại nghiên cứu để kiểm chứng kết quả",
+   "word": "replicate findings"
+  },
+  {
+   "ex": "Peer review caught two errors before publication.",
+   "ipa": "pɪr rɪˈvjuː",
+   "pos": "danh từ",
+   "vi": "bình duyệt bởi chuyên gia cùng ngành",
+   "word": "peer review"
+  },
+  {
+   "ex": "No causal link has been established.",
+   "ipa": "ə ˈkɔːzl lɪŋk",
+   "pos": "cụm từ",
+   "vi": "mối liên hệ nhân quả",
+   "word": "a causal link"
+  },
+  {
+   "ex": "Income is a confounding factor in the data.",
+   "ipa": "ə kənˈfaʊndɪŋ ˈfæktər",
+   "pos": "cụm từ",
+   "vi": "yếu tố gây nhiễu",
+   "word": "a confounding factor"
+  },
+  {
+   "ex": "The difference was statistically significant.",
+   "ipa": "stəˈtɪstɪkli sɪɡˈnɪfɪkənt",
+   "pos": "cụm từ",
+   "vi": "có ý nghĩa thống kê",
+   "word": "statistically significant"
+  },
+  {
+   "ex": "Draw inferences only as far as the data allow.",
+   "ipa": "drɔː ˈɪnfərənsɪz",
+   "pos": "cụm từ",
+   "vi": "rút ra suy luận từ dữ liệu",
+   "word": "draw inferences"
+  }
+ ],
+ "writing": {
+  "starter": "The study followed two hundred adult learners for six months and set out to examine whether short daily lessons improved retention…",
+  "task": "Viết một đoạn 5–8 câu đánh giá một nghiên cứu tưởng tượng về học online. Nêu mẫu, một yếu tố gây nhiễu, mức độ kết quả và kết luận được phép rút ra."
+ }
+}

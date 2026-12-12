@@ -1,0 +1,197 @@
+{
+ "level": "C2",
+ "pass_score": 12,
+ "questions": [
+  {
+   "answer": 1,
+   "explain": "Sau rarely phải đảo ngữ: Rarely had the company seen…",
+   "options": [
+    "the company had seen",
+    "had the company seen",
+    "the company seen had",
+    "seen had the company"
+   ],
+   "part": "grammar",
+   "q": "Choose the correct inversion: 'Rarely ___ such loyalty to a railway service.'"
+  },
+  {
+   "answer": 3,
+   "explain": "Granted that + mệnh đề là nhượng bộ chuẩn; albeit đi với tính từ/cụm.",
+   "options": [
+    "Despite of",
+    "Much as of",
+    "Albeit",
+    "Granted that"
+   ],
+   "part": "grammar",
+   "q": "Choose the correct concession: '___ the figures were clear, the decision was not simple.'"
+  },
+  {
+   "answer": 0,
+   "explain": "What + mệnh đề + is + phần nhấn mạnh.",
+   "options": [
+    "What passengers valued was reliability, not speed.",
+    "What passengers valued reliability was not speed.",
+    "It valued what passengers was reliability.",
+    "Reliability what passengers valued was."
+   ],
+   "part": "grammar",
+   "q": "Choose the correct cleft sentence."
+  },
+  {
+   "answer": 2,
+   "explain": "By + mốc tương lai + will have + V3.",
+   "options": [
+    "have introduce",
+    "introducing will",
+    "will have introduced",
+    "introduces yesterday"
+   ],
+   "part": "grammar",
+   "q": "Choose the correct form: 'By next year, the company ___ the new timetable.'"
+  },
+  {
+   "answer": 1,
+   "explain": "Is thought to be là cấu trúc tường thuật bị động.",
+   "options": [
+    "thoughts",
+    "is thought",
+    "thinks",
+    "is think"
+   ],
+   "part": "grammar",
+   "q": "Choose the correct reporting structure: 'The effect ___ to be modest.'"
+  },
+  {
+   "answer": 3,
+   "explain": "Lend weight to = tăng sức nặng cho lập luận.",
+   "options": [
+    "draw",
+    "give",
+    "shed",
+    "lend"
+   ],
+   "part": "vocab",
+   "q": "Choose the best collocation: 'The two datasets ___ weight to her argument.'"
+  },
+  {
+   "answer": 2,
+   "explain": "Sticking point là điểm vướng gây bế tắc.",
+   "options": [
+    "A discount",
+    "A point of agreement",
+    "An issue blocking progress",
+    "A final signature"
+   ],
+   "part": "vocab",
+   "q": "What is a sticking point?"
+  },
+  {
+   "answer": 0,
+   "explain": "Take at face value = tin nghĩa bề mặt.",
+   "options": [
+    "at face value",
+    "between the lines",
+    "tongue in cheek",
+    "the point"
+   ],
+   "part": "vocab",
+   "q": "Choose the best phrase: 'Do not take his compliment ___; he was joking.'"
+  },
+  {
+   "answer": 1,
+   "explain": "Yếu tố gây nhiễu làm méo/che mối liên hệ.",
+   "options": [
+    "Guarantees accuracy",
+    "Distorts or hides a relationship",
+    "Writes the headline",
+    "Replaces the sample"
+   ],
+   "part": "vocab",
+   "q": "What does 'a confounding factor' do in research?"
+  },
+  {
+   "answer": 3,
+   "explain": "Be subject to approval = phụ thuộc phê duyệt.",
+   "options": [
+    "liable for",
+    "on behalf",
+    "prior of",
+    "subject to"
+   ],
+   "part": "vocab",
+   "q": "Choose the best phrase: 'The offer is ___ approval by the board.'"
+  },
+  {
+   "answer": 2,
+   "explain": "Hành khách còn lại là y tá, sinh viên, người già ít lựa chọn thay thế.",
+   "options": [
+    "It had new carriages",
+    "It was fast and modern",
+    "It served people with few alternatives",
+    "It was free"
+   ],
+   "part": "reading",
+   "q": "According to the passage, why did passengers defend the train?"
+  },
+  {
+   "answer": 0,
+   "explain": "Cô thừa nhận không thể giữ mọi dịch vụ cũ mãi mãi.",
+   "options": [
+    "Keeping every old service forever is impossible",
+    "Passengers are nostalgic fools",
+    "Ticket sales measure all value",
+    "The company is heartless"
+   ],
+   "part": "reading",
+   "q": "What does the journalist concede?"
+  },
+  {
+   "answer": 1,
+   "explain": "Tàu chạy cuối tuần/lễ, xe buýt trợ giá đêm ngày thường thử một năm.",
+   "options": [
+    "The train was cancelled immediately",
+    "Weekend trains plus a trial subsidised weekday bus",
+    "A new high-speed line",
+    "Free travel for nurses"
+   ],
+   "part": "reading",
+   "q": "What compromise was reached?"
+  },
+  {
+   "answer": 2,
+   "explain": "Không ai tuyên bố thắng tuyệt đối gợi ý thỏa hiệp cân bằng.",
+   "options": [
+    "Passengers gave up",
+    "The company won completely",
+    "The compromise was balanced",
+    "The meeting failed"
+   ],
+   "part": "reading",
+   "q": "What does 'nobody claimed total victory' suggest?"
+  },
+  {
+   "answer": 0,
+   "explain": "Giá trị dịch vụ không chỉ đọc từ doanh số vé.",
+   "options": [
+    "Value cannot be read from ticket sales alone",
+    "Companies should ignore losses",
+    "Nostalgia decides policy",
+    "Old services should always be kept"
+   ],
+   "part": "reading",
+   "q": "Which statement best matches the writer's view?"
+  }
+ ],
+ "reading": {
+  "paragraphs": [
+   "When the railway announced that the night train to Hue would be withdrawn, the reaction surprised even the company. Commuters who had complained about the train for years — its slow pace, its rattling carriages, its habit of arriving whenever it pleased — suddenly defended it like a member of the family. A petition gathered thousands of signatures in a week. The company, which had expected relief, found itself facing something closer to grief.",
+   "The numbers, admittedly, were on the company's side. Passenger counts had fallen for a decade, and each departure lost money that could have repaired track elsewhere. By the same token, however, the passengers who remained were not tourists choosing between comforts. They were nurses travelling to early shifts, students returning home with bags of rice, and elderly couples visiting grandchildren. For them, the alternative was not a faster train; it was a bus journey twice as long, or no journey at all.",
+   "A local journalist weighed up the evidence in a series of articles that refused easy villains. The company was not heartless; the passengers were not nostalgic fools. She conceded that keeping every old service forever was impossible, but she countered the argument that a route's value could be read from its ticket sales alone. Some services, she wrote, are infrastructure for a way of life, and their worth appears in hospital shifts filled and family visits made, not in a spreadsheet.",
+   "In the end, the company compromised: the train would run on weekends and holidays, when demand was highest, and a subsidised bus would cover weekday nights for a trial year. Nobody claimed total victory, which regular passengers took as a good sign. On the last weekday departure, the conductor was given flowers by a group of nurses. The train left eleven minutes late. Nobody minded. Some things, the journalist wrote, are worth arriving slowly for."
+  ],
+  "title": "The night train to Hue"
+ },
+ "subtitle": "15 câu — 5 ngữ pháp, 5 từ vựng/collocation, 5 đọc hiểu. Đạt 12/15 (80%) trở lên mới đủ điều kiện nhận chứng chỉ.",
+ "title": "Bài kiểm tra cuối cấp C2"
+}

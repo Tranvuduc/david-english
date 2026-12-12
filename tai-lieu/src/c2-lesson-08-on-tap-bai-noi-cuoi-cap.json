@@ -1,0 +1,362 @@
+{
+ "common_mistakes": [
+  "Nhồi mọi cấu trúc vào một bài nói: chọn một câu chẻ, một nhượng bộ, một khẳng định qualify — ít mà đúng chỗ.",
+  "Chạy quá giờ: keep to time là tôn trọng khán giả; luyện với đồng hồ và cắt ý phụ trước.",
+  "Trả lời câu hỏi khó bằng khẳng định tuyệt đối: hãy qualify và concede điểm đúng trước khi counter.",
+  "Kết thúc bằng xin lỗi: thay bằng closing remark và call to action rõ ràng."
+ ],
+ "grammar": [
+  {
+   "examples": [
+    "By the end of this course, you will have given a final talk. — Đến cuối khóa, bạn sẽ đã trình bày bài nói cuối cấp.",
+    "This time next year, I will be negotiating in English. — Giờ này năm sau, tôi sẽ đang đàm phán bằng tiếng Anh.",
+    "In ten years, the market will have changed beyond recognition. — Trong mười năm, thị trường sẽ đã thay đổi không nhận ra."
+   ],
+   "explain": "By June, I will have finished the course. This time next year, I will be using English daily. Hai thì này giúp bài nói kết thúc hướng về tương lai thay vì chỉ tổng kết quá khứ.",
+   "title": "8.1 Tương lai hoàn thành và tương lai tiếp diễn: nhìn về phía trước"
+  },
+  {
+   "examples": [
+    "The evidence is mixed; nevertheless, a decision is needed. — Bằng chứng trái chiều; tuy vậy, vẫn cần một quyết định.",
+    "Costs rose sharply; consequently, the project was paused. — Chi phí tăng mạnh; do đó dự án bị tạm dừng.",
+    "Admittedly, the sample was small. — Phải thừa nhận, mẫu khá nhỏ."
+   ],
+   "explain": "Nevertheless (tuy vậy), consequently (do đó), in other words (nói cách khác), admittedly (phải thừa nhận) nối các mạch lập luận ở cấp C2. Mỗi marker một chức năng: đừng dùng nevertheless khi cần consequently.",
+   "title": "8.2 Discourse markers nâng cao: nevertheless, consequently, in other words"
+  },
+  {
+   "examples": [
+    "Rarely has one headline misled so many. — Hiếm khi một headline đánh lừa nhiều người đến vậy.",
+    "What I am asking for is one accurate sentence. — Điều tôi đề nghị là một câu chính xác."
+   ],
+   "explain": "Bài nói cuối cấp nên dùng có chọn lọc: một câu đảo ngữ hoặc câu chẻ ở điểm nhấn, một nhượng bộ thật, một khẳng định đã qualify. Ít mà đúng chỗ hơn nhiều mà rối.",
+   "title": "8.3 Ôn cấu trúc then chốt của cấp: đảo ngữ, câu chẻ, nhượng bộ"
+  }
+ ],
+ "lesson_no": 8,
+ "level": "C2",
+ "objectives": [
+  "Tổng hợp collocation và cấu trúc của bảy bài trước vào một bài nói mạch lạc.",
+  "Signpost, field questions và think on your feet khi bị hỏi bất ngờ.",
+  "Dùng thì tương lai hoàn thành và discourse markers để nói về kế hoạch và tổng kết.",
+  "Trình bày bài nói cuối cấp 3–4 phút và tự đánh giá theo tiêu chí rõ ràng."
+ ],
+ "pronunciation": {
+  "examples": [
+   "Let me sum up the KEY points. (ngừng)",
+   "That said — and I concede the pressure journalists face — accuracy matters.",
+   "By June, I will have FINISHED the course."
+  ],
+  "explain": "Bài nói cuối cấp cần nhịp thở theo cấu trúc: ngừng giữa các phần signpost, chậm lại ở closing remark. Khi field questions, ngừng 2 giây trước khi trả lời — sự im lặng ngắn nghe như suy nghĩ, không phải lúng túng."
+ },
+ "quiz": [
+  {
+   "answer": 1,
+   "explain": "By + mốc tương lai + will have + V3 là tương lai hoàn thành.",
+   "options": [
+    "finishing will",
+    "will have finished",
+    "will finish yesterday",
+    "have finish"
+   ],
+   "q": "Choose the correct future perfect: 'By June, I ___ the course.'"
+  },
+  {
+   "answer": 3,
+   "explain": "Nevertheless = tuy vậy, nối ý đối lập.",
+   "options": [
+    "consequently of",
+    "in other words of",
+    "admittedly of",
+    "nevertheless"
+   ],
+   "q": "Choose the correct marker: 'The evidence is mixed; ___, we must decide.'"
+  },
+  {
+   "answer": 0,
+   "explain": "Field questions = tiếp nhận và trả lời câu hỏi của khán giả.",
+   "options": [
+    "Handle questions from an audience",
+    "Avoid all questions",
+    "Write questions down",
+    "Ask questions in a field"
+   ],
+   "q": "What does 'field questions' mean?"
+  },
+  {
+   "answer": 2,
+   "explain": "Wrap up = gói lại, kết thúc bài nói.",
+   "options": [
+    "think on feet",
+    "take the floor",
+    "wrap up",
+    "keep to time"
+   ],
+   "q": "Choose the best phrase: 'Let me ___ with one final request.'"
+  },
+  {
+   "answer": 3,
+   "explain": "Suggest + modest effect là khẳng định đúng mức bằng chứng.",
+   "options": [
+    "Everyone knows it is true.",
+    "It is certainly always so.",
+    "This proves everything.",
+    "The findings suggest a modest effect."
+   ],
+   "q": "Which sentence qualifies a claim correctly?"
+  },
+  {
+   "answer": 1,
+   "explain": "Consequently = do đó, chỉ hệ quả.",
+   "options": [
+    "nevertheless",
+    "consequently",
+    "admittedly",
+    "in other words"
+   ],
+   "q": "Choose the correct marker: 'Costs rose; ___, the project was paused.'"
+  },
+  {
+   "answer": 2,
+   "explain": "Think on your feet = ứng biến nhanh trước tình huống bất ngờ.",
+   "options": [
+    "Memorise a script",
+    "Stand while speaking",
+    "React quickly and well to the unexpected",
+    "Walk during a talk"
+   ],
+   "q": "What does 'think on your feet' mean?"
+  },
+  {
+   "answer": 0,
+   "explain": "Tie the threads together = kết nối các mạch ý.",
+   "options": [
+    "tied",
+    "fielded",
+    "wrapped",
+    "took"
+   ],
+   "q": "Choose the best phrase: 'Her closing ___ the threads together.'"
+  }
+ ],
+ "reading": {
+  "paragraphs": [
+   "On the last evening of the course, each student had to take the floor for four minutes. The topic was free; the standards were not. They had to signpost their talk, qualify their claims, concede a point to an imaginary opponent, and finish with a call to action. Then the class would field questions — kindly, but without mercy for vague answers. It was everything the course had taught, in one small performance.",
+   "Mai spoke about research headlines. She opened with a rhetorical question, weighed up the evidence from a study she had read, and conceded that journalists work under real pressure. That said, she argued, a headline that overstates a finding is not a small sin; it teaches the public to distrust science itself. She kept to time, drove her point home with one cleft sentence, and wrapped up with a request: read past the headline, every time.",
+   "The questions were the hardest part. Asked whether she would ban sensational headlines, Mai had to think on her feet. She paused, smiled, and answered with the course's favourite move: a qualified claim. 'I would not ban them,' she said. 'I would require one accurate sentence beneath them.' The room laughed — dry wit, delivered deadpan — and then nodded. She had not merely survived the question; she had used it.",
+   "By the end of the evening, nobody sounded like a textbook. They sounded like themselves, with better tools: precise claims, honest concessions, structures that carried weight. A final talk is not a performance of perfection. It is proof that the language now works under pressure — in a meeting, in a negotiation, in front of a room that is listening. That is what C2 means: not more words, but more judgement about the words you choose."
+  ],
+  "questions": [
+   "What four things did each final talk have to include?",
+   "How did Mai handle the unexpected question?",
+   "What does the writer say C2 really means?"
+  ],
+  "title": "Eight lessons, one voice"
+ },
+ "review_check": {
+  "intro": "Ôn lại bài 7 (văn bản phức tạp) và bài 8 (ôn tập và bài nói cuối cấp), đồng thời chạm lại cấu trúc then chốt của cấp. Mười câu mới.",
+  "questions": [
+   {
+    "answer": 2,
+    "explain": "In accordance with = theo đúng quy định/chỉ số.",
+    "options": [
+     "liable for of",
+     "behalf of",
+     "in accordance with",
+     "subject of"
+    ],
+    "q": "Choose the correct phrase: 'The rent is reviewed ___ the index in Appendix C.'"
+   },
+   {
+    "answer": 0,
+    "explain": "Be liable for = chịu trách nhiệm pháp lý/tài chính.",
+    "options": [
+     "Be legally/financially responsible for",
+     "Be allowed to",
+     "Be interested in",
+     "Be late for"
+    ],
+    "q": "What does 'be liable for' mean?"
+   },
+   {
+    "answer": 2,
+    "explain": "By + mốc tương lai + will have + V3.",
+    "options": [
+     "have change",
+     "changing will",
+     "will have changed",
+     "changes yesterday"
+    ],
+    "q": "Choose the correct future perfect: 'By 2030, the market ___ beyond recognition.'"
+   },
+   {
+    "answer": 0,
+    "explain": "Keep to time = giữ đúng thời lượng.",
+    "options": [
+     "keep to time",
+     "take the floor",
+     "tie threads",
+     "field questions"
+    ],
+    "q": "Choose the best phrase: 'Please ___; the next speaker is waiting.'"
+   },
+   {
+    "answer": 3,
+    "explain": "Fees paid in advance = fees which are paid in advance.",
+    "options": [
+     "Fees paying in advance are not refundable yesterday.",
+     "Fees pay advance not refundable.",
+     "Paid fees advance refundable not.",
+     "Fees paid in advance are not refundable."
+    ],
+    "q": "Which sentence has a correct reduced clause?"
+   },
+   {
+    "answer": 1,
+    "explain": "Admittedly mở đầu một nhượng bộ thành thật.",
+    "options": [
+     "Nevertheless of",
+     "Admittedly",
+     "Consequently",
+     "In other words"
+    ],
+    "q": "Choose the correct marker: '___, the sample was small, but the method was sound.'"
+   },
+   {
+    "answer": 0,
+    "explain": "Signpost giúp khán giả theo dõi cấu trúc bài nói.",
+    "options": [
+     "Signal the structure so listeners can follow",
+     "Speak without notes",
+     "End with a joke",
+     "Put up road signs"
+    ],
+    "q": "What does 'signpost a talk' mean?"
+   },
+   {
+    "answer": 2,
+    "explain": "Shall/must trong hợp đồng là nghĩa vụ.",
+    "options": [
+     "a question",
+     "permission",
+     "obligation",
+     "a prediction only"
+    ],
+    "q": "In a contract, 'shall pay' expresses…"
+   },
+   {
+    "answer": 1,
+    "explain": "Leave a lasting impression = để lại ấn tượng lâu dài.",
+    "options": [
+     "to time",
+     "a lasting impression",
+     "a closing remark of",
+     "the floor"
+    ],
+    "q": "Choose the best phrase: 'One honest story can leave ___.'"
+   },
+   {
+    "answer": 3,
+    "explain": "Granted that + mệnh đề là nhượng bộ chuẩn.",
+    "options": [
+     "Albeit costs matter, accuracy matters.",
+     "Despite of costs, accuracy matters.",
+     "Much as costs, accuracy matters.",
+     "Granted that costs matter, accuracy matters more."
+    ],
+    "q": "Choose the correct concession for a final talk."
+   }
+  ],
+  "title": "Review & Check — Ôn tập sau bài 8"
+ },
+ "slug": "on-tap-bai-noi-cuoi-cap",
+ "speaking": {
+  "scenario": "Bạn take the floor trong 3–4 phút về một chủ đề bạn quan tâm. Bài nói phải có signposting, một nhượng bộ, một khẳng định đã qualify và call to action; sau đó field hai câu hỏi.",
+  "steps": [
+   "Mở đầu bằng câu hỏi tu từ hoặc câu chuyện ngắn; signpost cấu trúc.",
+   "Trình bày hai đến ba ý, mỗi ý một collocation của cấp C2.",
+   "Nhượng bộ một điểm của phía đối lập rồi counter lịch sự.",
+   "Wrap up bằng call to action, keep to time, rồi field questions."
+  ],
+  "title": "Bài nói cuối cấp: bốn phút của bạn"
+ },
+ "subtitle": "Bài 8 — Trình độ C2: tổng hợp toàn cấp C2 vào một bài nói hoàn chỉnh: cấu trúc rõ, ngôn ngữ chính xác, kết thúc đáng nhớ.",
+ "title": "Ôn tập và bài nói cuối cấp",
+ "title_en": "Review and Final Talk",
+ "vocabulary": [
+  {
+   "ex": "Signpost your talk so listeners can follow.",
+   "ipa": "ˈsaɪnpoʊst ə tɔːk",
+   "pos": "cụm từ",
+   "vi": "dẫn dắt cấu trúc bài nói rõ ràng",
+   "word": "signpost a talk"
+  },
+  {
+   "ex": "Sum up the key points before you finish.",
+   "ipa": "sʌm ʌp ðə kiː pɔɪnts",
+   "pos": "cụm từ",
+   "vi": "tóm tắt các ý chính",
+   "word": "sum up the key points"
+  },
+  {
+   "ex": "Her closing tied the threads together neatly.",
+   "ipa": "taɪ ðə θredz təˈɡeðər",
+   "pos": "cụm từ",
+   "vi": "kết nối các mạch ý lại với nhau",
+   "word": "tie the threads together"
+  },
+  {
+   "ex": "He fielded questions for ten minutes.",
+   "ipa": "fiːld ˈkwestʃənz",
+   "pos": "cụm từ",
+   "vi": "tiếp nhận và trả lời câu hỏi (khán giả)",
+   "word": "field questions"
+  },
+  {
+   "ex": "A good speaker can think on her feet.",
+   "ipa": "θɪŋk ɑːn jɔːr fiːt",
+   "pos": "cụm từ",
+   "vi": "ứng biến nhanh khi bị hỏi bất ngờ",
+   "word": "think on your feet"
+  },
+  {
+   "ex": "Keep to time; the next speaker is waiting.",
+   "ipa": "kiːp tuː taɪm",
+   "pos": "cụm từ",
+   "vi": "giữ đúng thời lượng cho phép",
+   "word": "keep to time"
+  },
+  {
+   "ex": "One honest story leaves a lasting impression.",
+   "ipa": "liːv ə ˈlæstɪŋ ɪmˈpreʃn",
+   "pos": "cụm từ",
+   "vi": "để lại ấn tượng lâu dài",
+   "word": "leave a lasting impression"
+  },
+  {
+   "ex": "Her closing remark quoted her grandmother.",
+   "ipa": "ə ˈkloʊzɪŋ rɪˈmɑːrk",
+   "pos": "cụm từ",
+   "vi": "lời kết, nhận xét kết thúc",
+   "word": "a closing remark"
+  },
+  {
+   "ex": "Let me wrap up with one request.",
+   "ipa": "ræp ʌp",
+   "pos": "cụm động từ",
+   "vi": "kết thúc, gói lại bài nói/cuộc họp",
+   "word": "wrap up"
+  },
+  {
+   "ex": "When she took the floor, the room quietened.",
+   "ipa": "teɪk ðə flɔːr",
+   "pos": "cụm từ",
+   "vi": "đứng lên phát biểu trước tập thể",
+   "word": "take the floor"
+  }
+ ],
+ "writing": {
+  "starter": "When did a headline last mislead you? Tonight I want to argue one small thing: that accuracy is not the enemy of a good story…",
+  "task": "Viết dàn ý chi tiết + đoạn mở đầu và closing remark (tổng 5–8 câu) cho bài nói cuối cấp của bạn. Ghi rõ chỗ bạn sẽ pause for effect và câu bạn dùng để tie the threads together."
+ }
+}

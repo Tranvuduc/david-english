@@ -14,7 +14,7 @@
   var KEY = 'de-progress-v1';
 
   /* Thứ tự học thật: A1 Bài 1–5 → A2 Bài 1–5 → B1 Bài 1–12 → B2 Bài 1–6
-     → C1 Bài 1–8. Đường dẫn + tên bài lấy từ tai-lieu/src/*.json (không bịa slug). */
+     → C1 Bài 1–8 → C2 Bài 1–8. Đường dẫn + tên bài lấy từ tai-lieu/src/*.json (không bịa slug). */
   var LESSON_ORDER = [
     { path: '/hoc/a1/chao-hoi-gioi-thieu.html', title: 'Chào hỏi và giới thiệu bản thân', level: 'a1' },
     { path: '/hoc/a1/so-dem-ngay-gio.html', title: 'Số đếm, ngày và giờ', level: 'a1' },
@@ -51,10 +51,18 @@
     { path: '/hoc/c1/thay-doi-trong-cong-ty.html', title: 'Thay đổi trong công ty', level: 'c1' },
     { path: '/hoc/c1/van-hoa-va-truyen-thong.html', title: 'Văn hóa và truyền thông', level: 'c1' },
     { path: '/hoc/c1/tien-bac-va-tuong-lai.html', title: 'Tiền bạc và tương lai', level: 'c1' },
-    { path: '/hoc/c1/on-tap-thuyet-trinh-cuoi-cap.html', title: 'Ôn tập + thuyết trình cuối cấp', level: 'c1' }
+    { path: '/hoc/c1/on-tap-thuyet-trinh-cuoi-cap.html', title: 'Ôn tập + thuyết trình cuối cấp', level: 'c1' },
+    { path: '/hoc/c2/viet-hoc-thuat-chinh-xac.html', title: 'Viết học thuật chính xác', level: 'c2' },
+    { path: '/hoc/c2/tranh-luan-tinh-te.html', title: 'Tranh luận tinh tế', level: 'c2' },
+    { path: '/hoc/c2/hai-huoc-cham-biem-va-ham-y.html', title: 'Hài hước, châm biếm và hàm ý', level: 'c2' },
+    { path: '/hoc/c2/nghien-cuu-va-bang-chung.html', title: 'Nghiên cứu và bằng chứng', level: 'c2' },
+    { path: '/hoc/c2/dam-phan-cap-cao.html', title: 'Đàm phán cấp cao', level: 'c2' },
+    { path: '/hoc/c2/dien-thuyet-truoc-dam-dong.html', title: 'Diễn thuyết trước đám đông', level: 'c2' },
+    { path: '/hoc/c2/van-ban-phuc-tap.html', title: 'Văn bản phức tạp', level: 'c2' },
+    { path: '/hoc/c2/on-tap-bai-noi-cuoi-cap.html', title: 'Ôn tập và bài nói cuối cấp', level: 'c2' }
   ];
-  var TOTAL = LESSON_ORDER.length; /* 36 */
-  var LEVEL_TOTALS = { a1: 5, a2: 5, b1: 12, b2: 6, c1: 8 };
+  var TOTAL = LESSON_ORDER.length; /* 44 */
+  var LEVEL_TOTALS = { a1: 5, a2: 5, b1: 12, b2: 6, c1: 8, c2: 8 };
 
   function emptyState() {
     return { done: [], words: {}, streak: { last: null, days: 0 } };
@@ -169,7 +177,7 @@
 
   function getStats() {
     var state = load();
-    var perLevel = { a1: 0, a2: 0, b1: 0, b2: 0, c1: 0 };
+    var perLevel = { a1: 0, a2: 0, b1: 0, b2: 0, c1: 0, c2: 0 };
     var totalDone = 0;
     LESSON_ORDER.forEach(function (lesson) {
       if (state.done.indexOf(lesson.path) !== -1) {
@@ -235,7 +243,8 @@
       + ' · A2 ' + stats.perLevel.a2 + '/' + LEVEL_TOTALS.a2
       + ' · B1 ' + stats.perLevel.b1 + '/' + LEVEL_TOTALS.b1
       + ' · B2 ' + stats.perLevel.b2 + '/' + LEVEL_TOTALS.b2
-      + ' · C1 ' + stats.perLevel.c1 + '/' + LEVEL_TOTALS.c1 + '</p>';
+      + ' · C1 ' + stats.perLevel.c1 + '/' + LEVEL_TOTALS.c1
+      + ' · C2 ' + stats.perLevel.c2 + '/' + LEVEL_TOTALS.c2 + '</p>';
     var pct = Math.round(stats.totalDone / TOTAL * 100);
     html += '<div class="de-progress-bar" role="progressbar" aria-valuenow="'
       + stats.totalDone + '" aria-valuemin="0" aria-valuemax="' + TOTAL

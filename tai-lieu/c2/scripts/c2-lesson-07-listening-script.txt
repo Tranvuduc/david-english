@@ -1,0 +1,9 @@
+Narrator: When Duc's small company signed a contract with a large software provider, the sales presentation had promised flexibility, support and partnership. The contract, all forty pages of it, promised something slightly different. Duc read the fine print slowly, the way he had been taught: find the main verb, ask who must do what, and watch for the small phrases that switch obligations on and off.
+Friend: What did he find?
+Narrator: The price was subject to annual review, with no upper limit. Support was provided 'in accordance with the service levels set out in Appendix D', which turned out to mean email replies within five working days. In the event of a system failure, his company was liable for its own losses, notwithstanding the sales team's talk of partnership. Prior to signing, Duc wrote down every duty the contract imposed on his side.
+Friend: Did he refuse to sign?
+Narrator: No, but he negotiated with regard to three clauses. He asked for a cap on annual increases, faster support for critical failures, and a right to terminate the agreement if the service failed twice in one quarter. The provider's lawyer, signing on behalf of a company that wanted the deal, accepted two of the three requests and improved the third.
+Friend: So the fine print was not the enemy?
+Narrator: Exactly. The fine print was simply where the real agreement lived. Duc still tells his team that a contract is not a celebration document; it is a map of risks. The reader who can unpack a dense sentence knows which risks are theirs before signing. The reader who skips page forty learns the same lesson later, at a much higher price.
+Friend: What should a small company check first?
+Narrator: Check what the price will be subject to, who will be liable for failures, and how either side can terminate an agreement. Those three answers tell you more than any sales presentation ever will.

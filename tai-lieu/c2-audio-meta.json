@@ -1,0 +1,170 @@
+{
+ "c2-lesson-01-viet-hoc-thuat-chinh-xac.json": {
+  "audio": "tai-lieu/c2/audio/c2-lesson-01-listening.mp3",
+  "script": "tai-lieu/c2/scripts/c2-lesson-01-listening-script.txt",
+  "duration_secs": 119.28,
+  "words": 309,
+  "wpm": 155,
+  "questions": [
+   {
+    "q": "What word did Phong's manager circle, and why?",
+    "a": "She circled 'proves', because thirty interviews in one city could not prove a universal claim about all customers."
+   },
+   {
+    "q": "How did Phong rewrite his final sentence?",
+    "a": "He qualified the claim: the interviews suggest that many users in this sample found the payment screen confusing."
+   },
+   {
+    "q": "What happened after the company redesigned the screen?",
+    "a": "Complaints fell within a month."
+   }
+  ]
+ },
+ "c2-lesson-02-tranh-luan-tinh-te.json": {
+  "audio": "tai-lieu/c2/audio/c2-lesson-02-listening.mp3",
+  "script": "tai-lieu/c2/scripts/c2-lesson-02-listening-script.txt",
+  "duration_secs": 119.12,
+  "words": 315,
+  "wpm": 159,
+  "questions": [
+   {
+    "q": "What rule did Mr Ba suggest for the second meeting?",
+    "a": "Before countering an argument, each person must state the other side's strongest point fairly."
+   },
+   {
+    "q": "What did each side concede?",
+    "a": "The developer conceded the market fed half the street and elderly residents could not walk to the supermarket; a stallholder admitted delivery trucks blocked the road dangerously."
+   },
+   {
+    "q": "What compromise was chosen?",
+    "a": "The market would move into a rebuilt hall on the same street, with a small car park behind it and delivery hours before dawn."
+   }
+  ]
+ },
+ "c2-lesson-03-hai-huoc-cham-biem-va-ham-y.json": {
+  "audio": "tai-lieu/c2/audio/c2-lesson-03-listening.mp3",
+  "script": "tai-lieu/c2/scripts/c2-lesson-03-listening-script.txt",
+  "duration_secs": 124.92,
+  "words": 332,
+  "wpm": 159,
+  "questions": [
+   {
+    "q": "Why did Trang check the window when her manager said 'Lovely weather again'?",
+    "a": "She had taken the remark at face value and did not yet realise it was irony meaning the opposite."
+   },
+   {
+    "q": "What did Trang learn about dry wit in the office?",
+    "a": "The funniest people rarely laughed at their own jokes; deadpan delivery and understatement let the contrast do the work."
+   },
+   {
+    "q": "What kind of jokes did Trang make herself?",
+    "a": "She poked fun at shared frustrations and at herself, such as her lost badge, which became a running joke."
+   }
+  ]
+ },
+ "c2-lesson-04-nghien-cuu-va-bang-chung.json": {
+  "audio": "tai-lieu/c2/audio/c2-lesson-04-listening.mp3",
+  "script": "tai-lieu/c2/scripts/c2-lesson-04-listening-script.txt",
+  "duration_secs": 125.32,
+  "words": 321,
+  "wpm": 154,
+  "questions": [
+   {
+    "q": "Why did Linh read the study instead of trusting the headline?",
+    "a": "Because a headline is only an advertisement for evidence; she wanted the method and limits."
+   },
+   {
+    "q": "What were two weaknesses of the study?",
+    "a": "The sample of sixty university students in one city was not representative, and the napping group had also slept better the night before, a confounding factor; the margin of error was also wide."
+   },
+   {
+    "q": "What did Linh change in her teaching?",
+    "a": "She kept her timetable but stopped scheduling tests immediately after lunch, and told students no causal link had been proven."
+   }
+  ]
+ },
+ "c2-lesson-05-dam-phan-cap-cao.json": {
+  "audio": "tai-lieu/c2/audio/c2-lesson-05-listening.mp3",
+  "script": "tai-lieu/c2/scripts/c2-lesson-05-listening-script.txt",
+  "duration_secs": 123.52,
+  "words": 327,
+  "wpm": 159,
+  "questions": [
+   {
+    "q": "What was the sticking point in the negotiation?",
+    "a": "Whose family name would appear on the new brand, a question of honour for both families."
+   },
+   {
+    "q": "What did the mediator ask each side privately?",
+    "a": "What their red line was, and what they could trade off."
+   },
+   {
+    "q": "How was the brand name finally settled?",
+    "a": "The brand would carry both names, Vietnamese first in Vietnam and Thai first in Thailand."
+   }
+  ]
+ },
+ "c2-lesson-06-dien-thuyet-truoc-dam-dong.json": {
+  "audio": "tai-lieu/c2/audio/c2-lesson-06-listening.mp3",
+  "script": "tai-lieu/c2/scripts/c2-lesson-06-listening-script.txt",
+  "duration_secs": 123.48,
+  "words": 316,
+  "wpm": 154,
+  "questions": [
+   {
+    "q": "How did Hoa open her keynote?",
+    "a": "With no slide and one rhetorical question: 'When did a student last teach you something?', followed by a pause for effect."
+   },
+   {
+    "q": "How did she signpost the talk?",
+    "a": "In one sentence: three students, three lessons, one request."
+   },
+   {
+    "q": "What was her call to action?",
+    "a": "This week, learn one new thing about one quiet student."
+   }
+  ]
+ },
+ "c2-lesson-07-van-ban-phuc-tap.json": {
+  "audio": "tai-lieu/c2/audio/c2-lesson-07-listening.mp3",
+  "script": "tai-lieu/c2/scripts/c2-lesson-07-listening-script.txt",
+  "duration_secs": 120.2,
+  "words": 316,
+  "wpm": 158,
+  "questions": [
+   {
+    "q": "How did Duc read the contract?",
+    "a": "Slowly: he found the main verb in each sentence, asked who must do what, and watched for phrases that switch obligations on and off."
+   },
+   {
+    "q": "What three changes did he negotiate?",
+    "a": "A cap on annual price increases, faster support for critical failures, and a right to terminate the agreement if the service failed twice in one quarter."
+   },
+   {
+    "q": "What lesson does Duc teach his team?",
+    "a": "A contract is a map of risks, and the fine print is where the real agreement lives."
+   }
+  ]
+ },
+ "c2-lesson-08-on-tap-bai-noi-cuoi-cap.json": {
+  "audio": "tai-lieu/c2/audio/c2-lesson-08-listening.mp3",
+  "script": "tai-lieu/c2/scripts/c2-lesson-08-listening-script.txt",
+  "duration_secs": 119.24,
+  "words": 319,
+  "wpm": 161,
+  "questions": [
+   {
+    "q": "What four standards did each final talk have to meet?",
+    "a": "Signpost the talk, qualify claims, concede a point to the other side, and finish with a call to action."
+   },
+   {
+    "q": "How did Nam answer the question about banning headlines?",
+    "a": "He said he would not ban them, but would require one accurate sentence underneath."
+   },
+   {
+    "q": "What does the narrator say the real goal of this level is?",
+    "a": "More judgement about words: knowing when to concede, qualify, pause, and stand your ground."
+   }
+  ]
+ }
+}
