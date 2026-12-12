@@ -332,9 +332,10 @@ const AI_SITE_SECTIONS = [
     "note": "hướng dẫn học, chưa có bài học theo bài"
   },
   {
-    "name": "Kế hoạch học",
-    "url": "/ke-hoach-hoc.html",
-    "status": "available"
+    "name": "Lộ trình học (bắt đầu ở đây)",
+    "url": "/lo-trinh.html",
+    "status": "available",
+    "note": "trang bắt đầu duy nhất: kiểm tra trình độ, bắt đầu đúng cấp, thứ tự học A1-C1 và theo dõi tiến độ"
   },
   {
     "name": "Học với David (học 1 kèm 1)",
@@ -368,9 +369,15 @@ const AI_SITE_SECTIONS = [
     "status": "available"
   },
   {
-    "name": "Tài nguyên miễn phí",
-    "url": "/tai-nguyen.html",
+    "name": "Sách học & tài nguyên miễn phí",
+    "url": "/sach/",
     "status": "available"
+  },
+  {
+    "name": "Sổ tay lỗi sai",
+    "url": "/so-tay-loi-sai.html",
+    "status": "available",
+    "note": "câu trả lời sai trong bài tập được lưu trên trình duyệt để ôn lại"
   },
   {
     "name": "Sách học",

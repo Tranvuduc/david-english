@@ -75,6 +75,29 @@
         return;
       }
       saveQuiz(level, score, total);
+      /* Phase 1: ghi câu sai vào sổ tay lỗi sai + tính chuỗi ngày học. */
+      if (window.DEMistakes) {
+        window.DEMistakes.touchStreak();
+        for (var j = 0; j < questions.length; j++) {
+          var qq = questions[j];
+          var corr = parseInt(qq.getAttribute('data-answer'), 10);
+          var chk = qq.querySelector('input[type="radio"]:checked');
+          var qText = (qq.querySelector('p') || {}).textContent || '';
+          var labels = qq.querySelectorAll('label');
+          var corrText = labels[corr] ? labels[corr].textContent.trim() : '';
+          if (chk && parseInt(chk.value, 10) !== corr) {
+            window.DEMistakes.record({
+              q: qText.trim(),
+              chosen: labels[parseInt(chk.value, 10)] ? labels[parseInt(chk.value, 10)].textContent.trim() : '',
+              correct: corrText,
+              lesson: location.pathname,
+              lessonTitle: document.querySelector('h1') ? document.querySelector('h1').textContent.trim() : document.title
+            });
+          } else if (chk) {
+            window.DEMistakes.clear(qText.trim(), location.pathname);
+          }
+        }
+      }
       var pct = Math.round(score / total * 100);
       var html = '<h3>Kết quả: ' + score + '/' + total + ' (' + pct + '%)</h3>';
       if (score >= pass) {
@@ -95,6 +118,9 @@
         html += '<p><strong>Chưa đạt.</strong> Bạn cần ít nhất ' + pass + '/' + total
           + ' (80%) để đủ điều kiện nhận chứng chỉ. Ôn lại các bài '
           + level.toUpperCase() + ' rồi làm lại — không giới hạn số lần làm.</p>';
+      }
+      if (score < total) {
+        html += '<p>Câu sai đã được ghi vào <a href="/so-tay-loi-sai.html">sổ tay lỗi sai</a> để bạn ôn lại.</p>';
       }
       result.innerHTML = html;
       result.scrollIntoView({ behavior: 'smooth', block: 'nearest' });

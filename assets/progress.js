@@ -181,6 +181,7 @@
       totalDone: totalDone,
       perLevel: perLevel,
       streakDays: state.streak.days || 0,
+      streakLast: state.streak.last || null,
       nextLesson: nextLesson()
     };
   }
@@ -241,6 +242,23 @@
       + '" aria-label="Tiến độ học"><i class="de-progress-fill" style="width:'
       + pct + '%"></i></div>';
     html += '<p>Chuỗi ngày học: ' + stats.streakDays + ' ngày</p>';
+    /* Bài học 5 phút hôm nay (Phase 1): một dòng gọn — chưa học hôm nay thì
+       gợi ý bài tiếp theo, học rồi thì ghi nhận. */
+    var today = todayStr(0);
+    if (stats.nextLesson && stats.streakLast !== today) {
+      html += '<p><strong>Bài học 5 phút hôm nay:</strong> <a href="'
+        + esc(stats.nextLesson.path) + '">'
+        + esc(stats.nextLesson.level.toUpperCase()) + ' — '
+        + esc(stats.nextLesson.title) + '</a> — học một phần, làm vài câu bài tập cũng tính chuỗi ngày.</p>';
+    } else if (stats.streakLast === today) {
+      html += '<p><strong>Hôm nay bạn đã học rồi</strong> — chuỗi ' + stats.streakDays + ' ngày. Mai quay lại học tiếp nhé.</p>';
+    }
+    try {
+      var mistakes = JSON.parse(localStorage.getItem('de-mistakes-v1') || '[]');
+      if (Array.isArray(mistakes) && mistakes.length) {
+        html += '<p><a href="/so-tay-loi-sai.html">Sổ tay lỗi sai: ' + mistakes.length + ' câu cần ôn lại →</a></p>';
+      }
+    } catch (e) { /* sổ tay hỏng thì bỏ qua */ }
     if (stats.nextLesson) {
       html += '<p><a class="btn-highlight" href="' + esc(stats.nextLesson.path) + '">Học tiếp: '
         + esc(stats.nextLesson.level.toUpperCase()) + ' — '
@@ -248,7 +266,7 @@
     } else {
       html += '<p>Bạn đã học xong tất cả ' + TOTAL + ' bài!</p>';
     }
-    html += '<p><a href="/ke-hoach-hoc.html">Xem kế hoạch học →</a></p>';
+    html += '<p><a href="/lo-trinh.html">Xem lộ trình học →</a></p>';
     for (var i = 0; i < boxes.length; i++) {
       boxes[i].innerHTML = html;
     }

@@ -362,11 +362,12 @@ tbody tr:nth-child(even) td { background: #f2f7f6; }
 }
 
 /* ==========================================================================
-   Thanh tab dưới cùng — chỉ hiện trên điện thoại (≤400px), 4 mục nav.
+   Thanh tab dưới cùng — hiện trên điện thoại/máy tính bảng nhỏ (≤720px),
+   4 mục nav (Phase 1: nới từ 400px để máy 401–720px cũng có tab).
    Footer đã chừa 96px ở cuối trên mobile nên tab không che nội dung.
    ========================================================================== */
 .tabbar { display: none; }
-@media (max-width: 400px) {
+@media (max-width: 720px) {
   .tabbar {
     display: flex; position: fixed; left: 0; right: 0; bottom: 0; z-index: 70;
     background: var(--card); border-top: 1px solid var(--line);
@@ -457,3 +458,22 @@ tbody tr:nth-child(even) td { background: #f2f7f6; }
   .tutor-trust { grid-template-columns: 1fr 1fr; }
   .tutor-cta { padding: 24px; }
 }
+
+/* ==========================================================================
+   Phase 1: skip link, câu hỏi bấm chọn được, sổ tay lỗi sai.
+   ========================================================================== */
+.skip-link {
+  position: absolute; left: -9999px; top: 0; z-index: 200;
+  background: var(--navy-dark, #093f3c); color: #fff;
+  padding: 10px 16px; border-radius: 0 0 10px 0; font-weight: 700;
+}
+.skip-link:focus { left: 0; }
+.de-quiz-opt { cursor: pointer; padding: 6px 10px; border-radius: 8px; }
+.de-quiz-opt:hover, .de-quiz-opt:focus-visible { background: var(--teal-soft, #e6f4f1); outline: 2px solid var(--navy, #0d5c57); }
+.de-quiz-right { background: #e2f2e4; border-radius: 8px; padding: 6px 10px; font-weight: 600; }
+.de-quiz-wrong { background: #fbe7e7; border-radius: 8px; padding: 6px 10px; }
+.de-notebook { padding-left: 22px; }
+.de-notebook-item { margin-bottom: 20px; }
+.de-notebook-wrong { color: #9b1c1c; }
+.de-notebook-right { color: #14532d; font-weight: 600; }
+.de-notebook-done { margin-left: 8px; }
