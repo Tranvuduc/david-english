@@ -1,0 +1,242 @@
+{
+ "slug": "moi-truong-song",
+ "title": "Môi trường sống",
+ "title_en": "The Place We Live",
+ "subtitle": "Bài 7 — Trình độ B1 tổng quát: so sánh thành phố và nông thôn, nói về môi trường bằng so sánh hơn và nhất.",
+ "lesson_no": 7,
+ "level": "B1",
+ "objectives": [
+  "Dùng so sánh hơn (bigger, more crowded) và so sánh nhất (the biggest).",
+  "Dùng some, any, much, many, a lot of, a few, a little đúng với danh từ.",
+  "Dùng 10 cụm từ về thành phố, nông thôn và môi trường.",
+  "So sánh nơi bạn sống với một nơi khác."
+ ],
+ "reading": {
+  "title": "City lights, village mornings",
+  "paragraphs": [
+   "Son grew up in a small village near the mountains. The air was clean, the roads were quiet, and everyone knew each other. Five years ago, he moved to Ho Chi Minh City for work. The city is bigger and busier than his village, and there are many more jobs, shops, and buses.",
+   "At first, Son loved city life. He could find any food at midnight, and his office was near a large park. But the city is also noisier and more crowded. In the morning, thousands of motorbikes fill the streets, and the air is often dirtier than in his village.",
+   "His sister still lives in the village. Her life is slower and cheaper. She grows some vegetables, keeps a few chickens, and drinks water from a clean well. But there are not many jobs for young people, and the nearest hospital is quite far.",
+   "Son visits home every two months. The village mornings are the most peaceful part of his life: birds sing, mist covers the fields, and his mother cooks breakfast slowly. \"The city gives me chances,\" he says. \"The village gives me rest. I need both.\"",
+   "Now Son tries to live in a greener way in the city. He uses a bus instead of a motorbike twice a week, carries a cloth bag, and does not waste water. He believes every person can do a little. A cleaner city is not only the government's job; it is also ours, in small choices every day. Small choices, repeated by many people in many streets, can slowly make a crowded city cleaner, quieter, and kinder for children and old people alike."
+  ],
+  "questions": [
+   "Why did Son move to the city?",
+   "What is life like for his sister in the village?",
+   "What does Son do to live in a greener way?"
+  ]
+ },
+ "vocabulary": [
+  {
+   "word": "fresh air",
+   "pos": "cụm từ",
+   "ipa": "freʃ er",
+   "vi": "không khí trong lành",
+   "ex": "Open the window and enjoy the fresh air."
+  },
+  {
+   "word": "traffic jam",
+   "pos": "cụm từ",
+   "ipa": "ˈtræfɪk dʒæm",
+   "vi": "kẹt xe",
+   "ex": "We were late because of a traffic jam."
+  },
+  {
+   "word": "public transport",
+   "pos": "cụm từ",
+   "ipa": "ˈpʌblɪk ˈtrænspɔːrt",
+   "vi": "giao thông công cộng",
+   "ex": "Public transport is cheaper than a taxi."
+  },
+  {
+   "word": "protect the environment",
+   "pos": "cụm từ",
+   "ipa": "prəˈtekt ði ɪnˈvaɪrənmənt",
+   "vi": "bảo vệ môi trường",
+   "ex": "Planting trees helps protect the environment."
+  },
+  {
+   "word": "throw away rubbish",
+   "pos": "cụm từ",
+   "ipa": "θroʊ əˈweɪ ˈrʌbɪʃ",
+   "vi": "vứt rác",
+   "ex": "Do not throw away rubbish in the river."
+  },
+  {
+   "word": "save water",
+   "pos": "cụm từ",
+   "ipa": "seɪv ˈwɔːtər",
+   "vi": "tiết kiệm nước",
+   "ex": "Turn off the tap to save water."
+  },
+  {
+   "word": "green space",
+   "pos": "cụm từ",
+   "ipa": "ɡriːn speɪs",
+   "vi": "không gian xanh",
+   "ex": "Parks are important green spaces in cities."
+  },
+  {
+   "word": "be crowded",
+   "pos": "cụm từ",
+   "ipa": "bi ˈkraʊdɪd",
+   "vi": "đông đúc",
+   "ex": "The market is crowded on Sunday."
+  },
+  {
+   "word": "quiet neighbourhood",
+   "pos": "cụm từ",
+   "ipa": "ˈkwaɪət ˈneɪbərhʊd",
+   "vi": "khu dân cư yên tĩnh",
+   "ex": "They live in a quiet neighbourhood."
+  },
+  {
+   "word": "plant a tree",
+   "pos": "cụm từ",
+   "ipa": "plænt ə triː",
+   "vi": "trồng cây",
+   "ex": "Each student will plant a tree this spring."
+  }
+ ],
+ "grammar": [
+  {
+   "title": "3.1 So sánh hơn và so sánh nhất",
+   "explain": "Tính từ ngắn: big–bigger–the biggest (gấp đôi phụ âm cuối), busy–busier–the busiest (y thành i). Tính từ dài: more crowded–the most crowded. Bất quy tắc: good–better–the best, bad–worse–the worst. So sánh hơn đi với than.",
+   "examples": [
+    "The city is bigger than my village. — Thành phố lớn hơn làng tôi.",
+    "Village mornings are the most peaceful. — Buổi sáng ở làng là yên bình nhất.",
+    "Public transport is cheaper than a taxi. — Giao thông công cộng rẻ hơn taxi.",
+    "This is the best park in the city. — Đây là công viên tốt nhất thành phố."
+   ]
+  },
+  {
+   "title": "3.2 Much, many, a few, a little, some, any",
+   "explain": "Many + danh từ đếm được số nhiều (many jobs); much + không đếm được (much water), thường trong câu phủ định/hỏi. A few = một vài (đếm được), a little = một ít (không đếm được). Some dùng câu khẳng định, any dùng câu hỏi/phủ định.",
+   "examples": [
+    "There are many more jobs in the city. — Ở thành phố có nhiều việc hơn.",
+    "She keeps a few chickens. — Cô ấy nuôi vài con gà.",
+    "Every person can do a little. — Mỗi người có thể làm một ít.",
+    "Are there any parks near your house? — Gần nhà bạn có công viên nào không?"
+   ]
+  }
+ ],
+ "pronunciation": {
+  "explain": "Âm /θ/ trong think, throw, healthy: đầu lưỡi chạm nhẹ răng trên, thổi hơi, không rung. Đừng đọc thành /t/ hay /s/. Luyện: throw away rubbish, think about the earth.",
+  "examples": [
+   "Think before you throw away rubbish.",
+   "Healthy trees give us fresh air.",
+   "Thank you for protecting the environment."
+  ]
+ },
+ "speaking": {
+  "title": "So sánh hai nơi (10 phút)",
+  "scenario": "So sánh nơi bạn đang sống với một thành phố hoặc vùng quê khác mà bạn biết.",
+  "steps": [
+   "Nói ba điểm khác nhau bằng so sánh hơn (bigger, quieter, more crowded...).",
+   "Nói điều tốt nhất của mỗi nơi bằng so sánh nhất.",
+   "Nói lượng: many/much/a few/a little về việc làm, cây xanh, xe cộ.",
+   "Kết luận: bạn muốn sống ở đâu trong mười năm tới, vì sao?"
+  ]
+ },
+ "writing": {
+  "task": "Viết 5–8 câu so sánh hai nơi bạn biết. Dùng ít nhất 3 câu so sánh hơn, 1 câu so sánh nhất và 2 cụm từ trong bài.",
+  "starter": "I live in... It is bigger and busier than..."
+ },
+ "quiz": [
+  {
+   "q": "The city is ___ than my village.",
+   "options": [
+    "biggest",
+    "big",
+    "bigger",
+    "more big"
+   ],
+   "answer": 2,
+   "explain": "So sánh hơn tính từ ngắn: bigger."
+  },
+  {
+   "q": "This is ___ park in the city.",
+   "options": [
+    "more good",
+    "good",
+    "better",
+    "the best"
+   ],
+   "answer": 3,
+   "explain": "So sánh nhất của good là the best."
+  },
+  {
+   "q": "There are not ___ jobs in the village.",
+   "options": [
+    "a little",
+    "many",
+    "much",
+    "some water"
+   ],
+   "answer": 1,
+   "explain": "Jobs đếm được: many."
+  },
+  {
+   "q": "\"Traffic jam\" nghĩa là gì?",
+   "options": [
+    "Đèn giao thông",
+    "Kẹt xe",
+    "Tai nạn",
+    "Đường cao tốc"
+   ],
+   "answer": 1,
+   "explain": "Traffic jam = kẹt xe."
+  },
+  {
+   "q": "She keeps ___ chickens and grows some vegetables.",
+   "options": [
+    "a few",
+    "much",
+    "a little",
+    "any water"
+   ],
+   "answer": 0,
+   "explain": "Chickens đếm được: a few."
+  },
+  {
+   "q": "City life is ___ than village life.",
+   "options": [
+    "crowdeder",
+    "crowded than",
+    "most crowded than",
+    "more crowded"
+   ],
+   "answer": 3,
+   "explain": "Tính từ dài: more crowded."
+  },
+  {
+   "q": "Are there ___ green spaces near your house?",
+   "options": [
+    "much",
+    "a little",
+    "any",
+    "some"
+   ],
+   "answer": 2,
+   "explain": "Câu hỏi dùng any."
+  },
+  {
+   "q": "\"Save water\" nghĩa là gì?",
+   "options": [
+    "Tiết kiệm nước",
+    "Đổ nước",
+    "Uống nước",
+    "Mua nước"
+   ],
+   "answer": 0,
+   "explain": "Save water = tiết kiệm nước."
+  }
+ ],
+ "common_mistakes": [
+  "Sai: The city is more bigger than the village. Đúng: The city is bigger than the village. (Không dùng cả more và -er.)",
+  "Sai: This is most peaceful place. Đúng: This is the most peaceful place. (So sánh nhất cần the.)",
+  "Sai: There are much people here. Đúng: There are many people here. (People đếm được.)",
+  "Sai: My neighbourhood is more quieter. Đúng: My neighbourhood is quieter. (Quiet thêm -er.)"
+ ],
+ "review_check": null
+}

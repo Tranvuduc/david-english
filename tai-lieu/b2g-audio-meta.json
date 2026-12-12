@@ -1,0 +1,170 @@
+{
+ "b2g-lesson-01-su-nghiep-va-thang-tien.json": {
+  "audio": "tai-lieu/b2g/audio/b2g-lesson-01-listening.mp3",
+  "script": "tai-lieu/b2g/scripts/b2g-lesson-01-listening-script.txt",
+  "duration_secs": 102.92,
+  "words": 289,
+  "wpm": 168,
+  "questions": [
+   {
+    "q": "How long has Phong been working as a sales representative?",
+    "a": "For five years."
+   },
+   {
+    "q": "Why did Phong not get the regional manager position?",
+    "a": "He needs more experience with budgets."
+   },
+   {
+    "q": "What will Phong do this quarter?",
+    "a": "Take on responsibility for the team budget."
+   }
+  ]
+ },
+ "b2g-lesson-02-tranh-luan-va-y-kien.json": {
+  "audio": "tai-lieu/b2g/audio/b2g-lesson-02-listening.mp3",
+  "script": "tai-lieu/b2g/scripts/b2g-lesson-02-listening-script.txt",
+  "duration_secs": 104.32,
+  "words": 286,
+  "wpm": 164,
+  "questions": [
+   {
+    "q": "What idea did the colleagues debate?",
+    "a": "Whether the office should move to a four-day week."
+   },
+   {
+    "q": "What solution did Nam suggest?",
+    "a": "Try a four-day week for two months, measure results, then decide."
+   },
+   {
+    "q": "Why would people support the decision?",
+    "a": "Because both sides felt respected and listened to."
+   }
+  ]
+ },
+ "b2g-lesson-03-khoa-hoc-va-doi-song.json": {
+  "audio": "tai-lieu/b2g/audio/b2g-lesson-03-listening.mp3",
+  "script": "tai-lieu/b2g/scripts/b2g-lesson-03-listening-script.txt",
+  "duration_secs": 101.56,
+  "words": 286,
+  "wpm": 169,
+  "questions": [
+   {
+    "q": "What has the team of engineers been testing?",
+    "a": "A cheap water filter that cleans river water without electricity."
+   },
+   {
+    "q": "How long were data collected?",
+    "a": "For six months."
+   },
+   {
+    "q": "What do the researchers suggest before wide use?",
+    "a": "A bigger study will be needed before the filter is approved."
+   }
+  ]
+ },
+ "b2g-lesson-04-truyen-thong-va-tin-tuc.json": {
+  "audio": "tai-lieu/b2g/audio/b2g-lesson-04-listening.mp3",
+  "script": "tai-lieu/b2g/scripts/b2g-lesson-04-listening-script.txt",
+  "duration_secs": 103.96,
+  "words": 289,
+  "wpm": 167,
+  "questions": [
+   {
+    "q": "What did the viral video claim?",
+    "a": "That a local market would close forever."
+   },
+   {
+    "q": "What was the truth?",
+    "a": "The video was two years old; the market would close for one week for cleaning."
+   },
+   {
+    "q": "Why had the account posted the video?",
+    "a": "To attract followers, without checking the date."
+   }
+  ]
+ },
+ "b2g-lesson-05-quan-he-va-xa-hoi.json": {
+  "audio": "tai-lieu/b2g/audio/b2g-lesson-05-listening.mp3",
+  "script": "tai-lieu/b2g/scripts/b2g-lesson-05-listening-script.txt",
+  "duration_secs": 100.92,
+  "words": 295,
+  "wpm": 175,
+  "questions": [
+   {
+    "q": "Why did Mai feel lonely at first?",
+    "a": "She knew nobody in the new city and neighbours rarely spoke."
+   },
+   {
+    "q": "Who knocked on Mai's door with soup?",
+    "a": "Her older neighbour, Mrs. Cuc."
+   },
+   {
+    "q": "How did the neighbours help each other?",
+    "a": "Mai helped a student with a broken computer, a father helped move a shelf, and they solved a water problem together."
+   }
+  ]
+ },
+ "b2g-lesson-06-uoc-mo-va-dieu-kien.json": {
+  "audio": "tai-lieu/b2g/audio/b2g-lesson-06-listening.mp3",
+  "script": "tai-lieu/b2g/scripts/b2g-lesson-06-listening-script.txt",
+  "duration_secs": 97.72,
+  "words": 284,
+  "wpm": 174,
+  "questions": [
+   {
+    "q": "Why did Thanh choose a safer subject?",
+    "a": "Her family needed a stable income."
+   },
+   {
+    "q": "What does Thanh wish she had done?",
+    "a": "Taken a chance and studied design."
+   },
+   {
+    "q": "How is she starting again?",
+    "a": "She takes an evening design course and draws every Sunday."
+   }
+  ]
+ },
+ "b2g-lesson-07-kinh-doanh-va-khoi-nghiep.json": {
+  "audio": "tai-lieu/b2g/audio/b2g-lesson-07-listening.mp3",
+  "script": "tai-lieu/b2g/scripts/b2g-lesson-07-listening-script.txt",
+  "duration_secs": 106.92,
+  "words": 286,
+  "wpm": 160,
+  "questions": [
+   {
+    "q": "What business did Bao and Son start?",
+    "a": "A bicycle repair shop near a university."
+   },
+   {
+    "q": "What mattered most to students?",
+    "a": "Speed mattered more than price; they wanted same-day repair."
+   },
+   {
+    "q": "How did they keep costs down?",
+    "a": "They bought second-hand tools."
+   }
+  ]
+ },
+ "b2g-lesson-08-on-tap-thuyet-trinh-b2.json": {
+  "audio": "tai-lieu/b2g/audio/b2g-lesson-08-listening.mp3",
+  "script": "tai-lieu/b2g/scripts/b2g-lesson-08-listening-script.txt",
+  "duration_secs": 107.32,
+  "words": 286,
+  "wpm": 160,
+  "questions": [
+   {
+    "q": "What plan is Linh going to present?",
+    "a": "A small English club at her company."
+   },
+   {
+    "q": "What example will she give?",
+    "a": "Two colleagues who improved with weekly speaking practice in three months."
+   },
+   {
+    "q": "What will she ask her manager to approve?",
+    "a": "A trial of eight weeks."
+   }
+  ]
+ }
+}

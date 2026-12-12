@@ -1,0 +1,356 @@
+{
+ "slug": "on-tap-thuyet-trinh-b2",
+ "title": "Ôn tập và thuyết trình B2",
+ "title_en": "B2 Review and Presentation",
+ "subtitle": "Bài 8 — Trình độ B2 tổng quát: ôn lại toàn bộ B2 tổng quát và thuyết trình một chủ đề có lập luận.",
+ "lesson_no": 8,
+ "level": "B2",
+ "objectives": [
+  "Ôn lại cấu trúc chính B2: hoàn thành tiếp diễn, điều kiện 2/3, bị động, gián tiếp, mệnh đề quan hệ, suy đoán.",
+  "Dùng 10 cụm từ thuyết trình có lập luận.",
+  "Thuyết trình 3–4 phút với mở đầu, luận điểm, ví dụ, kết luận.",
+  "Trả lời câu hỏi và tự đánh giá sau bài nói."
+ ],
+ "reading": {
+  "title": "Speaking with confidence",
+  "paragraphs": [
+   "When Hanh gave her first presentation in English at work, her voice shook. She had prepared her slides carefully, but she had memorised every sentence. When she forgot one line, she stopped, looked at the floor, and could not continue for several seconds.",
+   "Her manager gave her kind feedback afterwards. \"Your ideas were clear,\" he said. \"Next time, do not memorise. Know your main points, look at people, and speak in your own words. If you forget a word, use a simpler one.\"",
+   "Hanh practised differently after that. She wrote only key words on cards, recorded herself, and asked a colleague to listen and ask questions. She learned to pause instead of saying \"um\" many times. Slowly, her presentations became calmer and more natural.",
+   "Last month, she presented a new plan to senior managers. She began with a clear purpose, gave two strong reasons with examples, and ended with a specific request. When a director asked a difficult question, she listened, repeated the question to check she understood, and answered honestly.",
+   "Hanh still feels nervous before speaking, and she thinks that is normal. Confidence does not mean having no fear. It means preparing well, knowing your message, and trusting that your audience wants to understand you. With practice, every presentation becomes a little easier than the last. She now helps younger colleagues prepare their own talks, and she always tells them the same thing her manager once told her: know your points, speak simply, and respect your listeners. Her story shows that speaking well is a skill anyone can build with patient practice and honest feedback."
+  ],
+  "questions": [
+   "Why did Hanh stop during her first presentation?",
+   "What feedback did her manager give her?",
+   "How did she handle a difficult question last month?"
+  ]
+ },
+ "vocabulary": [
+  {
+   "word": "present a plan",
+   "pos": "cụm từ",
+   "ipa": "prɪˈzent ə plæn",
+   "vi": "trình bày kế hoạch",
+   "ex": "She presented a plan to senior managers."
+  },
+  {
+   "word": "make a clear point",
+   "pos": "cụm từ",
+   "ipa": "meɪk ə klɪr pɔɪnt",
+   "vi": "nêu luận điểm rõ ràng",
+   "ex": "Make a clear point, then give an example."
+  },
+  {
+   "word": "give an example",
+   "pos": "cụm từ",
+   "ipa": "ɡɪv ən ɪɡˈzæmpl",
+   "vi": "đưa ví dụ",
+   "ex": "Give an example from your own work."
+  },
+  {
+   "word": "sum up the main ideas",
+   "pos": "cụm từ",
+   "ipa": "sʌm ʌp ðə meɪn aɪˈdiəz",
+   "vi": "tóm tắt ý chính",
+   "ex": "Sum up the main ideas at the end."
+  },
+  {
+   "word": "answer questions",
+   "pos": "cụm từ",
+   "ipa": "ˈænsər ˈkwestʃənz",
+   "vi": "trả lời câu hỏi",
+   "ex": "I will answer questions after my talk."
+  },
+  {
+   "word": "prepare carefully",
+   "pos": "cụm từ",
+   "ipa": "prɪˈper ˈkerfəli",
+   "vi": "chuẩn bị cẩn thận",
+   "ex": "Prepare carefully, but do not memorise."
+  },
+  {
+   "word": "speak in your own words",
+   "pos": "cụm từ",
+   "ipa": "spiːk ɪn jər oʊn wɜːrdz",
+   "vi": "nói bằng lời của mình",
+   "ex": "Speak in your own words, slowly."
+  },
+  {
+   "word": "feel nervous",
+   "pos": "cụm từ",
+   "ipa": "fiːl ˈnɜːrvəs",
+   "vi": "cảm thấy hồi hộp",
+   "ex": "It is normal to feel nervous."
+  },
+  {
+   "word": "trust your audience",
+   "pos": "cụm từ",
+   "ipa": "trʌst jər ˈɔːdiəns",
+   "vi": "tin vào khán giả",
+   "ex": "Trust your audience wants to understand."
+  },
+  {
+   "word": "improve with practice",
+   "pos": "cụm từ",
+   "ipa": "ɪmˈpruːv wɪð ˈpræktɪs",
+   "vi": "tiến bộ nhờ luyện tập",
+   "ex": "Speaking improves with practice."
+  }
+ ],
+ "grammar": [
+  {
+   "title": "3.1 Ôn tập B2: chọn cấu trúc theo ý muốn nói",
+   "explain": "Quá trình đến nay: has been working. Giả định hiện tại: If I were... would. Tiếc quá khứ: If I had... would have. Thuật lại: She said that... Suy đoán: must/might/can't be. Mô tả người/vật: who/which/where. Chọn cấu trúc theo ý, không dịch từng chữ từ tiếng Việt.",
+   "examples": [
+    "I have been preparing this plan for a month. — Tôi đã chuẩn bị kế hoạch này một tháng nay.",
+    "If I had more time, I would give another example. — Nếu có thêm thời gian, tôi sẽ đưa thêm ví dụ.",
+    "She said that the ideas were clear. — Cô ấy nói các ý đã rõ ràng.",
+    "The audience must be interested; they are asking questions. — Khán giả chắc đang quan tâm; họ đang đặt câu hỏi."
+   ]
+  },
+  {
+   "title": "3.2 Cấu trúc thuyết trình B2: mục đích – luận điểm – bằng chứng – yêu cầu",
+   "explain": "Mở đầu nêu mục đích, thân bài 2–3 luận điểm kèm ví dụ/bằng chứng, kết thúc tóm tắt và nêu yêu cầu cụ thể. Dùng Firstly, Secondly, For example, In conclusion để dẫn dắt người nghe.",
+   "examples": [
+    "The purpose of my talk is to present a new plan. — Mục đích bài nói của tôi là trình bày kế hoạch mới.",
+    "Firstly, costs would fall. For example, travel would drop by half. — Thứ nhất, chi phí sẽ giảm. Ví dụ, đi lại giảm một nửa.",
+    "In conclusion, I ask you to approve a three-month trial. — Kết luận, tôi đề nghị phê duyệt thử nghiệm ba tháng."
+   ]
+  }
+ ],
+ "pronunciation": {
+  "explain": "Ngắt nghỉ theo cụm ý (chunking): nói từng cụm 3–6 từ rồi nghỉ ngắn, thay vì nói liền một hơi. Ngắt đúng chỗ giúp người nghe hiểu và giúp bạn thở, giảm hồi hộp.",
+  "examples": [
+   "The purpose of my talk / is to present a plan.",
+   "Firstly, costs would fall. / For example, travel would drop.",
+   "In conclusion, / thank you for your attention."
+  ]
+ },
+ "speaking": {
+  "title": "Thuyết trình B2 (15 phút)",
+  "scenario": "Chọn một chủ đề: một kế hoạch công việc, một ý tưởng kinh doanh, một vấn đề xã hội, hoặc bài học từ một lựa chọn quá khứ.",
+  "steps": [
+   "Viết dàn ý: mục đích, 2–3 luận điểm, mỗi luận điểm một ví dụ.",
+   "Dùng ít nhất ba cấu trúc B2 khác nhau trong bài nói.",
+   "Thuyết trình 3–4 phút chỉ với thẻ từ khóa, không đọc thuộc.",
+   "Trả lời hai câu hỏi; tóm tắt lại câu hỏi trước khi trả lời nếu cần."
+  ]
+ },
+ "writing": {
+  "task": "Viết dàn ý thuyết trình 5–8 câu: mục đích, luận điểm, ví dụ, kết luận và yêu cầu cụ thể.",
+  "starter": "The purpose of my talk is to... Firstly,... In conclusion,..."
+ },
+ "quiz": [
+  {
+   "q": "I ___ this plan for a month.",
+   "options": [
+    "preparing to",
+    "have been preparing",
+    "prepare yesterday",
+    "prepares"
+   ],
+   "answer": 1,
+   "explain": "Quá trình đến nay."
+  },
+  {
+   "q": "If I had more time, I ___ another example.",
+   "options": [
+    "gives",
+    "would give",
+    "giving",
+    "give yesterday"
+   ],
+   "answer": 1,
+   "explain": "Điều kiện loại 2."
+  },
+  {
+   "q": "She said that the ideas ___ clear.",
+   "options": [
+    "were",
+    "is to",
+    "be",
+    "are yesterday"
+   ],
+   "answer": 0,
+   "explain": "Gián tiếp lùi thì."
+  },
+  {
+   "q": "\"Sum up the main ideas\" nghĩa là gì?",
+   "options": [
+    "Quên ý chính",
+    "Thêm ý mới",
+    "Đọc lại toàn bộ",
+    "Tóm tắt ý chính"
+   ],
+   "answer": 3,
+   "explain": "Sum up = tóm tắt."
+  },
+  {
+   "q": "The audience is asking many questions. They ___ be interested.",
+   "options": [
+    "might to",
+    "can't",
+    "must",
+    "mustn't to"
+   ],
+   "answer": 2,
+   "explain": "Suy đoán chắc chắn: must be."
+  },
+  {
+   "q": "The colleague ___ helped me was patient.",
+   "options": [
+    "whose book",
+    "where",
+    "who",
+    "which"
+   ],
+   "answer": 2,
+   "explain": "Người: who."
+  },
+  {
+   "q": "If she had practised, she ___ calmer.",
+   "options": [
+    "feels yesterday",
+    "feeling",
+    "feel",
+    "would have felt"
+   ],
+   "answer": 3,
+   "explain": "Điều kiện loại 3."
+  },
+  {
+   "q": "Câu mở đầu thuyết trình tốt là:",
+   "options": [
+    "The purpose of my talk is to present our plan.",
+    "Um, I talk now.",
+    "Listen to me, everyone.",
+    "I finish in one hour."
+   ],
+   "answer": 0,
+   "explain": "Nêu mục đích rõ ràng."
+  }
+ ],
+ "common_mistakes": [
+  "Sai: I memorised every sentence, so I spoke natural. Đúng: ...so I did not speak naturally. (Trạng từ naturally; học thuộc khiến nói không tự nhiên.)",
+  "Sai: In conclusion, I ask you approve trial. Đúng: In conclusion, I ask you to approve a trial. (Ask someone to do.)",
+  "Sai: She said me my ideas were clear. Đúng: She told me my ideas were clear. (Tell + người.)",
+  "Sai: If I would have time, I would explain. Đúng: If I had time, I would explain. (Không would trong mệnh đề If.)"
+ ],
+ "review_check": {
+  "title": "Review & Check — Ôn tập sau bài 8",
+  "intro": "Ôn lại bài 7 (suy đoán, kinh doanh) và bài 8 (ôn tập B2, thuyết trình).",
+  "questions": [
+   {
+    "q": "The shop is full every day. It ___ be popular.",
+    "options": [
+     "must",
+     "might to",
+     "mustn't to",
+     "can't"
+    ],
+    "answer": 0,
+    "explain": "Suy đoán chắc chắn."
+   },
+   {
+    "q": "\"Make a profit\" nghĩa là gì?",
+    "options": [
+     "Vay tiền",
+     "Mất tiền",
+     "Có lợi nhuận",
+     "Trả lương"
+    ],
+    "answer": 2,
+    "explain": "Profit = lợi nhuận."
+   },
+   {
+    "q": "She might ___ chosen the wrong location.",
+    "options": [
+     "has to",
+     "have",
+     "had to yesterday",
+     "having"
+    ],
+    "answer": 1,
+    "explain": "Might have + V3."
+   },
+   {
+    "q": "\"Give an example\" nghĩa là gì?",
+    "options": [
+     "Đưa ví dụ",
+     "Quên ví dụ",
+     "Xin ví dụ",
+     "Đọc ví dụ"
+    ],
+    "answer": 0,
+    "explain": "Give an example = đưa ví dụ."
+   },
+   {
+    "q": "I have been working here ___ 2020.",
+    "options": [
+     "since",
+     "for",
+     "from to",
+     "at"
+    ],
+    "answer": 0,
+    "explain": "Since + mốc."
+   },
+   {
+    "q": "If I ___ you, I would prepare key words.",
+    "options": [
+     "be to",
+     "were",
+     "will be",
+     "am"
+    ],
+    "answer": 1,
+    "explain": "If I were you."
+   },
+   {
+    "q": "\"Answer questions\" nghĩa là gì?",
+    "options": [
+     "Tránh câu hỏi",
+     "Viết câu hỏi",
+     "Đặt câu hỏi",
+     "Trả lời câu hỏi"
+    ],
+    "answer": 3,
+    "explain": "Answer = trả lời."
+   },
+   {
+    "q": "He said that he ___ busy.",
+    "options": [
+     "is yesterday",
+     "am",
+     "was",
+     "be"
+    ],
+    "answer": 2,
+    "explain": "Gián tiếp lùi thì."
+   },
+   {
+    "q": "Câu nào đúng?",
+    "options": [
+     "The man whose called was kind.",
+     "The man who called was kind.",
+     "The man which called was kind.",
+     "The man where called was kind."
+    ],
+    "answer": 1,
+    "explain": "Người dùng who."
+   },
+   {
+    "q": "In conclusion, I ask you ___ a trial.",
+    "options": [
+     "approving",
+     "approve yesterday",
+     "approves",
+     "to approve"
+    ],
+    "answer": 3,
+    "explain": "Ask someone to do."
+   }
+  ]
+ }
+}

@@ -1,0 +1,355 @@
+{
+ "slug": "truyen-thong-va-tin-tuc",
+ "title": "Truyền thông và tin tức",
+ "title_en": "Media and News",
+ "subtitle": "Bài 4 — Trình độ B2 tổng quát: thuật lại lời người khác và đọc tin tức cẩn thận bằng câu gián tiếp.",
+ "lesson_no": 4,
+ "level": "B2",
+ "objectives": [
+  "Dùng câu gián tiếp với say/tell và lùi thì cơ bản.",
+  "Thuật lại câu hỏi với ask if/whether và từ để hỏi.",
+  "Dùng 10 cụm từ truyền thông và tin tức.",
+  "Kiểm chứng một tin trước khi chia sẻ."
+ ],
+ "reading": {
+  "title": "The story that was not true",
+  "paragraphs": [
+   "Last Tuesday, a dramatic headline spread across social media: \"Famous bridge to close for a year.\" Thousands of people shared the post. A neighbour told Mai that the bridge would close the next Monday, and her uncle said that traffic would be terrible for months.",
+   "Mai felt worried because she crosses that bridge every day. But before she shared the news, she checked the city website. There, an official notice explained that the bridge would close for only two nights for repairs. The viral post had copied an old article from three years ago and changed the date.",
+   "A local journalist later reported what had happened. She said that the first account had wanted more followers, so it had made the story sound bigger. She asked readers whether they had checked the source before sharing. Most people admitted that they had not.",
+   "Mai learned a useful lesson. When a story makes you feel strong emotions, pause. Ask who wrote it, when it was published, and whether other trusted sources report the same facts. A headline is not the whole story, and a shared post is not proof.",
+   "Now Mai reads news more slowly. She still follows events in her city, but she checks two sources before she believes a surprising claim. \"Information travels fast,\" she says. \"Truth needs a little more time, and that time is worth taking.\" She has also taught her parents the same habit, and now they call her before forwarding surprising messages to their friends, which has saved the family from several false alarms already this year."
+  ],
+  "questions": [
+   "What did the viral headline claim?",
+   "What did the official notice actually say?",
+   "What does Mai do now before believing a surprising claim?"
+  ]
+ },
+ "vocabulary": [
+  {
+   "word": "spread across social media",
+   "pos": "cụm từ",
+   "ipa": "spred əˈkrɔːs ˈsoʊʃl ˈmiːdiə",
+   "vi": "lan truyền trên mạng xã hội",
+   "ex": "The photo spread across social media quickly."
+  },
+  {
+   "word": "share a post",
+   "pos": "cụm từ",
+   "ipa": "ʃer ə poʊst",
+   "vi": "chia sẻ bài đăng",
+   "ex": "Check facts before you share a post."
+  },
+  {
+   "word": "check the source",
+   "pos": "cụm từ",
+   "ipa": "tʃek ðə sɔːrs",
+   "vi": "kiểm tra nguồn",
+   "ex": "Always check the source of a story."
+  },
+  {
+   "word": "a trusted source",
+   "pos": "cụm từ",
+   "ipa": "ə ˈtrʌstɪd sɔːrs",
+   "vi": "nguồn đáng tin cậy",
+   "ex": "Read a trusted source for health news."
+  },
+  {
+   "word": "publish an article",
+   "pos": "cụm từ",
+   "ipa": "ˈpʌblɪʃ ən ˈɑːrtɪkl",
+   "vi": "đăng một bài báo",
+   "ex": "The newspaper published an article about the bridge."
+  },
+  {
+   "word": "admit a mistake",
+   "pos": "cụm từ",
+   "ipa": "ədˈmɪt ə mɪˈsteɪk",
+   "vi": "thừa nhận lỗi",
+   "ex": "He admitted a mistake and corrected it."
+  },
+  {
+   "word": "make a claim",
+   "pos": "cụm từ",
+   "ipa": "meɪk ə kleɪm",
+   "vi": "đưa ra tuyên bố",
+   "ex": "The post made a claim without proof."
+  },
+  {
+   "word": "report the facts",
+   "pos": "cụm từ",
+   "ipa": "rɪˈpɔːrt ðə fækts",
+   "vi": "báo cáo sự thật",
+   "ex": "Good journalists report the facts carefully."
+  },
+  {
+   "word": "attract followers",
+   "pos": "cụm từ",
+   "ipa": "əˈtrækt ˈfɑːloʊərz",
+   "vi": "thu hút người theo dõi",
+   "ex": "Dramatic headlines attract followers."
+  },
+  {
+   "word": "pause and think",
+   "pos": "cụm từ",
+   "ipa": "pɔːz ənd θɪŋk",
+   "vi": "dừng lại và suy nghĩ",
+   "ex": "Pause and think before you share."
+  }
+ ],
+ "grammar": [
+  {
+   "title": "3.1 Câu gián tiếp: say / tell và lùi thì",
+   "explain": "Say (that)... không có tân ngữ người; tell someone (that)... có tân ngữ. Khi động từ tường thuật ở quá khứ, thì trong câu thường lùi một bậc: will → would, is → was, have done → had done. Đại từ và mốc thời gian cũng đổi theo người thuật lại.",
+   "examples": [
+    "He said that traffic would be terrible. — Anh ấy nói giao thông sẽ rất tệ.",
+    "She told Mai that the bridge would close. — Cô ấy bảo Mai rằng cầu sẽ đóng.",
+    "The notice explained that repairs would take two nights. — Thông báo giải thích việc sửa chữa mất hai đêm."
+   ]
+  },
+  {
+   "title": "3.2 Thuật lại câu hỏi: ask if/whether, ask + từ để hỏi",
+   "explain": "Câu hỏi Yes/No thuật lại bằng ask if/whether + chủ ngữ + động từ (trật tự câu kể, không đảo). Câu hỏi có từ để hỏi giữ từ đó: ask where/when/why + chủ ngữ + động từ.",
+   "examples": [
+    "She asked readers whether they had checked the source. — Cô ấy hỏi độc giả đã kiểm tra nguồn chưa.",
+    "He asked me where I lived. — Anh ấy hỏi tôi sống ở đâu.",
+    "They asked when the bridge would reopen. — Họ hỏi khi nào cầu mở lại."
+   ]
+  }
+ ],
+ "pronunciation": {
+  "explain": "Âm /dʒ/ trong journalist, bridge, message: lưỡi chạm ngạc rồi bật ra có rung. Phân biệt với /tʃ/ trong check, which. Luyện cặp: check–bridge, which–message.",
+  "examples": [
+   "The journalist checked the source carefully.",
+   "Which bridge will close for repairs?",
+   "Share a post only after you check the facts."
+  ]
+ },
+ "speaking": {
+  "title": "Kiểm chứng một tin (12 phút)",
+  "scenario": "Kể lại một tin bạn nghe gần đây và cách bạn kiểm chứng nó trước khi tin hoặc chia sẻ.",
+  "steps": [
+   "Thuật lại tin bằng Someone said that... / A post claimed that...",
+   "Nói bạn đã kiểm tra nguồn nào và tìm thấy gì.",
+   "Thuật lại một câu hỏi bạn đã hỏi bằng ask if/whether.",
+   "Kết luận bài học của bạn về đọc tin."
+  ]
+ },
+ "writing": {
+  "task": "Viết 5–8 câu thuật lại một tin và cách kiểm chứng. Dùng ít nhất 2 câu gián tiếp và 2 cụm từ trong bài.",
+  "starter": "Last week, a post claimed that... I checked the source and found that..."
+ },
+ "quiz": [
+  {
+   "q": "\"I will come tomorrow,\" he said. → He said that he ___ the next day.",
+   "options": [
+    "will come",
+    "would come",
+    "comes",
+    "come"
+   ],
+   "answer": 1,
+   "explain": "Will lùi thành would."
+  },
+  {
+   "q": "She told me ___ the bridge would close.",
+   "options": [
+    "for",
+    "whether to",
+    "that",
+    "to"
+   ],
+   "answer": 2,
+   "explain": "Tell someone that..."
+  },
+  {
+   "q": "\"Where do you live?\" → He asked me where I ___.",
+   "options": [
+    "living",
+    "live",
+    "do live",
+    "lived"
+   ],
+   "answer": 3,
+   "explain": "Thuật lại câu hỏi: trật tự câu kể, lùi thì."
+  },
+  {
+   "q": "\"Check the source\" nghĩa là gì?",
+   "options": [
+    "Đọc tiêu đề",
+    "Kiểm tra nguồn tin",
+    "Tin ngay",
+    "Chia sẻ nhanh"
+   ],
+   "answer": 1,
+   "explain": "Source = nguồn."
+  },
+  {
+   "q": "She asked ___ I had checked the facts.",
+   "options": [
+    "whether",
+    "that to",
+    "for",
+    "what to"
+   ],
+   "answer": 0,
+   "explain": "Câu hỏi Yes/No dùng whether/if."
+  },
+  {
+   "q": "\"Admit a mistake\" nghĩa là gì?",
+   "options": [
+    "Tránh lỗi",
+    "Lặp lại lỗi",
+    "Thừa nhận lỗi",
+    "Giấu lỗi"
+   ],
+   "answer": 2,
+   "explain": "Admit = thừa nhận."
+  },
+  {
+   "q": "Câu nào đúng?",
+   "options": [
+    "He told me that he was tired.",
+    "He told that he was tired me.",
+    "He said me that he was tired.",
+    "He said to that he was tired."
+   ],
+   "answer": 0,
+   "explain": "Tell + người + that."
+  },
+  {
+   "q": "\"Attract followers\" nghĩa là gì?",
+   "options": [
+    "Chặn người theo dõi",
+    "Đếm người theo dõi",
+    "Mất người theo dõi",
+    "Thu hút người theo dõi"
+   ],
+   "answer": 3,
+   "explain": "Attract = thu hút."
+  }
+ ],
+ "common_mistakes": [
+  "Sai: He said me that... Đúng: He told me that... hoặc He said that... (Say không đi thẳng với tân ngữ người.)",
+  "Sai: She asked where did I live. Đúng: She asked where I lived. (Không đảo trợ động từ trong câu gián tiếp.)",
+  "Sai: He said he will come tomorrow (thuật lại hôm sau). Đúng: He said he would come the next day. (Lùi thì và đổi mốc thời gian.)",
+  "Sai: They asked if did we check. Đúng: They asked if we had checked. (If + chủ ngữ + động từ.)"
+ ],
+ "review_check": {
+  "title": "Review & Check — Ôn tập sau bài 4",
+  "intro": "Ôn lại bài 3 (bị động các thì, khoa học) và bài 4 (câu gián tiếp, truyền thông).",
+  "questions": [
+   {
+    "q": "The results ___ by an independent team.",
+    "options": [
+     "checking",
+     "is check",
+     "checks",
+     "were checked"
+    ],
+    "answer": 3,
+    "explain": "Quá khứ bị động."
+   },
+   {
+    "q": "\"I am busy,\" she said. → She said that she ___ busy.",
+    "options": [
+     "be",
+     "am",
+     "is",
+     "was"
+    ],
+    "answer": 3,
+    "explain": "Is lùi thành was."
+   },
+   {
+    "q": "\"Collect data\" nghĩa là gì?",
+    "options": [
+     "Đoán dữ liệu",
+     "Bán dữ liệu",
+     "Thu thập dữ liệu",
+     "Xóa dữ liệu"
+    ],
+    "answer": 2,
+    "explain": "Collect = thu thập."
+   },
+   {
+    "q": "He asked me ___ I wanted tea.",
+    "options": [
+     "for",
+     "whether",
+     "that to",
+     "what to"
+    ],
+    "answer": 1,
+    "explain": "Yes/No question dùng whether."
+   },
+   {
+    "q": "A new medicine ___ for years before approval.",
+    "options": [
+     "is tested",
+     "test",
+     "testing",
+     "tests yesterday"
+    ],
+    "answer": 0,
+    "explain": "Bị động hiện tại."
+   },
+   {
+    "q": "\"A trusted source\" nghĩa là gì?",
+    "options": [
+     "Nguồn miễn phí",
+     "Nguồn đáng tin cậy",
+     "Nguồn bí mật",
+     "Nguồn nhanh nhất"
+    ],
+    "answer": 1,
+    "explain": "Trusted = đáng tin."
+   },
+   {
+    "q": "Câu nào đúng?",
+    "options": [
+     "She told to me late.",
+     "She told me that she was late.",
+     "She said me she was late.",
+     "She told that she was late."
+    ],
+    "answer": 1,
+    "explain": "Tell + người + that."
+   },
+   {
+    "q": "Similar findings ___ reported recently.",
+    "options": [
+     "have been",
+     "has be",
+     "is",
+     "was to"
+    ],
+    "answer": 0,
+    "explain": "Hoàn thành bị động."
+   },
+   {
+    "q": "\"Publish an article\" nghĩa là gì?",
+    "options": [
+     "Đọc bài báo",
+     "Dịch bài báo",
+     "Đăng bài báo",
+     "Xóa bài báo"
+    ],
+    "answer": 2,
+    "explain": "Publish = đăng, xuất bản."
+   },
+   {
+    "q": "They asked when the shop ___.",
+    "options": [
+     "would open",
+     "will opens",
+     "opening",
+     "open to"
+    ],
+    "answer": 0,
+    "explain": "Ask when + chủ ngữ + would."
+   }
+  ]
+ }
+}

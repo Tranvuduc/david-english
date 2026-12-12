@@ -15,7 +15,7 @@
 
   var SITE = 'https://david-english-5w4.pages.dev';
   var LIMIT = 'Chứng chỉ hoàn thành khóa học trên David English — không phải chứng chỉ chính thức của Cambridge, ETS hay Pearson.';
-  /* B1/B2 tạm thời: bài Kingdom English hiện có, tới khi general B1/B2 đến. */
+  /* B1/B2: {anyOf: [[Kingdom...], [tổng quát...]]} — đủ một trong hai lộ trình. */
   var LEVEL_LESSONS = {
     a1: [
       '/hoc/a1/chao-hoi-gioi-thieu.html',
@@ -41,7 +41,7 @@
       '/hoc/a2/trai-nghiem-da-tung.html',
       '/hoc/a2/luat-le-va-loi-khuyen.html',
     ],
-    b1: [
+    b1: { anyOf: [[
       '/hoc/b1/b1-lesson-01-sermon-on-the-mount.html',
       '/hoc/b1/b1-lesson-02-life-of-david.html',
       '/hoc/b1/b1-lesson-03-prophets-isaiah.html',
@@ -54,15 +54,33 @@
       '/hoc/b1/b1-lesson-10-money-work-contentment.html',
       '/hoc/b1/b1-lesson-11-mission-nations.html',
       '/hoc/b1/b1-lesson-12-revelation-hope.html',
-    ],
-    b2: [
+    ], [
+      '/hoc/b1-tong-quat/cong-viec-va-doi-song.html',
+      '/hoc/b1-tong-quat/du-lich-tu-tuc.html',
+      '/hoc/b1-tong-quat/suc-khoe-va-thoi-quen.html',
+      '/hoc/b1-tong-quat/tien-bac-hang-ngay.html',
+      '/hoc/b1-tong-quat/cong-nghe-va-mang-xa-hoi.html',
+      '/hoc/b1-tong-quat/ke-chuyen-hap-dan.html',
+      '/hoc/b1-tong-quat/moi-truong-song.html',
+      '/hoc/b1-tong-quat/on-tap-thuyet-trinh-b1.html',
+    ]] },
+    b2: { anyOf: [[
       '/hoc/b2/b2-lesson-01-living-as-exiles.html',
       '/hoc/b2/b2-lesson-02-suffering-and-hope.html',
       '/hoc/b2/b2-lesson-03-wisdom-for-decisions.html',
       '/hoc/b2/b2-lesson-04-the-christian-mind.html',
       '/hoc/b2/b2-lesson-05-leadership-and-serving.html',
       '/hoc/b2/b2-lesson-06-evangelism-in-a-pluralist-world.html',
-    ],
+    ], [
+      '/hoc/b2-tong-quat/su-nghiep-va-thang-tien.html',
+      '/hoc/b2-tong-quat/tranh-luan-va-y-kien.html',
+      '/hoc/b2-tong-quat/khoa-hoc-va-doi-song.html',
+      '/hoc/b2-tong-quat/truyen-thong-va-tin-tuc.html',
+      '/hoc/b2-tong-quat/quan-he-va-xa-hoi.html',
+      '/hoc/b2-tong-quat/uoc-mo-va-dieu-kien.html',
+      '/hoc/b2-tong-quat/kinh-doanh-va-khoi-nghiep.html',
+      '/hoc/b2-tong-quat/on-tap-thuyet-trinh-b2.html',
+    ]] },
     c1: [
       '/hoc/c1/dam-phan-trong-cong-viec.html',
       '/hoc/c1/dan-dat-cuoc-hop.html',
@@ -124,7 +142,7 @@
       + '<p class="label">Đã hoàn thành trình độ</p>'
       + '<p class="level"><b>' + esc(levelName) + '</b> '
       + '<span class="level-sub">(' + esc(sub) + ')</span></p>'
-      + '<p class="desc">Hoàn thành ' + ((LEVEL_LESSONS[rec.level] || []).length || '') + ' bài học và bài kiểm tra cuối cấp (đạt '
+      + '<p class="desc">Hoàn thành chương trình ' + esc(rec.level.toUpperCase()) + ' (một lộ trình đầy đủ) và bài kiểm tra cuối cấp (đạt '
       + esc(rec.score) + '/' + esc(rec.total) + ' — '
       + Math.round(rec.score / rec.total * 100)
       + '%), theo chương trình tiếng Anh miễn phí của David English, giải thích bằng tiếng Việt.</p>'
@@ -149,12 +167,22 @@
   function checklistHTML(level) {
     var done = loadJSON('de-progress-v1').done || [];
     var quiz = loadJSON('de-quiz-v1')[level];
-    var lessons = LEVEL_LESSONS[level] || [];
-    var doneCount = lessons.filter(function (p) { return done.indexOf(p) !== -1; }).length;
-    var items = lessons.map(function (p, i) {
-      var ok = done.indexOf(p) !== -1;
-      return '<li>' + (ok ? '✓ ' : '○ ') + '<a href="' + p + '">Bài ' + (i + 1) + '</a>'
-        + (ok ? ' — đã học xong' : ' — chưa đánh dấu xong') + '</li>';
+    var spec = LEVEL_LESSONS[level] || [];
+    var sets = Array.isArray(spec) ? [spec] : spec.anyOf;
+    var labels = sets.length > 1
+      ? ['Kingdom English ' + level.toUpperCase() + ' (chuyên đề)',
+         level.toUpperCase() + ' tổng quát (General English)']
+      : [level.toUpperCase()];
+    var sections = sets.map(function (lessons, si) {
+      var doneCount = lessons.filter(function (p) { return done.indexOf(p) !== -1; }).length;
+      var items = lessons.map(function (p, i) {
+        var ok = done.indexOf(p) !== -1;
+        return '<li>' + (ok ? '✓ ' : '○ ') + '<a href="' + p + '">Bài ' + (i + 1) + '</a>'
+          + (ok ? ' — đã học xong' : ' — chưa đánh dấu xong') + '</li>';
+      }).join('');
+      return '<h3>Lộ trình ' + labels[si] + ': ' + doneCount + '/' + lessons.length + ' bài'
+        + (doneCount === lessons.length ? ' — đủ ✓' : '') + '</h3>'
+        + '<ul class="check-list">' + items + '</ul>';
     }).join('');
     var quizLine;
     if (quiz && typeof quiz.score === 'number') {
@@ -167,10 +195,14 @@
       quizLine = '<li>○ Bài kiểm tra cuối cấp: chưa làm '
         + '<a href="/hoc/' + level + '/kiem-tra-cuoi-cap.html">Làm bài →</a></li>';
     }
-    return '<h2>Điều kiện nhận chứng chỉ ' + level.toUpperCase() + '</h2>'
-      + '<ul class="check-list">' + items + quizLine + '</ul>'
-      + '<p>Đã học xong ' + doneCount + '/' + lessons.length + ' bài '
-      + level.toUpperCase() + '. Tiến độ lưu trên trình duyệt của bạn — học trên máy '
+    var intro = sets.length > 1
+      ? '<p>Học đủ <strong>một trong hai lộ trình</strong> ' + level.toUpperCase()
+        + ' (Kingdom English hoặc ' + level.toUpperCase() + ' tổng quát) + bài kiểm tra cuối cấp '
+        + level.toUpperCase() + ' tổng quát đạt 12/15.</p>'
+      : '';
+    return '<h2>Điều kiện nhận chứng chỉ ' + level.toUpperCase() + '</h2>' + intro
+      + sections + '<ul class="check-list">' + quizLine + '</ul>'
+      + '<p>Tiến độ lưu trên trình duyệt của bạn — học trên máy '
       + 'khác thì đánh dấu lại trên máy đó.</p>';
   }
 

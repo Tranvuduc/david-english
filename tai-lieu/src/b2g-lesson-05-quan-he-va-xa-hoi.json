@@ -1,0 +1,241 @@
+{
+ "slug": "quan-he-va-xa-hoi",
+ "title": "Quan hệ và xã hội",
+ "title_en": "Relationships and Society",
+ "subtitle": "Bài 5 — Trình độ B2 tổng quát: mô tả con người và cộng đồng bằng mệnh đề quan hệ who, which, that, where.",
+ "lesson_no": 5,
+ "level": "B2",
+ "objectives": [
+  "Dùng mệnh đề quan hệ xác định với who, which, that, where, whose.",
+  "Biết khi nào bỏ đại từ quan hệ làm tân ngữ.",
+  "Dùng 10 cụm từ về quan hệ và đời sống xã hội.",
+  "Mô tả một người và một nơi quan trọng với mình."
+ ],
+ "reading": {
+  "title": "The neighbour everyone trusts",
+  "paragraphs": [
+   "In a narrow street in Hue, there is a small repair shop that everyone in the neighbourhood knows. The owner, Mr. Tam, is a man who can fix almost anything: bicycles, fans, rice cookers, and old radios that younger people would throw away.",
+   "Mr. Tam is also the person whom neighbours call when they have a problem. Last year, when Mrs. Hoa, whose husband was in hospital, needed help at night, he drove her there without being asked. The street where he lives is poor, but people look after each other.",
+   "His daughter, Linh, is a teacher who works at a school for children with disabilities. She says her father taught her the most important lesson: a community is not made of buildings, but of trust. The help that people give each other is remembered for years.",
+   "Cities are growing fast, and many young people move to apartments where they do not know their neighbours. Technology connects us to people who live far away, yet we may not know the family next door. Convenience has a price.",
+   "Mr. Tam does not think he is special. \"I fix things,\" he says, \"and people are kind to me. That is normal.\" Perhaps that is exactly the point. A healthy society needs ordinary kindness, repeated daily, by people whose names may never appear in the news. In the end, strong communities are built the same way strong friendships are built: through small acts of care, repeated often, by people who notice each other and choose to help."
+  ],
+  "questions": [
+   "What can Mr. Tam fix?",
+   "Why did Mr. Tam drive Mrs. Hoa to hospital?",
+   "What lesson did Linh learn from her father?"
+  ]
+ },
+ "vocabulary": [
+  {
+   "word": "look after each other",
+   "pos": "cụm từ",
+   "ipa": "lʊk ˈæftər iːtʃ ˈʌðər",
+   "vi": "chăm sóc lẫn nhau",
+   "ex": "Neighbours look after each other here."
+  },
+  {
+   "word": "build trust",
+   "pos": "cụm từ",
+   "ipa": "bɪld trʌst",
+   "vi": "xây dựng lòng tin",
+   "ex": "Honest work builds trust over time."
+  },
+  {
+   "word": "lend a hand",
+   "pos": "cụm từ",
+   "ipa": "lend ə hænd",
+   "vi": "giúp một tay",
+   "ex": "Can you lend a hand with these boxes?"
+  },
+  {
+   "word": "keep in touch",
+   "pos": "cụm từ",
+   "ipa": "kiːp ɪn tʌtʃ",
+   "vi": "giữ liên lạc",
+   "ex": "We keep in touch by message every week."
+  },
+  {
+   "word": "grow up in",
+   "pos": "cụm từ",
+   "ipa": "ɡroʊ ʌp ɪn",
+   "vi": "lớn lên ở",
+   "ex": "She grew up in a small village."
+  },
+  {
+   "word": "move to a new city",
+   "pos": "cụm từ",
+   "ipa": "muːv tuː ə nuː ˈsɪti",
+   "vi": "chuyển đến thành phố mới",
+   "ex": "He moved to a new city for work."
+  },
+  {
+   "word": "depend on someone",
+   "pos": "cụm từ",
+   "ipa": "dɪˈpend ɑːn ˈsʌmwʌn",
+   "vi": "dựa vào ai đó",
+   "ex": "Children depend on their parents."
+  },
+  {
+   "word": "share a meal",
+   "pos": "cụm từ",
+   "ipa": "ʃer ə miːl",
+   "vi": "cùng ăn một bữa",
+   "ex": "We share a meal every Sunday."
+  },
+  {
+   "word": "solve a problem together",
+   "pos": "cụm từ",
+   "ipa": "sɑːlv ə ˈprɑːbləm təˈɡeðər",
+   "vi": "cùng giải quyết vấn đề",
+   "ex": "Teams solve a problem together faster."
+  },
+  {
+   "word": "feel part of a community",
+   "pos": "cụm từ",
+   "ipa": "fiːl pɑːrt əv ə kəˈmjuːnəti",
+   "vi": "cảm thấy thuộc về cộng đồng",
+   "ex": "Volunteering helps you feel part of a community."
+  }
+ ],
+ "grammar": [
+  {
+   "title": "3.1 Mệnh đề quan hệ: who, which, that, where, whose",
+   "explain": "Who cho người, which cho vật/việc, that dùng cho cả hai trong mệnh đề xác định. Where cho nơi chốn, whose cho sở hữu (whose husband = chồng của bà ấy). Mệnh đề quan hệ đứng ngay sau danh từ nó bổ nghĩa.",
+   "examples": [
+    "Mr. Tam is a man who can fix anything. — Ông Tâm là người sửa được mọi thứ.",
+    "The shop that everyone knows is small. — Cửa hàng mà ai cũng biết thì nhỏ.",
+    "The street where he lives is poor. — Con phố nơi ông sống còn nghèo.",
+    "Mrs. Hoa, whose husband was in hospital, needed help. — Bà Hoa, người có chồng nằm viện, cần giúp đỡ."
+   ]
+  },
+  {
+   "title": "3.2 Bỏ đại từ quan hệ làm tân ngữ",
+   "explain": "Khi who/which/that làm tân ngữ trong mệnh đề, có thể bỏ: the help (that) people give; the book (which) I bought. Khi làm chủ ngữ thì không bỏ: the man who called me.",
+   "examples": [
+    "The help people give each other is remembered. — Sự giúp đỡ mọi người dành cho nhau được ghi nhớ.",
+    "The radio he fixed still works. — Chiếc radio ông sửa vẫn chạy.",
+    "The teacher who helped me was kind. — Cô giáo đã giúp tôi rất tốt bụng (không bỏ who)."
+   ]
+  }
+ ],
+ "pronunciation": {
+  "explain": "Âm /ð/ trong other, together, neighbourhood: lưỡi chạm răng, rung dây thanh, khác /θ/ không rung trong think. Luyện: look after each other, solve a problem together.",
+  "examples": [
+   "Neighbours look after each other in this street.",
+   "We solve a problem together and build trust.",
+   "They share a meal together every Sunday."
+  ]
+ },
+ "speaking": {
+  "title": "Người và nơi quan trọng (12 phút)",
+  "scenario": "Mô tả một người bạn ngưỡng mộ và một nơi có ý nghĩa với bạn, dùng mệnh đề quan hệ.",
+  "steps": [
+   "Giới thiệu người đó bằng một câu có who/whose.",
+   "Kể một việc người đó đã làm cho người khác.",
+   "Mô tả nơi chốn bằng where và một kỷ niệm ở đó.",
+   "Kết luận điều bạn học được về quan hệ hoặc cộng đồng."
+  ]
+ },
+ "writing": {
+  "task": "Viết 5–8 câu về một người hoặc một nơi quan trọng. Dùng ít nhất 3 mệnh đề quan hệ và 2 cụm từ trong bài.",
+  "starter": "The person I admire most is... who..."
+ },
+ "quiz": [
+  {
+   "q": "The teacher ___ helped me was very kind.",
+   "options": [
+    "who",
+    "which",
+    "whose book",
+    "where"
+   ],
+   "answer": 0,
+   "explain": "Người làm chủ ngữ: who."
+  },
+  {
+   "q": "The street ___ he lives is quiet.",
+   "options": [
+    "which person",
+    "who",
+    "whose",
+    "where"
+   ],
+   "answer": 3,
+   "explain": "Nơi chốn: where."
+  },
+  {
+   "q": "\"Lend a hand\" nghĩa là gì?",
+   "options": [
+    "Bắt tay",
+    "Vẫy tay",
+    "Giúp một tay",
+    "Cho mượn tay"
+   ],
+   "answer": 2,
+   "explain": "Lend a hand = giúp đỡ."
+  },
+  {
+   "q": "Mrs. Hoa, ___ husband was ill, needed help.",
+   "options": [
+    "who",
+    "whose",
+    "which",
+    "where"
+   ],
+   "answer": 1,
+   "explain": "Sở hữu: whose."
+  },
+  {
+   "q": "The book ___ I bought yesterday is interesting. (có thể bỏ)",
+   "options": [
+    "where",
+    "who person",
+    "whose",
+    "that"
+   ],
+   "answer": 3,
+   "explain": "Tân ngữ dùng that, có thể bỏ."
+  },
+  {
+   "q": "\"Keep in touch\" nghĩa là gì?",
+   "options": [
+    "Giữ bí mật",
+    "Giữ liên lạc",
+    "Giữ khoảng cách",
+    "Chạm vào nhau"
+   ],
+   "answer": 1,
+   "explain": "Keep in touch = giữ liên lạc."
+  },
+  {
+   "q": "Câu nào đúng?",
+   "options": [
+    "The man who called me was kind.",
+    "The man where called me was kind.",
+    "The man whose called me was kind.",
+    "The man which called me was kind."
+   ],
+   "answer": 0,
+   "explain": "Người: who."
+  },
+  {
+   "q": "\"Depend on someone\" nghĩa là gì?",
+   "options": [
+    "Quên ai đó",
+    "Giúp ai đó",
+    "Dựa vào ai đó",
+    "Tránh ai đó"
+   ],
+   "answer": 2,
+   "explain": "Depend on = dựa vào."
+  }
+ ],
+ "common_mistakes": [
+  "Sai: The man which lives next door... Đúng: The man who lives next door... (Người dùng who.)",
+  "Sai: The house where I bought it is old. Đúng: The house that I bought is old. (Where không đi với it thừa.)",
+  "Sai: A teacher who she helped me... Đúng: A teacher who helped me... (Không lặp chủ ngữ she.)",
+  "Sai: The woman whose she is a doctor... Đúng: The woman who is a doctor... / The woman whose job is teaching... (Whose + danh từ.)"
+ ],
+ "review_check": null
+}

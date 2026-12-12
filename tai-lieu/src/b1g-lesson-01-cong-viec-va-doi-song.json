@@ -1,0 +1,241 @@
+{
+ "slug": "cong-viec-va-doi-song",
+ "title": "Công việc và đời sống",
+ "title_en": "Work and Life",
+ "subtitle": "Bài 1 — Trình độ B1 tổng quát: kể về kinh nghiệm làm việc và những thay đổi trong cuộc sống bằng hiện tại hoàn thành.",
+ "lesson_no": 1,
+ "level": "B1",
+ "objectives": [
+  "Phân biệt hiện tại hoàn thành và quá khứ đơn khi kể kinh nghiệm.",
+  "Dùng ever, never, already, yet, just, for và since đúng chỗ.",
+  "Dùng 10 cụm từ về công việc và đời sống trong câu của mình.",
+  "Kể một thay đổi trong đời mình trong 1 phút."
+ ],
+ "reading": {
+  "title": "Lan's new job",
+  "paragraphs": [
+   "Lan has worked at a small trading company in Da Nang for three years. She started as a sales assistant, and she has learned a lot since she joined the team. At first, she answered emails and checked prices. Later, her manager gave her bigger tasks, and she began to meet customers by herself.",
+   "Last year, Lan visited two factories in Binh Duong. She has never travelled abroad for work, but she has already joined three online meetings with partners in Singapore. Those meetings were difficult at first because people spoke very fast. She has just finished a short English course, so now she feels more confident.",
+   "Her life outside work has changed too. She used to stay up late and watch videos until midnight. This year, she has started running in the morning with her sister. They have run together since January, and Lan has lost four kilos. She still loves coffee, but she has given up sweet drinks on weekdays.",
+   "Last month, her manager offered her a new position. Lan accepted it immediately. She has not told her parents yet because she wants to surprise them at Tet. \"I have worked hard, and I have been lucky,\" she says. \"My job is not perfect, but I have grown up a lot in three years.\"",
+   "Next month, Lan will train a new assistant. She remembers her own first week very well. She was nervous, and she made many small mistakes. Now she wants to help the new person feel welcome. For Lan, success is not only a higher salary. It is also time for family, good health, and work that she enjoys every day."
+  ],
+  "questions": [
+   "How long has Lan worked at the company?",
+   "What has Lan just finished?",
+   "Why has Lan not told her parents about the new position yet?"
+  ]
+ },
+ "vocabulary": [
+  {
+   "word": "work full-time",
+   "pos": "cụm từ",
+   "ipa": "wɜːrk fʊl taɪm",
+   "vi": "làm việc toàn thời gian",
+   "ex": "My brother works full-time at a bank."
+  },
+  {
+   "word": "get a promotion",
+   "pos": "cụm từ",
+   "ipa": "ɡet ə prəˈmoʊʃn",
+   "vi": "được thăng chức",
+   "ex": "She got a promotion after two years."
+  },
+  {
+   "word": "earn a living",
+   "pos": "cụm từ",
+   "ipa": "ɜːrn ə ˈlɪvɪŋ",
+   "vi": "kiếm sống",
+   "ex": "He earns a living by selling clothes online."
+  },
+  {
+   "word": "take a break",
+   "pos": "cụm từ",
+   "ipa": "teɪk ə breɪk",
+   "vi": "nghỉ giải lao",
+   "ex": "Let's take a break and drink some water."
+  },
+  {
+   "word": "work overtime",
+   "pos": "cụm từ",
+   "ipa": "wɜːrk ˈoʊvərtaɪm",
+   "vi": "làm thêm giờ",
+   "ex": "We worked overtime three nights last week."
+  },
+  {
+   "word": "apply for a job",
+   "pos": "cụm từ",
+   "ipa": "əˈplaɪ fər ə dʒɑːb",
+   "vi": "nộp đơn xin việc",
+   "ex": "She applied for a job at a hotel."
+  },
+  {
+   "word": "gain experience",
+   "pos": "cụm từ",
+   "ipa": "ɡeɪn ɪkˈspɪriəns",
+   "vi": "tích lũy kinh nghiệm",
+   "ex": "Young workers gain experience by doing real tasks."
+  },
+  {
+   "word": "spend time with family",
+   "pos": "cụm từ",
+   "ipa": "spend taɪm wɪð ˈfæməli",
+   "vi": "dành thời gian cho gia đình",
+   "ex": "On Sundays I spend time with family."
+  },
+  {
+   "word": "give up a habit",
+   "pos": "cụm từ",
+   "ipa": "ɡɪv ʌp ə ˈhæbɪt",
+   "vi": "bỏ một thói quen",
+   "ex": "He gave up a bad habit last year."
+  },
+  {
+   "word": "look for a new job",
+   "pos": "cụm từ",
+   "ipa": "lʊk fər ə nuː dʒɑːb",
+   "vi": "tìm việc mới",
+   "ex": "Many graduates look for a new job in the city."
+  }
+ ],
+ "grammar": [
+  {
+   "title": "3.1 Hiện tại hoàn thành: kinh nghiệm và kết quả còn liên quan đến hiện tại",
+   "explain": "Dùng have/has + V3 khi nói về kinh nghiệm trong đời (không nêu thời điểm cụ thể) hoặc việc vừa xong còn ảnh hưởng bây giờ. Thường đi với ever, never, already, yet, just. Không dùng thì này với mốc quá khứ rõ ràng như yesterday, last year.",
+   "examples": [
+    "I have visited Da Lat twice. — Tôi đã đến Đà Lạt hai lần (kinh nghiệm, không nói khi nào).",
+    "She has just finished her report. — Cô ấy vừa xong báo cáo.",
+    "Have you ever worked at night? — Bạn đã bao giờ làm ca đêm chưa?",
+    "We have not met the new manager yet. — Chúng tôi chưa gặp quản lý mới."
+   ]
+  },
+  {
+   "title": "3.2 Quá khứ đơn và for / since",
+   "explain": "Quá khứ đơn kể việc đã kết thúc tại một thời điểm xác định: last month, in 2022, yesterday. Với hiện tại hoàn thành, for + khoảng thời gian (for three years), since + mốc bắt đầu (since January).",
+   "examples": [
+    "Lan visited two factories last year. — Năm ngoái Lan đã thăm hai nhà máy.",
+    "She has worked here for three years. — Cô ấy đã làm ở đây ba năm.",
+    "They have run together since January. — Họ chạy cùng nhau từ tháng Một."
+   ]
+  }
+ ],
+ "pronunciation": {
+  "explain": "Âm /ʒ/ trong 'usually' và 'television' là âm rung nhẹ, khác /ʃ/ trong 'she'. Đặt lưỡi như khi nói /ʃ/ rồi rung dây thanh. Luyện chậm từng câu, chú ý từ có /ʒ/ được in nghiêng trong ví dụ.",
+  "examples": [
+   "I usually work full-time, but today I finish early.",
+   "She watches television after dinner with her family.",
+   "We usually take a break at ten o'clock."
+  ]
+ },
+ "speaking": {
+  "title": "Kể kinh nghiệm của bạn (10 phút)",
+  "scenario": "Bạn gặp một người bạn cũ ở quán cà phê. Hai người kể cho nhau nghe công việc và cuộc sống trong ba năm qua.",
+  "steps": [
+   "Nói 2 phút về công việc hiện tại: bạn đã làm bao lâu (for/since), bạn đã học được gì.",
+   "Kể một việc cụ thể trong quá khứ với mốc thời gian rõ ràng (last year, in 2023...).",
+   "Nói một điều bạn chưa bao giờ làm nhưng muốn thử (I have never...).",
+   "Hỏi bạn mình hai câu với Have you ever...? và ghi âm lại để nghe."
+  ]
+ },
+ "writing": {
+  "task": "Viết 5–8 câu về ba năm gần đây của bạn. Dùng ít nhất 3 câu hiện tại hoàn thành, 2 câu quá khứ đơn có mốc thời gian, và 2 cụm từ trong bài.",
+  "starter": "In the last three years, my life has changed a lot. I have..."
+ },
+ "quiz": [
+  {
+   "q": "She ___ at this company since 2022.",
+   "options": [
+    "has worked",
+    "work",
+    "works",
+    "worked yesterday"
+   ],
+   "answer": 0,
+   "explain": "Since + mốc thời gian đi với hiện tại hoàn thành: has worked."
+  },
+  {
+   "q": "I ___ my keys yesterday, but I found them this morning.",
+   "options": [
+    "lost",
+    "have lost",
+    "has lost",
+    "lose"
+   ],
+   "answer": 0,
+   "explain": "Yesterday là mốc quá khứ rõ ràng nên dùng quá khứ đơn: lost."
+  },
+  {
+   "q": "Have you ever ___ abroad?",
+   "options": [
+    "travelling",
+    "travelled",
+    "travels",
+    "travel"
+   ],
+   "answer": 1,
+   "explain": "Sau have you ever dùng V3: travelled."
+  },
+  {
+   "q": "\"Get a promotion\" nghĩa là gì?",
+   "options": [
+    "Được tăng lương",
+    "Bị mất việc",
+    "Đổi công ty",
+    "Được thăng chức"
+   ],
+   "answer": 3,
+   "explain": "Promotion là sự thăng chức; tăng lương là a pay rise."
+  },
+  {
+   "q": "We have lived here ___ five years.",
+   "options": [
+    "at",
+    "for",
+    "from",
+    "since"
+   ],
+   "answer": 1,
+   "explain": "For + khoảng thời gian (five years)."
+  },
+  {
+   "q": "He has just ___ his homework.",
+   "options": [
+    "finish",
+    "finishes",
+    "finished",
+    "finishing"
+   ],
+   "answer": 2,
+   "explain": "Has just + V3: finished."
+  },
+  {
+   "q": "Câu nào đúng?",
+   "options": [
+    "I have saw him yesterday.",
+    "I have seen him yesterday.",
+    "I see him yesterday.",
+    "I saw him yesterday."
+   ],
+   "answer": 3,
+   "explain": "Yesterday bắt buộc quá khứ đơn: saw."
+  },
+  {
+   "q": "\"Earn a living\" nghĩa là gì?",
+   "options": [
+    "Vay tiền",
+    "Sống lâu",
+    "Kiếm sống",
+    "Tiêu tiền"
+   ],
+   "answer": 2,
+   "explain": "Earn a living = kiếm tiền để sống."
+  }
+ ],
+ "common_mistakes": [
+  "Sai: I have visited Hanoi last year. Đúng: I visited Hanoi last year. (Có last year thì không dùng hiện tại hoàn thành.)",
+  "Sai: She has work here for two years. Đúng: She has worked here for two years. (Sau has phải là V3.)",
+  "Sai: I live here since 2020. Đúng: I have lived here since 2020. (Since cần hiện tại hoàn thành.)",
+  "Sai: Have you ever went to Hue? Đúng: Have you ever been to Hue? (Been dùng cho kinh nghiệm đi rồi về.)"
+ ],
+ "review_check": null
+}

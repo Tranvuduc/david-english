@@ -1,0 +1,241 @@
+{
+ "slug": "suc-khoe-va-thoi-quen",
+ "title": "Sức khỏe và thói quen",
+ "title_en": "Health and Habits",
+ "subtitle": "Bài 3 — Trình độ B1 tổng quát: nói về thói quen lành mạnh và đưa lời khuyên bằng should, must và have to.",
+ "lesson_no": 3,
+ "level": "B1",
+ "objectives": [
+  "Dùng should/shouldn't để khuyên, must/have to để nói việc bắt buộc.",
+  "Dùng 10 cụm từ về sức khỏe và thói quen hằng ngày.",
+  "Mô tả một ngày lành mạnh của mình.",
+  "Khuyên một người bạn đang mệt mỏi, căng thẳng."
+ ],
+ "reading": {
+  "title": "Small habits, better days",
+  "paragraphs": [
+   "Nam works at a computer for nine hours a day. Last year, he often had a headache in the afternoon, and his back hurt when he stood up. He knew he should exercise more, but he always said he was too busy. In the evening, he ate late and went to bed after midnight.",
+   "One Monday, his doctor gave him simple advice. \"You must move your body every day,\" she said. \"You do not have to run a marathon. Walk for thirty minutes, drink more water, and go to bed earlier. Small habits are easier to keep.\" Nam decided to try for one month.",
+   "Now he gets up at six and walks around the park near his house. He has breakfast at home instead of buying sweet coffee on the way to work. At the office, he stands up and stretches every hour. He should not sit all day, so he takes the stairs when he can.",
+   "The change was not easy at first. In the first week, he felt tired and wanted to give up. But after two weeks, he slept better and his headaches became less frequent. He also lost two kilos. His wife noticed that he was calmer and smiled more in the evening.",
+   "Nam still enjoys fried food on Sundays, and he does not feel guilty about it. \"You should enjoy your life,\" he says. \"But you must take care of your body, because it carries you through every day.\" His advice is simple: start small, repeat it daily, and be patient with yourself."
+  ],
+  "questions": [
+   "What problems did Nam have last year?",
+   "What three things did the doctor tell him to do?",
+   "How did Nam feel after two weeks?"
+  ]
+ },
+ "vocabulary": [
+  {
+   "word": "keep fit",
+   "pos": "cụm từ",
+   "ipa": "kiːp fɪt",
+   "vi": "giữ dáng, giữ sức khỏe",
+   "ex": "Walking every day helps you keep fit."
+  },
+  {
+   "word": "get enough sleep",
+   "pos": "cụm từ",
+   "ipa": "ɡet ɪˈnʌf sliːp",
+   "vi": "ngủ đủ giấc",
+   "ex": "Adults should get enough sleep every night."
+  },
+  {
+   "word": "eat a balanced diet",
+   "pos": "cụm từ",
+   "ipa": "iːt ə ˈbælənst ˈdaɪət",
+   "vi": "ăn uống cân bằng",
+   "ex": "Try to eat a balanced diet with vegetables."
+  },
+  {
+   "word": "take regular exercise",
+   "pos": "cụm từ",
+   "ipa": "teɪk ˈreɡjələr ˈeksərsaɪz",
+   "vi": "tập thể dục đều đặn",
+   "ex": "She takes regular exercise three times a week."
+  },
+  {
+   "word": "feel stressed",
+   "pos": "cụm từ",
+   "ipa": "fiːl strest",
+   "vi": "cảm thấy căng thẳng",
+   "ex": "I feel stressed before big meetings."
+  },
+  {
+   "word": "have a headache",
+   "pos": "cụm từ",
+   "ipa": "hæv ə ˈhedeɪk",
+   "vi": "bị đau đầu",
+   "ex": "He has a headache today, so he rests."
+  },
+  {
+   "word": "drink plenty of water",
+   "pos": "cụm từ",
+   "ipa": "drɪŋk ˈplenti əv ˈwɔːtər",
+   "vi": "uống nhiều nước",
+   "ex": "Drink plenty of water on hot days."
+  },
+  {
+   "word": "cut down on sugar",
+   "pos": "cụm từ",
+   "ipa": "kʌt daʊn ɑːn ˈʃʊɡər",
+   "vi": "giảm đường",
+   "ex": "I want to cut down on sugar in my coffee."
+  },
+  {
+   "word": "go to bed early",
+   "pos": "cụm từ",
+   "ipa": "ɡoʊ tə bed ˈɜːrli",
+   "vi": "đi ngủ sớm",
+   "ex": "Children should go to bed early."
+  },
+  {
+   "word": "take care of yourself",
+   "pos": "cụm từ",
+   "ipa": "teɪk ker əv jərˈself",
+   "vi": "chăm sóc bản thân",
+   "ex": "Please take care of yourself this winter."
+  }
+ ],
+ "grammar": [
+  {
+   "title": "3.1 Should / shouldn't: lời khuyên",
+   "explain": "Should + V dùng để khuyên điều nên làm; shouldn't + V là điều không nên. Đây là lời khuyên, không phải mệnh lệnh. Câu hỏi: Should I...? Trả lời ngắn: Yes, you should.",
+   "examples": [
+    "You should walk for thirty minutes a day. — Bạn nên đi bộ ba mươi phút mỗi ngày.",
+    "You shouldn't sit all day. — Bạn không nên ngồi cả ngày.",
+    "Should I see a doctor? — Tôi có nên đi khám không?"
+   ]
+  },
+  {
+   "title": "3.2 Must / have to: bắt buộc; mustn't và don't have to khác nhau",
+   "explain": "Must và have to đều nói việc bắt buộc. Mustn't = cấm, không được làm. Don't have to = không cần thiết, làm hay không tùy bạn. Đây là điểm người học hay nhầm nhất.",
+   "examples": [
+    "You must wear a helmet on a motorbike. — Bạn phải đội mũ bảo hiểm khi đi xe máy.",
+    "I have to work on Saturday this week. — Tuần này tôi phải làm việc thứ Bảy.",
+    "You mustn't smoke in the hospital. — Bạn không được hút thuốc trong bệnh viện.",
+    "You don't have to come early tomorrow. — Mai bạn không cần đến sớm."
+   ]
+  }
+ ],
+ "pronunciation": {
+  "explain": "Âm /h/ đầu từ trong headache, healthy, habit: thở nhẹ ra, không bỏ âm. Người Việt hay bỏ /h/ hoặc đọc thành /kh/. Luyện: hold your hand before your mouth and feel the air.",
+  "examples": [
+   "He has a headache, so he should rest.",
+   "Healthy habits help you keep fit.",
+   "How many hours do you sleep every night?"
+  ]
+ },
+ "speaking": {
+  "title": "Khuyên bạn mình (10 phút)",
+  "scenario": "Người bạn của bạn làm việc nhiều, ngủ ít, hay đau đầu và cảm thấy căng thẳng. Hãy khuyên bạn ấy.",
+  "steps": [
+   "Hỏi bạn ấy về một ngày thường: ngủ mấy giờ, ăn gì, có tập thể dục không.",
+   "Đưa ba lời khuyên bằng should và một điều không nên bằng shouldn't.",
+   "Nói một việc bắt buộc bằng must hoặc have to, và một việc không cần thiết bằng don't have to.",
+   "Kết thúc bằng một câu động viên và hẹn cùng đi bộ vào cuối tuần."
+  ]
+ },
+ "writing": {
+  "task": "Viết 5–8 câu khuyên một người bạn muốn khỏe hơn. Dùng should ít nhất 3 lần, shouldn't 1 lần và 2 cụm từ trong bài.",
+  "starter": "Dear friend, I know you feel tired these days. I think you should..."
+ },
+ "quiz": [
+  {
+   "q": "You look tired. You ___ go to bed early tonight.",
+   "options": [
+    "to should",
+    "shoulds",
+    "should to",
+    "should"
+   ],
+   "answer": 3,
+   "explain": "Should + V nguyên mẫu."
+  },
+  {
+   "q": "You ___ smoke in the hospital. It is forbidden.",
+   "options": [
+    "have",
+    "mustn't",
+    "don't have to",
+    "should"
+   ],
+   "answer": 1,
+   "explain": "Mustn't = cấm."
+  },
+  {
+   "q": "Tomorrow is a holiday, so I ___ get up early.",
+   "options": [
+    "don't have to",
+    "must to",
+    "mustn't",
+    "shouldn't to"
+   ],
+   "answer": 0,
+   "explain": "Không cần thiết dùng don't have to."
+  },
+  {
+   "q": "\"Cut down on sugar\" nghĩa là gì?",
+   "options": [
+    "Cắt đường thành miếng",
+    "Mua đường rẻ",
+    "Giảm lượng đường",
+    "Bỏ ăn ngọt mãi mãi"
+   ],
+   "answer": 2,
+   "explain": "Cut down on = giảm bớt."
+  },
+  {
+   "q": "She ___ wear a uniform at work. It is the rule.",
+   "options": [
+    "have to",
+    "has to",
+    "shoulds",
+    "must to"
+   ],
+   "answer": 1,
+   "explain": "She + has to."
+  },
+  {
+   "q": "\"Get enough sleep\" nghĩa là gì?",
+   "options": [
+    "Ngủ đủ giấc",
+    "Thức khuya",
+    "Ngủ ít",
+    "Ngủ trưa"
+   ],
+   "answer": 0,
+   "explain": "Enough = đủ."
+  },
+  {
+   "q": "Câu nào đúng?",
+   "options": [
+    "You should to drink water.",
+    "You should drinks water.",
+    "You should drinking water.",
+    "You should drink water."
+   ],
+   "answer": 3,
+   "explain": "Should + V nguyên mẫu, không to, không s."
+  },
+  {
+   "q": "I feel stressed, so I ___ take a short walk.",
+   "options": [
+    "shoulds",
+    "don't have",
+    "should",
+    "mustn't"
+   ],
+   "answer": 2,
+   "explain": "Lời khuyên dùng should."
+  }
+ ],
+ "common_mistakes": [
+  "Sai: You should to rest. Đúng: You should rest. (Sau should không có to.)",
+  "Sai: You mustn't come tomorrow, it is not necessary. Đúng: You don't have to come tomorrow. (Mustn't là cấm, không phải không cần.)",
+  "Sai: He have to work late. Đúng: He has to work late. (He/she/it dùng has to.)",
+  "Sai: I am agree you should exercise. Đúng: I agree you should exercise. (Agree là động từ, không dùng am.)"
+ ],
+ "review_check": null
+}

@@ -34,13 +34,15 @@ export const SITE_SECTIONS = [
     "name": "Trình độ B1",
     "url": "/trinh-do/b1.html",
     "status": "available",
-    "lessons": 12
+    "lessons": 20,
+    "note": "hai lộ trình: 8 bài B1 tổng quát + 12 bài Kingdom English (chuyên đề)"
   },
   {
     "name": "Trình độ B2",
     "url": "/trinh-do/b2.html",
     "status": "available",
-    "lessons": 6
+    "lessons": 14,
+    "note": "hai lộ trình: 8 bài B2 tổng quát + 6 bài Kingdom English (chuyên đề)"
   },
   {
     "name": "Trình độ C1",

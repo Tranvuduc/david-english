@@ -1,0 +1,356 @@
+{
+ "slug": "on-tap-thuyet-trinh-b1",
+ "title": "Ôn tập và thuyết trình B1",
+ "title_en": "B1 Review and Presentation",
+ "subtitle": "Bài 8 — Trình độ B1 tổng quát: ôn lại toàn bộ B1 tổng quát và trình bày một bài nói ngắn tự tin.",
+ "lesson_no": 8,
+ "level": "B1",
+ "objectives": [
+  "Ôn lại các thì và cấu trúc chính của B1 tổng quát.",
+  "Dùng 10 cụm từ khi thuyết trình và trả lời câu hỏi.",
+  "Trình bày một chủ đề quen thuộc trong 2–3 phút.",
+  "Tự đánh giá điểm mạnh và mục tiêu tiếp theo."
+ ],
+ "reading": {
+  "title": "My English journey",
+  "paragraphs": [
+   "When Thuy started learning English again at the age of thirty, she felt nervous. She had studied it at school, but she had forgotten almost everything. At first, she could only say simple sentences, and she was afraid of making mistakes in front of other people.",
+   "She made a small plan. She studied for twenty minutes every morning before work, listened to short dialogues on the bus, and wrote five sentences in a notebook every night. If she did not understand a word, she looked it up and wrote an example with her own life.",
+   "After six months, things changed. She has visited two English clubs, she has made friends from other countries online, and she has just finished her first presentation at work in English. It was not perfect, but her manager understood her and smiled. That smile gave her more confidence than any test score.",
+   "Thuy still makes mistakes. Sometimes she forgets the past form of a verb, or she chooses the wrong word. But now she knows mistakes are normal. \"If you wait until you are perfect, you will never speak,\" she says. \"Speak a little every day, and you will grow.\"",
+   "Next year, Thuy is going to travel to Singapore for a training course. She is excited and a little nervous, but she is ready. Her advice to other learners is simple: set a clear goal, practise in small steps, and celebrate every small success. The journey is long, but every day counts. She keeps her old notebook on her desk as a reminder that progress is built quietly, one honest page and one brave conversation at a time, week after week."
+  ],
+  "questions": [
+   "Why did Thuy feel nervous at first?",
+   "What did she do every day to practise?",
+   "What is Thuy going to do next year?"
+  ]
+ },
+ "vocabulary": [
+  {
+   "word": "give a presentation",
+   "pos": "cụm từ",
+   "ipa": "ɡɪv ə ˌprezənˈteɪʃn",
+   "vi": "thuyết trình",
+   "ex": "She will give a presentation tomorrow."
+  },
+  {
+   "word": "make a mistake",
+   "pos": "cụm từ",
+   "ipa": "meɪk ə mɪˈsteɪk",
+   "vi": "mắc lỗi",
+   "ex": "Do not worry if you make a mistake."
+  },
+  {
+   "word": "practise every day",
+   "pos": "cụm từ",
+   "ipa": "ˈpræktɪs ˈevri deɪ",
+   "vi": "luyện tập mỗi ngày",
+   "ex": "Practise every day for twenty minutes."
+  },
+  {
+   "word": "set a clear goal",
+   "pos": "cụm từ",
+   "ipa": "set ə klɪr ɡoʊl",
+   "vi": "đặt mục tiêu rõ ràng",
+   "ex": "Set a clear goal for this month."
+  },
+  {
+   "word": "feel confident",
+   "pos": "cụm từ",
+   "ipa": "fiːl ˈkɑːnfɪdənt",
+   "vi": "cảm thấy tự tin",
+   "ex": "Now she feels confident when she speaks."
+  },
+  {
+   "word": "look up a word",
+   "pos": "cụm từ",
+   "ipa": "lʊk ʌp ə wɜːrd",
+   "vi": "tra từ",
+   "ex": "Look up a word in the dictionary."
+  },
+  {
+   "word": "take small steps",
+   "pos": "cụm từ",
+   "ipa": "teɪk smɔːl steps",
+   "vi": "đi từng bước nhỏ",
+   "ex": "Take small steps and do not give up."
+  },
+  {
+   "word": "ask a question",
+   "pos": "cụm từ",
+   "ipa": "æsk ə ˈkwestʃən",
+   "vi": "đặt câu hỏi",
+   "ex": "Please ask a question at the end."
+  },
+  {
+   "word": "in my opinion",
+   "pos": "cụm từ",
+   "ipa": "ɪn maɪ əˈpɪnjən",
+   "vi": "theo ý tôi",
+   "ex": "In my opinion, practice is the key."
+  },
+  {
+   "word": "thank you for listening",
+   "pos": "cụm từ",
+   "ipa": "θæŋk juː fər ˈlɪsənɪŋ",
+   "vi": "cảm ơn đã lắng nghe",
+   "ex": "Thank you for listening to my talk."
+  }
+ ],
+ "grammar": [
+  {
+   "title": "3.1 Ôn tập các thì B1: chọn thì theo mốc thời gian",
+   "explain": "Hiện tại hoàn thành cho kinh nghiệm/kết quả (I have visited...), quá khứ đơn cho mốc rõ ràng (last year), be going to/will cho tương lai, quá khứ tiếp diễn cho nền câu chuyện. Trước khi nói, hãy hỏi: việc này khi nào, đã xong chưa, còn liên quan bây giờ không?",
+   "examples": [
+    "I have made friends online. — Tôi đã kết bạn trên mạng (kết quả còn đến nay).",
+    "She finished her presentation last week. — Tuần trước cô ấy xong bài thuyết trình.",
+    "Next year, she is going to travel to Singapore. — Năm sau cô ấy sẽ đi Singapore.",
+    "While I was studying, my phone rang. — Khi tôi đang học, điện thoại reo."
+   ]
+  },
+  {
+   "title": "3.2 Cấu trúc bài nói ngắn: mở đầu – ý chính – kết thúc",
+   "explain": "Mở đầu giới thiệu chủ đề, thân bài có 2–3 ý với ví dụ, kết thúc tóm tắt và cảm ơn. Dùng First, Then, Finally, In my opinion để người nghe theo kịp.",
+   "examples": [
+    "Today I would like to talk about my hometown. — Hôm nay tôi muốn nói về quê tôi.",
+    "First, it is quieter than the city. Then, the food is delicious. — Trước hết, nó yên tĩnh hơn thành phố. Sau đó, đồ ăn rất ngon.",
+    "In my opinion, it is the best place to rest. Thank you for listening. — Theo tôi, đó là nơi nghỉ ngơi tốt nhất. Cảm ơn đã lắng nghe."
+   ]
+  }
+ ],
+ "pronunciation": {
+  "explain": "Ngữ điệu câu hỏi và câu kể: câu hỏi Yes/No lên giọng cuối câu (Are you ready?), câu kể xuống giọng (I am ready.). Khi thuyết trình, xuống giọng ở cuối ý để nghe chắc chắn và tự tin.",
+  "examples": [
+   "Are you ready to give a presentation?",
+   "I am ready, and I feel confident.",
+   "Thank you for listening. Do you have any questions?"
+  ]
+ },
+ "speaking": {
+  "title": "Thuyết trình 2–3 phút (15 phút)",
+  "scenario": "Chọn một chủ đề: quê hương bạn, công việc của bạn, một thói quen lành mạnh, hoặc hành trình học tiếng Anh của bạn.",
+  "steps": [
+   "Viết 5 ý chính, mỗi ý một câu ngắn. Đừng viết cả bài để đọc.",
+   "Mở đầu bằng Today I would like to talk about... và dùng First, Then, Finally.",
+   "Dùng ít nhất một câu hiện tại hoàn thành, một câu quá khứ đơn, một câu tương lai.",
+   "Kết thúc bằng In my opinion... Thank you for listening, rồi trả lời một câu hỏi."
+  ]
+ },
+ "writing": {
+  "task": "Viết dàn ý 5–8 câu cho bài thuyết trình của bạn, rồi viết câu mở đầu và câu kết thúc hoàn chỉnh.",
+  "starter": "Today I would like to talk about... First,..."
+ },
+ "quiz": [
+  {
+   "q": "She ___ English clubs twice this year.",
+   "options": [
+    "visit",
+    "visits yesterday",
+    "has visited",
+    "visiting"
+   ],
+   "answer": 2,
+   "explain": "Kinh nghiệm đến nay: has visited."
+  },
+  {
+   "q": "If you practise every day, you ___ better.",
+   "options": [
+    "gets yesterday",
+    "getting",
+    "got",
+    "will get"
+   ],
+   "answer": 3,
+   "explain": "Điều kiện loại 1."
+  },
+  {
+   "q": "\"Give a presentation\" nghĩa là gì?",
+   "options": [
+    "Viết báo cáo",
+    "Nghe thuyết trình",
+    "Thuyết trình",
+    "Đặt câu hỏi"
+   ],
+   "answer": 2,
+   "explain": "Give a presentation = trình bày."
+  },
+  {
+   "q": "My hometown is ___ than the city.",
+   "options": [
+    "quieter",
+    "quietest than",
+    "more quieter",
+    "quiet than"
+   ],
+   "answer": 0,
+   "explain": "So sánh hơn: quieter."
+  },
+  {
+   "q": "While I ___ , my phone rang.",
+   "options": [
+    "studied to",
+    "was studying",
+    "study",
+    "studies"
+   ],
+   "answer": 1,
+   "explain": "Quá khứ tiếp diễn làm nền."
+  },
+  {
+   "q": "\"Look up a word\" nghĩa là gì?",
+   "options": [
+    "Nhìn lên trời",
+    "Tra từ",
+    "Học thuộc từ",
+    "Quên từ"
+   ],
+   "answer": 1,
+   "explain": "Look up = tra cứu."
+  },
+  {
+   "q": "Next year, she ___ to Singapore. (kế hoạch)",
+   "options": [
+    "travel to",
+    "travels yesterday",
+    "travelled",
+    "is going to travel"
+   ],
+   "answer": 3,
+   "explain": "Kế hoạch tương lai: be going to."
+  },
+  {
+   "q": "Câu kết thúc thuyết trình lịch sự là:",
+   "options": [
+    "Thank you for listening.",
+    "Stop talking now.",
+    "That is all, go home.",
+    "I finish, bye."
+   ],
+   "answer": 0,
+   "explain": "Thank you for listening là cách kết lịch sự."
+  }
+ ],
+ "common_mistakes": [
+  "Sai: I am very like English. Đúng: I like English very much. (Like là động từ thường.)",
+  "Sai: She has went to two clubs. Đúng: She has gone to two clubs. (Go–went–gone.)",
+  "Sai: In my opinion, I think... (lặp ý) Đúng: In my opinion,... hoặc I think,... (Chọn một.)",
+  "Sai: Thank you for listen. Đúng: Thank you for listening. (Sau for dùng V-ing.)"
+ ],
+ "review_check": {
+  "title": "Review & Check — Ôn tập sau bài 8",
+  "intro": "Ôn lại bài 7 (so sánh, lượng từ) và bài 8 (ôn tập B1, thuyết trình).",
+  "questions": [
+   {
+    "q": "Hanoi is ___ than my town.",
+    "options": [
+     "more bigger",
+     "big than",
+     "bigger",
+     "biggest"
+    ],
+    "answer": 2,
+    "explain": "So sánh hơn: bigger."
+   },
+   {
+    "q": "This is ___ day of my life.",
+    "options": [
+     "the happiest",
+     "happy than",
+     "happier",
+     "more happy"
+    ],
+    "answer": 0,
+    "explain": "So sánh nhất: the happiest."
+   },
+   {
+    "q": "There are ___ people in the park today.",
+    "options": [
+     "any water",
+     "a little",
+     "many",
+     "much"
+    ],
+    "answer": 2,
+    "explain": "People đếm được: many."
+   },
+   {
+    "q": "I have ___ finished my homework.",
+    "options": [
+     "last week",
+     "tomorrow",
+     "yesterday",
+     "just"
+    ],
+    "answer": 3,
+    "explain": "Has/have just + V3."
+   },
+   {
+    "q": "\"Set a clear goal\" nghĩa là gì?",
+    "options": [
+     "Đặt mục tiêu rõ ràng",
+     "Đá bóng vào gôn",
+     "Viết mục tiêu lên tường",
+     "Quên mục tiêu"
+    ],
+    "answer": 0,
+    "explain": "Goal ở đây là mục tiêu."
+   },
+   {
+    "q": "If it ___ sunny tomorrow, we will go out.",
+    "options": [
+     "be to",
+     "is",
+     "was yesterday",
+     "will be to"
+    ],
+    "answer": 1,
+    "explain": "If + hiện tại đơn: is."
+   },
+   {
+    "q": "She keeps ___ books on her desk.",
+    "options": [
+     "a little",
+     "much",
+     "any milk",
+     "a few"
+    ],
+    "answer": 3,
+    "explain": "Books đếm được: a few."
+   },
+   {
+    "q": "\"Feel confident\" nghĩa là gì?",
+    "options": [
+     "Cảm thấy tự tin",
+     "Cảm thấy sợ",
+     "Cảm thấy đói",
+     "Cảm thấy mệt"
+    ],
+    "answer": 0,
+    "explain": "Confident = tự tin."
+   },
+   {
+    "q": "Câu nào đúng?",
+    "options": [
+     "I was cook when he called.",
+     "I was cooking when he called.",
+     "I were cooking when he called.",
+     "I cooking when he called."
+    ],
+    "answer": 1,
+    "explain": "Was + V-ing."
+   },
+   {
+    "q": "Are there ___ questions?",
+    "options": [
+     "some water",
+     "any",
+     "much",
+     "a little"
+    ],
+    "answer": 1,
+    "explain": "Câu hỏi dùng any."
+   }
+  ]
+ }
+}

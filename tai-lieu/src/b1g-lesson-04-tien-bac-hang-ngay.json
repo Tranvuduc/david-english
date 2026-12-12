@@ -1,0 +1,355 @@
+{
+ "slug": "tien-bac-hang-ngay",
+ "title": "Tiền bạc hằng ngày",
+ "title_en": "Everyday Money",
+ "subtitle": "Bài 4 — Trình độ B1 tổng quát: nói về chi tiêu, tiết kiệm và kế hoạch tài chính bằng câu điều kiện loại 1.",
+ "lesson_no": 4,
+ "level": "B1",
+ "objectives": [
+  "Dùng câu điều kiện loại 1 (If + hiện tại đơn, will + V) cho khả năng thật.",
+  "Dùng 10 cụm từ về tiền bạc, mua sắm và tiết kiệm.",
+  "So sánh giá và nói về ngân sách của mình.",
+  "Đưa ra một kế hoạch tiết kiệm đơn giản."
+ ],
+ "reading": {
+  "title": "Mai's savings plan",
+  "paragraphs": [
+   "Mai earns a good salary, but at the end of every month her bank account is almost empty. She loves eating out with friends, and she often buys clothes online late at night. Last month, she looked at her spending and felt surprised: small things had taken most of her money.",
+   "She decided to make a simple plan. \"If I cook at home four nights a week, I will save a lot of money,\" she wrote in her notebook. \"If I stop buying coffee every morning, I will have enough for a short trip in December.\" She also opened a savings account and moves money into it on payday.",
+   "Her friend Linh gave her another idea: wait one day before buying anything expensive. \"If you still want it tomorrow, you can buy it,\" Linh said. \"If you forget it, you did not really need it.\" Mai tried this rule with a new bag. The next day, she did not want it anymore.",
+   "Saving is not always easy. Last week, Mai's motorbike broke down, and she had to pay for repairs. But because she had saved for two months, she could pay the bill without borrowing money. That made her feel proud and calm.",
+   "Now Mai still enjoys life with her friends, but she chooses more carefully. She sets a budget for eating out and checks prices before she buys. \"Money is a tool,\" she says. \"If I control my spending, I will reach my goals. If I do not, my goals will wait.\""
+  ],
+  "questions": [
+   "Why was Mai's bank account empty every month?",
+   "What rule did Linh teach Mai?",
+   "Why could Mai pay for the motorbike repairs?"
+  ]
+ },
+ "vocabulary": [
+  {
+   "word": "save money",
+   "pos": "cụm từ",
+   "ipa": "seɪv ˈmʌni",
+   "vi": "tiết kiệm tiền",
+   "ex": "We save money for our children's school."
+  },
+  {
+   "word": "spend money on",
+   "pos": "cụm từ",
+   "ipa": "spend ˈmʌni ɑːn",
+   "vi": "tiêu tiền vào",
+   "ex": "She spends money on books and courses."
+  },
+  {
+   "word": "pay the bill",
+   "pos": "cụm từ",
+   "ipa": "peɪ ðə bɪl",
+   "vi": "trả hóa đơn",
+   "ex": "Please pay the bill before Friday."
+  },
+  {
+   "word": "borrow money",
+   "pos": "cụm từ",
+   "ipa": "ˈbɑːroʊ ˈmʌni",
+   "vi": "vay tiền",
+   "ex": "Try not to borrow money for parties."
+  },
+  {
+   "word": "lend money",
+   "pos": "cụm từ",
+   "ipa": "lend ˈmʌni",
+   "vi": "cho vay tiền",
+   "ex": "He lent money to his cousin."
+  },
+  {
+   "word": "be on sale",
+   "pos": "cụm từ",
+   "ipa": "bi ɑːn seɪl",
+   "vi": "đang giảm giá",
+   "ex": "These shoes are on sale this week."
+  },
+  {
+   "word": "cost a lot",
+   "pos": "cụm từ",
+   "ipa": "kɔːst ə lɑːt",
+   "vi": "tốn nhiều tiền",
+   "ex": "Eating out every day costs a lot."
+  },
+  {
+   "word": "set a budget",
+   "pos": "cụm từ",
+   "ipa": "set ə ˈbʌdʒɪt",
+   "vi": "lập ngân sách",
+   "ex": "Set a budget before you go shopping."
+  },
+  {
+   "word": "open a savings account",
+   "pos": "cụm từ",
+   "ipa": "ˈoʊpən ə ˈseɪvɪŋz əˈkaʊnt",
+   "vi": "mở tài khoản tiết kiệm",
+   "ex": "She opened a savings account at her bank."
+  },
+  {
+   "word": "reach a goal",
+   "pos": "cụm từ",
+   "ipa": "riːtʃ ə ɡoʊl",
+   "vi": "đạt mục tiêu",
+   "ex": "Small steps help you reach a goal."
+  }
+ ],
+ "grammar": [
+  {
+   "title": "3.1 Câu điều kiện loại 1: If + hiện tại đơn, will + V",
+   "explain": "Dùng loại 1 cho việc có thể xảy ra thật trong tương lai. Mệnh đề If dùng hiện tại đơn (không dùng will trong mệnh đề If), mệnh đề chính dùng will + V. Có thể đảo thứ tự hai mệnh đề; khi If đứng sau thì không cần dấu phẩy.",
+   "examples": [
+    "If I cook at home, I will save money. — Nếu tôi nấu ăn ở nhà, tôi sẽ tiết kiệm được tiền.",
+    "If it rains tomorrow, we will stay at home. — Nếu mai mưa, chúng tôi sẽ ở nhà.",
+    "You will reach your goal if you save a little every week. — Bạn sẽ đạt mục tiêu nếu tiết kiệm một ít mỗi tuần."
+   ]
+  },
+  {
+   "title": "3.2 Unless và câu hỏi điều kiện",
+   "explain": "Unless nghĩa là if...not (trừ khi, nếu không). Câu hỏi: What will you do if...? là cách hỏi kế hoạch rất tự nhiên.",
+   "examples": [
+    "Unless you save now, you will not have money for the trip. — Nếu không tiết kiệm từ bây giờ, bạn sẽ không có tiền cho chuyến đi.",
+    "What will you do if your motorbike breaks down? — Bạn sẽ làm gì nếu xe máy hỏng?",
+    "If she gets a bonus, she will buy a new laptop. — Nếu được thưởng, cô ấy sẽ mua laptop mới."
+   ]
+  }
+ ],
+ "pronunciation": {
+  "explain": "Âm /s/ và /ʃ/ dễ nhầm: save /seɪv/ khác shave; she /ʃiː/ khác see /siː/. Khi nói /ʃ/, môi tròn hơn và lưỡi lùi lại. Luyện cặp từ: see–she, sell–shell, save–shave.",
+  "examples": [
+   "She saves money every month for her family.",
+   "These shoes are on sale, so she will buy them.",
+   "If you spend less, you will reach your goal."
+  ]
+ },
+ "speaking": {
+  "title": "Kế hoạch tiết kiệm của bạn (10 phút)",
+  "scenario": "Bạn muốn tiết kiệm cho một mục tiêu trong sáu tháng: một chuyến đi, một khóa học, hoặc một chiếc xe mới.",
+  "steps": [
+   "Nói mục tiêu và số tiền bạn cần.",
+   "Đưa ba câu điều kiện loại 1 về cách bạn sẽ tiết kiệm.",
+   "Nói một việc bạn sẽ ngừng chi tiêu và một việc bạn vẫn giữ để tận hưởng.",
+   "Hỏi bạn mình: What will you do if...? với một tình huống khó."
+  ]
+ },
+ "writing": {
+  "task": "Viết 5–8 câu về kế hoạch tiền bạc của bạn. Dùng ít nhất 3 câu điều kiện loại 1 và 2 cụm từ trong bài.",
+  "starter": "I want to save money for... If I..., I will..."
+ },
+ "quiz": [
+  {
+   "q": "If I save a little every week, I ___ my goal.",
+   "options": [
+    "will reach",
+    "reach yesterday",
+    "reaches",
+    "reached"
+   ],
+   "answer": 0,
+   "explain": "Loại 1: If + hiện tại đơn, will + V."
+  },
+  {
+   "q": "If it ___ tomorrow, we will stay at home.",
+   "options": [
+    "will rain",
+    "rains",
+    "rained yesterday",
+    "rain to"
+   ],
+   "answer": 1,
+   "explain": "Trong mệnh đề If dùng hiện tại đơn: rains."
+  },
+  {
+   "q": "\"Be on sale\" nghĩa là gì?",
+   "options": [
+    "Đang đắt",
+    "Đang bán hết",
+    "Đang giảm giá",
+    "Đã bán xong"
+   ],
+   "answer": 2,
+   "explain": "On sale = giảm giá."
+  },
+  {
+   "q": "Unless you hurry, you ___ late.",
+   "options": [
+    "were",
+    "are yesterday",
+    "will be",
+    "be to"
+   ],
+   "answer": 2,
+   "explain": "Unless = if not; mệnh đề chính dùng will."
+  },
+  {
+   "q": "She spends a lot of money ___ clothes.",
+   "options": [
+    "in",
+    "on",
+    "at",
+    "for to"
+   ],
+   "answer": 1,
+   "explain": "Spend money on something."
+  },
+  {
+   "q": "\"Borrow money\" và \"lend money\" khác nhau thế nào?",
+   "options": [
+    "Borrow là vay, lend là cho vay",
+    "Giống nhau",
+    "Borrow là cho vay",
+    "Lend là trả nợ"
+   ],
+   "answer": 0,
+   "explain": "Borrow = nhận vay; lend = cho vay."
+  },
+  {
+   "q": "Câu nào đúng?",
+   "options": [
+    "If I will see him, I will tell him.",
+    "If I saw him tomorrow, I will tell him.",
+    "If I see him, I tell him yesterday.",
+    "If I see him, I will tell him."
+   ],
+   "answer": 3,
+   "explain": "Không dùng will trong mệnh đề If loại 1."
+  },
+  {
+   "q": "What will you do if your phone ___?",
+   "options": [
+    "broke yesterday",
+    "will breaks",
+    "break to",
+    "breaks down"
+   ],
+   "answer": 3,
+   "explain": "If + hiện tại đơn: breaks down."
+  }
+ ],
+ "common_mistakes": [
+  "Sai: If I will have money, I will travel. Đúng: If I have money, I will travel. (Không will trong mệnh đề If.)",
+  "Sai: If she save money, she will buy a bike. Đúng: If she saves money... (He/she/it thêm s.)",
+  "Sai: I borrowed him some money. Đúng: I lent him some money. (Cho vay là lend.)",
+  "Sai: This bag costs a lot of moneys. Đúng: This bag costs a lot. (Money không đếm được.)"
+ ],
+ "review_check": {
+  "title": "Review & Check — Ôn tập sau bài 4",
+  "intro": "Ôn lại bài 3 (should, must, have to) và bài 4 (điều kiện loại 1, tiền bạc).",
+  "questions": [
+   {
+    "q": "You ___ rest if you have a headache.",
+    "options": [
+     "should",
+     "to should",
+     "mustn't to",
+     "shoulds"
+    ],
+    "answer": 0,
+    "explain": "Lời khuyên: should + V."
+   },
+   {
+    "q": "You ___ park here. It is forbidden.",
+    "options": [
+     "should",
+     "have",
+     "mustn't",
+     "don't have to"
+    ],
+    "answer": 2,
+    "explain": "Cấm dùng mustn't."
+   },
+   {
+    "q": "If we leave early, we ___ the bus.",
+    "options": [
+     "caught",
+     "catches",
+     "will catch",
+     "catch yesterday"
+    ],
+    "answer": 2,
+    "explain": "Điều kiện loại 1."
+   },
+   {
+    "q": "If he ___ hard, he will pass the exam.",
+    "options": [
+     "study to",
+     "studied yesterday",
+     "will study",
+     "studies"
+    ],
+    "answer": 3,
+    "explain": "If + hiện tại đơn, he studies."
+   },
+   {
+    "q": "\"Pay the bill\" nghĩa là gì?",
+    "options": [
+     "Trả hóa đơn",
+     "Đọc hóa đơn",
+     "Giấu hóa đơn",
+     "Viết hóa đơn"
+    ],
+    "answer": 0,
+    "explain": "Pay the bill = thanh toán."
+   },
+   {
+    "q": "She has to ___ a uniform at school.",
+    "options": [
+     "wore yesterday",
+     "wear",
+     "wearing",
+     "wears"
+    ],
+    "answer": 1,
+    "explain": "Has to + V nguyên mẫu."
+   },
+   {
+    "q": "Unless it rains, we ___ football.",
+    "options": [
+     "played",
+     "will play",
+     "play to",
+     "plays yesterday"
+    ],
+    "answer": 1,
+    "explain": "Unless + hiện tại đơn, will + V."
+   },
+   {
+    "q": "\"Keep fit\" nghĩa là gì?",
+    "options": [
+     "Giữ tiền",
+     "Giữ im lặng",
+     "Giữ đồ vật",
+     "Giữ sức khỏe, giữ dáng"
+    ],
+    "answer": 3,
+    "explain": "Keep fit = giữ cơ thể khỏe."
+   },
+   {
+    "q": "Câu nào đúng?",
+    "options": [
+     "You mustn't to come.",
+     "You mustn't come; it is forbidden.",
+     "You don't have come.",
+     "You don't have to come; it is forbidden."
+    ],
+    "answer": 1,
+    "explain": "Forbidden (cấm) đi với mustn't."
+   },
+   {
+    "q": "If I ___ enough money, I will open a savings account.",
+    "options": [
+     "have",
+     "had yesterday",
+     "has",
+     "will have"
+    ],
+    "answer": 0,
+    "explain": "If + hiện tại đơn: have."
+   }
+  ]
+ }
+}

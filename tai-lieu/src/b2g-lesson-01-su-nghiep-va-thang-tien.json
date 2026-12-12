@@ -1,0 +1,240 @@
+{
+ "slug": "su-nghiep-va-thang-tien",
+ "title": "Sự nghiệp và thăng tiến",
+ "title_en": "Career and Promotion",
+ "subtitle": "Bài 1 — Trình độ B2 tổng quát: nói về quá trình phát triển nghề nghiệp bằng hiện tại hoàn thành tiếp diễn.",
+ "lesson_no": 1,
+ "level": "B2",
+ "objectives": [
+  "Dùng hiện tại hoàn thành tiếp diễn cho việc bắt đầu trong quá khứ và còn tiếp diễn.",
+  "Phân biệt hiện tại hoàn thành đơn và tiếp diễn.",
+  "Dùng 10 cụm từ về sự nghiệp và thăng tiến.",
+  "Trình bày kế hoạch nghề nghiệp 3 năm của mình."
+ ],
+ "reading": {
+  "title": "Three years of quiet work",
+  "paragraphs": [
+   "Dung has been working at a logistics company for three years. She started in customer service, answering calls and solving small problems. Since then, she has been learning how the whole system works: warehouses, drivers, customs papers, and the software that connects them all.",
+   "Her manager noticed her effort. \"You have been taking on more responsibility every month,\" he told her. Dung had not asked for a promotion directly, but she had been preparing for one. She had completed two online courses, and she had been training new staff since January.",
+   "Last month, the company opened a team leader position. Dung applied, although she felt nervous. In the interview, she described a difficult week when deliveries were late and customers were angry. She explained how she had reorganised the schedule and kept everyone informed. The panel listened carefully.",
+   "Two weeks later, she received the offer. The new role means a higher salary, but also more pressure. She will manage eight people and report to the operations director. \"I have been waiting for this chance,\" she says, \"but I know the real work starts now.\"",
+   "Dung's advice to younger colleagues is practical. Do your current job well, learn skills your company needs, and keep a record of your results. A promotion rarely comes from one lucky day. It usually comes from months of steady work that other people can see and trust. She also plans to mentor the newest member of her team, because she remembers how much a patient colleague helped her during her own difficult first months at the company."
+  ],
+  "questions": [
+   "How long has Dung been working at the company?",
+   "How had Dung been preparing for a promotion?",
+   "What will her new role involve?"
+  ]
+ },
+ "vocabulary": [
+  {
+   "word": "take on responsibility",
+   "pos": "cụm từ",
+   "ipa": "teɪk ɑːn rɪˌspɑːnsəˈbɪləti",
+   "vi": "nhận thêm trách nhiệm",
+   "ex": "She took on responsibility for the new project."
+  },
+  {
+   "word": "apply for a position",
+   "pos": "cụm từ",
+   "ipa": "əˈplaɪ fər ə pəˈzɪʃn",
+   "vi": "ứng tuyển một vị trí",
+   "ex": "He applied for a position in marketing."
+  },
+  {
+   "word": "develop new skills",
+   "pos": "cụm từ",
+   "ipa": "dɪˈveləp nuː skɪlz",
+   "vi": "phát triển kỹ năng mới",
+   "ex": "Online courses help you develop new skills."
+  },
+  {
+   "word": "meet a deadline",
+   "pos": "cụm từ",
+   "ipa": "miːt ə ˈdedlaɪn",
+   "vi": "đáp ứng thời hạn",
+   "ex": "We must meet a deadline on Friday."
+  },
+  {
+   "word": "work under pressure",
+   "pos": "cụm từ",
+   "ipa": "wɜːrk ˈʌndər ˈpreʃər",
+   "vi": "làm việc dưới áp lực",
+   "ex": "Nurses often work under pressure."
+  },
+  {
+   "word": "lead a team",
+   "pos": "cụm từ",
+   "ipa": "liːd ə tiːm",
+   "vi": "dẫn dắt một đội",
+   "ex": "She leads a team of eight people."
+  },
+  {
+   "word": "keep a record of",
+   "pos": "cụm từ",
+   "ipa": "kiːp ə ˈrekərd əv",
+   "vi": "ghi lại, lưu hồ sơ về",
+   "ex": "Keep a record of your results."
+  },
+  {
+   "word": "get feedback",
+   "pos": "cụm từ",
+   "ipa": "ɡet ˈfiːdbæk",
+   "vi": "nhận phản hồi",
+   "ex": "Ask your manager to get feedback early."
+  },
+  {
+   "word": "move up in a company",
+   "pos": "cụm từ",
+   "ipa": "muːv ʌp ɪn ə ˈkʌmpəni",
+   "vi": "thăng tiến trong công ty",
+   "ex": "He moved up in the company quickly."
+  },
+  {
+   "word": "build a career",
+   "pos": "cụm từ",
+   "ipa": "bɪld ə kəˈrɪər",
+   "vi": "xây dựng sự nghiệp",
+   "ex": "It takes years to build a career."
+  }
+ ],
+ "grammar": [
+  {
+   "title": "3.1 Hiện tại hoàn thành tiếp diễn: have/has been + V-ing",
+   "explain": "Dùng thì này cho hành động bắt đầu trong quá khứ, kéo dài đến hiện tại và có thể còn tiếp tục, nhấn mạnh quá trình và thời lượng. Thường đi với for, since, all day, recently.",
+   "examples": [
+    "She has been working here for three years. — Cô ấy đã làm ở đây ba năm (và vẫn đang làm).",
+    "I have been learning English since January. — Tôi học tiếng Anh từ tháng Một đến nay.",
+    "They have been training new staff all week. — Cả tuần nay họ đào tạo nhân viên mới."
+   ]
+  },
+  {
+   "title": "3.2 Hoàn thành đơn hay tiếp diễn?",
+   "explain": "Hoàn thành đơn nhấn kết quả/số lượng (I have written three reports). Tiếp diễn nhấn quá trình/thời gian (I have been writing all morning). Động từ trạng thái như know, believe, own không dùng tiếp diễn: I have known her for years.",
+   "examples": [
+    "I have completed two courses. — Tôi đã hoàn thành hai khóa học (kết quả).",
+    "I have been studying all evening. — Tôi học cả buổi tối (quá trình).",
+    "We have known each other since school. — Chúng tôi quen nhau từ thời đi học."
+   ]
+  }
+ ],
+ "pronunciation": {
+  "explain": "Nối âm (linking): phụ âm cuối nối sang nguyên âm đầu từ sau: take_on, meet_a deadline, work_under pressure. Đọc liền mạch như một từ dài, đừng ngắt giữa các từ trong cụm.",
+  "examples": [
+   "She took on responsibility and met a deadline.",
+   "He has been working under pressure all week.",
+   "We keep a record of our results every month."
+  ]
+ },
+ "speaking": {
+  "title": "Kế hoạch sự nghiệp (12 phút)",
+  "scenario": "Trình bày cho bạn học nghe con đường nghề nghiệp của bạn: hiện tại, kỹ năng đang phát triển, mục tiêu 3 năm.",
+  "steps": [
+   "Nói bạn đã làm công việc hiện tại bao lâu bằng hiện tại hoàn thành tiếp diễn.",
+   "Kể hai kỹ năng bạn đang phát triển và cách bạn học.",
+   "Nói vị trí bạn muốn ứng tuyển và vì sao bạn phù hợp.",
+   "Hỏi bạn mình một câu về kế hoạch của họ và đưa một lời khuyên."
+  ]
+ },
+ "writing": {
+  "task": "Viết 5–8 câu về kế hoạch nghề nghiệp của bạn. Dùng ít nhất 2 câu hiện tại hoàn thành tiếp diễn và 2 cụm từ trong bài.",
+  "starter": "I have been working as... for... Recently, I have been..."
+ },
+ "quiz": [
+  {
+   "q": "She ___ at this company since 2021.",
+   "options": [
+    "has been working",
+    "worked tomorrow",
+    "works yesterday",
+    "is work"
+   ],
+   "answer": 0,
+   "explain": "Since + quá trình đến nay: has been working."
+  },
+  {
+   "q": "I ___ three reports today. (kết quả)",
+   "options": [
+    "writes",
+    "have been write",
+    "writing",
+    "have written"
+   ],
+   "answer": 3,
+   "explain": "Số lượng/kết quả dùng hoàn thành đơn."
+  },
+  {
+   "q": "\"Take on responsibility\" nghĩa là gì?",
+   "options": [
+    "Quên trách nhiệm",
+    "Nhận thêm trách nhiệm",
+    "Chia trách nhiệm cho người khác",
+    "Trốn trách nhiệm"
+   ],
+   "answer": 1,
+   "explain": "Take on = nhận lấy."
+  },
+  {
+   "q": "They have been training new staff ___ January.",
+   "options": [
+    "since",
+    "at",
+    "from to",
+    "for"
+   ],
+   "answer": 0,
+   "explain": "Since + mốc thời gian."
+  },
+  {
+   "q": "Câu nào đúng?",
+   "options": [
+    "I know her since years.",
+    "I have been knowing her for years.",
+    "I have known her for years.",
+    "I am knowing her for years."
+   ],
+   "answer": 2,
+   "explain": "Know là động từ trạng thái, không dùng tiếp diễn."
+  },
+  {
+   "q": "\"Meet a deadline\" nghĩa là gì?",
+   "options": [
+    "Bỏ qua thời hạn",
+    "Hoàn thành đúng thời hạn",
+    "Kéo dài thời hạn",
+    "Gặp một người"
+   ],
+   "answer": 1,
+   "explain": "Meet a deadline = kịp hạn."
+  },
+  {
+   "q": "He has been studying all evening, so he ___ tired.",
+   "options": [
+    "looking",
+    "looks to",
+    "look yesterday",
+    "looks"
+   ],
+   "answer": 3,
+   "explain": "Kết quả hiện tại: looks tired."
+  },
+  {
+   "q": "\"Get feedback\" nghĩa là gì?",
+   "options": [
+    "Viết báo cáo",
+    "Tránh phản hồi",
+    "Nhận phản hồi",
+    "Cho phản hồi"
+   ],
+   "answer": 2,
+   "explain": "Get feedback = nhận nhận xét."
+  }
+ ],
+ "common_mistakes": [
+  "Sai: I have been work here for two years. Đúng: I have been working here for two years. (Been + V-ing.)",
+  "Sai: She has been knowing him since school. Đúng: She has known him since school. (Know không dùng tiếp diễn.)",
+  "Sai: I have been written three emails. Đúng: I have written three emails. (Kết quả dùng hoàn thành đơn.)",
+  "Sai: He works here since 2020. Đúng: He has been working here since 2020. (Since cần hoàn thành.)"
+ ],
+ "review_check": null
+}

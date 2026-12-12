@@ -1,0 +1,240 @@
+{
+ "slug": "cong-nghe-va-mang-xa-hoi",
+ "title": "Công nghệ và mạng xã hội",
+ "title_en": "Technology and Social Media",
+ "subtitle": "Bài 5 — Trình độ B1 tổng quát: nói về điện thoại, ứng dụng và mạng xã hội bằng câu bị động hiện tại và quá khứ.",
+ "lesson_no": 5,
+ "level": "B1",
+ "objectives": [
+  "Dùng câu bị động hiện tại đơn và quá khứ đơn (be + V3).",
+  "Dùng 10 cụm từ về công nghệ và mạng xã hội.",
+  "Nói về thói quen dùng điện thoại của mình.",
+  "Thảo luận mặt tốt và mặt xấu của mạng xã hội."
+ ],
+ "reading": {
+  "title": "The phone on the table",
+  "paragraphs": [
+   "At dinner last Sunday, Tuan's family sat together, but nobody talked much. His father read news on his phone, his sister watched short videos, and Tuan answered messages from work. The food was delicious, but the table was quiet. His mother looked at them and said, \"Our phones are used more than our voices.\"",
+   "Tuan thought about her words all week. His phone is checked about eighty times a day. Messages are sent, photos are shared, and videos are watched in every free minute. At work, email is answered quickly, but real conversations are often forgotten.",
+   "Technology is not all bad. Tuan's grandmother lives in another province, and video calls are made every Sunday so she can see her grandchildren. Old photos were uploaded to a family group last year, and everyone enjoyed them. Useful information is found online in seconds.",
+   "Last month, Tuan's account was hacked because his password was too simple. He was worried for two days. A friend helped him, and a stronger password was created. Now his account is protected by a second code on his phone.",
+   "Tuan has made a new family rule: phones are put in a basket during dinner. At first, his sister complained, but now they talk and laugh more. \"A phone is a tool,\" Tuan says. \"It was made to help us, not to control us. We should use it, and then put it down.\" He also turns off notifications when he studies or reads, because every small sound pulls his mind away from the page and makes simple work take much longer than it should."
+  ],
+  "questions": [
+   "What happened at the family dinner?",
+   "Why was Tuan worried last month?",
+   "What is the new family rule?"
+  ]
+ },
+ "vocabulary": [
+  {
+   "word": "send a message",
+   "pos": "cụm từ",
+   "ipa": "send ə ˈmesɪdʒ",
+   "vi": "gửi tin nhắn",
+   "ex": "Send me a message when you arrive."
+  },
+  {
+   "word": "share a photo",
+   "pos": "cụm từ",
+   "ipa": "ʃer ə ˈfoʊtoʊ",
+   "vi": "chia sẻ ảnh",
+   "ex": "She shared a photo of her trip."
+  },
+  {
+   "word": "download an app",
+   "pos": "cụm từ",
+   "ipa": "ˌdaʊnˈloʊd ən æp",
+   "vi": "tải ứng dụng",
+   "ex": "Download an app to learn English."
+  },
+  {
+   "word": "be online",
+   "pos": "cụm từ",
+   "ipa": "bi ˌɑːnˈlaɪn",
+   "vi": "đang trực tuyến",
+   "ex": "He is online every evening."
+  },
+  {
+   "word": "turn off notifications",
+   "pos": "cụm từ",
+   "ipa": "tɜːrn ɔːf ˌnoʊtɪfɪˈkeɪʃnz",
+   "vi": "tắt thông báo",
+   "ex": "Turn off notifications while you study."
+  },
+  {
+   "word": "create an account",
+   "pos": "cụm từ",
+   "ipa": "kriˈeɪt ən əˈkaʊnt",
+   "vi": "tạo tài khoản",
+   "ex": "You need an email to create an account."
+  },
+  {
+   "word": "protect your password",
+   "pos": "cụm từ",
+   "ipa": "prəˈtekt jər ˈpæswɜːrd",
+   "vi": "bảo vệ mật khẩu",
+   "ex": "Protect your password and never share it."
+  },
+  {
+   "word": "spend time online",
+   "pos": "cụm từ",
+   "ipa": "spend taɪm ˌɑːnˈlaɪn",
+   "vi": "dành thời gian lên mạng",
+   "ex": "Teenagers spend a lot of time online."
+  },
+  {
+   "word": "make a video call",
+   "pos": "cụm từ",
+   "ipa": "meɪk ə ˈvɪdioʊ kɔːl",
+   "vi": "gọi video",
+   "ex": "We make a video call every Sunday."
+  },
+  {
+   "word": "post a comment",
+   "pos": "cụm từ",
+   "ipa": "poʊst ə ˈkɑːment",
+   "vi": "đăng bình luận",
+   "ex": "Please post a comment under the video."
+  }
+ ],
+ "grammar": [
+  {
+   "title": "3.1 Câu bị động hiện tại đơn: am/is/are + V3",
+   "explain": "Dùng bị động khi quan trọng là việc được làm, không phải người làm, hoặc không biết người làm. Hiện tại: am/is/are + V3. Muốn nêu người làm thì thêm by + người.",
+   "examples": [
+    "Messages are sent every minute. — Tin nhắn được gửi mỗi phút.",
+    "His phone is checked eighty times a day. — Điện thoại của anh ấy được kiểm tra tám mươi lần một ngày.",
+    "English is spoken in many countries. — Tiếng Anh được nói ở nhiều nước."
+   ]
+  },
+  {
+   "title": "3.2 Câu bị động quá khứ đơn: was/were + V3",
+   "explain": "Quá khứ bị động dùng was/were + V3 cho việc đã xảy ra. Phân biệt với chủ động: Someone hacked his account (chủ động) — His account was hacked (bị động).",
+   "examples": [
+    "His account was hacked last month. — Tài khoản của anh ấy bị hack tháng trước.",
+    "Old photos were uploaded last year. — Ảnh cũ đã được tải lên năm ngoái.",
+    "A stronger password was created. — Một mật khẩu mạnh hơn đã được tạo."
+   ]
+  }
+ ],
+ "pronunciation": {
+  "explain": "Trọng âm từ công nghệ: PHOto, VIdeo, COMputer, InterNET thường nhấn âm đầu, nhưng notiFiCAtion nhấn gần cuối. Nói chậm từng từ, nhấn rõ âm chính, đừng nuốt âm cuối.",
+  "examples": [
+   "I download an app and turn off notifications.",
+   "We make a video call on Sunday evening.",
+   "Protect your password and post a comment carefully."
+  ]
+ },
+ "speaking": {
+  "title": "Thói quen điện thoại của bạn (10 phút)",
+  "scenario": "Thảo luận với bạn học về cách hai người dùng điện thoại và mạng xã hội mỗi ngày.",
+  "steps": [
+   "Nói bạn dành bao nhiêu thời gian online và làm gì nhiều nhất.",
+   "Nói hai việc tốt công nghệ mang lại, dùng một câu bị động.",
+   "Nói một vấn đề bạn gặp và cách bạn giải quyết.",
+   "Đề xuất một quy tắc dùng điện thoại cho gia đình hoặc lớp học."
+  ]
+ },
+ "writing": {
+  "task": "Viết 5–8 câu về thói quen dùng điện thoại của bạn. Dùng ít nhất 2 câu bị động và 2 cụm từ trong bài.",
+  "starter": "I use my phone every day. Messages are sent and photos are..."
+ },
+ "quiz": [
+  {
+   "q": "English ___ in many countries.",
+   "options": [
+    "speaks",
+    "spoke yesterday",
+    "speak",
+    "is spoken"
+   ],
+   "answer": 3,
+   "explain": "Bị động hiện tại: is + V3 (spoken)."
+  },
+  {
+   "q": "His account ___ last month.",
+   "options": [
+    "hacked",
+    "is hack",
+    "was hacked",
+    "hacks"
+   ],
+   "answer": 2,
+   "explain": "Quá khứ bị động: was hacked."
+  },
+  {
+   "q": "\"Turn off notifications\" nghĩa là gì?",
+   "options": [
+    "Tắt thông báo",
+    "Gửi thông báo",
+    "Đọc thông báo",
+    "Bật thông báo"
+   ],
+   "answer": 0,
+   "explain": "Turn off = tắt."
+  },
+  {
+   "q": "Old photos ___ to the group last year.",
+   "options": [
+    "upload",
+    "is upload",
+    "uploads",
+    "were uploaded"
+   ],
+   "answer": 3,
+   "explain": "Photos số nhiều, quá khứ: were uploaded."
+  },
+  {
+   "q": "\"Protect your password\" nghĩa là gì?",
+   "options": [
+    "Chia sẻ mật khẩu",
+    "Bảo vệ mật khẩu",
+    "Quên mật khẩu",
+    "Đổi tên tài khoản"
+   ],
+   "answer": 1,
+   "explain": "Protect = bảo vệ."
+  },
+  {
+   "q": "Câu bị động nào đúng?",
+   "options": [
+    "The room was clean yesterday by he.",
+    "The room is clean every day.",
+    "The room is cleaned every day.",
+    "The room cleans every day by she."
+   ],
+   "answer": 2,
+   "explain": "Is + V3: is cleaned."
+  },
+  {
+   "q": "A video call ___ every Sunday in our family.",
+   "options": [
+    "is made",
+    "make",
+    "makes",
+    "making"
+   ],
+   "answer": 0,
+   "explain": "Bị động hiện tại: is made."
+  },
+  {
+   "q": "\"Post a comment\" nghĩa là gì?",
+   "options": [
+    "Giấu bình luận",
+    "Đăng bình luận",
+    "Đọc bình luận",
+    "Xóa bình luận"
+   ],
+   "answer": 1,
+   "explain": "Post = đăng."
+  }
+ ],
+ "common_mistakes": [
+  "Sai: My phone is check many times. Đúng: My phone is checked many times. (Bị động cần V3.)",
+  "Sai: The photos was uploaded. Đúng: The photos were uploaded. (Số nhiều dùng were.)",
+  "Sai: English is speak here. Đúng: English is spoken here. (Speak–spoke–spoken.)",
+  "Sai: I am online yesterday night. Đúng: I was online last night. (Quá khứ dùng was.)"
+ ],
+ "review_check": null
+}

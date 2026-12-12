@@ -1,0 +1,355 @@
+{
+ "slug": "tranh-luan-va-y-kien",
+ "title": "Tranh luận và ý kiến",
+ "title_en": "Opinions and Debate",
+ "subtitle": "Bài 2 — Trình độ B2 tổng quát: nêu ý kiến, đồng ý, phản đối lịch sự và dùng câu điều kiện loại 2.",
+ "lesson_no": 2,
+ "level": "B2",
+ "objectives": [
+  "Dùng câu điều kiện loại 2 cho tình huống giả định hiện tại/tương lai.",
+  "Dùng cụm từ nêu ý kiến, đồng ý một phần và phản đối lịch sự.",
+  "Dùng 10 cụm từ tranh luận trong công việc và đời sống.",
+  "Tham gia một cuộc tranh luận ngắn có cấu trúc."
+ ],
+ "reading": {
+  "title": "Should we work from home?",
+  "paragraphs": [
+   "At a team meeting last Friday, the manager asked a simple question: should the company allow everyone to work from home two days a week? The room became lively at once. Some people smiled, others shook their heads, and everyone had an opinion.",
+   "Mai spoke first. \"In my opinion, working from home saves time and money. If I did not travel to the office every day, I would have two extra hours for my family.\" She also pointed out that the office would be quieter for people who need to concentrate.",
+   "Tuan disagreed politely. \"I see your point, but if we worked from home too often, new staff would learn more slowly. They need to ask questions and watch experienced colleagues.\" He suggested a trial period of three months instead of a permanent change.",
+   "Another colleague, Linh, agreed partly with both sides. She proposed clear rules: everyone comes to the office on Monday and Friday, meetings are held online only when necessary, and results are measured by finished work, not by hours at a desk.",
+   "The manager thanked them and chose Linh's plan for a trial. The discussion showed something important: a good debate is not about winning. It is about listening, giving reasons, and finding a solution that respects different needs. If people felt heard, they would support the final decision, even if it was not their first choice. After three months, the team will review the results together and decide whether the new way of working should continue, change, or end, based on evidence rather than habit or fear."
+  ],
+  "questions": [
+   "What question did the manager ask?",
+   "Why did Tuan disagree with working from home too often?",
+   "What plan did the manager choose?"
+  ]
+ },
+ "vocabulary": [
+  {
+   "word": "in my opinion",
+   "pos": "cụm từ",
+   "ipa": "ɪn maɪ əˈpɪnjən",
+   "vi": "theo ý tôi",
+   "ex": "In my opinion, the plan is fair."
+  },
+  {
+   "word": "I see your point",
+   "pos": "cụm từ",
+   "ipa": "aɪ siː jər pɔɪnt",
+   "vi": "tôi hiểu ý bạn",
+   "ex": "I see your point, but I disagree."
+  },
+  {
+   "word": "on the other hand",
+   "pos": "cụm từ",
+   "ipa": "ɑːn ði ˈʌðər hænd",
+   "vi": "mặt khác",
+   "ex": "On the other hand, costs will rise."
+  },
+  {
+   "word": "agree partly",
+   "pos": "cụm từ",
+   "ipa": "əˈɡriː ˈpɑːrtli",
+   "vi": "đồng ý một phần",
+   "ex": "I agree partly with both sides."
+  },
+  {
+   "word": "give a reason",
+   "pos": "cụm từ",
+   "ipa": "ɡɪv ə ˈriːzn",
+   "vi": "đưa ra lý do",
+   "ex": "Please give a reason for your choice."
+  },
+  {
+   "word": "point out that",
+   "pos": "cụm từ",
+   "ipa": "pɔɪnt aʊt ðæt",
+   "vi": "chỉ ra rằng",
+   "ex": "She pointed out that costs were rising."
+  },
+  {
+   "word": "suggest a solution",
+   "pos": "cụm từ",
+   "ipa": "səˈdʒest ə səˈluːʃn",
+   "vi": "đề xuất giải pháp",
+   "ex": "Can you suggest a solution?"
+  },
+  {
+   "word": "respect different views",
+   "pos": "cụm từ",
+   "ipa": "rɪˈspekt ˈdɪfrənt vjuːz",
+   "vi": "tôn trọng quan điểm khác nhau",
+   "ex": "Good teams respect different views."
+  },
+  {
+   "word": "reach a decision",
+   "pos": "cụm từ",
+   "ipa": "riːtʃ ə dɪˈsɪʒn",
+   "vi": "đi đến quyết định",
+   "ex": "We reached a decision after lunch."
+  },
+  {
+   "word": "support a decision",
+   "pos": "cụm từ",
+   "ipa": "səˈpɔːrt ə dɪˈsɪʒn",
+   "vi": "ủng hộ một quyết định",
+   "ex": "Everyone supported the final decision."
+  }
+ ],
+ "grammar": [
+  {
+   "title": "3.1 Câu điều kiện loại 2: If + quá khứ đơn, would + V",
+   "explain": "Loại 2 nói về tình huống giả định, không thật hoặc ít khả năng ở hiện tại/tương lai. Động từ be dùng were cho mọi ngôi trong văn phong chuẩn: If I were you... Đây khác loại 1 (khả năng thật).",
+   "examples": [
+    "If I did not travel every day, I would have more time. — Nếu tôi không phải đi lại mỗi ngày, tôi đã có nhiều thời gian hơn.",
+    "If we worked from home too often, new staff would learn slowly. — Nếu làm ở nhà quá thường, nhân viên mới sẽ học chậm.",
+    "If I were you, I would accept the trial. — Nếu tôi là bạn, tôi sẽ chấp nhận thử nghiệm."
+   ]
+  },
+  {
+   "title": "3.2 Nêu ý kiến và phản đối lịch sự",
+   "explain": "Mở đầu bằng In my opinion / I think that...; công nhận ý đối phương bằng I see your point, but...; thêm mặt khác bằng On the other hand. Tránh nói thẳng You are wrong trong công việc.",
+   "examples": [
+    "In my opinion, a trial period is safer. — Theo tôi, giai đoạn thử nghiệm an toàn hơn.",
+    "I see your point, but costs would rise. — Tôi hiểu ý bạn, nhưng chi phí sẽ tăng.",
+    "On the other hand, people would save travel time. — Mặt khác, mọi người sẽ tiết kiệm thời gian đi lại."
+   ]
+  }
+ ],
+ "pronunciation": {
+  "explain": "Nhấn từ mang ý tương phản khi tranh luận: I agree with the IDEA, but not with the TIMING. Nhấn đúng cặp từ đối lập giúp người nghe nắm luận điểm ngay, giọng vẫn lịch sự.",
+  "examples": [
+   "I see your point, but I would choose a trial.",
+   "If I were you, I would listen first.",
+   "On the other hand, costs would fall quickly."
+  ]
+ },
+ "speaking": {
+  "title": "Tranh luận ngắn (12 phút)",
+  "scenario": "Chủ đề: Công ty nên cho nhân viên làm việc ở nhà hai ngày mỗi tuần. Một người ủng hộ, một người phản đối, rồi đổi vai.",
+  "steps": [
+   "Mỗi người nêu ý kiến với In my opinion và hai lý do.",
+   "Dùng ít nhất một câu điều kiện loại 2 cho mỗi phía.",
+   "Phản đối lịch sự bằng I see your point, but... và On the other hand.",
+   "Cùng đề xuất một giải pháp dung hòa và kết luận."
+  ]
+ },
+ "writing": {
+  "task": "Viết 5–8 câu nêu ý kiến về làm việc ở nhà hoặc học trực tuyến. Dùng ít nhất 2 câu điều kiện loại 2 và 2 cụm từ trong bài.",
+  "starter": "In my opinion,... If people..., they would..."
+ },
+ "quiz": [
+  {
+   "q": "If I ___ more time, I would learn another language.",
+   "options": [
+    "have",
+    "has",
+    "had",
+    "will have"
+   ],
+   "answer": 2,
+   "explain": "Loại 2: If + quá khứ đơn."
+  },
+  {
+   "q": "If she were manager, she ___ the rules.",
+   "options": [
+    "would change",
+    "changes yesterday",
+    "change to",
+    "will change"
+   ],
+   "answer": 0,
+   "explain": "Loại 2: would + V."
+  },
+  {
+   "q": "\"I see your point\" dùng khi nào?",
+   "options": [
+    "Khi công nhận ý đối phương trước khi phản đối",
+    "Khi không hiểu gì",
+    "Khi kết thúc họp",
+    "Khi xin lỗi"
+   ],
+   "answer": 0,
+   "explain": "Cụm lịch sự khi tranh luận."
+  },
+  {
+   "q": "If we ___ earlier, we would avoid traffic. (giả định)",
+   "options": [
+    "will leave",
+    "leave",
+    "leaves",
+    "left"
+   ],
+   "answer": 3,
+   "explain": "Giả định dùng quá khứ đơn left."
+  },
+  {
+   "q": "\"On the other hand\" nghĩa là gì?",
+   "options": [
+    "Cuối cùng",
+    "Đồng thời",
+    "Bằng tay kia",
+    "Mặt khác"
+   ],
+   "answer": 3,
+   "explain": "On the other hand = mặt khác."
+  },
+  {
+   "q": "Câu nào đúng loại 2?",
+   "options": [
+    "If I was you yesterday, I go.",
+    "If I were you, I would go.",
+    "If I am you, I would go.",
+    "If I be you, I would go."
+   ],
+   "answer": 1,
+   "explain": "If I were you là mẫu chuẩn."
+  },
+  {
+   "q": "\"Reach a decision\" nghĩa là gì?",
+   "options": [
+    "Viết quyết định",
+    "Đi đến quyết định",
+    "Tránh quyết định",
+    "Quên quyết định"
+   ],
+   "answer": 1,
+   "explain": "Reach a decision = quyết định được."
+  },
+  {
+   "q": "If people felt heard, they ___ the plan.",
+   "options": [
+    "supports",
+    "supporting",
+    "would support",
+    "support yesterday"
+   ],
+   "answer": 2,
+   "explain": "Would + V trong loại 2."
+  }
+ ],
+ "common_mistakes": [
+  "Sai: If I would have money, I would travel. Đúng: If I had money, I would travel. (Không would trong mệnh đề If.)",
+  "Sai: If I were you, I will accept. Đúng: If I were you, I would accept. (Loại 2 dùng would.)",
+  "Sai: You are wrong, listen to me. Đúng: I see your point, but I think differently. (Phản đối lịch sự.)",
+  "Sai: In my opinion, I think that... Đúng: In my opinion,... (Tránh lặp hai cụm cùng nghĩa.)"
+ ],
+ "review_check": {
+  "title": "Review & Check — Ôn tập sau bài 2",
+  "intro": "Ôn lại bài 1 (hiện tại hoàn thành tiếp diễn, sự nghiệp) và bài 2 (điều kiện loại 2, ý kiến).",
+  "questions": [
+   {
+    "q": "He ___ English since 2022.",
+    "options": [
+     "is learn",
+     "learned tomorrow",
+     "learns yesterday",
+     "has been learning"
+    ],
+    "answer": 3,
+    "explain": "Quá trình đến nay: has been learning."
+   },
+   {
+    "q": "If I ___ rich, I would travel the world.",
+    "options": [
+     "were",
+     "be to",
+     "am",
+     "will be"
+    ],
+    "answer": 0,
+    "explain": "Loại 2 với be: were."
+   },
+   {
+    "q": "\"Lead a team\" nghĩa là gì?",
+    "options": [
+     "Chia một đội",
+     "Dẫn dắt một đội",
+     "Theo một đội",
+     "Rời một đội"
+    ],
+    "answer": 1,
+    "explain": "Lead = dẫn dắt."
+   },
+   {
+    "q": "They have been working all day, so they ___ tired.",
+    "options": [
+     "looking",
+     "look",
+     "looks yesterday",
+     "looked tomorrow"
+    ],
+    "answer": 1,
+    "explain": "Kết quả hiện tại: look tired."
+   },
+   {
+    "q": "If she had a car, she ___ to work.",
+    "options": [
+     "would drive",
+     "driving",
+     "drives yesterday",
+     "drive"
+    ],
+    "answer": 0,
+    "explain": "Would + V."
+   },
+   {
+    "q": "\"Suggest a solution\" nghĩa là gì?",
+    "options": [
+     "Giấu giải pháp",
+     "Quên giải pháp",
+     "Đề xuất giải pháp",
+     "Từ chối giải pháp"
+    ],
+    "answer": 2,
+    "explain": "Suggest = đề xuất."
+   },
+   {
+    "q": "Câu nào đúng?",
+    "options": [
+     "I know him since years.",
+     "I am knowing him.",
+     "I have been knowing him for years.",
+     "I have known him for years."
+    ],
+    "answer": 3,
+    "explain": "Know không dùng tiếp diễn."
+   },
+   {
+    "q": "If we ___ now, we would miss the meeting. (giả định)",
+    "options": [
+     "will leave",
+     "leave",
+     "left",
+     "leaves"
+    ],
+    "answer": 2,
+    "explain": "Loại 2: left."
+   },
+   {
+    "q": "\"Work under pressure\" nghĩa là gì?",
+    "options": [
+     "Làm việc dưới áp lực",
+     "Làm việc ban đêm",
+     "Làm việc một mình",
+     "Làm việc ngoài trời"
+    ],
+    "answer": 0,
+    "explain": "Under pressure = dưới áp lực."
+   },
+   {
+    "q": "I agree partly, ___ I worry about costs.",
+    "options": [
+     "so to",
+     "but",
+     "and to",
+     "because yesterday"
+    ],
+    "answer": 1,
+    "explain": "Đồng ý một phần thường đi với but."
+   }
+  ]
+ }
+}

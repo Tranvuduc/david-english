@@ -1,0 +1,355 @@
+{
+ "slug": "uoc-mo-va-dieu-kien",
+ "title": "Ước mơ và điều kiện",
+ "title_en": "Dreams and Conditions",
+ "subtitle": "Bài 6 — Trình độ B2 tổng quát: nói về tiếc nuối quá khứ và ước mơ bằng điều kiện loại 3 và wish.",
+ "lesson_no": 6,
+ "level": "B2",
+ "objectives": [
+  "Dùng câu điều kiện loại 3 cho việc quá khứ không thể thay đổi.",
+  "Dùng wish + quá khứ đơn/hoàn thành cho điều ước hiện tại/quá khứ.",
+  "Dùng 10 cụm từ về ước mơ, tiếc nuối và lựa chọn.",
+  "Kể một lựa chọn trong quá khứ và bài học rút ra."
+ ],
+ "reading": {
+  "title": "The road not taken",
+  "paragraphs": [
+   "When he was eighteen, Khoa received a scholarship to study music in another city. He loved the piano, but his parents worried about money and advised him to study accounting instead. Khoa listened to them. He graduated, found a stable job, and built a comfortable life.",
+   "For years, he rarely thought about music. Then last spring, he heard a young pianist play in a café, and something inside him woke up. \"If I had chosen music, my life would have been completely different,\" he told his wife. \"I wish I had been braver at eighteen.\"",
+   "His wife listened carefully. She did not say he had made a mistake. Instead, she asked what he wanted now. Khoa realised he did not actually wish to be a famous pianist. He missed playing, teaching children, and the joy music had given him as a boy.",
+   "So he made a new plan. He bought a second-hand piano, practised every evening, and started a small weekend class for children in his neighbourhood. If he had waited for a perfect moment, he would never have started. The class is small, but his students love it.",
+   "Khoa still works as an accountant, and he is grateful for his stable life. Regret taught him something useful: the past cannot be changed, but its lessons can guide the present. A dream delayed is not always a dream lost, if you are willing to begin again in a smaller, honest way. His students do not know his whole story, but they can feel his joy in every lesson, and that joy quietly teaches them to protect their own dreams while they are young."
+  ],
+  "questions": [
+   "Why did Khoa study accounting instead of music?",
+   "What did Khoa realise he really missed?",
+   "What new plan did he make?"
+  ]
+ },
+ "vocabulary": [
+  {
+   "word": "follow your dream",
+   "pos": "cụm từ",
+   "ipa": "ˈfɑːloʊ jər driːm",
+   "vi": "theo đuổi ước mơ",
+   "ex": "It is never too late to follow your dream."
+  },
+  {
+   "word": "make a choice",
+   "pos": "cụm từ",
+   "ipa": "meɪk ə tʃɔɪs",
+   "vi": "đưa ra lựa chọn",
+   "ex": "Every adult must make a choice sometimes."
+  },
+  {
+   "word": "regret a decision",
+   "pos": "cụm từ",
+   "ipa": "rɪˈɡret ə dɪˈsɪʒn",
+   "vi": "hối tiếc một quyết định",
+   "ex": "He regretted a decision he made at eighteen."
+  },
+  {
+   "word": "take a chance",
+   "pos": "cụm từ",
+   "ipa": "teɪk ə tʃæns",
+   "vi": "mạo hiểm thử",
+   "ex": "Take a chance and apply for the course."
+  },
+  {
+   "word": "give up on something",
+   "pos": "cụm từ",
+   "ipa": "ɡɪv ʌp ɑːn ˈsʌmθɪŋ",
+   "vi": "từ bỏ điều gì",
+   "ex": "Do not give up on your dream too soon."
+  },
+  {
+   "word": "look back on",
+   "pos": "cụm từ",
+   "ipa": "lʊk bæk ɑːn",
+   "vi": "nhìn lại (quá khứ)",
+   "ex": "When I look back on my school days, I smile."
+  },
+  {
+   "word": "start again",
+   "pos": "cụm từ",
+   "ipa": "stɑːrt əˈɡen",
+   "vi": "bắt đầu lại",
+   "ex": "You can start again in a smaller way."
+  },
+  {
+   "word": "be willing to",
+   "pos": "cụm từ",
+   "ipa": "bi ˈwɪlɪŋ tuː",
+   "vi": "sẵn lòng làm gì",
+   "ex": "She is willing to learn new skills."
+  },
+  {
+   "word": "miss an opportunity",
+   "pos": "cụm từ",
+   "ipa": "mɪs ən ˌɑːpərˈtuːnəti",
+   "vi": "bỏ lỡ cơ hội",
+   "ex": "He missed an opportunity to study abroad."
+  },
+  {
+   "word": "learn from the past",
+   "pos": "cụm từ",
+   "ipa": "lɜːrn frəm ðə pæst",
+   "vi": "học từ quá khứ",
+   "ex": "We can learn from the past without living in it."
+  }
+ ],
+ "grammar": [
+  {
+   "title": "3.1 Câu điều kiện loại 3: If + had + V3, would have + V3",
+   "explain": "Loại 3 nói về quá khứ giả định trái với sự thật đã xảy ra, thường để tiếc nuối hoặc phân tích. If I had chosen music, my life would have been different (thực tế: tôi đã không chọn nhạc).",
+   "examples": [
+    "If I had chosen music, my life would have been different. — Nếu hồi đó tôi chọn nhạc, đời tôi đã khác.",
+    "If he had waited, he would never have started. — Nếu anh ấy cứ chờ, anh ấy đã không bao giờ bắt đầu.",
+    "If we had left earlier, we would have caught the train. — Nếu đi sớm hơn, chúng ta đã kịp tàu."
+   ]
+  },
+  {
+   "title": "3.2 Wish: ước điều trái với hiện tại hoặc quá khứ",
+   "explain": "Wish + quá khứ đơn ước hiện tại khác đi (I wish I were braver). Wish + had + V3 tiếc quá khứ (I wish I had been braver). Wish + would + V phàn nàn/mong người khác thay đổi (I wish you would listen).",
+   "examples": [
+    "I wish I had been braver at eighteen. — Ước gì hồi mười tám tôi can đảm hơn.",
+    "I wish I lived near the sea. — Ước gì tôi sống gần biển.",
+    "I wish you would arrive on time. — Ước gì bạn đến đúng giờ."
+   ]
+  }
+ ],
+ "pronunciation": {
+  "explain": "Dạng rút gọn would have thường nói là /wʊdəv/, viết tắt would've. Nghe và nói liền: I would've started earlier. Đừng đọc thành would of khi viết; viết đúng là would have.",
+  "examples": [
+   "I would have started earlier if I had known.",
+   "She would have come if she had been invited.",
+   "We would have caught the train if we had left sooner."
+  ]
+ },
+ "speaking": {
+  "title": "Lựa chọn và bài học (12 phút)",
+  "scenario": "Kể một lựa chọn quan trọng trong quá khứ của bạn và điều bạn học được.",
+  "steps": [
+   "Kể bối cảnh và lựa chọn bạn đã đưa ra (make a choice).",
+   "Nói một câu điều kiện loại 3 về con đường còn lại.",
+   "Nói một điều ước bằng I wish I had...",
+   "Kết luận bạn sẽ làm gì bây giờ để bắt đầu lại hoặc tiến lên."
+  ]
+ },
+ "writing": {
+  "task": "Viết 5–8 câu về một lựa chọn quá khứ. Dùng ít nhất 2 câu điều kiện loại 3, 1 câu wish và 2 cụm từ trong bài.",
+  "starter": "When I was younger, I chose... If I had..., I would have..."
+ },
+ "quiz": [
+  {
+   "q": "If I ___ earlier, I would have caught the bus.",
+   "options": [
+    "leave",
+    "leaves",
+    "had left",
+    "will leave"
+   ],
+   "answer": 2,
+   "explain": "Loại 3: If + had + V3."
+  },
+  {
+   "q": "If she had studied, she ___ the exam.",
+   "options": [
+    "passes",
+    "would have passed",
+    "will pass yesterday",
+    "pass to"
+   ],
+   "answer": 1,
+   "explain": "Would have + V3."
+  },
+  {
+   "q": "I wish I ___ braver at eighteen.",
+   "options": [
+    "will be",
+    "am",
+    "be to",
+    "had been"
+   ],
+   "answer": 3,
+   "explain": "Tiếc quá khứ: wish + had + V3."
+  },
+  {
+   "q": "\"Miss an opportunity\" nghĩa là gì?",
+   "options": [
+    "Tạo cơ hội",
+    "Chia sẻ cơ hội",
+    "Nắm cơ hội",
+    "Bỏ lỡ cơ hội"
+   ],
+   "answer": 3,
+   "explain": "Miss = bỏ lỡ."
+  },
+  {
+   "q": "I wish I ___ near the sea now.",
+   "options": [
+    "lived",
+    "live yesterday",
+    "lives",
+    "will live"
+   ],
+   "answer": 0,
+   "explain": "Ước hiện tại: wish + quá khứ đơn."
+  },
+  {
+   "q": "Câu nào đúng loại 3?",
+   "options": [
+    "If I knew, I would have come.",
+    "If I had know, I would come yesterday.",
+    "If I had known, I would have come.",
+    "If I know, I would have come."
+   ],
+   "answer": 2,
+   "explain": "Had known + would have come."
+  },
+  {
+   "q": "\"Take a chance\" nghĩa là gì?",
+   "options": [
+    "Mạo hiểm thử",
+    "Chờ cơ hội",
+    "Bỏ cuộc",
+    "Tránh rủi ro"
+   ],
+   "answer": 0,
+   "explain": "Take a chance = thử liều."
+  },
+  {
+   "q": "If we had saved money, we ___ a house.",
+   "options": [
+    "buying",
+    "would have bought",
+    "buys",
+    "buy yesterday"
+   ],
+   "answer": 1,
+   "explain": "Would have bought."
+  }
+ ],
+ "common_mistakes": [
+  "Sai: If I would have known, I would have come. Đúng: If I had known, I would have come. (Không would trong mệnh đề If.)",
+  "Sai: I wish I would have studied harder (tiếc quá khứ). Đúng: I wish I had studied harder.",
+  "Sai: She would have went home. Đúng: She would have gone home. (Have + V3.)",
+  "Sai: If he had waited, he would never start (quá khứ). Đúng: ...he would never have started."
+ ],
+ "review_check": {
+  "title": "Review & Check — Ôn tập sau bài 6",
+  "intro": "Ôn lại bài 5 (mệnh đề quan hệ, xã hội) và bài 6 (điều kiện loại 3, wish).",
+  "questions": [
+   {
+    "q": "The woman ___ lives next door is a doctor.",
+    "options": [
+     "which",
+     "who",
+     "whose book",
+     "where"
+    ],
+    "answer": 1,
+    "explain": "Người: who."
+   },
+   {
+    "q": "If I had seen you, I ___ hello.",
+    "options": [
+     "saying",
+     "says",
+     "would have said",
+     "say yesterday"
+    ],
+    "answer": 2,
+    "explain": "Loại 3."
+   },
+   {
+    "q": "\"Build trust\" nghĩa là gì?",
+    "options": [
+     "Kiểm tra lòng tin",
+     "Giấu lòng tin",
+     "Phá lòng tin",
+     "Xây dựng lòng tin"
+    ],
+    "answer": 3,
+    "explain": "Build trust = gây dựng tin cậy."
+   },
+   {
+    "q": "I wish I ___ more time yesterday.",
+    "options": [
+     "had had",
+     "have",
+     "has",
+     "will have"
+    ],
+    "answer": 0,
+    "explain": "Wish + had + V3 (had had)."
+   },
+   {
+    "q": "The city ___ she grew up is small.",
+    "options": [
+     "who",
+     "where",
+     "whose",
+     "which person"
+    ],
+    "answer": 1,
+    "explain": "Nơi chốn: where."
+   },
+   {
+    "q": "\"Follow your dream\" nghĩa là gì?",
+    "options": [
+     "Theo đuổi ước mơ",
+     "Bán ước mơ",
+     "Quên ước mơ",
+     "Kể ước mơ"
+    ],
+    "answer": 0,
+    "explain": "Follow a dream = theo đuổi."
+   },
+   {
+    "q": "Câu nào đúng?",
+    "options": [
+     "The man where helped me was kind.",
+     "The man which helped me was kind.",
+     "The man whose helped me was kind.",
+     "The man who helped me was kind."
+    ],
+    "answer": 3,
+    "explain": "Người dùng who."
+   },
+   {
+    "q": "If they had left sooner, they ___ on time.",
+    "options": [
+     "arriving",
+     "would have arrived",
+     "arrive yesterday",
+     "arrives"
+    ],
+    "answer": 1,
+    "explain": "Would have arrived."
+   },
+   {
+    "q": "\"Keep in touch\" nghĩa là gì?",
+    "options": [
+     "Giữ liên lạc",
+     "Giữ im lặng",
+     "Giữ khoảng cách",
+     "Giữ bí mật"
+    ],
+    "answer": 0,
+    "explain": "Keep in touch = giữ liên lạc."
+   },
+   {
+    "q": "I wish you ___ listen more carefully.",
+    "options": [
+     "will to",
+     "listens",
+     "would",
+     "listening"
+    ],
+    "answer": 2,
+    "explain": "Wish + would + V."
+   }
+  ]
+ }
+}

@@ -1,0 +1,240 @@
+{
+ "slug": "kinh-doanh-va-khoi-nghiep",
+ "title": "Kinh doanh và khởi nghiệp",
+ "title_en": "Business and Startups",
+ "subtitle": "Bài 7 — Trình độ B2 tổng quát: suy đoán về tình huống kinh doanh bằng must, might, can't và nói về khởi nghiệp.",
+ "lesson_no": 7,
+ "level": "B2",
+ "objectives": [
+  "Dùng động từ khuyết thiếu suy đoán: must be, might be, can't be (hiện tại và quá khứ).",
+  "Dùng 10 cụm từ kinh doanh và khởi nghiệp cơ bản.",
+  "Mô tả một ý tưởng kinh doanh nhỏ và khách hàng của nó.",
+  "Suy đoán nguyên nhân thành công/thất bại của một cửa hàng."
+ ],
+ "reading": {
+  "title": "A small shop with a big idea",
+  "paragraphs": [
+   "When Trang opened her small shop selling healthy snacks, many people doubted her. The street already had three convenience stores, and rent was high. \"She must be very brave, or she might be making a mistake,\" a neighbour said.",
+   "Trang had done her homework. She had talked to office workers nearby and learned that they wanted quick, healthy food but could not find it. Her shop sells fruit cups, yogurt, nuts, and fresh juice. Prices are fair, and orders can be placed by message before lunch.",
+   "The first month was slow. Sales were low, and Trang worried she had chosen the wrong location. Then a nearby gym began recommending her snacks, and office teams started ordering together. By the third month, she had regular customers and a small profit.",
+   "Success did not come by luck alone. Trang listens to feedback, changes the menu each season, and keeps costs under control. She cannot afford waste, so she prepares food in small batches. When a product does not sell, she asks why instead of blaming customers.",
+   "Now Trang plans a second shop, but carefully. She will test the new location with a weekend stall first. \"A business must solve a real problem,\" she says. \"If customers truly need what you sell, and you serve them well, growth will follow step by step.\" She also writes down what she learns every week, because a small business grows not only from sales, but from honest notes about mistakes, customers, prices, and the ideas worth testing next."
+  ],
+  "questions": [
+   "Why did people doubt Trang's shop at first?",
+   "What did Trang learn from office workers?",
+   "How does Trang keep costs under control?"
+  ]
+ },
+ "vocabulary": [
+  {
+   "word": "start a business",
+   "pos": "cụm từ",
+   "ipa": "stɑːrt ə ˈbɪznəs",
+   "vi": "khởi nghiệp, mở kinh doanh",
+   "ex": "She started a business with little money."
+  },
+  {
+   "word": "attract customers",
+   "pos": "cụm từ",
+   "ipa": "əˈtrækt ˈkʌstəmərz",
+   "vi": "thu hút khách hàng",
+   "ex": "Good service attracts customers."
+  },
+  {
+   "word": "make a profit",
+   "pos": "cụm từ",
+   "ipa": "meɪk ə ˈprɑːfɪt",
+   "vi": "có lợi nhuận",
+   "ex": "The shop made a profit in month three."
+  },
+  {
+   "word": "keep costs down",
+   "pos": "cụm từ",
+   "ipa": "kiːp kɔːsts daʊn",
+   "vi": "giữ chi phí thấp",
+   "ex": "Small batches keep costs down."
+  },
+  {
+   "word": "solve a problem",
+   "pos": "cụm từ",
+   "ipa": "sɑːlv ə ˈprɑːbləm",
+   "vi": "giải quyết vấn đề",
+   "ex": "A business must solve a problem."
+  },
+  {
+   "word": "do market research",
+   "pos": "cụm từ",
+   "ipa": "duː ˈmɑːrkɪt rɪˈsɜːrtʃ",
+   "vi": "nghiên cứu thị trường",
+   "ex": "Do market research before you open."
+  },
+  {
+   "word": "take a risk",
+   "pos": "cụm từ",
+   "ipa": "teɪk ə rɪsk",
+   "vi": "chấp nhận rủi ro",
+   "ex": "Every founder must take a risk."
+  },
+  {
+   "word": "grow step by step",
+   "pos": "cụm từ",
+   "ipa": "ɡroʊ step baɪ step",
+   "vi": "phát triển từng bước",
+   "ex": "Let the business grow step by step."
+  },
+  {
+   "word": "listen to feedback",
+   "pos": "cụm từ",
+   "ipa": "ˈlɪsn tuː ˈfiːdbæk",
+   "vi": "lắng nghe phản hồi",
+   "ex": "Listen to feedback from customers."
+  },
+  {
+   "word": "compete with others",
+   "pos": "cụm từ",
+   "ipa": "kəmˈpiːt wɪð ˈʌðərz",
+   "vi": "cạnh tranh với người khác",
+   "ex": "Small shops compete with big stores."
+  }
+ ],
+ "grammar": [
+  {
+   "title": "3.1 Suy đoán hiện tại: must be / might be / can't be",
+   "explain": "Must be = chắc chắn đúng theo bằng chứng. Might/may/could be = có thể. Can't be = chắc chắn không phải. Đây là suy đoán logic, không phải bắt buộc/cấm đoán.",
+   "examples": [
+    "She must be very brave. — Cô ấy chắc hẳn rất can đảm.",
+    "She might be making a mistake. — Cô ấy có thể đang mắc sai lầm.",
+    "That can't be the owner; he is too young. — Đó không thể là chủ; anh ta quá trẻ."
+   ]
+  },
+  {
+   "title": "3.2 Suy đoán quá khứ: must have / might have / can't have + V3",
+   "explain": "Thêm have + V3 để suy đoán về quá khứ: The shop must have been busy (chắc đã đông). She might have chosen the wrong location (có thể đã chọn sai). He can't have forgotten (không thể đã quên).",
+   "examples": [
+    "Sales were low; she might have chosen the wrong location. — Doanh số thấp; có thể cô ấy đã chọn sai địa điểm.",
+    "The queue is long; the food must have been good. — Hàng dài; đồ ăn chắc đã ngon.",
+    "He can't have read the report; he knows nothing. — Anh ta không thể đã đọc báo cáo; anh ta chẳng biết gì."
+   ]
+  }
+ ],
+ "pronunciation": {
+  "explain": "Âm cuối /s/ và /z/ trong business, customers, costs: costs kết thúc bằng cụm /sts/ khó nói. Nói chậm: co-sts, rồi tăng tốc. Đừng bỏ âm s cuối vì nó mang nghĩa số nhiều.",
+  "examples": [
+   "Small shops compete with big stores on costs.",
+   "Customers listen to feedback and ask questions.",
+   "The business makes a profit step by step."
+  ]
+ },
+ "speaking": {
+  "title": "Ý tưởng kinh doanh của bạn (12 phút)",
+  "scenario": "Trình bày một ý tưởng kinh doanh nhỏ: sản phẩm, khách hàng, vấn đề nó giải quyết, cách thu hút khách.",
+  "steps": [
+   "Giới thiệu ý tưởng và khách hàng mục tiêu.",
+   "Nói nghiên cứu thị trường bạn sẽ làm trước khi mở.",
+   "Suy đoán hai rủi ro bằng might/could và cách giảm rủi ro.",
+   "Kết luận bước đầu tiên nhỏ nhất bạn sẽ thử."
+  ]
+ },
+ "writing": {
+  "task": "Viết 5–8 câu về một ý tưởng kinh doanh. Dùng ít nhất 2 câu suy đoán (must/might/can't) và 2 cụm từ trong bài.",
+  "starter": "My idea is to start a business that... Customers might..."
+ },
+ "quiz": [
+  {
+   "q": "The shop is always full. The food ___ be good.",
+   "options": [
+    "mustn't to",
+    "can't",
+    "might to",
+    "must"
+   ],
+   "answer": 3,
+   "explain": "Bằng chứng mạnh: must be."
+  },
+  {
+   "q": "She looks worried. She ___ be making a mistake.",
+   "options": [
+    "might",
+    "mights",
+    "can't to",
+    "must to"
+   ],
+   "answer": 0,
+   "explain": "Có thể: might be."
+  },
+  {
+   "q": "That ___ be the owner; she sold the shop last year.",
+   "options": [
+    "might to",
+    "must",
+    "musts",
+    "can't"
+   ],
+   "answer": 3,
+   "explain": "Chắc chắn không phải: can't be."
+  },
+  {
+   "q": "\"Make a profit\" nghĩa là gì?",
+   "options": [
+    "Vay tiền",
+    "Có lợi nhuận",
+    "Trả lương",
+    "Mất tiền"
+   ],
+   "answer": 1,
+   "explain": "Profit = lợi nhuận."
+  },
+  {
+   "q": "Sales were very low. They ___ have chosen the wrong location.",
+   "options": [
+    "might",
+    "mights",
+    "must to",
+    "might to"
+   ],
+   "answer": 0,
+   "explain": "Suy đoán quá khứ: might have chosen."
+  },
+  {
+   "q": "\"Do market research\" nghĩa là gì?",
+   "options": [
+    "Thuê mặt bằng",
+    "Đi chợ mua đồ",
+    "Nghiên cứu thị trường",
+    "Quảng cáo sản phẩm"
+   ],
+   "answer": 2,
+   "explain": "Market research = nghiên cứu thị trường."
+  },
+  {
+   "q": "He knows every detail. He ___ have read the report.",
+   "options": [
+    "must",
+    "can't",
+    "might to",
+    "mustn't to"
+   ],
+   "answer": 1,
+   "explain": "Chắc chắn đã đọc: must have read."
+  },
+  {
+   "q": "\"Keep costs down\" nghĩa là gì?",
+   "options": [
+    "Chia chi phí",
+    "Tăng chi phí",
+    "Giữ chi phí thấp",
+    "Giấu chi phí"
+   ],
+   "answer": 2,
+   "explain": "Keep costs down = kiểm soát chi phí."
+  }
+ ],
+ "common_mistakes": [
+  "Sai: She must to be brave. Đúng: She must be brave. (Must + V nguyên mẫu, không to.)",
+  "Sai: He can't be read the report (quá khứ). Đúng: He can't have read the report. (Quá khứ suy đoán thêm have + V3.)",
+  "Sai: It might is a mistake. Đúng: It might be a mistake. (Might + be.)",
+  "Sai: The shop make a profit every month. Đúng: The shop makes a profit every month. (Chủ ngữ số ít thêm s.)"
+ ],
+ "review_check": null
+}

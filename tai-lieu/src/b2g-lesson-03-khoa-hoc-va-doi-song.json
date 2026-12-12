@@ -1,0 +1,241 @@
+{
+ "slug": "khoa-hoc-va-doi-song",
+ "title": "Khoa học và đời sống",
+ "title_en": "Science in Daily Life",
+ "subtitle": "Bài 3 — Trình độ B2 tổng quát: đọc tin khoa học thường thức bằng câu bị động các thì và động từ tường thuật.",
+ "lesson_no": 3,
+ "level": "B2",
+ "objectives": [
+  "Dùng câu bị động ở hiện tại, quá khứ, tương lai và hoàn thành.",
+  "Dùng động từ tường thuật cơ bản: say, report, suggest, show.",
+  "Dùng 10 cụm từ khoa học thường thức.",
+  "Tóm tắt một tin khoa học ngắn bằng lời của mình."
+ ],
+ "reading": {
+  "title": "A vaccine story in the news",
+  "paragraphs": [
+   "Last week, a new study was published by researchers at a university hospital. The study followed two thousand adults for one year. Scientists reported that people who slept seven to eight hours caught fewer colds than people who slept less than six hours.",
+   "The results were checked by an independent team, and similar findings have been reported in other countries. Doctors suggest that sleep helps the body fight viruses. During deep sleep, important cells are produced, and the immune system is strengthened.",
+   "Not every headline should be believed at once. Some stories are written too quickly, and small studies are sometimes presented as final proof. Experts say that a single study rarely answers a big question. More research will be needed before strong advice is given to the public.",
+   "Still, the message is useful for daily life. Regular sleep, exercise, and a balanced diet are supported by many years of evidence. A new medicine may be tested for years before it is approved, but healthy habits can be started today, without cost.",
+   "Science moves step by step. Questions are asked, data are collected, and ideas are tested again and again. When we read health news, we should ask who did the study, how many people took part, and whether other scientists agree. Careful reading protects us from fear and from false hope. That habit of asking careful questions is useful far beyond science, because it helps us make better decisions about money, work, and the stories we choose to share with others."
+  ],
+  "questions": [
+   "What did the study report about sleep and colds?",
+   "Why should we not believe every headline at once?",
+   "What three questions should we ask when reading health news?"
+  ]
+ },
+ "vocabulary": [
+  {
+   "word": "carry out research",
+   "pos": "cụm từ",
+   "ipa": "ˈkæri aʊt rɪˈsɜːrtʃ",
+   "vi": "thực hiện nghiên cứu",
+   "ex": "Universities carry out research on sleep."
+  },
+  {
+   "word": "publish a study",
+   "pos": "cụm từ",
+   "ipa": "ˈpʌblɪʃ ə ˈstʌdi",
+   "vi": "công bố nghiên cứu",
+   "ex": "The team published a study last week."
+  },
+  {
+   "word": "collect data",
+   "pos": "cụm từ",
+   "ipa": "kəˈlekt ˈdeɪtə",
+   "vi": "thu thập dữ liệu",
+   "ex": "Sensors collect data every hour."
+  },
+  {
+   "word": "test a theory",
+   "pos": "cụm từ",
+   "ipa": "test ə ˈθɪəri",
+   "vi": "kiểm chứng lý thuyết",
+   "ex": "Experiments test a theory carefully."
+  },
+  {
+   "word": "be supported by evidence",
+   "pos": "cụm từ",
+   "ipa": "bi səˈpɔːrtɪd baɪ ˈevɪdəns",
+   "vi": "được bằng chứng ủng hộ",
+   "ex": "The idea is supported by evidence."
+  },
+  {
+   "word": "fight a virus",
+   "pos": "cụm từ",
+   "ipa": "faɪt ə ˈvaɪrəs",
+   "vi": "chống lại vi-rút",
+   "ex": "Sleep helps the body fight a virus."
+  },
+  {
+   "word": "take part in",
+   "pos": "cụm từ",
+   "ipa": "teɪk pɑːrt ɪn",
+   "vi": "tham gia vào",
+   "ex": "Two thousand adults took part in the study."
+  },
+  {
+   "word": "approve a medicine",
+   "pos": "cụm từ",
+   "ipa": "əˈpruːv ə ˈmedɪsn",
+   "vi": "phê duyệt thuốc",
+   "ex": "Authorities approve a medicine after tests."
+  },
+  {
+   "word": "reduce the risk of",
+   "pos": "cụm từ",
+   "ipa": "rɪˈduːs ðə rɪsk əv",
+   "vi": "giảm nguy cơ",
+   "ex": "Exercise can reduce the risk of heart disease."
+  },
+  {
+   "word": "draw a conclusion",
+   "pos": "cụm từ",
+   "ipa": "drɔː ə kənˈkluːʒn",
+   "vi": "rút ra kết luận",
+   "ex": "Do not draw a conclusion too quickly."
+  }
+ ],
+ "grammar": [
+  {
+   "title": "3.1 Bị động các thì: be thay đổi, V3 giữ nguyên",
+   "explain": "Hiện tại: is/are + V3. Quá khứ: was/were + V3. Tương lai: will be + V3. Hoàn thành: has/have been + V3. Chỉ động từ be thay đổi theo thì, động từ chính luôn ở V3.",
+   "examples": [
+    "Data are collected every hour. — Dữ liệu được thu thập mỗi giờ.",
+    "The study was published last week. — Nghiên cứu được công bố tuần trước.",
+    "More research will be needed. — Sẽ cần thêm nghiên cứu.",
+    "Similar findings have been reported. — Kết quả tương tự đã được báo cáo."
+   ]
+  },
+  {
+   "title": "3.2 Động từ tường thuật: say, report, suggest, show",
+   "explain": "Scientists say/report that... dùng để thuật lại thông tin. Suggest that... nhẹ hơn, chỉ gợi ý khả năng. Show that... mạnh hơn, chỉ bằng chứng rõ. Chọn động từ theo độ chắc chắn của nguồn.",
+   "examples": [
+    "Doctors suggest that sleep helps the body. — Bác sĩ gợi ý rằng giấc ngủ giúp cơ thể.",
+    "The study shows that exercise reduces risk. — Nghiên cứu cho thấy tập thể dục giảm nguy cơ.",
+    "Experts report that more tests are needed. — Chuyên gia báo cáo rằng cần thêm thử nghiệm."
+   ]
+  }
+ ],
+ "pronunciation": {
+  "explain": "Trọng âm từ khoa học: REsearch (danh từ), reSEARCH (động từ), THEory, EVidence, conCLUsion. Nhấn sai trọng âm vẫn hiểu được nhưng nghe kém tự nhiên; luyện đọc to từng cụm.",
+  "examples": [
+   "Researchers carry out research and collect data.",
+   "The theory is supported by evidence.",
+   "Do not draw a conclusion too quickly."
+  ]
+ },
+ "speaking": {
+  "title": "Tóm tắt tin khoa học (12 phút)",
+  "scenario": "Kể lại cho bạn học một tin khoa học hoặc sức khỏe bạn đọc gần đây, theo cấu trúc rõ ràng.",
+  "steps": [
+   "Giới thiệu nghiên cứu: ai làm, bao nhiêu người tham gia (take part in).",
+   "Thuật lại kết quả bằng Scientists report/suggest that...",
+   "Nói một giới hạn: nghiên cứu nhỏ, cần thêm bằng chứng.",
+   "Kết luận điều bạn sẽ áp dụng vào đời sống."
+  ]
+ },
+ "writing": {
+  "task": "Viết 5–8 câu tóm tắt một tin khoa học. Dùng ít nhất 2 câu bị động ở hai thì khác nhau và 2 cụm từ trong bài.",
+  "starter": "A new study was published last week. Researchers reported that..."
+ },
+ "quiz": [
+  {
+   "q": "The study ___ last week.",
+   "options": [
+    "is publish",
+    "was published",
+    "publishes",
+    "publish"
+   ],
+   "answer": 1,
+   "explain": "Quá khứ bị động: was published."
+  },
+  {
+   "q": "More research ___ in the future.",
+   "options": [
+    "needs yesterday",
+    "needed to",
+    "will be needed",
+    "is need"
+   ],
+   "answer": 2,
+   "explain": "Tương lai bị động: will be needed."
+  },
+  {
+   "q": "\"Collect data\" nghĩa là gì?",
+   "options": [
+    "Đoán dữ liệu",
+    "Xóa dữ liệu",
+    "Thu thập dữ liệu",
+    "Bán dữ liệu"
+   ],
+   "answer": 2,
+   "explain": "Collect = thu thập."
+  },
+  {
+   "q": "Similar results ___ in other countries.",
+   "options": [
+    "have been reported",
+    "reports",
+    "is report",
+    "report yesterday"
+   ],
+   "answer": 0,
+   "explain": "Hoàn thành bị động: have been reported."
+  },
+  {
+   "q": "Doctors suggest that sleep ___ the body.",
+   "options": [
+    "helping to",
+    "help",
+    "help yesterday",
+    "helps"
+   ],
+   "answer": 3,
+   "explain": "Sleep số ít: helps."
+  },
+  {
+   "q": "\"Draw a conclusion\" nghĩa là gì?",
+   "options": [
+    "Vẽ một bức tranh",
+    "Tránh kết luận",
+    "Viết kết luận cho người khác",
+    "Rút ra kết luận"
+   ],
+   "answer": 3,
+   "explain": "Draw a conclusion = kết luận."
+  },
+  {
+   "q": "The medicine ___ after years of tests.",
+   "options": [
+    "approves yesterday",
+    "was approved",
+    "is approve",
+    "approve"
+   ],
+   "answer": 1,
+   "explain": "Quá khứ bị động."
+  },
+  {
+   "q": "\"Reduce the risk of\" nghĩa là gì?",
+   "options": [
+    "Giảm nguy cơ",
+    "Đo nguy cơ",
+    "Giấu nguy cơ",
+    "Tăng nguy cơ"
+   ],
+   "answer": 0,
+   "explain": "Reduce = giảm."
+  }
+ ],
+ "common_mistakes": [
+  "Sai: The study was publish last week. Đúng: The study was published last week. (Bị động cần V3.)",
+  "Sai: Data is collect every hour. Đúng: Data are collected every hour. (Are + V3.)",
+  "Sai: Scientists suggests that... Đúng: Scientists suggest that... (Chủ ngữ số nhiều.)",
+  "Sai: It will be need more research. Đúng: More research will be needed. (Will be + V3.)"
+ ],
+ "review_check": null
+}

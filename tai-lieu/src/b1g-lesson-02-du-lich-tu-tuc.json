@@ -1,0 +1,356 @@
+{
+ "slug": "du-lich-tu-tuc",
+ "title": "Du lịch tự túc",
+ "title_en": "Travelling on Your Own",
+ "subtitle": "Bài 2 — Trình độ B1 tổng quát: lên kế hoạch chuyến đi, đặt phòng và hỏi đường khi đi du lịch tự túc.",
+ "lesson_no": 2,
+ "level": "B1",
+ "objectives": [
+  "Phân biệt will, be going to và hiện tại tiếp diễn cho tương lai.",
+  "Dùng 10 cụm từ khi đặt phòng, di chuyển và hỏi đường.",
+  "Hỏi thông tin về giờ giấc, giá cả và địa điểm.",
+  "Trình bày kế hoạch chuyến đi cuối tuần của mình."
+ ],
+ "reading": {
+  "title": "A weekend in Ninh Binh",
+  "paragraphs": [
+   "This Friday, Hoa and her cousin are flying to Hanoi after work. They have already booked a small hotel near the Old Quarter, and on Saturday morning they are going to take a bus to Ninh Binh. Hoa planned the trip herself because she loves travelling on her own schedule, without a big tour group.",
+   "She checked the weather yesterday. It will probably rain on Sunday afternoon, so they will visit the river early in the morning. \"If the rain is heavy, we will stay in a café and read,\" Hoa says. She is going to bring a light raincoat, comfortable shoes, and a small bag for her camera.",
+   "Her cousin, Tuan, is worried about money. Hoa showed him her plan: the bus tickets are cheap, the hotel includes breakfast, and they will rent bicycles instead of taking taxis everywhere. \"We are not going to spend much,\" she promised. \"But we are going to eat very well.\"",
+   "On Saturday, they are meeting an old friend at the station at seven. He lives in Ninh Binh and knows quiet roads between the rice fields. After the boat trip, they will climb a small mountain to watch the sunset. Hoa hopes the sky will be clear.",
+   "Hoa is excited, but she is also careful. She will keep her passport and money in a small bag, and she is going to send her plan to her mother before she leaves. For Hoa, a good trip needs two things: a clear plan and time to change it. She will come home on Sunday night, tired but happy, with photos and stories for her family."
+  ],
+  "questions": [
+   "When are Hoa and her cousin flying to Hanoi?",
+   "Why will they visit the river early on Sunday?",
+   "How will they save money on the trip?"
+  ]
+ },
+ "vocabulary": [
+  {
+   "word": "book a room",
+   "pos": "cụm từ",
+   "ipa": "bʊk ə ruːm",
+   "vi": "đặt phòng",
+   "ex": "We booked a room near the beach."
+  },
+  {
+   "word": "catch a bus",
+   "pos": "cụm từ",
+   "ipa": "kætʃ ə bʌs",
+   "vi": "bắt xe buýt",
+   "ex": "Hurry up, or we will miss the bus we need to catch."
+  },
+  {
+   "word": "rent a motorbike",
+   "pos": "cụm từ",
+   "ipa": "rent ə ˈmoʊtərbaɪk",
+   "vi": "thuê xe máy",
+   "ex": "Tourists often rent a motorbike in Da Lat."
+  },
+  {
+   "word": "check in",
+   "pos": "cụm từ",
+   "ipa": "tʃek ɪn",
+   "vi": "làm thủ tục nhận phòng",
+   "ex": "We checked in at two in the afternoon."
+  },
+  {
+   "word": "check out",
+   "pos": "cụm từ",
+   "ipa": "tʃek aʊt",
+   "vi": "trả phòng",
+   "ex": "Please check out before eleven o'clock."
+  },
+  {
+   "word": "get lost",
+   "pos": "cụm từ",
+   "ipa": "ɡet lɔːst",
+   "vi": "bị lạc đường",
+   "ex": "We got lost in the old town."
+  },
+  {
+   "word": "ask for directions",
+   "pos": "cụm từ",
+   "ipa": "æsk fər dəˈrekʃnz",
+   "vi": "hỏi đường",
+   "ex": "Do not be shy; ask for directions."
+  },
+  {
+   "word": "travel light",
+   "pos": "cụm từ",
+   "ipa": "ˈtrævl laɪt",
+   "vi": "đi du lịch với ít hành lý",
+   "ex": "I always travel light with one small bag."
+  },
+  {
+   "word": "take photos",
+   "pos": "cụm từ",
+   "ipa": "teɪk ˈfoʊtoʊz",
+   "vi": "chụp ảnh",
+   "ex": "She took photos of the rice fields."
+  },
+  {
+   "word": "stay overnight",
+   "pos": "cụm từ",
+   "ipa": "steɪ ˌoʊvərˈnaɪt",
+   "vi": "ở lại qua đêm",
+   "ex": "We stayed overnight in a small village."
+  }
+ ],
+ "grammar": [
+  {
+   "title": "3.1 Be going to: kế hoạch đã quyết định",
+   "explain": "Dùng be going to + V khi đã có ý định hoặc kế hoạch từ trước, hoặc khi thấy dấu hiệu rõ ràng sắp xảy ra (Look at the clouds! It is going to rain).",
+   "examples": [
+    "We are going to take a bus to Ninh Binh. — Chúng tôi sẽ đi xe buýt đến Ninh Bình (đã lên kế hoạch).",
+    "She is going to bring a raincoat. — Cô ấy sẽ mang áo mưa.",
+    "Look! The bus is going to leave. — Nhìn kìa! Xe buýt sắp chạy."
+   ]
+  },
+  {
+   "title": "3.2 Will: quyết định lúc nói, lời hứa, dự đoán; hiện tại tiếp diễn: lịch hẹn cố định",
+   "explain": "Will dùng cho quyết định ngay lúc nói (I will help you), lời hứa và dự đoán chung. Hiện tại tiếp diễn (am/is/are + V-ing) dùng cho lịch hẹn đã sắp xếp với người khác, có thời gian cụ thể.",
+   "examples": [
+    "It will probably rain on Sunday. — Chủ nhật chắc sẽ mưa.",
+    "I will send you the photos tonight. — Tối nay tôi sẽ gửi ảnh cho bạn (lời hứa).",
+    "We are meeting an old friend at seven. — Bảy giờ chúng tôi gặp một người bạn cũ (đã hẹn).",
+    "They are flying to Hanoi this Friday. — Thứ Sáu này họ bay ra Hà Nội (đã đặt vé)."
+   ]
+  }
+ ],
+ "pronunciation": {
+  "explain": "Âm cuối /t/ và /d/ trong quá khứ của động từ thường: booked /bʊkt/, checked /tʃekt/, stayed /steɪd/. Đừng thêm một âm tiết thừa: 'booked' chỉ một âm tiết. Luyện đọc to, bật âm cuối nhẹ.",
+  "examples": [
+   "We booked a room and checked in at two.",
+   "They stayed overnight and rested well.",
+   "He walked to the station and asked for directions."
+  ]
+ },
+ "speaking": {
+  "title": "Lên kế hoạch chuyến đi (10 phút)",
+  "scenario": "Bạn và một người bạn sẽ đi chơi hai ngày ở một nơi gần thành phố của bạn. Hãy cùng lên kế hoạch.",
+  "steps": [
+   "Chọn địa điểm và nói cách di chuyển (catch a bus, rent a motorbike...).",
+   "Nói ba việc bạn đã quyết định bằng be going to.",
+   "Nói một lịch hẹn cố định bằng hiện tại tiếp diễn (We are meeting... at...).",
+   "Đóng vai hỏi đường: một người hỏi, một người chỉ đường bằng left, right, straight on."
+  ]
+ },
+ "writing": {
+  "task": "Viết 5–8 câu về chuyến đi sắp tới của bạn (thật hoặc tưởng tượng). Dùng be going to ít nhất 2 lần, will ít nhất 2 lần và 2 cụm từ trong bài.",
+  "starter": "Next month, I am going to travel to... with..."
+ },
+ "quiz": [
+  {
+   "q": "Look at those black clouds! It ___ rain.",
+   "options": [
+    "goes",
+    "is going to",
+    "go",
+    "went"
+   ],
+   "answer": 1,
+   "explain": "Dấu hiệu rõ ràng sắp xảy ra dùng be going to."
+  },
+  {
+   "q": "\"The phone is ringing.\" — \"I ___ answer it.\"",
+   "options": [
+    "am",
+    "am going",
+    "will",
+    "answers"
+   ],
+   "answer": 2,
+   "explain": "Quyết định ngay lúc nói dùng will."
+  },
+  {
+   "q": "We ___ our cousins at the airport at six tomorrow. (đã hẹn)",
+   "options": [
+    "are meeting",
+    "meets",
+    "meet yesterday",
+    "met"
+   ],
+   "answer": 0,
+   "explain": "Lịch hẹn cố định dùng hiện tại tiếp diễn."
+  },
+  {
+   "q": "\"Travel light\" nghĩa là gì?",
+   "options": [
+    "Đi thật nhanh",
+    "Đi ban ngày",
+    "Đi một mình",
+    "Mang ít hành lý"
+   ],
+   "answer": 3,
+   "explain": "Travel light = mang ít đồ."
+  },
+  {
+   "q": "She ___ a room near the beach last week.",
+   "options": [
+    "booked",
+    "book",
+    "books",
+    "booking"
+   ],
+   "answer": 0,
+   "explain": "Last week dùng quá khứ đơn: booked."
+  },
+  {
+   "q": "\"Get lost\" nghĩa là gì?",
+   "options": [
+    "Quên đường về nhà mãi mãi",
+    "Bị lạc đường",
+    "Đi chậm",
+    "Mất đồ"
+   ],
+   "answer": 1,
+   "explain": "Get lost = bị lạc."
+  },
+  {
+   "q": "Câu nào là lời hứa?",
+   "options": [
+    "I sent photos yesterday.",
+    "I send photos every day.",
+    "I am sending photos now.",
+    "I will send you the photos tonight."
+   ],
+   "answer": 3,
+   "explain": "Will + V thường dùng cho lời hứa."
+  },
+  {
+   "q": "Please ___ before eleven o'clock. (trả phòng)",
+   "options": [
+    "get lost",
+    "take photos",
+    "check out",
+    "check in"
+   ],
+   "answer": 2,
+   "explain": "Check out = trả phòng."
+  }
+ ],
+ "common_mistakes": [
+  "Sai: I will to travel tomorrow. Đúng: I will travel tomorrow. (Sau will không có to.)",
+  "Sai: We going to rent bicycles. Đúng: We are going to rent bicycles. (Không quên be.)",
+  "Sai: I am go to Hanoi this Friday. Đúng: I am going to Hanoi this Friday. (Lịch hẹn dùng V-ing.)",
+  "Sai: It will probably rains tomorrow. Đúng: It will probably rain tomorrow. (Sau will là động từ nguyên mẫu, không thêm s.)"
+ ],
+ "review_check": {
+  "title": "Review & Check — Ôn tập sau bài 2",
+  "intro": "Ôn lại bài 1 (hiện tại hoàn thành, quá khứ đơn) và bài 2 (tương lai). Chọn đáp án đúng nhất.",
+  "questions": [
+   {
+    "q": "He ___ in this city since 2021.",
+    "options": [
+     "live",
+     "lives",
+     "lived yesterday",
+     "has lived"
+    ],
+    "answer": 3,
+    "explain": "Since 2021 đi với hiện tại hoàn thành."
+   },
+   {
+    "q": "They ___ to Hue last summer.",
+    "options": [
+     "went",
+     "have gone",
+     "goes",
+     "go"
+    ],
+    "answer": 0,
+    "explain": "Last summer dùng quá khứ đơn."
+   },
+   {
+    "q": "Have you ever ___ sushi?",
+    "options": [
+     "eaten",
+     "eat",
+     "ate",
+     "eats"
+    ],
+    "answer": 0,
+    "explain": "Have you ever + V3: eaten."
+   },
+   {
+    "q": "Watch out! You ___ drop your phone.",
+    "options": [
+     "drops",
+     "drop yesterday",
+     "are going to",
+     "dropped yesterday"
+    ],
+    "answer": 2,
+    "explain": "Dấu hiệu sắp xảy ra: be going to."
+   },
+   {
+    "q": "\"A: I cannot open this door. B: I ___ help you.\"",
+    "options": [
+     "helps",
+     "will",
+     "am yesterday",
+     "helped"
+    ],
+    "answer": 1,
+    "explain": "Quyết định lúc nói: will."
+   },
+   {
+    "q": "We ___ the dentist at nine tomorrow morning. (đã đặt lịch)",
+    "options": [
+     "saw",
+     "are seeing",
+     "see yesterday",
+     "sees"
+    ],
+    "answer": 1,
+    "explain": "Lịch hẹn cố định: hiện tại tiếp diễn."
+   },
+   {
+    "q": "\"Take a break\" nghĩa là gì?",
+    "options": [
+     "Đi du lịch",
+     "Bắt đầu việc",
+     "Làm vỡ đồ",
+     "Nghỉ giải lao"
+    ],
+    "answer": 3,
+    "explain": "Take a break = nghỉ giải lao."
+   },
+   {
+    "q": "She has worked here ___ six months.",
+    "options": [
+     "since",
+     "from",
+     "for",
+     "at"
+    ],
+    "answer": 2,
+    "explain": "For + khoảng thời gian."
+   },
+   {
+    "q": "\"Ask for directions\" nghĩa là gì?",
+    "options": [
+     "Hỏi tên",
+     "Hỏi đường",
+     "Hỏi giờ",
+     "Hỏi giá"
+    ],
+    "answer": 1,
+    "explain": "Directions là chỉ đường."
+   },
+   {
+    "q": "Câu nào đúng?",
+    "options": [
+     "I finished it yesterday.",
+     "I have finished it yesterday.",
+     "I have finish it yesterday.",
+     "I finishes it yesterday."
+    ],
+    "answer": 0,
+    "explain": "Yesterday dùng quá khứ đơn."
+   }
+  ]
+ }
+}

@@ -13,8 +13,8 @@ const CROCKFORD = "0123456789ABCDEFGHJKMNPQRSTVWXYZ";
 /* Danh sách bài thật của từng cấp — PHẢI khớp assets/progress.js LESSON_ORDER.
    verify-de.py kiểm tra khớp này ở mỗi giai đoạn. */
 const LEVEL_LESSONS = {
-// B1/B2 tạm thời (interim): tính các bài Kingdom English hiện có cho tới
-// khi lộ trình general B1/B2 + final riêng Kingdom đến ở giai đoạn sau.
+// B1/B2: {anyOf: [[Kingdom...], [tổng quát...]]} — đủ một trong hai lộ
+// trình là đạt; final riêng Kingdom đến ở giai đoạn sau.
   a1: [
     "/hoc/a1/chao-hoi-gioi-thieu.html",
     "/hoc/a1/so-dem-ngay-gio.html",
@@ -39,7 +39,7 @@ const LEVEL_LESSONS = {
     "/hoc/a2/trai-nghiem-da-tung.html",
     "/hoc/a2/luat-le-va-loi-khuyen.html",
   ],
-  b1: [
+  b1: { anyOf: [[
     "/hoc/b1/b1-lesson-01-sermon-on-the-mount.html",
     "/hoc/b1/b1-lesson-02-life-of-david.html",
     "/hoc/b1/b1-lesson-03-prophets-isaiah.html",
@@ -52,15 +52,33 @@ const LEVEL_LESSONS = {
     "/hoc/b1/b1-lesson-10-money-work-contentment.html",
     "/hoc/b1/b1-lesson-11-mission-nations.html",
     "/hoc/b1/b1-lesson-12-revelation-hope.html",
-  ],
-  b2: [
+  ], [
+    "/hoc/b1-tong-quat/cong-viec-va-doi-song.html",
+    "/hoc/b1-tong-quat/du-lich-tu-tuc.html",
+    "/hoc/b1-tong-quat/suc-khoe-va-thoi-quen.html",
+    "/hoc/b1-tong-quat/tien-bac-hang-ngay.html",
+    "/hoc/b1-tong-quat/cong-nghe-va-mang-xa-hoi.html",
+    "/hoc/b1-tong-quat/ke-chuyen-hap-dan.html",
+    "/hoc/b1-tong-quat/moi-truong-song.html",
+    "/hoc/b1-tong-quat/on-tap-thuyet-trinh-b1.html",
+  ]] },
+  b2: { anyOf: [[
     "/hoc/b2/b2-lesson-01-living-as-exiles.html",
     "/hoc/b2/b2-lesson-02-suffering-and-hope.html",
     "/hoc/b2/b2-lesson-03-wisdom-for-decisions.html",
     "/hoc/b2/b2-lesson-04-the-christian-mind.html",
     "/hoc/b2/b2-lesson-05-leadership-and-serving.html",
     "/hoc/b2/b2-lesson-06-evangelism-in-a-pluralist-world.html",
-  ],
+  ], [
+    "/hoc/b2-tong-quat/su-nghiep-va-thang-tien.html",
+    "/hoc/b2-tong-quat/tranh-luan-va-y-kien.html",
+    "/hoc/b2-tong-quat/khoa-hoc-va-doi-song.html",
+    "/hoc/b2-tong-quat/truyen-thong-va-tin-tuc.html",
+    "/hoc/b2-tong-quat/quan-he-va-xa-hoi.html",
+    "/hoc/b2-tong-quat/uoc-mo-va-dieu-kien.html",
+    "/hoc/b2-tong-quat/kinh-doanh-va-khoi-nghiep.html",
+    "/hoc/b2-tong-quat/on-tap-thuyet-trinh-b2.html",
+  ]] },
   c1: [
     "/hoc/c1/dam-phan-trong-cong-viec.html",
     "/hoc/c1/dan-dat-cuoc-hop.html",
@@ -162,14 +180,15 @@ async function handleCertificatePost(request, env) {
   }
   // Kiểm tra điều kiện hoàn thành (chống gian lận tối thiểu, plan §5.2):
   const lessonsDone = Array.isArray(body.lessonsDone) ? body.lessonsDone : [];
-  const missing = LEVEL_LESSONS[level].filter((p) => !lessonsDone.includes(p));
-  if (missing.length > 0) {
-    return json(403, {
-      ok: false,
-      error: "lessons_incomplete",
-      message: `Bạn chưa đánh dấu học xong đủ ${LEVEL_LESSONS[level].length} bài ${level.toUpperCase()} (còn thiếu ${missing.length} bài).`,
-      missing,
-    });
+  const spec = LEVEL_LESSONS[level];
+  const sets = Array.isArray(spec) ? [spec] : spec.anyOf;
+  const missingSets = sets.map((set) => set.filter((p) => !lessonsDone.includes(p)));
+  if (!missingSets.some((m) => m.length === 0)) {
+    const best = missingSets.reduce((a, b) => (b.length < a.length ? b : a));
+    const message = sets.length > 1
+      ? `Bạn chưa học xong đủ một lộ trình ${level.toUpperCase()}: cần đủ ${sets[1].length} bài ${level.toUpperCase()} tổng quát HOẶC đủ ${sets[0].length} bài Kingdom English ${level.toUpperCase()} (lộ trình gần nhất còn thiếu ${best.length} bài).`
+      : `Bạn chưa đánh dấu học xong đủ ${sets[0].length} bài ${level.toUpperCase()} (còn thiếu ${best.length} bài).`;
+    return json(403, { ok: false, error: "lessons_incomplete", message, missing: best });
   }
   const quiz = body.quiz && typeof body.quiz === "object" ? body.quiz : {};
   const score = Number(quiz.score);
@@ -363,13 +382,15 @@ const AI_SITE_SECTIONS = [
     "name": "Trình độ B1",
     "url": "/trinh-do/b1.html",
     "status": "available",
-    "lessons": 12
+    "lessons": 20,
+    "note": "hai lộ trình: 8 bài B1 tổng quát + 12 bài Kingdom English (chuyên đề)"
   },
   {
     "name": "Trình độ B2",
     "url": "/trinh-do/b2.html",
     "status": "available",
-    "lessons": 6
+    "lessons": 14,
+    "note": "hai lộ trình: 8 bài B2 tổng quát + 6 bài Kingdom English (chuyên đề)"
   },
   {
     "name": "Trình độ C1",

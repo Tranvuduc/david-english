@@ -1,0 +1,355 @@
+{
+ "slug": "ke-chuyen-hap-dan",
+ "title": "Kể chuyện hấp dẫn",
+ "title_en": "Telling a Good Story",
+ "subtitle": "Bài 6 — Trình độ B1 tổng quát: kể một câu chuyện quá khứ sinh động bằng quá khứ tiếp diễn và quá khứ đơn.",
+ "lesson_no": 6,
+ "level": "B1",
+ "objectives": [
+  "Kết hợp quá khứ tiếp diễn (was/were + V-ing) với quá khứ đơn khi kể chuyện.",
+  "Dùng when, while, suddenly, finally để nối các sự kiện.",
+  "Dùng 10 cụm từ kể chuyện thường ngày.",
+  "Kể một kỷ niệm đáng nhớ trong 2 phút."
+ ],
+ "reading": {
+  "title": "The night the lights went out",
+  "paragraphs": [
+   "Last summer, Phuc was staying at his grandparents' house in the countryside. One evening, the family was eating dinner in the yard when the lights suddenly went out. The whole village became dark, and his little cousin started to cry.",
+   "While his grandfather was looking for candles, Phuc heard a strange noise near the gate. He was walking slowly toward the sound when something soft touched his leg. He jumped and shouted. Everyone laughed: it was only the family cat, looking for food in the dark.",
+   "His grandmother lit three candles and put them on the table. The children were playing a shadow game on the wall when the neighbours arrived with a big watermelon. They sat together, ate the sweet fruit, and told stories about the village in the old days.",
+   "Grandfather told them about a flood many years ago. \"We were carrying rice to high ground when the water reached our knees,\" he said. \"We were tired and wet, but we helped each other.\" The children listened quietly. The dark night suddenly felt warm and safe.",
+   "At ten o'clock, the lights came back. Everyone cheered, but Phuc felt a little sad. The evening without phones and television had been special. He was falling asleep when he heard his grandmother whisper, \"Sometimes the best stories begin when the lights go out.\" He still remembers that night whenever the power fails at home. Years later, he still tells this story to friends in the city, and every time he tells it, he can smell the rain, hear the frogs, and see the candlelight moving on the wall."
+  ],
+  "questions": [
+   "What was the family doing when the lights went out?",
+   "What touched Phuc's leg in the dark?",
+   "Why did Phuc feel a little sad when the lights came back?"
+  ]
+ },
+ "vocabulary": [
+  {
+   "word": "tell a story",
+   "pos": "cụm từ",
+   "ipa": "tel ə ˈstɔːri",
+   "vi": "kể một câu chuyện",
+   "ex": "Grandfather loves to tell a story."
+  },
+  {
+   "word": "happen suddenly",
+   "pos": "cụm từ",
+   "ipa": "ˈhæpən ˈsʌdənli",
+   "vi": "xảy ra bất ngờ",
+   "ex": "The rain happened suddenly at noon."
+  },
+  {
+   "word": "feel scared",
+   "pos": "cụm từ",
+   "ipa": "fiːl skerd",
+   "vi": "cảm thấy sợ",
+   "ex": "The child felt scared in the dark."
+  },
+  {
+   "word": "make a noise",
+   "pos": "cụm từ",
+   "ipa": "meɪk ə nɔɪz",
+   "vi": "gây tiếng động",
+   "ex": "Please do not make a noise in class."
+  },
+  {
+   "word": "look for something",
+   "pos": "cụm từ",
+   "ipa": "lʊk fər ˈsʌmθɪŋ",
+   "vi": "tìm kiếm thứ gì",
+   "ex": "He was looking for his keys."
+  },
+  {
+   "word": "in the end",
+   "pos": "cụm từ",
+   "ipa": "ɪn ði end",
+   "vi": "cuối cùng",
+   "ex": "In the end, everything was fine."
+  },
+  {
+   "word": "at first",
+   "pos": "cụm từ",
+   "ipa": "æt fɜːrst",
+   "vi": "lúc đầu",
+   "ex": "At first, I was nervous."
+  },
+  {
+   "word": "remember clearly",
+   "pos": "cụm từ",
+   "ipa": "rɪˈmembər ˈklɪrli",
+   "vi": "nhớ rõ",
+   "ex": "I remember that day clearly."
+  },
+  {
+   "word": "laugh together",
+   "pos": "cụm từ",
+   "ipa": "læf təˈɡeðər",
+   "vi": "cùng cười",
+   "ex": "Old friends laugh together easily."
+  },
+  {
+   "word": "go out (lights)",
+   "pos": "cụm từ",
+   "ipa": "ɡoʊ aʊt",
+   "vi": "tắt (đèn), mất điện",
+   "ex": "The lights went out during dinner."
+  }
+ ],
+ "grammar": [
+  {
+   "title": "3.1 Quá khứ tiếp diễn: việc đang diễn ra trong quá khứ",
+   "explain": "Was/were + V-ing diễn tả hành động đang diễn ra tại một thời điểm quá khứ, thường làm nền cho câu chuyện: The family was eating dinner. Dùng while + quá khứ tiếp diễn cho hai việc song song.",
+   "examples": [
+    "The family was eating dinner in the yard. — Cả nhà đang ăn tối ngoài sân.",
+    "While grandfather was looking for candles, Phuc heard a noise. — Trong khi ông tìm nến, Phúc nghe thấy tiếng động.",
+    "The children were playing a shadow game. — Bọn trẻ đang chơi trò bóng đổ trên tường."
+   ]
+  },
+  {
+   "title": "3.2 When + quá khứ đơn: việc ngắn chen vào",
+   "explain": "Một hành động ngắn (quá khứ đơn) thường chen vào hành động dài đang diễn ra (quá khứ tiếp diễn): I was walking home when it started to rain. Thêm suddenly, finally, in the end để câu chuyện có nhịp.",
+   "examples": [
+    "We were eating when the lights went out. — Chúng tôi đang ăn thì đèn tắt.",
+    "She was walking to work when she met an old friend. — Cô ấy đang đi làm thì gặp bạn cũ.",
+    "In the end, everyone laughed together. — Cuối cùng, mọi người cùng cười."
+   ]
+  }
+ ],
+ "pronunciation": {
+  "explain": "Âm /w/ trong was, when, while: môi tròn, không đọc thành /v/. So sánh west–vest, wine–vine. Luyện câu: While we were walking, the wind was blowing.",
+  "examples": [
+   "We were walking home when it started to rain.",
+   "While she was cooking, the phone rang.",
+   "When the lights went out, we laughed together."
+  ]
+ },
+ "speaking": {
+  "title": "Kể kỷ niệm của bạn (10 phút)",
+  "scenario": "Kể cho bạn học nghe một kỷ niệm đáng nhớ: một chuyến đi, một buổi tối mất điện, một lần bị lạc, hoặc một ngày đặc biệt.",
+  "steps": [
+   "Mở đầu bằng thời gian và bối cảnh: Last year, I was... (quá khứ tiếp diễn).",
+   "Kể việc bất ngờ chen vào bằng when + quá khứ đơn và suddenly.",
+   "Thêm cảm xúc: I felt scared / happy / surprised because...",
+   "Kết thúc bằng in the end và điều bạn nhớ rõ nhất."
+  ]
+ },
+ "writing": {
+  "task": "Viết 5–8 câu kể một kỷ niệm. Dùng ít nhất 2 câu quá khứ tiếp diễn, 2 câu quá khứ đơn và 2 cụm từ trong bài.",
+  "starter": "I remember clearly one evening when I was..."
+ },
+ "quiz": [
+  {
+   "q": "We ___ dinner when the lights went out.",
+   "options": [
+    "eat",
+    "were eating",
+    "eats",
+    "are eat"
+   ],
+   "answer": 1,
+   "explain": "Nền đang diễn ra: were eating."
+  },
+  {
+   "q": "While she ___ , the phone rang.",
+   "options": [
+    "cook",
+    "cooks",
+    "was cooking",
+    "cooking yesterday"
+   ],
+   "answer": 2,
+   "explain": "While + quá khứ tiếp diễn."
+  },
+  {
+   "q": "\"In the end\" nghĩa là gì?",
+   "options": [
+    "Lúc đầu",
+    "Ngay lập tức",
+    "Ở giữa",
+    "Cuối cùng"
+   ],
+   "answer": 3,
+   "explain": "In the end = cuối cùng."
+  },
+  {
+   "q": "He was walking home when he ___ an old friend.",
+   "options": [
+    "meets",
+    "meet",
+    "met",
+    "meeting"
+   ],
+   "answer": 2,
+   "explain": "Việc ngắn chen vào: quá khứ đơn met."
+  },
+  {
+   "q": "\"Feel scared\" nghĩa là gì?",
+   "options": [
+    "Cảm thấy mệt",
+    "Cảm thấy vui",
+    "Cảm thấy đói",
+    "Cảm thấy sợ"
+   ],
+   "answer": 3,
+   "explain": "Scared = sợ."
+  },
+  {
+   "q": "Câu nào đúng?",
+   "options": [
+    "I was walking when it rained.",
+    "I were walking when it rained.",
+    "I walking when it rained.",
+    "I was walk when it rained."
+   ],
+   "answer": 0,
+   "explain": "Was + V-ing: was walking."
+  },
+  {
+   "q": "They ___ football at five yesterday afternoon.",
+   "options": [
+    "play to",
+    "were playing",
+    "playing",
+    "plays"
+   ],
+   "answer": 1,
+   "explain": "Thời điểm quá khứ đang diễn ra: were playing."
+  },
+  {
+   "q": "\"Look for something\" nghĩa là gì?",
+   "options": [
+    "Tìm kiếm thứ gì",
+    "Giấu thứ gì",
+    "Nhìn thứ gì",
+    "Mua thứ gì"
+   ],
+   "answer": 0,
+   "explain": "Look for = tìm."
+  }
+ ],
+ "common_mistakes": [
+  "Sai: I was walk home when it rained. Đúng: I was walking home when it rained. (Was + V-ing.)",
+  "Sai: While I cooked, he was arriving. Đúng: While I was cooking, he arrived. (Việc dài dùng tiếp diễn, việc ngắn dùng đơn.)",
+  "Sai: They was playing in the yard. Đúng: They were playing in the yard. (They dùng were.)",
+  "Sai: The lights went out suddenly last night at dinner time yesterday evening. Đúng: The lights suddenly went out during dinner last night. (Tránh lặp mốc thời gian.)"
+ ],
+ "review_check": {
+  "title": "Review & Check — Ôn tập sau bài 6",
+  "intro": "Ôn lại bài 5 (bị động hiện tại/quá khứ) và bài 6 (kể chuyện quá khứ).",
+  "questions": [
+   {
+    "q": "Rice ___ in Vietnam.",
+    "options": [
+     "grow",
+     "grows by farmers",
+     "grew yesterday by",
+     "is grown"
+    ],
+    "answer": 3,
+    "explain": "Bị động hiện tại: is grown."
+   },
+   {
+    "q": "The window ___ last night.",
+    "options": [
+     "was broken",
+     "is break",
+     "broke by wind",
+     "breaks"
+    ],
+    "answer": 0,
+    "explain": "Quá khứ bị động: was broken."
+   },
+   {
+    "q": "She ___ a shower when I called.",
+    "options": [
+     "take",
+     "takes",
+     "was taking",
+     "taking"
+    ],
+    "answer": 2,
+    "explain": "Nền quá khứ tiếp diễn."
+   },
+   {
+    "q": "While we ___ , it started to snow.",
+    "options": [
+     "driven",
+     "were driving",
+     "drive",
+     "drives"
+    ],
+    "answer": 1,
+    "explain": "While + were driving."
+   },
+   {
+    "q": "\"Send a message\" nghĩa là gì?",
+    "options": [
+     "Đọc tin nhắn",
+     "Gửi tin nhắn",
+     "Xóa tin nhắn",
+     "Chờ tin nhắn"
+    ],
+    "answer": 1,
+    "explain": "Send = gửi."
+   },
+   {
+    "q": "Photos ___ every day on this page.",
+    "options": [
+     "is share",
+     "share yesterday",
+     "shares",
+     "are shared"
+    ],
+    "answer": 3,
+    "explain": "Photos số nhiều: are shared."
+   },
+   {
+    "q": "He was reading when the baby ___.",
+    "options": [
+     "cries",
+     "crying",
+     "cried",
+     "cry"
+    ],
+    "answer": 2,
+    "explain": "Việc ngắn: cried."
+   },
+   {
+    "q": "\"At first\" nghĩa là gì?",
+    "options": [
+     "Ngày mai",
+     "Lúc đầu",
+     "Ngay bây giờ",
+     "Cuối cùng"
+    ],
+    "answer": 1,
+    "explain": "At first = lúc đầu."
+   },
+   {
+    "q": "Câu nào đúng?",
+    "options": [
+     "The cake was made yesterday.",
+     "The cake is make yesterday.",
+     "The cake was make yesterday.",
+     "The cake were made yesterday."
+    ],
+    "answer": 0,
+    "explain": "Was + V3: was made."
+   },
+   {
+    "q": "They were laughing together when the teacher ___.",
+    "options": [
+     "came in",
+     "come in",
+     "comes in",
+     "coming in"
+    ],
+    "answer": 0,
+    "explain": "Quá khứ đơn: came in."
+   }
+  ]
+ }
+}

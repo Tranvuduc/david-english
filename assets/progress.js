@@ -13,8 +13,8 @@
 
   var KEY = 'de-progress-v1';
 
-  /* Thứ tự học thật: A1 Bài 1–10 → A2 Bài 1–10 → B1 Bài 1–12 → B2 Bài 1–6
-     → C1 Bài 1–8 → C2 Bài 1–8. Đường dẫn + tên bài lấy từ tai-lieu/src/*.json (không bịa slug). */
+  /* Thứ tự học thật: A1 1–10 → A2 1–10 → B1 tổng quát 1–8 → B2 tổng quát 1–8
+     → B1 Kingdom 1–12 → B2 Kingdom 1–6 → C1 1–8 → C2 1–8 (70 bài). */
   var LESSON_ORDER = [
     { path: '/hoc/a1/chao-hoi-gioi-thieu.html', title: 'Chào hỏi và giới thiệu bản thân', level: 'a1' },
     { path: '/hoc/a1/so-dem-ngay-gio.html', title: 'Số đếm, ngày và giờ', level: 'a1' },
@@ -36,6 +36,22 @@
     { path: '/hoc/a2/ke-hoach-tuong-lai.html', title: 'Kế hoạch tương lai — Going to and Will', level: 'a2' },
     { path: '/hoc/a2/trai-nghiem-da-tung.html', title: 'Trải nghiệm đã từng — Present Perfect: Ever and Never', level: 'a2' },
     { path: '/hoc/a2/luat-le-va-loi-khuyen.html', title: 'Luật lệ và lời khuyên — Must, Have to, Should', level: 'a2' },
+    { path: '/hoc/b1-tong-quat/cong-viec-va-doi-song.html', title: 'Công việc và đời sống', level: 'b1' },
+    { path: '/hoc/b1-tong-quat/du-lich-tu-tuc.html', title: 'Du lịch tự túc', level: 'b1' },
+    { path: '/hoc/b1-tong-quat/suc-khoe-va-thoi-quen.html', title: 'Sức khỏe và thói quen', level: 'b1' },
+    { path: '/hoc/b1-tong-quat/tien-bac-hang-ngay.html', title: 'Tiền bạc hằng ngày', level: 'b1' },
+    { path: '/hoc/b1-tong-quat/cong-nghe-va-mang-xa-hoi.html', title: 'Công nghệ và mạng xã hội', level: 'b1' },
+    { path: '/hoc/b1-tong-quat/ke-chuyen-hap-dan.html', title: 'Kể chuyện hấp dẫn', level: 'b1' },
+    { path: '/hoc/b1-tong-quat/moi-truong-song.html', title: 'Môi trường sống', level: 'b1' },
+    { path: '/hoc/b1-tong-quat/on-tap-thuyet-trinh-b1.html', title: 'Ôn tập và thuyết trình B1', level: 'b1' },
+    { path: '/hoc/b2-tong-quat/su-nghiep-va-thang-tien.html', title: 'Sự nghiệp và thăng tiến', level: 'b2' },
+    { path: '/hoc/b2-tong-quat/tranh-luan-va-y-kien.html', title: 'Tranh luận và ý kiến', level: 'b2' },
+    { path: '/hoc/b2-tong-quat/khoa-hoc-va-doi-song.html', title: 'Khoa học và đời sống', level: 'b2' },
+    { path: '/hoc/b2-tong-quat/truyen-thong-va-tin-tuc.html', title: 'Truyền thông và tin tức', level: 'b2' },
+    { path: '/hoc/b2-tong-quat/quan-he-va-xa-hoi.html', title: 'Quan hệ và xã hội', level: 'b2' },
+    { path: '/hoc/b2-tong-quat/uoc-mo-va-dieu-kien.html', title: 'Ước mơ và điều kiện', level: 'b2' },
+    { path: '/hoc/b2-tong-quat/kinh-doanh-va-khoi-nghiep.html', title: 'Kinh doanh và khởi nghiệp', level: 'b2' },
+    { path: '/hoc/b2-tong-quat/on-tap-thuyet-trinh-b2.html', title: 'Ôn tập và thuyết trình B2', level: 'b2' },
     { path: '/hoc/b1/b1-lesson-01-sermon-on-the-mount.html', title: 'Bài 1: Bài Giảng Trên Núi', level: 'b1' },
     { path: '/hoc/b1/b1-lesson-02-life-of-david.html', title: 'Bài 2: Cuộc Đời Đa-vít', level: 'b1' },
     { path: '/hoc/b1/b1-lesson-03-prophets-isaiah.html', title: 'Bài 3: Các Tiên Tri: Ê-sai', level: 'b1' },
@@ -71,8 +87,8 @@
     { path: '/hoc/c2/van-ban-phuc-tap.html', title: 'Văn bản phức tạp', level: 'c2' },
     { path: '/hoc/c2/on-tap-bai-noi-cuoi-cap.html', title: 'Ôn tập và bài nói cuối cấp', level: 'c2' }
   ];
-  var TOTAL = LESSON_ORDER.length; /* 54 */
-  var LEVEL_TOTALS = { a1: 10, a2: 10, b1: 12, b2: 6, c1: 8, c2: 8 };
+  var TOTAL = LESSON_ORDER.length; /* 70 */
+  var LEVEL_TOTALS = { a1: 10, a2: 10, b1: 20, b2: 14, c1: 8, c2: 8 };
 
   function emptyState() {
     return { done: [], words: {}, streak: { last: null, days: 0 } };
