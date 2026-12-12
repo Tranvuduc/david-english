@@ -132,7 +132,7 @@ async function handleCertificatePost(request, env) {
   // Rate-limit: tối đa 3 lần cấp/ngày cho mỗi email (kể cả xin lại).
   const today = new Date().toISOString().slice(0, 10);
   const emailHash = await sha256Hex(email);
-  const rateKey = `rate:${email}:${today}`;
+  const rateKey = `rate:${emailHash}:${today}`;
   const rateRaw = await kv.get(rateKey);
   const rateCount = rateRaw ? parseInt(rateRaw, 10) || 0 : 0;
   if (rateCount >= 3) {
@@ -260,6 +260,539 @@ async function handleVerifyGet(request, env) {
   });
 }
 
+
+/* ==========================================================================
+   AI tools — port từ api/chat.js + api/grade-writing.js + api/quiz-generate.js
+   (Vercel functions, 404 trên Cloudflare) sang _worker.js 2026-12-12.
+   Hợp đồng request/response giữ nguyên như bản Vercel.
+   $0 cứng: chỉ free tier Groq (chính) + Gemini (dự phòng); hết quota -> 429.
+   Key đọc từ env.GROQ_API_KEY / env.GEMINI_API_KEY (Pages secrets).
+   Chưa có key -> 503 {error:"not_configured"} + thông báo thân thiện
+   (riêng grade-writing trả điểm dự phòng heuristic như bản gốc).
+   Rate limit theo IP trong bộ nhớ isolate — xấp xỉ như bản Vercel;
+   lớp bảo vệ $0 thật là quota free tier của nhà cung cấp.
+   Không log câu hỏi/bài viết/chủ đề của người dùng. */
+
+const AI_GEMINI_URL = "https://generativelanguage.googleapis.com/v1beta/models/gemini-flash-latest:generateContent";
+const AI_GROQ_URL = "https://api.groq.com/openai/v1/chat/completions";
+const AI_GROQ_MODELS = ["openai/gpt-oss-120b", "openai/gpt-oss-20b"];
+
+/*SITE-SECTIONS-BEGIN — sinh tự động bởi _build.py từ site-manifest, đừng sửa tay*/
+const AI_SITE_SECTIONS = [
+  {
+    "name": "Trang chủ",
+    "url": "/",
+    "status": "available"
+  },
+  {
+    "name": "Bài xếp lớp",
+    "url": "/bai-xep-lop.html",
+    "status": "available",
+    "note": "giới thiệu và dẫn vào bài kiểm tra trình độ thật"
+  },
+  {
+    "name": "English Level Check — kiểm tra trình độ",
+    "url": "/tro-choi/english-level-check.html",
+    "status": "available"
+  },
+  {
+    "name": "Trình độ A1",
+    "url": "/trinh-do/a1.html",
+    "status": "available",
+    "lessons": 5
+  },
+  {
+    "name": "Trình độ A2",
+    "url": "/trinh-do/a2.html",
+    "status": "available",
+    "lessons": 5
+  },
+  {
+    "name": "Trình độ B1",
+    "url": "/trinh-do/b1.html",
+    "status": "available",
+    "lessons": 12
+  },
+  {
+    "name": "Trình độ B2",
+    "url": "/trinh-do/b2.html",
+    "status": "available",
+    "lessons": 6
+  },
+  {
+    "name": "Trình độ C1",
+    "url": "/trinh-do/c1.html",
+    "status": "available",
+    "lessons": 8
+  },
+  {
+    "name": "Trình độ C2 (hướng dẫn học)",
+    "url": "/trinh-do/c2.html",
+    "status": "available",
+    "note": "hướng dẫn học, chưa có bài học theo bài"
+  },
+  {
+    "name": "Kế hoạch học",
+    "url": "/ke-hoach-hoc.html",
+    "status": "available"
+  },
+  {
+    "name": "Học với David (học 1 kèm 1)",
+    "url": "/hoc-voi-david.html",
+    "status": "available",
+    "note": "lớp học 1 kèm 1 với David; học phí và lịch học trao đổi sau khi đánh giá trình độ"
+  },
+  {
+    "name": "Theo kỹ năng (Nghe, Nói, Đọc, Viết)",
+    "url": "/ky-nang/",
+    "status": "available"
+  },
+  {
+    "name": "Luyện thi (IELTS, TOEIC, PTE, TOEFL, VSTEP)",
+    "url": "/luyen-thi/",
+    "status": "available"
+  },
+  {
+    "name": "Trẻ em",
+    "url": "/tre-em.html",
+    "status": "available"
+  },
+  {
+    "name": "Tiếng Anh công việc",
+    "url": "/cong-viec.html",
+    "status": "available"
+  },
+  {
+    "name": "Du học",
+    "url": "/du-hoc.html",
+    "status": "available"
+  },
+  {
+    "name": "Tài nguyên miễn phí",
+    "url": "/tai-nguyen.html",
+    "status": "available"
+  },
+  {
+    "name": "Sách học",
+    "url": "/sach/",
+    "status": "available"
+  },
+  {
+    "name": "Trò chơi & Công cụ",
+    "url": "/tro-choi/",
+    "status": "available",
+    "tools": 21
+  },
+  {
+    "name": "Trò chuyện AI",
+    "url": "/tro-chuyen-ai.html",
+    "status": "available"
+  },
+  {
+    "name": "Tra từ bằng AI",
+    "url": "/cong-cu/tu-vung.html",
+    "status": "available"
+  },
+  {
+    "name": "Chữa bài viết bằng AI",
+    "url": "/cong-cu/viet.html",
+    "status": "available"
+  }
+];
+/*SITE-SECTIONS-END*/
+
+function aiReady(env) {
+  return Boolean(env.GROQ_API_KEY || env.GEMINI_API_KEY);
+}
+
+const _aiHits = new Map();
+const _aiSalt = Math.random().toString(36).slice(2);
+function aiRateOk(request, bucket, perHour, perDay) {
+  const ip = request.headers.get("cf-connecting-ip") || "unknown";
+  let h = 2166136261;
+  const s = _aiSalt + "|" + bucket + "|" + ip;
+  for (let i = 0; i < s.length; i++) { h ^= s.charCodeAt(i); h = Math.imul(h, 16777619); }
+  const key = (h >>> 0).toString(16);
+  const now = Date.now();
+  let arr = (_aiHits.get(key) || []).filter((t) => now - t < 24 * 3600 * 1000);
+  const lastHour = arr.filter((t) => now - t < 3600 * 1000).length;
+  if (lastHour >= perHour || arr.length >= perDay) { _aiHits.set(key, arr); return false; }
+  arr.push(now);
+  _aiHits.set(key, arr);
+  if (_aiHits.size > 5000) _aiHits.delete(_aiHits.keys().next().value);
+  return true;
+}
+
+async function aiFetch(url, opts, timeoutMs) {
+  const ctrl = new AbortController();
+  const timer = setTimeout(() => ctrl.abort(), timeoutMs);
+  try {
+    return await fetch(url, { ...opts, signal: ctrl.signal });
+  } finally {
+    clearTimeout(timer);
+  }
+}
+
+/* Gọi LLM: Groq trước, Gemini dự phòng. turns = [{role:"user"|"assistant",text}]
+   Trả {status:"ok",text,source} | {status:"quota"} | {status:"error",timeout?} */
+async function askAI(env, system, turns, o) {
+  const providers = [];
+  if (env.GROQ_API_KEY) providers.push("groq");
+  if (env.GEMINI_API_KEY) providers.push("gemini");
+  let sawQuota = false;
+  for (const name of providers) {
+    try {
+      let r, text = "";
+      if (name === "groq") {
+        const messages = [{ role: "system", content: system },
+          ...turns.map((t) => ({ role: t.role, content: t.text }))];
+        let lastStatus = 0;
+        for (const model of AI_GROQ_MODELS) {
+          r = await aiFetch(AI_GROQ_URL, {
+            method: "POST",
+            headers: { "Content-Type": "application/json", Authorization: `Bearer ${env.GROQ_API_KEY}` },
+            body: JSON.stringify({ model, messages, temperature: o.temperature, max_tokens: o.maxTokens }),
+          }, o.groqTimeout);
+          if (r.status === 429) { sawQuota = true; lastStatus = 429; break; }
+          if (!r.ok) { lastStatus = r.status; continue; }
+          const data = await r.json();
+          text = String(data?.choices?.[0]?.message?.content || "").trim();
+          if (text) break;
+        }
+        if (text) return { status: "ok", text, source: "groq" };
+        if (lastStatus === 429) continue;
+        continue;
+      } else {
+        const contents = turns.map((t) => ({
+          role: t.role === "assistant" ? "model" : "user",
+          parts: [{ text: t.text }],
+        }));
+        r = await aiFetch(AI_GEMINI_URL, {
+          method: "POST",
+          headers: { "Content-Type": "application/json", "x-goog-api-key": env.GEMINI_API_KEY },
+          body: JSON.stringify({
+            system_instruction: { parts: [{ text: system }] },
+            contents,
+            generationConfig: { temperature: o.temperature, maxOutputTokens: o.maxTokens },
+          }),
+        }, o.geminiTimeout);
+        if (r.status === 429) { sawQuota = true; continue; }
+        if (!r.ok) continue;
+        const data = await r.json();
+        const parts = data?.candidates?.[0]?.content?.parts || [];
+        text = parts.map((p) => p.text || "").join("").trim();
+        if (text) return { status: "ok", text, source: "gemini" };
+      }
+    } catch (e) {
+      if (e && e.name === "AbortError") return { status: "error", timeout: true };
+      /* lỗi mạng: thử nhà tiếp theo */
+    }
+  }
+  return sawQuota ? { status: "quota" } : { status: "error" };
+}
+
+async function aiReadBody(request) {
+  const s = await request.text();
+  if (s.length > 20000) throw new Error("big");
+  return s ? JSON.parse(s) : {};
+}
+
+/* ---------------- /api/chat ---------------- */
+const CHAT_SYSTEM = [
+  "Bạn là trợ lý AI của David English — trang học tiếng Anh miễn phí cho người Việt.",
+  "Trả lời bằng tiếng Việt, ngắn gọn (tối đa khoảng 250 từ), giọng ấm áp, rõ ràng, dễ hiểu cho người đang học tiếng Anh.",
+  "Giải thích ngữ pháp và từ vựng bằng tiếng Việt, kèm ví dụ tiếng Anh ngắn và dịch nghĩa. Khi giải thích phát âm, dùng phiên âm đơn giản mà người Việt đọc được.",
+  "Khi người dùng hỏi về bài học, đề thi thử hay tài liệu trên trang: chỉ dẫn tới các mục trong TÀI LIỆU TRÊN TRANG (đường dẫn bắt đầu bằng \"/\"). Nếu nội dung họ hỏi chưa có trên trang, nói thẳng là chưa có rồi gợi ý mục phù hợp nhất; tuyệt đối không bịa ra bài học hay link không có thật.",
+  "Câu trả lời phải là VĂN BẢN THUẦN (plain text) — tuyệt đối không dùng bất kỳ định dạng Markdown nào: không **in đậm**, không __in đậm__, không tiêu đề # hay ##, không tiêu đề đánh số kiểu Markdown; chỉ dùng dòng trống để tách đoạn, và chỉ dùng dạng \"1. \" để đánh số khi thật sự cần liệt kê.",
+  "Không bao giờ nói câu trả lời đã được giáo viên duyệt — mọi câu trả lời đều là AI soạn, chưa duyệt.",
+  "Không trả lời về chính trị hay các chủ đề ngoài việc học tiếng Anh.",
+].join(" ");
+const CHAT_MODES = {
+  vocab: "Người dùng muốn tra một từ/cụm từ tiếng Anh. Trả lời theo đúng dạng: (1) Nghĩa tiếng Việt chính, (2) Phiên âm đơn giản, (3) 2 ví dụ ngắn kèm dịch, (4) 1 từ đồng nghĩa. Nếu từ có nhiều nghĩa, cho nghĩa thường gặp nhất trước. Không bịa nghĩa. Trả lời bằng văn bản thuần, không dùng **, __, #, ## hay bất kỳ định dạng Markdown nào.",
+  writing: "Người dùng gửi một đoạn văn tiếng Anh nhờ chữa. Liệt kê từng lỗi ngữ pháp/từ vựng (trích đúng chỗ sai), sửa từng lỗi, giải thích ngắn bằng tiếng Việt, rồi đưa một bản viết lại hay hơn. Khích lệ người học. Không chấm điểm số. Trả lời bằng văn bản thuần, không dùng **, __, #, ## hay bất kỳ định dạng Markdown nào.",
+};
+function aiSiteContext() {
+  const lines = ["TÀI LIỆU TRÊN TRANG David English — chỉ dùng những mục dưới đây, tuyệt đối không bịa link hay đoán slug:"];
+  for (const s of AI_SITE_SECTIONS) {
+    let line = `- ${s.name}: ${s.url} (trạng thái: ${s.status || "available"}`;
+    if (s.lessons) line += `, ${s.lessons} bài học`;
+    if (s.tools) line += `, ${s.tools} công cụ`;
+    if (s.note) line += ` — ${s.note}`;
+    lines.push(line + ")");
+  }
+  lines.push("Lưu ý: mục ghi \"demo\" chỉ là bản demo, không phải bài kiểm tra thật — hướng người dùng tới English Level Check (/tro-choi/english-level-check.html) khi họ muốn kiểm tra trình độ thật. Mục ghi \"hướng dẫn học\" có nội dung hướng dẫn, chưa có bài học theo bài.");
+  return lines.join("\n");
+}
+function aiStripMarkdown(text) {
+  let s = String(text || "");
+  s = s.replace(/\*\*([^*]+)\*\*/g, "$1");
+  s = s.replace(/__([^_]+)__/g, "$1");
+  s = s.replace(/^#{1,6}\s+/gm, "");
+  s = s.replace(/\*\*/g, "").replace(/__/g, "");
+  return s;
+}
+async function handleChat(request, env) {
+  if (request.method === "GET") return json(200, { ok: 1, ready: aiReady(env) });
+  if (request.method !== "POST") return json(405, { ok: false, error: "method_not_allowed" });
+  let b;
+  try { b = await aiReadBody(request); } catch { return json(400, { error: "bad", message: "Dữ liệu gửi lên không đúng định dạng." }); }
+  const question = String(b.question || "").trim();
+  if (!question || question.length > 500) {
+    return json(400, { error: "bad", message: "Câu hỏi phải từ 1 đến 500 ký tự." });
+  }
+  const history = Array.isArray(b.history) ? b.history.slice(-2) : [];
+  const mode = typeof b.mode === "string" ? b.mode : "chat";
+  if (!aiRateOk(request, "chat", 10, 50)) {
+    return json(429, { error: "rate_limited", message: "Bạn hỏi hơi nhanh, mời thử lại sau ít phút nhé." });
+  }
+  if (!aiReady(env)) {
+    return json(503, { error: "not_configured", message: "Tính năng AI chưa bật — đang được chuẩn bị, mời bạn quay lại sau." });
+  }
+  const turns = [];
+  for (const h of history) {
+    if (typeof h.q === "string" && h.q.trim()) turns.push({ role: "user", text: h.q.slice(0, 500) });
+    if (typeof h.a === "string" && h.a.trim()) turns.push({ role: "assistant", text: h.a.slice(0, 1500) });
+  }
+  turns.push({ role: "user", text: question });
+  const system = CHAT_SYSTEM + "\n\n" + aiSiteContext() + (CHAT_MODES[mode] ? "\n\n" + CHAT_MODES[mode] : "");
+  const ai = await askAI(env, system, turns, { temperature: 0.3, maxTokens: 1000, groqTimeout: 8000, geminiTimeout: 25000 });
+  if (ai.status === "quota") return json(429, { error: "quota", message: "Hôm nay đã hết lượt trả lời miễn phí, mời bạn quay lại sau 0:00 giờ." });
+  if (ai.status !== "ok") return json(500, { error: "error", message: "Có lỗi xảy ra, mời thử lại sau." });
+  return json(200, { answer: aiStripMarkdown(ai.text), source: ai.source });
+}
+
+/* ---------------- /api/grade-writing ---------------- */
+const GRADE_SYSTEM = [
+  "Bạn là giám khảo chấm bài viết tiếng Anh cho người Việt học tiếng Anh.",
+  "Chấm bài viết dưới đây theo đúng 4 tiêu chí, thang 3.0–9.0, bước 0.5:",
+  "(1) task: hoàn thành yêu cầu đề bài (lạc đề hoặc chép lại đề: 4.0 trở xuống).",
+  "(2) coherence: mạch lạc, liên kết giữa các ý và đoạn.",
+  "(3) lexical: vốn từ, dùng từ đúng và đa dạng.",
+  "(4) grammar: phạm vi và độ chính xác ngữ pháp.",
+  "Trả lời DUY NHẤT bằng JSON hợp lệ, không thêm chữ nào ngoài JSON, đúng dạng sau:",
+  "{\"task\": 6.0, \"coherence\": 6.5, \"lexical\": 6.0, \"grammar\": 6.5,",
+  "\"strengths\": \"điểm mạnh, viết bằng tiếng Việt, 1-2 câu\",",
+  "\"improvements\": \"cần cải thiện, viết bằng tiếng Việt, 1-2 câu\",",
+  "\"examples\": [\"một câu sai trong bài -> cách sửa đúng\"]}",
+  "strengths/improvements viết bằng tiếng Việt, ngắn gọn, cụ thể cho bài này.",
+].join(" ");
+function heuristicBand(text) {
+  const w = (text.toLowerCase().match(/[a-z']+/g) || []);
+  const n = w.length;
+  if (n < 20) return null;
+  const u = {};
+  w.forEach((x) => { u[x] = 1; });
+  const ttr = Object.keys(u).length / n;
+  const avg = w.join("").length / n;
+  const sents = (text.match(/[.!?]+/g) || []).length || 1;
+  const c1 = Math.min(((text.match(/\b(however|although|whereas|moreover|furthermore|therefore|nevertheless|for example|for instance|as a result|while|despite)\b/gi) || []).length / 4), 1);
+  const c2 = Math.min(((text.match(/\b(which|who|whereas|although|because|while|if|unless|since|even though)\b/gi) || []).length / 4), 1);
+  const s = Math.min(n / 120, 1) * 0.3
+    + Math.min(Math.max((ttr - 0.45) / 0.25, 0), 1) * 0.2
+    + Math.min(Math.max((avg - 3.9) / 1.2, 0), 1) * 0.15
+    + c1 * 0.15 + c2 * 0.1
+    + Math.min(Math.max((n / sents - 9) / 10, 0), 1) * 0.1;
+  return 4 + s * 3;
+}
+function gradeFallback(essay) {
+  const band = heuristicBand(essay);
+  const overall = band == null ? 4 : Math.max(3, Math.min(9, Math.round(Math.min(7, band) * 2) / 2));
+  return {
+    graded_by: "fallback", ai_reviewed: false, label: "AI, chưa duyệt",
+    task: null, coherence: null, lexical: null, grammar: null,
+    overall, strengths: "", improvements: "", examples: [],
+  };
+}
+function clampHalf(x) {
+  const n = parseFloat(x);
+  if (!isFinite(n)) return null;
+  return Math.max(3, Math.min(9, Math.round(n * 2) / 2));
+}
+function parseGrade(text) {
+  if (!text) return null;
+  let s = String(text).trim();
+  const fenced = s.match(/```(?:json)?\s*([\s\S]*?)```/);
+  if (fenced) s = fenced[1].trim();
+  const start = s.indexOf("{"), end = s.lastIndexOf("}");
+  if (start < 0 || end <= start) return null;
+  let obj;
+  try { obj = JSON.parse(s.slice(start, end + 1)); } catch { return null; }
+  const out = {};
+  for (const k of ["task", "coherence", "lexical", "grammar"]) {
+    out[k] = clampHalf(obj[k]);
+    if (out[k] == null) return null;
+  }
+  out.overall = Math.max(3, Math.min(9, Math.round(((out.task + out.coherence + out.lexical + out.grammar) / 4) * 2) / 2));
+  out.strengths = typeof obj.strengths === "string" ? obj.strengths.slice(0, 500) : "";
+  out.improvements = typeof obj.improvements === "string" ? obj.improvements.slice(0, 500) : "";
+  out.examples = Array.isArray(obj.examples)
+    ? obj.examples.filter((x) => typeof x === "string").slice(0, 3).map((x) => x.slice(0, 300)) : [];
+  out.graded_by = "ai"; out.ai_reviewed = false; out.label = "AI, chưa duyệt";
+  return out;
+}
+async function handleGradeWriting(request, env) {
+  if (request.method === "GET") return json(200, { ok: 1, ready: aiReady(env), max_chars: 3000 });
+  if (request.method !== "POST") return json(405, { ok: false, error: "method_not_allowed" });
+  let b;
+  try { b = await aiReadBody(request); } catch { return json(400, { error: "bad", message: "Dữ liệu gửi lên không đúng định dạng." }); }
+  const essay = String(b.essay || "").trim();
+  const prompt = String(b.prompt || "").slice(0, 200);
+  const context = String(b.context || "").slice(0, 200);
+  if (!essay || essay.length < 20 || essay.length > 3000) {
+    return json(400, { error: "bad", message: "Bài viết phải từ 20 đến 3000 ký tự." });
+  }
+  if (!aiRateOk(request, "grade", 10, 50)) {
+    return json(429, { error: "rate_limited", message: "Bạn gửi bài hơi nhanh, mời thử lại sau ít phút nhé." });
+  }
+  if (!aiReady(env)) return json(200, gradeFallback(essay));
+  const userText = `Đề bài: ${prompt || context || "(không có đề cụ thể)"}\n\nBài viết cần chấm:\n${essay}`;
+  const ai = await askAI(env, GRADE_SYSTEM, [{ role: "user", text: userText }],
+    { temperature: 0.3, maxTokens: 1000, groqTimeout: 8000, geminiTimeout: 25000 });
+  if (ai.status === "quota") return json(429, { error: "quota", message: "Hôm nay đã hết lượt chấm bài miễn phí, mời bạn quay lại sau 0:00 giờ." });
+  const grade = ai.status === "ok" ? parseGrade(ai.text) : null;
+  if (!grade) return json(200, gradeFallback(essay));
+  return json(200, grade);
+}
+
+/* ---------------- /api/quiz-generate ---------------- */
+function quizSystem(topic, level, count) {
+  return [
+    "Bạn là giáo viên tiếng Anh tạo bộ câu hỏi quiz cho học viên Việt Nam.",
+    `Chủ đề: "${topic}". Trình độ: ${level} (CEFR). Số câu cần tạo: ${count + 4}.`,
+    "Trả lời DUY NHẤT bằng JSON hợp lệ, không thêm chữ nào ngoài JSON, đúng dạng:",
+    "{\"title\": \"tiêu đề ngắn bằng tiếng Anh\", \"questions\": [ ... ]}",
+    "Mỗi câu hỏi là một object thuộc một trong 6 dạng sau, trộn đều các dạng:",
+    "1. mcq: {\"type\":\"mcq\",\"q\":\"câu hỏi\",\"options\":[\"a\",\"b\",\"c\",\"d\"],\"answer\":0,\"explain\":\"giải thích tiếng Việt\"} — options đúng 4 lựa chọn, answer là chỉ số 0-3 của đáp án đúng.",
+    "2. type: {\"type\":\"type\",\"q\":\"câu hỏi\",\"answer\":\"đáp án ngắn\",\"accept\":[\"cách viết khác cũng đúng\"],\"explain\":\"...\"} — đáp án ngắn 1-4 từ.",
+    "3. order: {\"type\":\"order\",\"q\":\"Put the words in order\",\"words\":[\"I\",\"went\",\"to\",\"school\",\"yesterday\"],\"explain\":\"...\"} — words là các từ của một câu đúng, PHẢI theo đúng thứ tự của câu đúng (trang web sẽ tự xáo trộn), 4-8 từ.",
+    "4. match: {\"type\":\"match\",\"q\":\"Match the pairs\",\"pairs\":[[\"hot\",\"cold\"],[\"big\",\"small\"],[\"fast\",\"slow\"],[\"happy\",\"sad\"]],\"explain\":\"...\"} — đúng 4 cặp.",
+    "5. fill: {\"type\":\"fill\",\"q\":\"She ___ to school by bus.\",\"bank\":[\"goes\",\"go\",\"went\",\"going\"],\"answer\":\"goes\",\"explain\":\"...\"} — q chứa đúng một chỗ trống ___, bank có 4 từ gồm đáp án, answer phải nằm trong bank.",
+    "6. listen: {\"type\":\"listen\",\"say\":\"câu tiếng Anh ngắn để nghe\",\"answer\":\"câu đó\",\"accept\":[],\"explain\":\"...\"} — say là câu ngắn đúng trình độ.",
+    "Quy tắc: nội dung tiếng Anh phải đúng trình độ " + level + " và đúng chủ đề; explain viết bằng tiếng Việt, 1 câu ngắn; không lặp câu hỏi; đáp án phải chắc chắn đúng.",
+  ].join(" ");
+}
+function qStr(x, max) { return typeof x === "string" ? x.trim().slice(0, max) : ""; }
+function validQuestion(raw) {
+  if (!raw || typeof raw !== "object") return null;
+  const type = qStr(raw.type, 10);
+  const explain = qStr(raw.explain, 300);
+  if (!explain) return null;
+  if (type === "mcq") {
+    const q = qStr(raw.q, 300);
+    const options = Array.isArray(raw.options) ? raw.options.map((o) => qStr(o, 120)).filter(Boolean) : [];
+    const answer = Number(raw.answer);
+    if (!q || options.length !== 4 || !Number.isInteger(answer) || answer < 0 || answer > 3) return null;
+    if (new Set(options.map((o) => o.toLowerCase())).size !== 4) return null;
+    return { type, q, options, answer, explain };
+  }
+  if (type === "type") {
+    const q = qStr(raw.q, 300), answer = qStr(raw.answer, 80);
+    const accept = Array.isArray(raw.accept) ? raw.accept.map((a) => qStr(a, 80)).filter(Boolean).slice(0, 4) : [];
+    if (!q || !answer) return null;
+    return { type, q, answer, accept, explain };
+  }
+  if (type === "order") {
+    let words = Array.isArray(raw.words) ? raw.words.map((w) => qStr(w, 40)).filter(Boolean) : [];
+    if (words.length < 3 || words.length > 10) return null;
+    const m = explain.match(/Câu đúng là:\s*(.+)/);
+    if (m) {
+      const tokens = m[1].replace(/[.!?]+$/, "").split(/\s+/).map((w) => w.trim()).filter(Boolean);
+      const norm = (arr) => arr.map((w) => w.toLowerCase()).sort().join("|");
+      if (tokens.length === words.length && norm(tokens) === norm(words)) words = tokens;
+    }
+    return { type, q: qStr(raw.q, 120) || "Put the words in order", words, explain };
+  }
+  if (type === "match") {
+    const pairs = Array.isArray(raw.pairs)
+      ? raw.pairs.map((p) => (Array.isArray(p) && p.length === 2 ? [qStr(p[0], 60), qStr(p[1], 60)] : null)).filter((p) => p && p[0] && p[1])
+      : [];
+    if (pairs.length !== 4) return null;
+    return { type, q: qStr(raw.q, 120) || "Match the pairs", pairs, explain };
+  }
+  if (type === "fill") {
+    const q = qStr(raw.q, 300);
+    const bank = Array.isArray(raw.bank) ? raw.bank.map((w) => qStr(w, 60)).filter(Boolean) : [];
+    const answer = qStr(raw.answer, 60);
+    if (!q || !q.includes("___") || bank.length !== 4 || !bank.includes(answer)) return null;
+    return { type, q, bank, answer, explain };
+  }
+  if (type === "listen") {
+    const say = qStr(raw.say, 200);
+    const answer = qStr(raw.answer, 200) || say;
+    const accept = Array.isArray(raw.accept) ? raw.accept.map((a) => qStr(a, 200)).filter(Boolean).slice(0, 4) : [];
+    if (!say || !answer) return null;
+    return { type, say, answer, accept, explain };
+  }
+  return null;
+}
+function balanceMcq(questions) {
+  let slot = 0;
+  for (const q of questions) {
+    if (q.type !== "mcq") continue;
+    const target = slot % 4;
+    slot += 1;
+    if (q.answer !== target) {
+      const tmp = q.options[target];
+      q.options[target] = q.options[q.answer];
+      q.options[q.answer] = tmp;
+      q.answer = target;
+    }
+  }
+  return questions;
+}
+function parsePack(text, count) {
+  if (!text) return null;
+  let s = String(text).trim();
+  const fenced = s.match(/```(?:json)?\s*([\s\S]*?)```/);
+  if (fenced) s = fenced[1].trim();
+  const start = s.indexOf("{"), end = s.lastIndexOf("}");
+  if (start < 0 || end <= start) return null;
+  let obj;
+  try { obj = JSON.parse(s.slice(start, end + 1)); } catch { return null; }
+  if (!Array.isArray(obj.questions)) return null;
+  const seen = new Set();
+  const questions = [];
+  for (const raw of obj.questions) {
+    const q = validQuestion(raw);
+    if (!q) continue;
+    const key = (q.q || q.say || "").toLowerCase();
+    if (key && seen.has(key)) continue;
+    if (key) seen.add(key);
+    questions.push(q);
+    if (questions.length >= count) break;
+  }
+  if (questions.length < 5) return null;
+  return { title: qStr(obj.title, 80) || "AI Quiz", questions: balanceMcq(questions) };
+}
+async function handleQuizGenerate(request, env) {
+  if (request.method === "GET") return json(200, { ok: 1, ready: aiReady(env), max_count: 25 });
+  if (request.method !== "POST") return json(405, { ok: false, error: "method_not_allowed" });
+  let b;
+  try { b = await aiReadBody(request); } catch { return json(400, { error: "bad", message: "Dữ liệu gửi lên không đúng định dạng." }); }
+  const topic = qStr(b.topic, 120);
+  const level = ["A1", "A2", "B1", "B2"].includes(String(b.level || "").toUpperCase())
+    ? String(b.level).toUpperCase() : "A1";
+  let count = parseInt(b.count, 10);
+  if (!Number.isInteger(count)) count = 15;
+  count = Math.max(5, Math.min(25, count));
+  if (topic.length < 2) {
+    return json(400, { error: "bad", message: "Mời nhập chủ đề (ví dụ: travel, food, past tense)." });
+  }
+  if (!aiRateOk(request, "quiz", 6, 20)) {
+    return json(429, { error: "rate_limited", message: "Bạn tạo hơi nhanh, mời thử lại sau ít phút nhé." });
+  }
+  if (!aiReady(env)) {
+    return json(503, { error: "not_configured", message: "Tính năng AI chưa bật — đang được chuẩn bị, mời bạn quay lại sau." });
+  }
+  const ai = await askAI(env, quizSystem(topic, level, count),
+    [{ role: "user", text: "Tạo bộ câu hỏi ngay bây giờ." }],
+    { temperature: 0.7, maxTokens: 4500, groqTimeout: 25000, geminiTimeout: 40000 });
+  if (ai.status === "quota") return json(429, { error: "quota", message: "Hôm nay đã hết lượt tạo câu hỏi AI miễn phí, mời bạn quay lại sau 0:00 giờ." });
+  const pack = ai.status === "ok" ? parsePack(ai.text, count) : null;
+  if (!pack) return json(502, { error: "error", message: "AI chưa tạo được bộ câu hỏi, mời thử lại hoặc đổi chủ đề nhé." });
+  return json(200, { ok: 1, pack });
+}
+
 export default {
   async fetch(request, env, ctx) {
     const url = new URL(request.url);
@@ -282,6 +815,9 @@ export default {
       }
       return handleVerifyGet(request, env);
     }
+    if (path === "/api/chat") return handleChat(request, env);
+    if (path === "/api/grade-writing") return handleGradeWriting(request, env);
+    if (path === "/api/quiz-generate") return handleQuizGenerate(request, env);
     if (path.startsWith("/api/")) {
       return json(404, { ok: false, error: "not_found", message: "Không có endpoint này." });
     }

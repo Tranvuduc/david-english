@@ -3294,6 +3294,21 @@ if __name__ == "__main__":
     manifest = {"site": "David English", "sections": manifest_sections}
     with open(os.path.join(ROOT, "site-manifest.json"), "w", encoding="utf-8") as f:
         f.write(_json.dumps(manifest, ensure_ascii=False, indent=2) + "\n")
+    # _worker.js: đồng bộ AI_SITE_SECTIONS giữa hai marker (AI chat context).
+    _wpath = os.path.join(ROOT, "_worker.js")
+    if os.path.exists(_wpath):
+        _w = open(_wpath, encoding="utf-8").read()
+        _begin = "/*SITE-SECTIONS-BEGIN"
+        _end = "/*SITE-SECTIONS-END*/"
+        if _begin in _w and _end in _w:
+            _head, _rest = _w.split(_begin, 1)
+            _, _tail = _rest.split(_end, 1)
+            _block = (_begin + " — sinh tự động bởi _build.py từ site-manifest, đừng sửa tay*/\n"
+                      + "const AI_SITE_SECTIONS = "
+                      + _json.dumps(manifest_sections, ensure_ascii=False, indent=2) + ";\n"
+                      + _end)
+            open(_wpath, "w", encoding="utf-8").write(_head + _block + _tail)
+            print("worker AI_SITE_SECTIONS synced:", len(manifest_sections))
     with open(os.path.join(ROOT, "api", "site-context.js"), "w", encoding="utf-8") as f:
         f.write("// api/site-context.js — SINH TỰ ĐỘNG bởi _build.py từ dữ liệu thật\n"
                 "// (sitemap + số bài học). KHÔNG sửa tay — sửa _build.py rồi chạy lại.\n"
