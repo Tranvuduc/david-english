@@ -54,14 +54,14 @@
 
 ## 2. Kiểu chữ (Type)
 
-- **Tiêu đề (display):** `Georgia, 'Palatino Linotype', 'Book Antiqua', 'Times New Roman', serif`
-  — stack serif hệ thống, không tải font ngoài. Áp cho `h1–h3`, `.hero-title`,
+- **Tiêu đề (display):** `system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif`
+  — stack sans hệ thống, không tải font ngoài. Áp cho `h1–h3`, `.hero-title`,
   `.brand`, `.section-head h2`, `.de-chat-titles strong`.
 - **Thân bài:** `system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif`.
-- **Dấu tiếng Việt:** Georgia / Palatino / Times New Roman đều có đủ glyph Latin
-  Extended trên Windows và macOS; stack có nhiều fallback nên dấu (à, ắ, ệ, ỗ, ư…)
-  không rớt về font khác. Nếu một máy thiếu cả stack thì fallback `serif` mặc định
-  của hệ thống vẫn giữ dấu đúng.
+- **Dấu tiếng Việt:** KHÔNG dùng Georgia/Palatino/Times serif cho chữ Việt —
+  Georgia trên Windows vỡ dấu chồng (ố, ấ tách mũ khỏi dấu thanh; David báo
+  12/12/2026, "Thi cuối cấp"). Stack sans hệ thống (Segoe UI…) giữ dấu chồng
+  đúng trên Windows/macOS/Android.
 - **Thang chữ (mobile-first, body 17px):**
 
 | Phần tử | Mobile | ≥ 720px |
@@ -191,9 +191,9 @@
    sâu, không đổi nhận diện.
 2. **Teal làm màu phụ 1** thay vì thêm một màu nóng: teal hợp với navy (cùng họ
    lạnh), đủ tách khỏi vàng, và dùng được cho cả "kỹ năng" lẫn điểm nhấn hero.
-3. **Serif hệ thống cho tiêu đề** thay vì webfont: $0, không tracker, không
-   FOUT; Georgia có cá tính đủ để trang trông "chuyên nghiệp" hơn system-ui
-   toàn trang, và dấu tiếng Việt an toàn.
+3. **Sans hệ thống cho tiêu đề** thay vì webfont: $0, không tracker, không
+   FOUT. (Trước 12/12/2026 dùng Georgia serif — bỏ vì vỡ dấu chồng ố/ấ trên
+   Windows, xem §2.)
 4. **Thẻ có vạch màu + chip icon tint** thay vì thẻ trắng phẳng: mỗi chuyên mục
    nhận diện bằng màu ngay từ cái nhìn đầu tiên, nhưng vẫn giữ nền trắng để
    chữ luôn đạt tương phản cao.
