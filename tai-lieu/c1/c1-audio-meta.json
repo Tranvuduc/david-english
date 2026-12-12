@@ -1,0 +1,170 @@
+{
+ "c1-lesson-01-dam-phan-trong-cong-viec.json": {
+  "audio": "tai-lieu/c1/audio/c1-lesson-01-listening.mp3",
+  "script": "tai-lieu/c1/scripts/c1-lesson-01-listening-script.txt",
+  "duration_secs": 122.68,
+  "words": 341,
+  "wpm": 167,
+  "questions": [
+   {
+    "q": "Why did Tuan decide to talk to his manager?",
+    "a": "His salary had stayed the same for three years while his rent kept rising."
+   },
+   {
+    "q": "What did Tuan prepare before the meeting?",
+    "a": "A list of finished projects, happy clients, the designer he had trained, and a written proposal for a fifteen percent increase."
+   },
+   {
+    "q": "What was the final agreement?",
+    "a": "A ten percent increase immediately, plus a written promise to review the rest after six months."
+   }
+  ]
+ },
+ "c1-lesson-02-dan-dat-cuoc-hop.json": {
+  "audio": "tai-lieu/c1/audio/c1-lesson-02-listening.mp3",
+  "script": "tai-lieu/c1/scripts/c1-lesson-02-listening-script.txt",
+  "duration_secs": 115.88,
+  "words": 323,
+  "wpm": 167,
+  "questions": [
+   {
+    "q": "What was wrong with the Monday meetings at first?",
+    "a": "They lasted ninety minutes, wandered without an agenda, and rarely produced decisions."
+   },
+   {
+    "q": "What three changes did Hanh make?",
+    "a": "She sent an agenda the day before with names and time limits, used a visible timer and a board for side topics, and ended by reading out decisions, owners, and deadlines."
+   },
+   {
+    "q": "How was the logo argument settled?",
+    "a": "Hanh called for a vote by a show of hands; seven people chose the blue design."
+   }
+  ]
+ },
+ "c1-lesson-03-doc-so-lieu-va-xu-huong.json": {
+  "audio": "tai-lieu/c1/audio/c1-lesson-03-listening.mp3",
+  "script": "tai-lieu/c1/scripts/c1-lesson-03-listening-script.txt",
+  "duration_secs": 111.8,
+  "words": 304,
+  "wpm": 163,
+  "questions": [
+   {
+    "q": "What surprised Phuc in the breakdown of sales?",
+    "a": "Sweet iced coffee and milk tea made up almost sixty percent of sales, while his expensive imported beans barely sold."
+   },
+   {
+    "q": "How did sales change during the year?",
+    "a": "A steady rise until April, a sharp fall in May when a rival cafe opened, then they levelled off and rose again, peaking at the end of December."
+   },
+   {
+    "q": "What changes did Phuc make after reading the data?",
+    "a": "He cut slow-selling drinks, trained staff to make the best sellers faster, and replaced most cakes with fruit and yogurt."
+   }
+  ]
+ },
+ "c1-lesson-04-thuyet-phuc-va-tranh-luan.json": {
+  "audio": "tai-lieu/c1/audio/c1-lesson-04-listening.mp3",
+  "script": "tai-lieu/c1/scripts/c1-lesson-04-listening-script.txt",
+  "duration_secs": 114.04,
+  "words": 328,
+  "wpm": 173,
+  "questions": [
+   {
+    "q": "What were Mai's and Duc's positions?",
+    "a": "Mai wanted Fridays working from home to save travel time; Duc feared the team would lose its spirit."
+   },
+   {
+    "q": "How did Duc challenge Mai's argument?",
+    "a": "He played devil's advocate, asking why the new intern had felt lost if working from home worked so well."
+   },
+   {
+    "q": "What compromise did the team reach?",
+    "a": "A two-month trial: experienced staff work from home on Fridays, new members come to the office, then they review it."
+   }
+  ]
+ },
+ "c1-lesson-05-thay-doi-trong-cong-ty.json": {
+  "audio": "tai-lieu/c1/audio/c1-lesson-05-listening.mp3",
+  "script": "tai-lieu/c1/scripts/c1-lesson-05-listening-script.txt",
+  "duration_secs": 123.84,
+  "words": 334,
+  "wpm": 162,
+  "questions": [
+   {
+    "q": "Why did the drivers resist the new system at first?",
+    "a": "Nobody had consulted them; the screens required codes they had not memorised and mistakes increased."
+   },
+   {
+    "q": "What did Linh change in the plan?",
+    "a": "She slowed the change to three months, held short training sessions, chose two experienced drivers as helpers, and gave weekly updates."
+   },
+   {
+    "q": "What is Linh's lesson about change?",
+    "a": "People do not fear change itself; they fear being left behind by it."
+   }
+  ]
+ },
+ "c1-lesson-06-van-hoa-va-truyen-thong.json": {
+  "audio": "tai-lieu/c1/audio/c1-lesson-06-listening.mp3",
+  "script": "tai-lieu/c1/scripts/c1-lesson-06-listening-script.txt",
+  "duration_secs": 122.08,
+  "words": 328,
+  "wpm": 161,
+  "questions": [
+   {
+    "q": "Why did the first video spread so fast?",
+    "a": "It showed a dramatic thirty-second argument, shared two hundred thousand times before anyone checked the context."
+   },
+   {
+    "q": "What did the reporter discover?",
+    "a": "The customer had been teasing the vendor's daughter before the recording; he later apologised on camera."
+   },
+   {
+    "q": "What advice does the story give listeners?",
+    "a": "Take viral stories with a pinch of salt, wait for a reliable source, and pause before sharing."
+   }
+  ]
+ },
+ "c1-lesson-07-tien-bac-va-tuong-lai.json": {
+  "audio": "tai-lieu/c1/audio/c1-lesson-07-listening.mp3",
+  "script": "tai-lieu/c1/scripts/c1-lesson-07-listening-script.txt",
+  "duration_secs": 115.52,
+  "words": 320,
+  "wpm": 166,
+  "questions": [
+   {
+    "q": "Why was the couple struggling with money?",
+    "a": "Rent was rising, a baby was coming, and small daily expenses added up beyond their income."
+   },
+   {
+    "q": "What were the three parts of their plan?",
+    "a": "Cut small luxuries, set money aside each payday for a rainy day fund, and pay off the credit card debt."
+   },
+   {
+    "q": "Why did they refuse the motorbike loan?",
+    "a": "Khoa calculated the total interest and decided a loan is a tool, not a gift; they would save first and buy later."
+   }
+  ]
+ },
+ "c1-lesson-08-on-tap-thuyet-trinh-cuoi-cap.json": {
+  "audio": "tai-lieu/c1/audio/c1-lesson-08-listening.mp3",
+  "script": "tai-lieu/c1/scripts/c1-lesson-08-listening-script.txt",
+  "duration_secs": 125.96,
+  "words": 337,
+  "wpm": 161,
+  "questions": [
+   {
+    "q": "What was Vy's presentation topic?",
+    "a": "Why her company should shorten its working week."
+   },
+   {
+    "q": "How did Vy handle the tough question about costs?",
+    "a": "She stayed calm, admitted she did not have the exact figure, and explained how she would calculate it."
+   },
+   {
+    "q": "What was her call to action?",
+    "a": "To trial a shorter Friday for one month and measure the results together."
+   }
+  ]
+ }
+}

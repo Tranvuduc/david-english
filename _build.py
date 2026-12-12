@@ -534,7 +534,7 @@ add("/", "Học tiếng Anh miễn phí", "Học tiếng Anh miễn phí, từ �
     hero={
         "eyebrow": TAGLINE,
         "title_html": "Học tiếng Anh <strong>miễn phí</strong>, từ đầu tới giỏi",
-        "lead": "Thư viện học tiếng Anh miễn phí cho người Việt — không cần đăng ký, giải thích bằng tiếng Việt. Đã có bài học A1–C1 (B1–B2 kèm PDF + audio), trò chơi, công cụ AI và sách học.",
+        "lead": "Thư viện học tiếng Anh miễn phí cho người Việt — không cần đăng ký, giải thích bằng tiếng Việt. Đã có bài học A1–C1 kèm PDF + audio, trò chơi, công cụ AI và sách học.",
         "cta_primary": ("Kiểm tra trình độ", "/tro-choi/english-level-check.html"),
         "cta_link": ("Xem tất cả trình độ", "/trinh-do/"),
     }, slim_footer=True)
@@ -668,7 +668,8 @@ def lesson_body(d, prev_lesson, next_lesson):
         dlg_audio = ""
         if d.get("audio"):
             dlg_audio = (f'<p>Nghe hội thoại ({_mmss(d.get("audio_duration_secs", 0))}):</p>\n'
-                         f'<audio controls preload="none" src="{d["audio"]}"></audio>\n')
+                         f'<audio controls preload="none" src="{d["audio"]}"></audio>\n'
+                         f'<p><a href="/tai-lieu/{d["_level"]}/scripts/{d["slug"]}-dialogue-script.txt">Xem transcript hội thoại (TXT)</a></p>\n')
         dlg_html = (f'<section class="section section-alt">\n'
                     f"<div class=\"section-head\"><h2>Hội thoại mẫu</h2>"
                     f"<p class=\"section-sub\">{_esc(dlg.get('title', ''))}</p></div>\n"
@@ -693,7 +694,8 @@ def lesson_body(d, prev_lesson, next_lesson):
     vocab_audio_html = ""
     if d.get("vocab_audio"):
         vocab_audio_html = (f'<p>Nghe phát âm từ vựng ({_mmss(d.get("vocab_audio_duration_secs", 0))}):</p>\n'
-                            f'<audio controls preload="none" src="{d["vocab_audio"]}"></audio>\n')
+                            f'<audio controls preload="none" src="{d["vocab_audio"]}"></audio>\n'
+                            f'<p><a href="/tai-lieu/{d["_level"]}/scripts/{d["slug"]}-vocab-script.txt">Xem transcript từ vựng (TXT)</a></p>\n')
     return f"""
 <p class="lead">{_esc(d.get("subtitle", ""))}</p>
 {AI_NOTE}
@@ -1104,6 +1106,21 @@ def _load_c_lessons(level):
         _d["_level"] = level
         _d["_path"] = f"/hoc/{level}/{_d['slug']}.html"
         _d["_src"] = os.path.join(ROOT, "tai-lieu", "src", _fn)
+        if level == "c1":
+            # Phase 1 mục 7: audio + transcript + PDF cho C1 (chuẩn B1/B2).
+            _meta_p = os.path.join(ROOT, "tai-lieu", "c1-audio-meta.json")
+            if os.path.exists(_meta_p):
+                with open(_meta_p, encoding="utf-8") as _mf:
+                    _meta = _json.load(_mf).get(_fn, {})
+                if _meta:
+                    _d["listening"] = {
+                        "audio": "/" + _meta["audio"],
+                        "script": "/" + _meta["script"],
+                        "duration_secs": _meta.get("duration_secs", 0),
+                        "words": _meta.get("words", 0),
+                    }
+                    _d["listening_questions"] = _meta.get("questions", [])
+            _d["_pdf"] = f"/tai-lieu/c1/{_d['slug']}.pdf"
         out.append(_d)
     out.sort(key=lambda x: x.get("lesson_no", 0))
     return out
@@ -1181,6 +1198,26 @@ def c_lesson_body(d, prev_lesson, next_lesson):
                        f"<p class=\"section-sub\">{_esc(review.get('intro', ''))}</p></div>\n"
                        f"{_c_quiz_html(review.get('questions', []))}</section>\n")
     mistakes = "".join(f"<li>{_esc(m)}</li>" for m in d.get("common_mistakes", []))
+    lis = d.get("listening") or {}
+    listen_html = ""
+    if lis.get("audio"):
+        lq = "".join(
+            f"<details><summary><strong>Câu {i}.</strong> {_esc(r['q'])}</summary>"
+            f"<p>Đáp án: {_esc(r['a'])}</p></details>\n"
+            for i, r in enumerate(d.get("listening_questions", []), 1))
+        listen_html = (
+            '<section class="section">\n'
+            '<div class="section-head"><h2>Nghe — Bài nghe của bài</h2>'
+            '<p class="section-sub">Nghe toàn bộ bài, trả lời 3 câu hỏi bên dưới, '
+            'rồi mở transcript để đối chiếu. Giọng đọc: Helio và Questioning Satchel.</p></div>\n'
+            f'<audio controls preload="none" src="{lis["audio"]}"></audio>\n'
+            f"<p>Thời lượng: {_mmss(lis.get('duration_secs', 0))} · "
+            f"{lis.get('words', 0)} từ · "
+            f'<a href="{lis.get("script", "")}">Xem transcript (TXT)</a></p>\n'
+            f"{lq}</section>\n")
+    pdf_html = ""
+    if d.get("_pdf"):
+        pdf_html = f'<p><a class="btn btn-primary" href="{d["_pdf"]}">Tải PDF bài học (miễn phí)</a></p>\n'
     nav = []
     if prev_lesson:
         nav.append(f'<a href="{prev_lesson["_path"]}">← {prev_lesson["title"]}</a>')
@@ -1191,6 +1228,7 @@ def c_lesson_body(d, prev_lesson, next_lesson):
     return f"""
 <p class="lead">{_esc(d.get("subtitle", ""))}</p>
 {AI_NOTE}
+{_audio_chip(d)}
 {_done_button(d["_path"])}
 <p class="muted">Lộ trình 60 phút: Đọc 10' → Từ vựng 10' → Ngữ pháp 12' → Phát âm 5' → Nói 12' → Viết 6' → Quiz 5'</p>
 <section class="section">
@@ -1211,7 +1249,7 @@ def c_lesson_body(d, prev_lesson, next_lesson):
 <div class="section-head"><h2>Lỗi thường gặp</h2><p class="section-sub">Những lỗi người Việt hay mắc ở bài này — tránh ngay từ đầu.</p></div>
 <ul>{mistakes}</ul>
 </section>
-{review_html}<p>{' · '.join(nav)}</p>
+{listen_html}{review_html}{pdf_html}<p>{' · '.join(nav)}</p>
 """
 
 
@@ -1943,6 +1981,33 @@ add("/ky-nang/index.html", "Theo kỹ năng", "Luyện từng kỹ năng",
 <p>Muốn AI chữa bài viết? <a href="/cong-cu/viet.html">Dùng công cụ chữa bài viết →</a></p>
 """, active="/", eyebrow="Theo kỹ năng", desc="Luyện từng kỹ năng nghe, nói, đọc, viết tiếng Anh với bài tập và giải thích bằng tiếng Việt.")
 
+def _nghe_exercises_html():
+    """Bài nghe thật cho trang /ky-nang/nghe.html (Phase 1 mục 7):
+    3 bài A2/B1/C1, audio + câu hỏi trắc nghiệm + transcript ẩn."""
+    p = os.path.join(ROOT, "tai-lieu", "nghe-exercises.json")
+    if not os.path.exists(p):
+        return ""
+    with open(p, encoding="utf-8") as f:
+        items = _json.load(f)
+    out = ('<section class="section">\n<div class="section-head">'
+           '<h2>Bài nghe luyện tập (có audio)</h2>'
+           '<p class="section-sub">Nghe từng bài, chọn đáp án, rồi mở transcript để đối chiếu. '
+           'Giọng đọc: Helio.</p></div>\n')
+    for it in items:
+        out += f"<h3>{_esc(it['level'])} — {_esc(it['title'])}</h3>\n"
+        out += f'<audio controls preload="none" src="/{_esc(it["audio"])}"></audio>\n'
+        for i, q in enumerate(it.get("questions", []), 1):
+            opts = "".join(f"<li>{chr(65 + j)}. {_esc(o)}</li>"
+                           for j, o in enumerate(q["options"]))
+            correct = f"{chr(65 + q['answer_index'])}. {_esc(q['options'][q['answer_index']])}"
+            out += (f"<details><summary><strong>Câu {i}.</strong> {_esc(q['q'])}</summary>"
+                    f"<ul>{opts}</ul><p>Đáp án: <strong>{correct}</strong></p></details>\n")
+        paras = "".join(f"<p>{_esc(t)}</p>" for t in it["transcript"].split("\n\n") if t.strip())
+        out += (f"<details><summary>Xem transcript</summary>{paras}</details>\n")
+    out += "</section>\n"
+    return out
+
+
 SKILL_BODIES = {
 "nghe": """
 <p class="lead">Nghe là kỹ năng khó nhất với đa số người Việt — không phải vì tai bạn kém, mà vì bạn chưa được luyện nghe đúng cách. Trang này dạy bạn nghe theo 3 bước: đoán trước, nghe ý chính, rồi mới nghe chi tiết.</p>
@@ -2104,8 +2169,9 @@ Tom: Three days. I wish we could have stayed longer, but I had to come back for 
 for i, (slug, name, desc) in enumerate(SKILLS):
     prev = (SKILLS[i - 1][1], f"/ky-nang/{SKILLS[i - 1][0]}.html") if i > 0 else None
     next_ = (SKILLS[i + 1][1], f"/ky-nang/{SKILLS[i + 1][0]}.html") if i < len(SKILLS) - 1 else None
+    _skill_extra = _nghe_exercises_html() if slug == "nghe" else ""
     add(f"/ky-nang/{slug}.html", name, f"Luyện {name.lower()}",
-        guide_sections(SKILL_BODIES[slug]) + _eta_html(f"/ky-nang/{slug}.html") + _guide_nav(
+        guide_sections(SKILL_BODIES[slug]) + _skill_extra + _eta_html(f"/ky-nang/{slug}.html") + _guide_nav(
             prev, next_, ("Tất cả kỹ năng", "/ky-nang/"),
             f"Làm sao để luyện {name.lower()} tiếng Anh hiệu quả?"),
         active="/", eyebrow="Theo kỹ năng", desc=desc)

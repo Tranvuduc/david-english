@@ -1,0 +1,7 @@
+Seller: Hello! Can I help you?
+Lan: Yes, please. How much is this shirt?
+Seller: It is 150,000 dong.
+Lan: That is a bit expensive. Do you have a cheaper one?
+Seller: Yes. This blue shirt is 100,000 dong.
+Lan: I like it. Can I try it on?
+Seller: Of course. The fitting room is over there.

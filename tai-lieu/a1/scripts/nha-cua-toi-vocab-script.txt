@@ -1,0 +1,14 @@
+house — My house is big.
+living room — We watch TV in the living room.
+kitchen — My mother cooks in the kitchen.
+bedroom — My bedroom is small.
+bathroom — The bathroom is next to the bedroom.
+table — There is a table in the kitchen.
+chair — Sit on this chair, please.
+bed — I sleep in my bed at night.
+door — Please close the door.
+window — Open the window, please.
+lamp — The lamp is on the table.
+sofa — We sit on the sofa.
+TV — The TV is in the living room.
+garden — My house has a small garden.

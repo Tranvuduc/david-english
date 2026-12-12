@@ -1,0 +1,12 @@
+hello — Hello! How are you?
+hi — Hi, Lan!
+good morning — Good morning, teacher!
+good afternoon — Good afternoon, everyone.
+good evening — Good evening, Mr. Nam.
+goodbye — Goodbye! See you tomorrow.
+name — My name is Hoa.
+nice to meet you — Nice to meet you, Tom!
+please — Please sit down.
+thank you — Thank you very much!
+sorry — Sorry, I am late.
+friend — Lan is my best friend.

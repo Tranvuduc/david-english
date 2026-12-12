@@ -1,0 +1,14 @@
+rice — I eat rice every day.
+bread — I like bread for breakfast.
+noodles — I like chicken noodles.
+egg — I eat an egg for breakfast.
+chicken — I like chicken soup.
+fish — We eat fish on Friday.
+meat — He does not eat meat.
+vegetable — I eat vegetables every day.
+fruit — She likes fruit.
+water — I drink water every day.
+milk — The baby drinks milk.
+tea — My grandmother likes tea.
+coffee — I drink coffee in the morning.
+juice — I like orange juice.

@@ -1,0 +1,2730 @@
+{
+ "a1-chao-hoi-gioi-thieu": {
+  "hello": [
+   0.0,
+   0.48
+  ],
+  "hi": [
+   1.08,
+   1.56
+  ],
+  "good morning": [
+   2.16,
+   3.76
+  ],
+  "good afternoon": [
+   4.36,
+   5.56
+  ],
+  "good evening": [
+   6.16,
+   7.68
+  ],
+  "goodbye": [
+   8.28,
+   9.92
+  ],
+  "name": [
+   10.52,
+   11.32
+  ],
+  "nice to meet you": [
+   11.92,
+   12.84
+  ],
+  "please": [
+   13.44,
+   14.24
+  ],
+  "thank you": [
+   14.84,
+   15.48
+  ],
+  "sorry": [
+   16.08,
+   17.0
+  ],
+  "friend": [
+   17.6,
+   18.12
+  ]
+ },
+ "a1-gia-dinh-cua-toi": {
+  "father": [
+   0.0,
+   0.6
+  ],
+  "mother": [
+   1.2,
+   2.04
+  ],
+  "brother": [
+   2.64,
+   3.32
+  ],
+  "sister": [
+   3.92,
+   4.64
+  ],
+  "baby": [
+   5.24,
+   5.92
+  ],
+  "family": [
+   6.52,
+   7.12
+  ],
+  "son": [
+   7.72,
+   8.52
+  ],
+  "daughter": [
+   9.12,
+   9.92
+  ],
+  "husband": [
+   10.52,
+   11.12
+  ],
+  "wife": [
+   11.72,
+   12.36
+  ],
+  "grandmother": [
+   12.96,
+   14.0
+  ],
+  "grandfather": [
+   14.6,
+   15.56
+  ],
+  "parents": [
+   16.16,
+   17.0
+  ],
+  "children": [
+   17.6,
+   18.32
+  ]
+ },
+ "a1-mon-an-va-do-uong": {
+  "rice": [
+   0.0,
+   0.68
+  ],
+  "bread": [
+   1.28,
+   2.04
+  ],
+  "noodles": [
+   2.64,
+   3.68
+  ],
+  "egg": [
+   4.28,
+   4.84
+  ],
+  "chicken": [
+   5.44,
+   6.0
+  ],
+  "fish": [
+   6.6,
+   7.12
+  ],
+  "meat": [
+   7.72,
+   8.44
+  ],
+  "vegetable": [
+   9.04,
+   9.92
+  ],
+  "fruit": [
+   10.52,
+   11.2
+  ],
+  "water": [
+   11.8,
+   12.52
+  ],
+  "milk": [
+   13.12,
+   13.96
+  ],
+  "tea": [
+   14.56,
+   15.12
+  ],
+  "coffee": [
+   15.72,
+   16.32
+  ],
+  "juice": [
+   16.92,
+   17.8
+  ]
+ },
+ "a1-nha-cua-toi": {
+  "house": [
+   0.0,
+   0.64
+  ],
+  "living room": [
+   1.24,
+   2.2
+  ],
+  "kitchen": [
+   2.8,
+   3.32
+  ],
+  "bedroom": [
+   3.92,
+   4.72
+  ],
+  "bathroom": [
+   5.32,
+   6.12
+  ],
+  "table": [
+   6.72,
+   7.32
+  ],
+  "chair": [
+   7.92,
+   8.52
+  ],
+  "bed": [
+   9.12,
+   9.92
+  ],
+  "door": [
+   10.52,
+   11.24
+  ],
+  "window": [
+   11.84,
+   12.52
+  ],
+  "lamp": [
+   13.12,
+   13.8
+  ],
+  "sofa": [
+   14.4,
+   15.08
+  ],
+  "TV": [
+   15.68,
+   16.4
+  ],
+  "garden": [
+   17.0,
+   17.76
+  ]
+ },
+ "a1-so-dem-ngay-gio": {
+  "one": [
+   0.0,
+   0.68
+  ],
+  "two": [
+   1.28,
+   1.76
+  ],
+  "three": [
+   2.36,
+   2.88
+  ],
+  "four": [
+   3.48,
+   4.0
+  ],
+  "five": [
+   4.6,
+   5.16
+  ],
+  "six": [
+   5.76,
+   6.48
+  ],
+  "seven": [
+   7.08,
+   7.76
+  ],
+  "eight": [
+   8.36,
+   8.88
+  ],
+  "nine": [
+   9.48,
+   10.24
+  ],
+  "ten": [
+   10.84,
+   11.36
+  ],
+  "eleven": [
+   11.96,
+   12.64
+  ],
+  "twelve": [
+   13.24,
+   14.04
+  ],
+  "thirteen": [
+   14.64,
+   15.36
+  ],
+  "fourteen": [
+   15.96,
+   16.92
+  ],
+  "fifteen": [
+   17.52,
+   18.28
+  ],
+  "sixteen": [
+   18.88,
+   19.76
+  ],
+  "seventeen": [
+   20.36,
+   21.44
+  ],
+  "eighteen": [
+   22.04,
+   22.8
+  ],
+  "nineteen": [
+   23.4,
+   24.36
+  ],
+  "twenty": [
+   24.96,
+   25.6
+  ],
+  "thirty": [
+   26.2,
+   26.88
+  ],
+  "forty": [
+   27.48,
+   28.04
+  ],
+  "fifty": [
+   28.64,
+   29.16
+  ],
+  "sixty": [
+   29.76,
+   30.52
+  ],
+  "seventy": [
+   31.12,
+   31.96
+  ],
+  "eighty": [
+   32.56,
+   33.08
+  ],
+  "ninety": [
+   33.68,
+   34.52
+  ],
+  "hundred": [
+   35.12,
+   36.12
+  ],
+  "Monday": [
+   36.72,
+   37.44
+  ],
+  "Tuesday": [
+   38.04,
+   38.64
+  ],
+  "Wednesday": [
+   39.24,
+   40.16
+  ],
+  "Thursday": [
+   40.76,
+   41.44
+  ],
+  "Friday": [
+   42.04,
+   42.64
+  ],
+  "Saturday": [
+   43.24,
+   43.96
+  ],
+  "Sunday": [
+   44.56,
+   45.24
+  ],
+  "o'clock": [
+   45.84,
+   46.52
+  ],
+  "morning": [
+   47.12,
+   47.92
+  ],
+  "evening": [
+   48.52,
+   49.28
+  ]
+ },
+ "a2-du-lich-va-ky-nghi": {
+  "travel": [
+   0.0,
+   0.8
+  ],
+  "trip": [
+   1.4,
+   2.04
+  ],
+  "holiday": [
+   2.64,
+   3.48
+  ],
+  "beach": [
+   4.08,
+   4.8
+  ],
+  "hotel": [
+   5.4,
+   6.04
+  ],
+  "ticket": [
+   6.64,
+   7.28
+  ],
+  "luggage": [
+   7.88,
+   8.76
+  ],
+  "passport": [
+   9.36,
+   10.16
+  ],
+  "map": [
+   10.76,
+   12.28
+  ],
+  "guide": [
+   12.88,
+   13.68
+  ],
+  "famous": [
+   14.28,
+   14.96
+  ],
+  "visit": [
+   15.56,
+   16.44
+  ],
+  "stay": [
+   17.04,
+   17.76
+  ],
+  "journey": [
+   18.36,
+   19.08
+  ]
+ },
+ "a2-everyday-english": {
+  "wake up": [
+   0.0,
+   1.56
+  ],
+  "get up": [
+   2.16,
+   2.88
+  ],
+  "brush my teeth": [
+   3.48,
+   5.2
+  ],
+  "have breakfast": [
+   5.8,
+   7.12
+  ],
+  "have lunch": [
+   7.72,
+   8.6
+  ],
+  "go to work": [
+   9.2,
+   10.52
+  ],
+  "go to school": [
+   11.12,
+   12.6
+  ],
+  "come home": [
+   13.2,
+   14.6
+  ],
+  "watch TV": [
+   15.2,
+   16.28
+  ],
+  "go to bed": [
+   16.88,
+   18.2
+  ],
+  "usually": [
+   18.8,
+   19.56
+  ],
+  "always": [
+   20.16,
+   20.84
+  ],
+  "sometimes": [
+   21.44,
+   22.36
+  ],
+  "never": [
+   22.96,
+   23.92
+  ]
+ },
+ "a2-mua-sam-hoi-gia": {
+  "shop": [
+   0.0,
+   0.72
+  ],
+  "price": [
+   1.32,
+   2.16
+  ],
+  "cheap": [
+   2.76,
+   3.36
+  ],
+  "expensive": [
+   3.96,
+   5.0
+  ],
+  "buy": [
+   5.6,
+   6.44
+  ],
+  "sell": [
+   7.04,
+   7.8
+  ],
+  "pay": [
+   8.4,
+   8.88
+  ],
+  "change": [
+   9.48,
+   10.48
+  ],
+  "how much": [
+   11.08,
+   12.12
+  ],
+  "size": [
+   12.72,
+   13.64
+  ],
+  "shirt": [
+   14.24,
+   14.84
+  ],
+  "shoes": [
+   15.44,
+   16.2
+  ],
+  "bag": [
+   16.8,
+   17.44
+  ],
+  "market": [
+   18.04,
+   19.4
+  ]
+ },
+ "a2-suc-khoe-va-co-the": {
+  "head": [
+   0.0,
+   0.56
+  ],
+  "eye": [
+   1.16,
+   1.68
+  ],
+  "ear": [
+   2.28,
+   2.8
+  ],
+  "nose": [
+   3.4,
+   4.44
+  ],
+  "mouth": [
+   5.04,
+   5.72
+  ],
+  "tooth": [
+   6.32,
+   6.96
+  ],
+  "hand": [
+   7.56,
+   8.12
+  ],
+  "arm": [
+   8.72,
+   9.28
+  ],
+  "leg": [
+   9.88,
+   10.6
+  ],
+  "foot": [
+   11.2,
+   11.72
+  ],
+  "stomach": [
+   12.32,
+   13.28
+  ],
+  "healthy": [
+   13.88,
+   14.44
+  ],
+  "sick": [
+   15.04,
+   15.84
+  ],
+  "medicine": [
+   16.44,
+   17.48
+  ]
+ },
+ "a2-thoi-tiet-va-mua": {
+  "weather": [
+   0.0,
+   0.64
+  ],
+  "sunny": [
+   1.24,
+   1.84
+  ],
+  "rainy": [
+   2.44,
+   3.16
+  ],
+  "cloudy": [
+   3.76,
+   4.48
+  ],
+  "windy": [
+   5.08,
+   5.76
+  ],
+  "hot": [
+   6.36,
+   6.96
+  ],
+  "cold": [
+   7.56,
+   8.28
+  ],
+  "warm": [
+   8.88,
+   9.6
+  ],
+  "cool": [
+   10.2,
+   10.96
+  ],
+  "season": [
+   11.56,
+   12.28
+  ],
+  "spring": [
+   12.88,
+   13.72
+  ],
+  "summer": [
+   14.32,
+   14.96
+  ],
+  "autumn": [
+   15.56,
+   16.08
+  ],
+  "winter": [
+   16.68,
+   17.32
+  ]
+ },
+ "b1-lesson-01-sermon-on-the-mount": {
+  "Blessed": [
+   0.0,
+   0.72
+  ],
+  "Meek": [
+   1.32,
+   2.36
+  ],
+  "Merciful": [
+   2.96,
+   3.96
+  ],
+  "Persecuted": [
+   4.56,
+   5.6
+  ],
+  "Righteousness": [
+   6.2,
+   7.12
+  ],
+  "Kingdom": [
+   7.72,
+   8.44
+  ],
+  "Salt": [
+   9.04,
+   9.8
+  ],
+  "Light": [
+   10.4,
+   11.2
+  ],
+  "Treasure": [
+   11.8,
+   12.6
+  ],
+  "Hypocrite": [
+   13.2,
+   14.08
+  ],
+  "Forgive": [
+   14.68,
+   15.64
+  ],
+  "Temptation": [
+   16.24,
+   17.28
+  ],
+  "Mourn": [
+   17.88,
+   18.68
+  ],
+  "Comfort": [
+   19.28,
+   20.04
+  ],
+  "Inherit": [
+   20.64,
+   21.56
+  ],
+  "Hunger": [
+   22.16,
+   22.84
+  ],
+  "Shine": [
+   23.44,
+   24.32
+  ],
+  "Glory": [
+   24.92,
+   25.72
+  ],
+  "Reward": [
+   26.32,
+   27.24
+  ],
+  "Disciple": [
+   27.84,
+   28.84
+  ],
+  "Sermon": [
+   29.44,
+   30.16
+  ],
+  "Debt": [
+   30.76,
+   31.44
+  ]
+ },
+ "b1-lesson-02-life-of-david": {
+  "Shepherd": [
+   0.0,
+   0.84
+  ],
+  "Anoint": [
+   1.44,
+   2.24
+  ],
+  "Sling": [
+   2.84,
+   3.52
+  ],
+  "Giant": [
+   4.12,
+   5.04
+  ],
+  "Armour": [
+   5.64,
+   6.2
+  ],
+  "Battle": [
+   6.8,
+   7.76
+  ],
+  "Courage": [
+   8.36,
+   9.16
+  ],
+  "Humble": [
+   9.76,
+   10.28
+  ],
+  "Repent": [
+   10.88,
+   11.88
+  ],
+  "Mercy": [
+   12.48,
+   13.24
+  ],
+  "Clean heart": [
+   13.84,
+   15.16
+  ],
+  "Psalm": [
+   15.76,
+   16.56
+  ],
+  "Betray": [
+   17.16,
+   18.08
+  ],
+  "Forgive": [
+   18.68,
+   19.64
+  ],
+  "Sin": [
+   20.24,
+   21.08
+  ],
+  "Faith": [
+   21.68,
+   22.2
+  ],
+  "Victory": [
+   22.8,
+   23.68
+  ],
+  "Kingdom": [
+   24.28,
+   25.0
+  ],
+  "Prophet": [
+   25.6,
+   26.4
+  ],
+  "Flock": [
+   27.0,
+   27.64
+  ],
+  "Trust": [
+   28.24,
+   28.96
+  ],
+  "Honour": [
+   29.56,
+   30.12
+  ]
+ },
+ "b1-lesson-03-prophets-isaiah": {
+  "prophet": [
+   0.0,
+   0.8
+  ],
+  "prophecy": [
+   1.4,
+   2.24
+  ],
+  "servant": [
+   2.84,
+   3.56
+  ],
+  "wounded": [
+   4.16,
+   5.12
+  ],
+  "transgression": [
+   5.72,
+   6.8
+  ],
+  "crushed": [
+   7.4,
+   8.28
+  ],
+  "iniquity": [
+   8.88,
+   9.68
+  ],
+  "pierced": [
+   10.28,
+   11.08
+  ],
+  "despised": [
+   11.68,
+   13.04
+  ],
+  "rejected": [
+   13.64,
+   14.64
+  ],
+  "suffering": [
+   15.24,
+   16.32
+  ],
+  "grief": [
+   16.92,
+   17.8
+  ],
+  "sorrow": [
+   18.4,
+   19.2
+  ],
+  "burden": [
+   19.8,
+   20.72
+  ],
+  "invite": [
+   21.32,
+   22.2
+  ],
+  "thirsty": [
+   22.8,
+   23.44
+  ],
+  "seek": [
+   24.04,
+   24.76
+  ],
+  "forsake": [
+   25.36,
+   26.28
+  ],
+  "mercy": [
+   26.88,
+   27.64
+  ],
+  "abundant": [
+   28.24,
+   29.2
+  ],
+  "pardon": [
+   29.8,
+   30.32
+  ],
+  "restore": [
+   30.92,
+   31.88
+  ]
+ },
+ "b1-lesson-04-wisdom-proverbs-psalms": {
+  "wisdom": [
+   0.0,
+   0.88
+  ],
+  "foolish": [
+   1.48,
+   2.16
+  ],
+  "upright": [
+   2.76,
+   3.44
+  ],
+  "counsel": [
+   4.04,
+   4.64
+  ],
+  "discipline": [
+   5.24,
+   6.16
+  ],
+  "lamp": [
+   6.76,
+   7.44
+  ],
+  "path": [
+   8.04,
+   8.76
+  ],
+  "trust": [
+   9.36,
+   10.08
+  ],
+  "treasure": [
+   10.68,
+   11.48
+  ],
+  "fear of the LORD": [
+   12.08,
+   13.56
+  ],
+  "meditate": [
+   14.16,
+   15.84
+  ],
+  "righteous": [
+   16.44,
+   17.56
+  ],
+  "refuge": [
+   18.16,
+   19.08
+  ],
+  "proverb": [
+   19.68,
+   20.44
+  ],
+  "psalm": [
+   21.04,
+   21.84
+  ],
+  "instruction": [
+   22.44,
+   23.28
+  ],
+  "understanding": [
+   23.88,
+   25.2
+  ],
+  "delight": [
+   25.8,
+   26.64
+  ],
+  "prosper": [
+   27.24,
+   28.12
+  ],
+  "rebuke": [
+   28.72,
+   29.68
+  ],
+  "prudent": [
+   30.28,
+   31.08
+  ],
+  "corrupt": [
+   31.68,
+   32.44
+  ],
+  "discern": [
+   33.04,
+   34.0
+  ],
+  "heritage": [
+   34.6,
+   35.4
+  ]
+ },
+ "b1-lesson-05-romans-justification": {
+  "justify": [
+   0.0,
+   1.12
+  ],
+  "justification": [
+   1.72,
+   3.08
+  ],
+  "faith": [
+   3.68,
+   4.2
+  ],
+  "grace": [
+   4.8,
+   5.76
+  ],
+  "righteousness": [
+   6.36,
+   7.28
+  ],
+  "righteous": [
+   7.88,
+   9.0
+  ],
+  "sin": [
+   9.6,
+   10.44
+  ],
+  "law": [
+   11.04,
+   11.84
+  ],
+  "works": [
+   12.44,
+   13.24
+  ],
+  "boast": [
+   13.84,
+   14.68
+  ],
+  "peace": [
+   15.28,
+   16.08
+  ],
+  "hope": [
+   16.68,
+   17.16
+  ],
+  "reconcile": [
+   17.76,
+   18.84
+  ],
+  "atonement": [
+   19.44,
+   20.44
+  ],
+  "propitiation": [
+   21.04,
+   22.32
+  ],
+  "credited": [
+   22.92,
+   23.88
+  ],
+  "Abraham": [
+   24.48,
+   25.2
+  ],
+  "ungodly": [
+   25.8,
+   26.88
+  ],
+  "redemption": [
+   27.48,
+   28.52
+  ],
+  "forgiveness": [
+   29.12,
+   30.04
+  ],
+  "access": [
+   30.64,
+   31.4
+  ],
+  "shame": [
+   32.0,
+   32.76
+  ]
+ },
+ "b1-lesson-06-parables-kingdom": {
+  "parable": [
+   0.0,
+   0.72
+  ],
+  "sow": [
+   1.32,
+   2.04
+  ],
+  "seed": [
+   2.64,
+   3.36
+  ],
+  "soil": [
+   3.96,
+   4.6
+  ],
+  "harvest": [
+   5.2,
+   6.0
+  ],
+  "mustard": [
+   6.6,
+   8.0
+  ],
+  "mustard seed": [
+   8.6,
+   9.92
+  ],
+  "treasure": [
+   10.52,
+   11.32
+  ],
+  "pearl": [
+   11.92,
+   12.56
+  ],
+  "talent": [
+   13.16,
+   13.96
+  ],
+  "servant": [
+   14.56,
+   15.28
+  ],
+  "lamp": [
+   15.88,
+   16.56
+  ],
+  "bridegroom": [
+   17.16,
+   18.12
+  ],
+  "steward": [
+   18.72,
+   19.68
+  ],
+  "reward": [
+   20.28,
+   21.2
+  ],
+  "kingdom": [
+   21.8,
+   22.52
+  ],
+  "hidden": [
+   23.12,
+   23.6
+  ],
+  "field": [
+   24.2,
+   25.04
+  ],
+  "merchant": [
+   25.64,
+   26.52
+  ],
+  "wise": [
+   27.12,
+   28.0
+  ],
+  "foolish": [
+   28.6,
+   29.28
+  ],
+  "faithful": [
+   29.88,
+   30.52
+  ],
+  "oil": [
+   31.12,
+   31.64
+  ],
+  "grow": [
+   32.24,
+   33.0
+  ]
+ },
+ "b1-lesson-07-holy-spirit-acts": {
+  "Pentecost": [
+   0.0,
+   0.88
+  ],
+  "tongues": [
+   1.48,
+   2.24
+  ],
+  "boldness": [
+   2.84,
+   4.04
+  ],
+  "witness": [
+   4.64,
+   5.52
+  ],
+  "power": [
+   6.12,
+   6.88
+  ],
+  "filled": [
+   7.48,
+   8.08
+  ],
+  "pour out": [
+   8.68,
+   9.72
+  ],
+  "shaken": [
+   10.32,
+   11.24
+  ],
+  "prayer": [
+   11.84,
+   12.6
+  ],
+  "proclaim": [
+   13.2,
+   14.24
+  ],
+  "amazed": [
+   14.84,
+   16.08
+  ],
+  "baptized": [
+   16.68,
+   17.76
+  ],
+  "promise": [
+   18.36,
+   19.36
+  ],
+  "gift": [
+   19.96,
+   20.68
+  ],
+  "conviction": [
+   21.28,
+   22.36
+  ],
+  "mission": [
+   22.96,
+   23.8
+  ],
+  "decision": [
+   24.4,
+   25.36
+  ],
+  "salvation": [
+   25.96,
+   26.92
+  ],
+  "confusion": [
+   27.52,
+   28.64
+  ],
+  "wind": [
+   29.24,
+   30.04
+  ],
+  "flame": [
+   30.64,
+   31.36
+  ],
+  "repent": [
+   31.96,
+   32.96
+  ],
+  "gather": [
+   33.56,
+   34.16
+  ],
+  "speak out": [
+   34.76,
+   35.76
+  ]
+ },
+ "b1-lesson-08-prayer-worship": {
+  "worship": [
+   0.0,
+   0.8
+  ],
+  "bow down": [
+   1.4,
+   3.0
+  ],
+  "kneel": [
+   3.6,
+   4.32
+  ],
+  "adore": [
+   4.92,
+   6.08
+  ],
+  "reverence": [
+   6.68,
+   7.68
+  ],
+  "spirit": [
+   8.28,
+   9.16
+  ],
+  "truth": [
+   9.76,
+   10.48
+  ],
+  "seek": [
+   11.08,
+   11.8
+  ],
+  "intercede": [
+   12.4,
+   13.56
+  ],
+  "confess": [
+   14.16,
+   15.12
+  ],
+  "thanksgiving": [
+   15.72,
+   16.48
+  ],
+  "praise": [
+   17.08,
+   18.04
+  ],
+  "humble": [
+   18.64,
+   19.16
+  ],
+  "sincere": [
+   19.76,
+   20.84
+  ],
+  "Samaritan": [
+   21.44,
+   22.4
+  ],
+  "well": [
+   23.0,
+   23.84
+  ],
+  "living water": [
+   24.44,
+   25.64
+  ],
+  "offer": [
+   26.24,
+   26.88
+  ],
+  "sacrifice": [
+   27.48,
+   28.64
+  ],
+  "holy": [
+   29.24,
+   29.76
+  ],
+  "gather": [
+   30.36,
+   30.96
+  ],
+  "lift up": [
+   31.56,
+   32.56
+  ]
+ },
+ "b1-lesson-09-church-one-body": {
+  "body": [
+   0.0,
+   0.64
+  ],
+  "member": [
+   1.24,
+   2.08
+  ],
+  "gift": [
+   2.68,
+   3.4
+  ],
+  "unity": [
+   4.0,
+   4.88
+  ],
+  "diversity": [
+   5.48,
+   6.4
+  ],
+  "apostle": [
+   7.0,
+   8.12
+  ],
+  "prophet": [
+   8.72,
+   9.52
+  ],
+  "teacher": [
+   10.12,
+   10.72
+  ],
+  "serve": [
+   11.32,
+   12.16
+  ],
+  "encourage": [
+   12.76,
+   13.68
+  ],
+  "build up": [
+   14.28,
+   15.2
+  ],
+  "maturity": [
+   15.8,
+   16.8
+  ],
+  "bond": [
+   17.4,
+   18.28
+  ],
+  "peace": [
+   18.88,
+   19.68
+  ],
+  "equipping": [
+   20.28,
+   21.16
+  ],
+  "body of Christ": [
+   21.76,
+   23.28
+  ],
+  "head": [
+   23.88,
+   24.44
+  ],
+  "headship": [
+   25.04,
+   25.8
+  ],
+  "teamwork": [
+   26.4,
+   27.2
+  ],
+  "Sunday school": [
+   27.8,
+   28.76
+  ],
+  "suffer": [
+   29.36,
+   30.04
+  ],
+  "honour": [
+   30.64,
+   31.2
+  ],
+  "grow up": [
+   31.8,
+   33.4
+  ],
+  "one another": [
+   34.0,
+   34.88
+  ]
+ },
+ "b1-lesson-10-money-work-contentment": {
+  "treasure": [
+   0.0,
+   0.8
+  ],
+  "store up": [
+   1.4,
+   2.32
+  ],
+  "moth": [
+   2.92,
+   3.96
+  ],
+  "rust": [
+   4.56,
+   5.36
+  ],
+  "thief": [
+   5.96,
+   6.48
+  ],
+  "steal": [
+   7.08,
+   7.84
+  ],
+  "worry": [
+   8.44,
+   9.08
+  ],
+  "anxious": [
+   9.68,
+   10.4
+  ],
+  "contentment": [
+   11.0,
+   12.12
+  ],
+  "godliness": [
+   12.72,
+   13.96
+  ],
+  "wealth": [
+   14.56,
+   15.28
+  ],
+  "rich": [
+   15.88,
+   16.72
+  ],
+  "generous": [
+   17.32,
+   19.08
+  ],
+  "enough": [
+   19.68,
+   20.36
+  ],
+  "daily bread": [
+   20.96,
+   22.0
+  ],
+  "tomorrow": [
+   22.6,
+   23.56
+  ],
+  "serve": [
+   24.16,
+   25.0
+  ],
+  "master": [
+   25.6,
+   26.36
+  ],
+  "earn": [
+   26.96,
+   27.56
+  ],
+  "spend": [
+   28.16,
+   29.0
+  ],
+  "save": [
+   29.6,
+   30.44
+  ],
+  "budget": [
+   31.04,
+   31.88
+  ],
+  "greedy": [
+   32.48,
+   33.28
+  ],
+  "blessing": [
+   33.88,
+   34.72
+  ]
+ },
+ "b1-lesson-11-mission-nations": {
+  "mission": [
+   0.0,
+   0.84
+  ],
+  "nations": [
+   1.44,
+   2.28
+  ],
+  "disciple": [
+   2.88,
+   3.88
+  ],
+  "baptize": [
+   4.48,
+   5.52
+  ],
+  "witness": [
+   6.12,
+   7.0
+  ],
+  "ends of the earth": [
+   7.6,
+   9.12
+  ],
+  "send": [
+   9.72,
+   10.52
+  ],
+  "go": [
+   11.12,
+   11.56
+  ],
+  "obey": [
+   12.16,
+   13.84
+  ],
+  "reluctant": [
+   14.44,
+   15.6
+  ],
+  "flee": [
+   16.2,
+   16.88
+  ],
+  "repent": [
+   17.48,
+   18.48
+  ],
+  "mercy": [
+   19.08,
+   19.84
+  ],
+  "Gentile": [
+   20.44,
+   21.32
+  ],
+  "authority": [
+   21.92,
+   22.68
+  ],
+  "teach": [
+   23.28,
+   23.92
+  ],
+  "command": [
+   24.52,
+   25.4
+  ],
+  "preach": [
+   26.0,
+   26.96
+  ],
+  "harvest": [
+   27.56,
+   28.36
+  ],
+  "workers": [
+   28.96,
+   29.84
+  ],
+  "proclaim": [
+   30.44,
+   31.48
+  ],
+  "salvation": [
+   32.08,
+   33.04
+  ],
+  "all peoples": [
+   33.64,
+   34.84
+  ],
+  "neighbour": [
+   35.44,
+   36.4
+  ]
+ },
+ "b1-lesson-12-revelation-hope": {
+  "revelation": [
+   0.0,
+   1.08
+  ],
+  "living hope": [
+   1.68,
+   3.16
+  ],
+  "inheritance": [
+   3.76,
+   5.32
+  ],
+  "imperishable": [
+   5.92,
+   7.24
+  ],
+  "undefiled": [
+   7.84,
+   9.08
+  ],
+  "unfading": [
+   9.68,
+   10.72
+  ],
+  "new heaven": [
+   11.32,
+   12.56
+  ],
+  "new earth": [
+   13.16,
+   14.32
+  ],
+  "wipe away": [
+   14.92,
+   16.0
+  ],
+  "tears": [
+   16.6,
+   17.48
+  ],
+  "throne": [
+   18.08,
+   18.88
+  ],
+  "river of life": [
+   19.48,
+   20.92
+  ],
+  "tree of life": [
+   21.52,
+   23.04
+  ],
+  "holy city": [
+   23.64,
+   24.6
+  ],
+  "dwelling": [
+   25.2,
+   26.08
+  ],
+  "bride": [
+   26.68,
+   27.56
+  ],
+  "glory": [
+   28.16,
+   28.96
+  ],
+  "Alpha": [
+   29.56,
+   30.12
+  ],
+  "Omega": [
+   30.72,
+   31.48
+  ],
+  "resurrection": [
+   32.08,
+   33.28
+  ],
+  "trial": [
+   33.88,
+   34.64
+  ],
+  "rejoice": [
+   35.24,
+   36.44
+  ],
+  "guarded": [
+   37.04,
+   37.8
+  ],
+  "salvation": [
+   38.4,
+   39.36
+  ]
+ },
+ "b2-lesson-01-living-as-exiles": {
+  "exile": [
+   0.0,
+   0.8
+  ],
+  "sojourner": [
+   1.4,
+   2.4
+  ],
+  "pilgrim": [
+   3.0,
+   3.8
+  ],
+  "inheritance": [
+   4.4,
+   5.96
+  ],
+  "imperishable": [
+   6.56,
+   7.88
+  ],
+  "undefiled": [
+   8.48,
+   9.72
+  ],
+  "unfading": [
+   10.32,
+   11.36
+  ],
+  "guard": [
+   11.96,
+   12.72
+  ],
+  "abstain": [
+   13.32,
+   14.2
+  ],
+  "passion": [
+   14.8,
+   15.6
+  ],
+  "conduct": [
+   16.2,
+   17.08
+  ],
+  "honorable": [
+   17.68,
+   18.44
+  ],
+  "chosen": [
+   19.04,
+   19.92
+  ],
+  "royal": [
+   20.52,
+   21.6
+  ],
+  "priesthood": [
+   22.2,
+   23.04
+  ],
+  "possession": [
+   23.64,
+   24.52
+  ],
+  "proclaim": [
+   25.12,
+   26.16
+  ],
+  "excellency": [
+   26.76,
+   27.68
+  ],
+  "mercy": [
+   28.28,
+   29.04
+  ],
+  "resurrection": [
+   29.64,
+   30.84
+  ],
+  "trial": [
+   31.44,
+   32.2
+  ],
+  "genuine": [
+   32.8,
+   33.6
+  ],
+  "precious": [
+   34.2,
+   35.24
+  ],
+  "scatter": [
+   35.84,
+   36.6
+  ]
+ },
+ "b2-lesson-02-suffering-and-hope": {
+  "suffer": [
+   0.0,
+   0.68
+  ],
+  "suffering": [
+   1.28,
+   2.36
+  ],
+  "glory": [
+   2.96,
+   3.76
+  ],
+  "groan": [
+   4.36,
+   6.52
+  ],
+  "groaning": [
+   7.12,
+   8.04
+  ],
+  "futility": [
+   8.64,
+   9.64
+  ],
+  "bondage": [
+   10.24,
+   11.12
+  ],
+  "corruption": [
+   11.72,
+   12.6
+  ],
+  "redemption": [
+   13.2,
+   14.24
+  ],
+  "adoption": [
+   14.84,
+   15.72
+  ],
+  "intercede": [
+   16.32,
+   17.48
+  ],
+  "tribulation": [
+   18.08,
+   19.0
+  ],
+  "distress": [
+   19.6,
+   20.56
+  ],
+  "persecution": [
+   21.16,
+   22.2
+  ],
+  "famine": [
+   22.8,
+   23.36
+  ],
+  "nakedness": [
+   23.96,
+   25.04
+  ],
+  "danger": [
+   25.64,
+   26.48
+  ],
+  "sword": [
+   27.08,
+   27.88
+  ],
+  "conqueror": [
+   28.48,
+   29.32
+  ],
+  "separate": [
+   29.92,
+   30.8
+  ],
+  "steadfastness": [
+   31.4,
+   32.84
+  ],
+  "trial": [
+   33.44,
+   34.2
+  ],
+  "patience": [
+   34.8,
+   35.64
+  ],
+  "endure": [
+   36.24,
+   37.0
+  ]
+ },
+ "b2-lesson-03-wisdom-for-decisions": {
+  "wisdom": [
+   0.0,
+   0.88
+  ],
+  "lean": [
+   1.48,
+   2.28
+  ],
+  "acknowledge": [
+   2.88,
+   3.92
+  ],
+  "straight": [
+   4.52,
+   5.32
+  ],
+  "path": [
+   5.92,
+   6.64
+  ],
+  "generous": [
+   7.24,
+   9.0
+  ],
+  "reproach": [
+   9.6,
+   10.68
+  ],
+  "doubt": [
+   11.28,
+   11.92
+  ],
+  "double-minded": [
+   12.52,
+   14.0
+  ],
+  "unstable": [
+   14.6,
+   15.72
+  ],
+  "jealousy": [
+   16.32,
+   17.2
+  ],
+  "ambition": [
+   17.8,
+   18.76
+  ],
+  "boast": [
+   19.36,
+   20.2
+  ],
+  "disorder": [
+   20.8,
+   21.68
+  ],
+  "pure": [
+   22.28,
+   23.16
+  ],
+  "peaceable": [
+   23.76,
+   24.48
+  ],
+  "gentle": [
+   25.08,
+   25.92
+  ],
+  "impartial": [
+   26.52,
+   27.6
+  ],
+  "sincere": [
+   28.2,
+   29.28
+  ],
+  "harvest": [
+   29.88,
+   30.68
+  ],
+  "discern": [
+   31.28,
+   32.24
+  ],
+  "decision": [
+   32.84,
+   33.8
+  ],
+  "counsel": [
+   34.4,
+   35.0
+  ],
+  "prudent": [
+   35.6,
+   36.4
+  ]
+ },
+ "b2-lesson-04-the-christian-mind": {
+  "conform": [
+   0.0,
+   1.68
+  ],
+  "transform": [
+   2.28,
+   3.4
+  ],
+  "renew": [
+   4.0,
+   4.84
+  ],
+  "renewal": [
+   5.44,
+   6.32
+  ],
+  "discern": [
+   6.92,
+   7.88
+  ],
+  "sacrifice": [
+   8.48,
+   9.64
+  ],
+  "spiritual": [
+   10.24,
+   11.2
+  ],
+  "worship": [
+   11.8,
+   12.6
+  ],
+  "acceptable": [
+   13.2,
+   14.44
+  ],
+  "perfect": [
+   15.04,
+   15.84
+  ],
+  "excellence": [
+   16.44,
+   17.28
+  ],
+  "commendable": [
+   17.88,
+   19.04
+  ],
+  "praiseworthy": [
+   19.64,
+   20.64
+  ],
+  "just": [
+   21.24,
+   22.2
+  ],
+  "lovely": [
+   22.8,
+   23.68
+  ],
+  "true": [
+   24.28,
+   24.76
+  ],
+  "dwell": [
+   25.36,
+   26.12
+  ],
+  "meditate": [
+   26.72,
+   28.4
+  ],
+  "thought": [
+   29.0,
+   29.64
+  ],
+  "mind": [
+   30.24,
+   31.16
+  ],
+  "pattern": [
+   31.76,
+   32.44
+  ],
+  "worldly": [
+   33.04,
+   33.96
+  ],
+  "captive": [
+   34.56,
+   35.36
+  ],
+  "obedience": [
+   35.96,
+   36.96
+  ]
+ },
+ "b2-lesson-05-leadership-and-serving": {
+  "overseer": [
+   0.0,
+   0.84
+  ],
+  "aspire": [
+   1.44,
+   2.28
+  ],
+  "noble": [
+   2.88,
+   3.96
+  ],
+  "above reproach": [
+   4.56,
+   6.04
+  ],
+  "sober-minded": [
+   6.64,
+   7.96
+  ],
+  "self-controlled": [
+   8.56,
+   9.92
+  ],
+  "respectable": [
+   10.52,
+   11.6
+  ],
+  "hospitable": [
+   12.2,
+   13.12
+  ],
+  "violent": [
+   13.72,
+   14.72
+  ],
+  "quarrelsome": [
+   15.32,
+   16.32
+  ],
+  "lover of money": [
+   16.92,
+   18.8
+  ],
+  "manage": [
+   19.4,
+   20.2
+  ],
+  "household": [
+   20.8,
+   21.52
+  ],
+  "dignity": [
+   22.12,
+   22.92
+  ],
+  "submissive": [
+   23.52,
+   24.64
+  ],
+  "recent convert": [
+   25.24,
+   26.68
+  ],
+  "conceit": [
+   27.28,
+   28.24
+  ],
+  "disgrace": [
+   28.84,
+   30.08
+  ],
+  "snare": [
+   30.68,
+   31.44
+  ],
+  "servant": [
+   32.04,
+   32.76
+  ],
+  "slave": [
+   33.36,
+   34.24
+  ],
+  "ransom": [
+   34.84,
+   35.76
+  ],
+  "lord it over": [
+   36.36,
+   37.72
+  ],
+  "authority": [
+   38.32,
+   39.08
+  ]
+ },
+ "b2-lesson-06-evangelism-in-a-pluralist-world": {
+  "Areopagus": [
+   0.0,
+   1.84
+  ],
+  "perceive": [
+   2.44,
+   3.32
+  ],
+  "religious": [
+   3.92,
+   4.96
+  ],
+  "altar": [
+   5.56,
+   6.16
+  ],
+  "inscription": [
+   6.76,
+   7.6
+  ],
+  "unknown god": [
+   8.2,
+   9.4
+  ],
+  "observe": [
+   10.0,
+   10.88
+  ],
+  "breath": [
+   11.48,
+   12.24
+  ],
+  "mankind": [
+   12.84,
+   14.16
+  ],
+  "boundary": [
+   14.76,
+   15.64
+  ],
+  "dwelling place": [
+   16.24,
+   17.56
+  ],
+  "seek": [
+   18.16,
+   18.88
+  ],
+  "offspring": [
+   19.48,
+   20.32
+  ],
+  "poet": [
+   20.92,
+   21.56
+  ],
+  "defense": [
+   22.16,
+   23.08
+  ],
+  "gentleness": [
+   23.68,
+   24.84
+  ],
+  "respect": [
+   25.44,
+   26.32
+  ],
+  "conscience": [
+   26.92,
+   27.84
+  ],
+  "slander": [
+   28.44,
+   29.4
+  ],
+  "revile": [
+   30.0,
+   30.96
+  ],
+  "shame": [
+   31.56,
+   32.32
+  ],
+  "worldview": [
+   32.92,
+   33.92
+  ],
+  "persuade": [
+   34.52,
+   35.52
+  ],
+  "pluralism": [
+   36.12,
+   37.04
+  ]
+ },
+ "c1-lesson-01-dam-phan-trong-cong-viec": {
+  "raise the subject": [
+   0.0,
+   1.48
+  ],
+  "reach an agreement": [
+   2.08,
+   4.28
+  ],
+  "meet halfway": [
+   4.88,
+   6.36
+  ],
+  "walk away from the table": [
+   6.96,
+   9.32
+  ],
+  "a bargaining chip": [
+   9.92,
+   11.56
+  ],
+  "stand your ground": [
+   12.16,
+   14.04
+  ],
+  "put forward a proposal": [
+   14.64,
+   16.88
+  ],
+  "take something into account": [
+   17.48,
+   19.48
+  ],
+  "draw a conclusion": [
+   20.08,
+   21.68
+  ],
+  "play a crucial role": [
+   22.28,
+   24.32
+  ]
+ },
+ "c1-lesson-02-dan-dat-cuoc-hop": {
+  "chair a meeting": [
+   0.0,
+   1.52
+  ],
+  "set the agenda": [
+   2.12,
+   3.6
+  ],
+  "stick to the point": [
+   4.2,
+   5.64
+  ],
+  "take the floor": [
+   6.24,
+   7.44
+  ],
+  "reach a consensus": [
+   8.04,
+   10.32
+  ],
+  "call for a vote": [
+   10.92,
+   12.4
+  ],
+  "keep something on track": [
+   13.0,
+   14.92
+  ],
+  "wrap up the meeting": [
+   15.52,
+   16.92
+  ],
+  "a show of hands": [
+   17.52,
+   18.88
+  ],
+  "steer the discussion": [
+   19.48,
+   20.96
+  ]
+ },
+ "c1-lesson-03-doc-so-lieu-va-xu-huong": {
+  "a steady rise": [
+   0.0,
+   1.96
+  ],
+  "a sharp fall": [
+   2.56,
+   4.24
+  ],
+  "level off": [
+   4.84,
+   5.96
+  ],
+  "account for": [
+   6.56,
+   7.68
+  ],
+  "a downward trend": [
+   8.28,
+   10.24
+  ],
+  "on the rise": [
+   10.84,
+   12.36
+  ],
+  "peak at": [
+   12.96,
+   14.0
+  ],
+  "a breakdown of": [
+   14.6,
+   16.84
+  ],
+  "in the long run": [
+   17.44,
+   18.96
+  ],
+  "year on year": [
+   19.56,
+   20.92
+  ]
+ },
+ "c1-lesson-04-thuyet-phuc-va-tranh-luan": {
+  "make a case for": [
+   0.0,
+   1.56
+  ],
+  "see eye to eye": [
+   2.16,
+   3.96
+  ],
+  "a strong argument": [
+   4.56,
+   6.52
+  ],
+  "counter an argument": [
+   7.12,
+   9.0
+  ],
+  "play devil's advocate": [
+   9.6,
+   11.44
+  ],
+  "stand to reason": [
+   12.04,
+   13.4
+  ],
+  "take a stance": [
+   14.0,
+   15.32
+  ],
+  "a point of view": [
+   15.92,
+   17.6
+  ],
+  "weigh up the pros and cons": [
+   18.2,
+   20.56
+  ],
+  "agree to disagree": [
+   21.16,
+   23.32
+  ]
+ },
+ "c1-lesson-05-thay-doi-trong-cong-ty": {
+  "embrace change": [
+   0.0,
+   1.8
+  ],
+  "roll out a new system": [
+   2.4,
+   4.36
+  ],
+  "resist change": [
+   4.96,
+   6.64
+  ],
+  "adapt to change": [
+   7.24,
+   9.12
+  ],
+  "a smooth transition": [
+   9.72,
+   11.6
+  ],
+  "keep staff in the loop": [
+   12.2,
+   14.2
+  ],
+  "phase out the old system": [
+   14.8,
+   16.96
+  ],
+  "get on board with": [
+   17.56,
+   18.92
+  ],
+  "a steep learning curve": [
+   19.52,
+   21.68
+  ],
+  "weather the storm": [
+   22.28,
+   23.84
+  ]
+ },
+ "c1-lesson-06-van-hoa-va-truyen-thong": {
+  "go viral": [
+   0.0,
+   1.36
+  ],
+  "a breaking story": [
+   1.96,
+   3.72
+  ],
+  "spread like wildfire": [
+   4.32,
+   6.28
+  ],
+  "take something with a pinch of salt": [
+   6.88,
+   9.44
+  ],
+  "hit the headlines": [
+   10.04,
+   11.4
+  ],
+  "a reliable source": [
+   12.0,
+   13.96
+  ],
+  "fake news": [
+   14.56,
+   15.52
+  ],
+  "go behind the scenes": [
+   16.12,
+   18.28
+  ],
+  "shape public opinion": [
+   18.88,
+   20.72
+  ],
+  "a double-edged sword": [
+   21.32,
+   23.52
+  ]
+ },
+ "c1-lesson-07-tien-bac-va-tuong-lai": {
+  "make ends meet": [
+   0.0,
+   1.56
+  ],
+  "a rainy day fund": [
+   2.16,
+   4.08
+  ],
+  "pay off a debt": [
+   4.68,
+   6.04
+  ],
+  "live within your means": [
+   6.64,
+   8.56
+  ],
+  "a return on investment": [
+   9.16,
+   11.8
+  ],
+  "take out a loan": [
+   12.4,
+   14.04
+  ],
+  "tighten your belt": [
+   14.64,
+   16.04
+  ],
+  "set money aside": [
+   16.64,
+   18.4
+  ],
+  "in the red": [
+   19.0,
+   20.84
+  ],
+  "a safety net": [
+   21.44,
+   23.04
+  ]
+ },
+ "c1-lesson-08-on-tap-thuyet-trinh-cuoi-cap": {
+  "deliver a presentation": [
+   0.0,
+   2.04
+  ],
+  "get your point across": [
+   2.64,
+   4.36
+  ],
+  "a tough question": [
+   4.96,
+   6.88
+  ],
+  "think on your feet": [
+   7.48,
+   8.92
+  ],
+  "win over the audience": [
+   9.52,
+   11.32
+  ],
+  "wrap up": [
+   11.92,
+   13.04
+  ],
+  "in a nutshell": [
+   13.64,
+   15.52
+  ],
+  "back up your argument": [
+   16.12,
+   18.16
+  ],
+  "hold the floor": [
+   18.76,
+   20.12
+  ],
+  "a call to action": [
+   20.72,
+   22.4
+  ]
+ }
+}

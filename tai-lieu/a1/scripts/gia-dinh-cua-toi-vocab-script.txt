@@ -1,0 +1,14 @@
+father — My father is a teacher.
+mother — My mother is a doctor.
+brother — This is my brother, Nam.
+sister — My sister is ten years old.
+baby — The baby is sleeping.
+family — My family has five people.
+son — He is their son.
+daughter — She is their daughter.
+husband — He is my mother's husband.
+wife — She is my father's wife.
+grandmother — My grandmother is 70 years old.
+grandfather — My grandfather likes tea.
+parents — My parents are teachers.
+children — They have two children.

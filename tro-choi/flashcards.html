@@ -85,6 +85,7 @@ label{font-weight:700;display:block;margin:12px 0 4px}
     </div>
   </div>
   <p>
+    <button class="btn ghost" id="listenBtn" type="button">Nghe phát âm</button>
     <button class="btn good" id="knownBtn" type="button">Đã biết ✓</button>
     <button class="btn bad" id="unknownBtn" type="button">Chưa biết ✗</button>
   </p>
@@ -138,6 +139,13 @@ function dayStr(offset) {
 }
 function mark(word, known, lesson, level) {
   const p = loadProgress();
+  // Chuỗi ngày học: ôn thẻ cũng tính (Phase 1 mục 9).
+  const today = dayStr(0);
+  if (!p.streak || typeof p.streak !== "object") p.streak = { last: "", days: 0 };
+  if (p.streak.last !== today) {
+    p.streak.days = (p.streak.last === dayStr(-1)) ? (p.streak.days || 0) + 1 : 1;
+    p.streak.last = today;
+  }
   const prev = p.words[word] || {};
   const box = known ? Math.min((prev.box || 0) + 1, 4) : 0;
   p.words[word] = { known: !!known, lesson: lesson, level: level, box: box, due: dayStr(SRS_DAYS[box]) };
@@ -223,6 +231,35 @@ function grade(known) {
   if (idx < deck.length - 1) { idx++; flipped = false; }
   render();
 }
+// Nghe phát âm: audio từng bài + mốc thời gian từng từ (Phase 1 mục 7,
+// file tạo sẵn, không gọi API lúc chạy).
+let fcIndex = null, fcAudio = null, fcStopAt = 0;
+async function listenWord() {
+  if (!deck.length) return;
+  const w = deck[idx];
+  try {
+    if (!fcIndex) {
+      const res = await fetch("/tai-lieu/flashcards/index.json");
+      fcIndex = await res.json();
+    }
+    const seg = fcIndex[w.file] && fcIndex[w.file][w.word];
+    if (!seg) { $("#deckInfo").textContent = "Từ này chưa có audio."; return; }
+    if (!fcAudio) {
+      fcAudio = new Audio();
+      fcAudio.addEventListener("timeupdate", () => {
+        if (fcStopAt && fcAudio.currentTime >= fcStopAt) { fcAudio.pause(); fcStopAt = 0; }
+      });
+    }
+    const src = "/tai-lieu/flashcards/audio/" + w.file + ".mp3";
+    if (!fcAudio.src.endsWith(src)) fcAudio.src = src;
+    fcStopAt = seg[1];
+    fcAudio.currentTime = seg[0];
+    await fcAudio.play();
+  } catch (e) {
+    $("#deckInfo").textContent = "Không phát được audio. Kiểm tra mạng rồi thử lại.";
+  }
+}
+$("#listenBtn").addEventListener("click", listenWord);
 $("#knownBtn").addEventListener("click", () => grade(true));
 $("#unknownBtn").addEventListener("click", () => grade(false));
 $("#prevBtn").addEventListener("click", () => {
@@ -251,7 +288,7 @@ $("#loadBtn").addEventListener("click", async () => {
     const words = data.vocabulary.map(v => ({
       word: v.word, pos: v.pos || "", ipa: v.ipa || "",
       vi: v.vi || "", ex: v.ex || "",
-      lesson: meta.page, level: meta.level
+      lesson: meta.page, level: meta.level, file: meta.file
     }));
     startDeck(words, meta.title, meta.page);
   } catch (e) {
@@ -284,7 +321,7 @@ $("#reviewBtn").addEventListener("click", async () => {
         return data.vocabulary
           .filter(v => wanted.has(v.word))
           .map(v => ({ word: v.word, pos: v.pos || "", ipa: v.ipa || "",
-                        vi: v.vi || "", ex: v.ex || "", lesson: l.page, level: l.level }));
+                        vi: v.vi || "", ex: v.ex || "", lesson: l.page, level: l.level, file: l.file }));
       } catch (e) { return []; }
     }));
     const words = all.flat();

@@ -1,0 +1,7 @@
+A: Hello! What is your name?
+B: Hi! My name is Lan. What is your name?
+A: My name is Tom. Nice to meet you, Lan!
+B: Nice to meet you too, Tom! Where are you from?
+A: I am from England. And you?
+B: I am from Vietnam. Goodbye, Tom!
+A: Goodbye, Lan! See you tomorrow.

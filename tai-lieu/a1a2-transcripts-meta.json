@@ -1,0 +1,42 @@
+{
+ "chao-hoi-gioi-thieu": {
+  "dialogue_script": "tai-lieu/a1/scripts/chao-hoi-gioi-thieu-dialogue-script.txt",
+  "vocab_script": "tai-lieu/a1/scripts/chao-hoi-gioi-thieu-vocab-script.txt"
+ },
+ "gia-dinh-cua-toi": {
+  "dialogue_script": "tai-lieu/a1/scripts/gia-dinh-cua-toi-dialogue-script.txt",
+  "vocab_script": "tai-lieu/a1/scripts/gia-dinh-cua-toi-vocab-script.txt"
+ },
+ "mon-an-va-do-uong": {
+  "dialogue_script": "tai-lieu/a1/scripts/mon-an-va-do-uong-dialogue-script.txt",
+  "vocab_script": "tai-lieu/a1/scripts/mon-an-va-do-uong-vocab-script.txt"
+ },
+ "nha-cua-toi": {
+  "dialogue_script": "tai-lieu/a1/scripts/nha-cua-toi-dialogue-script.txt",
+  "vocab_script": "tai-lieu/a1/scripts/nha-cua-toi-vocab-script.txt"
+ },
+ "so-dem-ngay-gio": {
+  "dialogue_script": "tai-lieu/a1/scripts/so-dem-ngay-gio-dialogue-script.txt",
+  "vocab_script": "tai-lieu/a1/scripts/so-dem-ngay-gio-vocab-script.txt"
+ },
+ "du-lich-va-ky-nghi": {
+  "dialogue_script": "tai-lieu/a2/scripts/du-lich-va-ky-nghi-dialogue-script.txt",
+  "vocab_script": "tai-lieu/a2/scripts/du-lich-va-ky-nghi-vocab-script.txt"
+ },
+ "everyday-english": {
+  "dialogue_script": "tai-lieu/a2/scripts/everyday-english-dialogue-script.txt",
+  "vocab_script": "tai-lieu/a2/scripts/everyday-english-vocab-script.txt"
+ },
+ "mua-sam-hoi-gia": {
+  "dialogue_script": "tai-lieu/a2/scripts/mua-sam-hoi-gia-dialogue-script.txt",
+  "vocab_script": "tai-lieu/a2/scripts/mua-sam-hoi-gia-vocab-script.txt"
+ },
+ "suc-khoe-va-co-the": {
+  "dialogue_script": "tai-lieu/a2/scripts/suc-khoe-va-co-the-dialogue-script.txt",
+  "vocab_script": "tai-lieu/a2/scripts/suc-khoe-va-co-the-vocab-script.txt"
+ },
+ "thoi-tiet-va-mua": {
+  "dialogue_script": "tai-lieu/a2/scripts/thoi-tiet-va-mua-dialogue-script.txt",
+  "vocab_script": "tai-lieu/a2/scripts/thoi-tiet-va-mua-vocab-script.txt"
+ }
+}

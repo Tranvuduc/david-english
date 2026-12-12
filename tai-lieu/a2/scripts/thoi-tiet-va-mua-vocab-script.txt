@@ -1,0 +1,14 @@
+weather — What is the weather like today?
+sunny — It is sunny today.
+rainy — It is a rainy day.
+cloudy — It is cloudy today.
+windy — It is windy in autumn.
+hot — It is very hot today.
+cold — It is cold in winter.
+warm — It is warm in spring.
+cool — It is cool in the evening.
+season — There are four seasons in a year.
+spring — I like spring.
+summer — In summer, we go swimming.
+autumn — Autumn is cool.
+winter — Winter is cold.

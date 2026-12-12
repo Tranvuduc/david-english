@@ -1,0 +1,14 @@
+shop — I go to the shop every Sunday.
+price — What is the price of this bag?
+cheap — This shirt is cheap.
+expensive — That watch is expensive.
+buy — I want to buy a new bag.
+sell — They sell clothes here.
+pay — I pay in cash.
+change — Here is your change.
+how much — How much is this shirt?
+size — What size do you wear?
+shirt — I like this red shirt.
+shoes — These shoes are beautiful.
+bag — I need a new bag.
+market — Let's go to the market.

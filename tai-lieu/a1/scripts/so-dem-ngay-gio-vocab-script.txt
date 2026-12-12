@@ -1,0 +1,38 @@
+one — One, two, three.
+two — I have two books.
+three — Three cats.
+four — Four books.
+five — Five fingers.
+six — Six apples.
+seven — Seven days in a week.
+eight — Eight chairs.
+nine — Nine students.
+ten — There are ten students.
+eleven — Eleven plus one is twelve.
+twelve — Twelve months in a year.
+thirteen — I am thirteen years old.
+fourteen — Fourteen pens.
+fifteen — Fifteen minutes.
+sixteen — Sixteen books.
+seventeen — Seventeen students.
+eighteen — Eighteen years old.
+nineteen — Nineteen cats.
+twenty — I am twenty years old.
+thirty — Thirty students in my class.
+forty — Forty minutes.
+fifty — Fifty books.
+sixty — Sixty minutes in an hour.
+seventy — Seventy students.
+eighty — Eighty years old.
+ninety — Ninety days.
+hundred — One hundred students.
+Monday — Today is Monday.
+Tuesday — We have English on Tuesday.
+Wednesday — Today is Wednesday.
+Thursday — We have English on Thursday.
+Friday — Today is Friday.
+Saturday — See you on Saturday!
+Sunday — See you on Sunday!
+o'clock — It is three o'clock.
+morning — I get up in the morning.
+evening — Good evening!

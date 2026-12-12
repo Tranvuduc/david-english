@@ -1,0 +1,14 @@
+head — My head hurts.
+eye — My eyes are brown.
+ear — I have two ears.
+nose — My nose is cold.
+mouth — Open your mouth, please.
+tooth — My tooth hurts.
+hand — Wash your hands.
+arm — He broke his arm.
+leg — My legs are tired.
+foot — My foot hurts.
+stomach — My stomach hurts.
+healthy — Eating vegetables keeps you healthy.
+sick — He is sick today.
+medicine — Take this medicine three times a day.
