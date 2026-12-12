@@ -16,6 +16,16 @@ SITE_URL = "https://david-english-5w4.pages.dev"
 
 TAGLINE = "Học tiếng Anh miễn phí — giải thích bằng tiếng Việt"
 
+# Khối CTA học thử/Zalo dùng chung (trang chủ, luyện thi, sách) — bản sao
+# cùng markup được chèn tay vào các trang trò chơi làm tay tro-choi/*.html.
+TRIAL_CTA = """
+<aside class="de-cta" style="max-width:960px;margin:28px auto;padding:22px;border-radius:14px;background:#093f3c;color:#fff;font-family:system-ui,-apple-system,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif;line-height:1.55">
+<p style="margin:0 0 6px;font-size:20px"><strong>Học thử miễn phí 2 buổi × 60 phút qua Zoom</strong></p>
+<p style="margin:0 0 14px;color:#d7e8e4">Học 1 kèm 1 với David — giáo viên 10 năm kinh nghiệm, chứng chỉ TESOL, TOEFL iBT 97. Nhắn Zalo để xếp lịch học thử, không cần cam kết học tiếp.</p>
+<p style="margin:0"><a href="https://zalo.me/0902821991" target="_blank" rel="noopener" style="display:inline-block;background:#ffd166;color:#093f3c;font-weight:700;padding:11px 18px;border-radius:9px;text-decoration:none">Nhắn Zalo · 0902821991</a> <a href="/hoc-voi-david.html" style="color:#ffd166">Xem chi tiết học với David →</a></p>
+</aside>
+"""
+
 LEAD_RE = re.compile(r'<p class="lead">(.*?)</p>', re.S)
 
 
@@ -521,10 +531,10 @@ add("/", "Học tiếng Anh miễn phí", "Học tiếng Anh miễn phí, từ �
     <span class="de-step-num" aria-hidden="true">2</span>
     <div class="de-step-body">
       <h3><a href="/trinh-do/">Học từng bài</a></h3>
-      <p>Đi theo cấp A1 → C2, mỗi lần một bài — đọc, từ vựng, ngữ pháp, phát âm rồi luyện nói, viết.</p>
-      <p class="de-step-note" data-step-note="2">Học từng bài theo thứ tự A1 → C2, mỗi lần một bài.</p>
+      <p>Đi theo cấp A1 → C1, mỗi lần một bài — đọc, từ vựng, ngữ pháp, phát âm rồi luyện nói, viết.</p>
+      <p class="de-step-note" data-step-note="2">Học từng bài theo thứ tự A1 → C1, mỗi lần một bài (C2 hiện có hướng dẫn tự học).</p>
     </div>
-    <span class="de-step-state muted" data-step-state="2">Chưa mở</span>
+    <span class="de-step-state muted" data-step-state="2">Bước sau</span>
   </li>
   <li class="de-step is-locked">
     <span class="de-step-num" aria-hidden="true">3</span>
@@ -533,19 +543,20 @@ add("/", "Học tiếng Anh miễn phí", "Học tiếng Anh miễn phí, từ �
       <p>Bài kiểm tra cuối cấp C1 — đạt 12/15 trở lên để đủ điều kiện nhận chứng chỉ.</p>
       <p class="de-step-note" data-step-note="3">Mở khi bạn học xong 8 bài C1.</p>
     </div>
-    <span class="de-step-state muted" data-step-state="3">Chưa mở</span>
+    <span class="de-step-state muted" data-step-state="3">Bước sau</span>
   </li>
   <li class="de-step is-locked">
     <span class="de-step-num" aria-hidden="true">4</span>
     <div class="de-step-body">
       <h3><a href="/chung-chi/">Nhận chứng chỉ</a></h3>
       <p>Chứng chỉ hoàn thành khóa học — có mã xác minh, in hoặc lưu PDF được.</p>
-      <p class="de-step-note" data-step-note="4">Sắp mở — cần xong 8 bài C1 + thi cuối cấp ≥80%.</p>
+      <p class="de-step-note" data-step-note="4">Cần xong 8 bài C1 + thi cuối cấp ≥80%.</p>
     </div>
-    <span class="de-step-state badge badge-soon" data-step-state="4">Sắp có</span>
+    <span class="de-step-state badge badge-soon" data-step-state="4">Bước sau</span>
   </li>
 </ol>
 </section>
+{TRIAL_CTA}
 <script src="/assets/home.js" defer></script>
 """, desc="David English đang xây dựng thư viện học tiếng Anh miễn phí cho người Việt, giải thích bằng tiếng Việt — đã có bài học A1–C1, trò chơi và sách học; các mục còn lại đang được xây dựng dần.",
     hero={
@@ -566,7 +577,7 @@ add("/bai-xep-lop.html", "Bài xếp lớp", "Bài xếp lớp",
 <li><strong>Tự thích ứng:</strong> câu hỏi khó dần hoặc dễ dần theo câu trả lời của bạn, khoảng 18–19 câu.</li>
 <li><strong>Ngữ pháp, từ vựng và đọc hiểu</strong> là phần chính; phần nghe dùng giọng đọc của trình duyệt, và một số bài có thêm phần viết ngắn được AI chấm.</li>
 <li><strong>Kết quả là khoảng ước lượng</strong> trình độ (theo khung CEFR A1–C2, hoặc quy đổi IELTS/TOEIC tùy bài bạn chọn) — không phải chứng chỉ chính thức.</li>
-<li><strong>Sau khi có kết quả:</strong> trang gợi ý cấp độ nên bắt đầu và bài học tiếp theo trong lộ trình A1 → B2.</li>
+<li><strong>Sau khi có kết quả:</strong> trang gợi ý cấp độ nên bắt đầu và bài học tiếp theo trong lộ trình A1 → C1.</li>
 </ul>
 <p class="muted">Bài kiểm tra không đo kỹ năng nói. Muốn chắc chắn hơn, hãy đối chiếu với một bài thi thử chính thức của kỳ thi bạn nhắm tới.</p>
 <p><a href="/ke-hoach-hoc.html">Xem kế hoạch học theo trình độ →</a></p>
@@ -866,6 +877,7 @@ def b1_lesson_body(d, prev_lesson, next_lesson):
                    + (f"<p><strong>Nghe:</strong> {_esc(listening)}</p>\n"
                       if isinstance(listening, str) and listening else "")
                    + (f"<p><strong>Câu ghi nhớ:</strong> <em>{_esc(verse)}</em></p>\n" if verse else "")
+                   + ('<p class="muted" style="font-size:13px">Scripture quotations are from the ESV® Bible (The Holy Bible, English Standard Version®), copyright © 2001 by Crossway, a publishing ministry of Good News Publishers. Used by permission. All rights reserved.</p>\n' if "(ESV)" in verse else "")
                    + (f"<p><em>{_esc(verse_vi)}</em></p>\n" if verse_vi else "")
                    + "</section>\n")
     extra = ""
@@ -1026,6 +1038,7 @@ def b2_lesson_body(d, prev_lesson, next_lesson):
                    + (f"<p><strong>Nghe:</strong> {_esc(listening)}</p>\n"
                       if isinstance(listening, str) and listening else "")
                    + (f"<p><strong>Câu ghi nhớ:</strong> <em>{_esc(verse)}</em></p>\n" if verse else "")
+                   + ('<p class="muted" style="font-size:13px">Scripture quotations are from the ESV® Bible (The Holy Bible, English Standard Version®), copyright © 2001 by Crossway, a publishing ministry of Good News Publishers. Used by permission. All rights reserved.</p>\n' if "(ESV)" in verse else "")
                    + (f"<p><em>{_esc(verse_vi)}</em></p>\n" if verse_vi else "")
                    + "</section>\n")
     extra = ""
@@ -1390,12 +1403,13 @@ def certificate_page_body():
 <form id="cert-form" class="cert-form">
 <label for="cert-name">Tên hiển thị trên chứng chỉ</label>
 <input id="cert-name" name="name" type="text" maxlength="100" required placeholder="Ví dụ: Nguyễn Văn An">
-<label for="cert-email">Email nhận chứng chỉ</label>
+<label for="cert-email">Email của bạn (để xác minh chứng chỉ)</label>
 <input id="cert-email" name="email" type="email" required placeholder="ban@example.com">
 <label for="cert-level">Trình độ</label>
 <select id="cert-level" name="level">
 __CERT_OPTIONS__
 </select>
+<p class="muted"><strong>Lưu ý:</strong> chứng chỉ hiện ngay trên màn hình kèm mã xác minh — hãy lưu mã lại. Tính năng gửi chứng chỉ qua email chưa kích hoạt, trang sẽ không gửi email cho bạn lúc này.</p>
 <p><button type="submit" class="btn btn-primary">Nhận chứng chỉ</button></p>
 </form>
 <p class="muted">Một email chỉ nhận 1 chứng chỉ cho mỗi trình độ — xin lại sẽ trả về mã cũ. Tối đa 3 lần xin mỗi ngày.</p>
@@ -1412,7 +1426,7 @@ __CERT_OPTIONS__
 add("/chung-chi/index.html", "Chứng chỉ hoàn thành khóa học", "Chứng chỉ hoàn thành khóa học",
     certificate_page_body(),
     active="/", eyebrow="Chứng chỉ",
-    desc="Nhận chứng chỉ hoàn thành khóa học C1/C2 và xác minh mã chứng chỉ.")
+    desc="Nhận chứng chỉ hoàn thành khóa học C1 và xác minh mã chứng chỉ.")
 
 
 def c_hub_lessons_html(level, lessons, final_quiz_path, final_quiz_title):
@@ -1498,7 +1512,7 @@ def level_cards():
         elif slug == "c2":
             badge = ""
             note = (" Đã có 8 bài học kèm bài kiểm tra cuối cấp."
-                    if C2_LESSONS else " Đã có hướng dẫn học đầy đủ.")
+                    if C2_LESSONS else " Chưa có bài học theo bài — đã có hướng dẫn tự học.")
         else:
             badge = ""
             note = " Đã có hướng dẫn học đầy đủ."
@@ -1580,7 +1594,7 @@ add("/trinh-do/index.html", "Theo trình độ", "Học theo trình độ (A1–
 </ul>
 <p><a href="/sach/">Xem tất cả sách học →</a></p>
 </section>
-""", active="/", eyebrow="Theo trình độ", desc="Học tiếng Anh theo trình độ A1–C2: chọn cấp độ của bạn để xem lộ trình, từ vựng, ngữ pháp và bài tập — đã có bài học A1, A2, B1 và B2 kèm PDF + audio miễn phí.")
+""", active="/", eyebrow="Theo trình độ", desc="Học tiếng Anh theo trình độ A1–C2: chọn cấp độ của bạn để xem lộ trình, từ vựng, ngữ pháp và bài tập — đã có bài học A1–C1 (C2 có hướng dẫn tự học, chưa có bài học theo bài).")
 # ---------------- Kế hoạch học ----------------
 add("/ke-hoach-hoc.html", "Kế hoạch học", "Kế hoạch học tiếng Anh của bạn",
     guide_sections("""
@@ -1595,10 +1609,11 @@ add("/ke-hoach-hoc.html", "Kế hoạch học", "Kế hoạch học tiếng Anh 
 <tr><td>A2</td><td>Ôn nhanh <a href="/trinh-do/a1.html">A1</a> rồi bắt đầu <a href="/hoc/a2/everyday-english.html">A2 Bài 1: Everyday English — Tiếng Anh hằng ngày</a></td></tr>
 <tr><td>B1</td><td><a href="/hoc/b1/b1-lesson-01-sermon-on-the-mount.html">B1 Bài 1: Bài Giảng Trên Núi</a></td></tr>
 <tr><td>B2</td><td><a href="/hoc/b2/b2-lesson-01-living-as-exiles.html">B2 Bài 1: Sống Như Khách Lạ Trên Đất</a></td></tr>
-<tr><td>C1 / C2</td><td><a href="/trinh-do/c1.html">Hướng dẫn tự học C1</a> và <a href="/trinh-do/c2.html">hướng dẫn tự học C2</a> — chưa có bài học theo bài, học theo lộ trình gợi ý trên các trang đó</td></tr>
+<tr><td>C1</td><td><a href="/hoc/c1/dam-phan-trong-cong-viec.html">C1 Bài 1: Đàm phán trong công việc</a> (8 bài + bài kiểm tra cuối cấp)</td></tr>
+<tr><td>C2</td><td><a href="/trinh-do/c2.html">Hướng dẫn tự học C2</a> — C2 chưa có bài học theo bài, học theo lộ trình gợi ý trên trang đó</td></tr>
 </tbody></table></div>
 <h2>Bước 3 — Thứ tự học</h2>
-<p>Học theo thứ tự <a href="/trinh-do/a1.html">A1</a> → <a href="/trinh-do/a2.html">A2</a> → <a href="/trinh-do/b1.html">B1</a> → <a href="/trinh-do/b2.html">B2</a>, hết bài này mới sang bài sau trong cùng một trình độ. Song song với bài học theo trình độ, luyện riêng từng kỹ năng ở <a href="/ky-nang/">Theo kỹ năng (nghe, nói, đọc, viết)</a>. Khi học tới B1, bắt đầu làm quen với <a href="/luyen-thi/">Luyện thi (IELTS, TOEIC, PTE, TOEFL, VSTEP)</a> nếu bạn có mục tiêu thi chứng chỉ.</p>
+<p>Học theo thứ tự <a href="/trinh-do/a1.html">A1</a> → <a href="/trinh-do/a2.html">A2</a> → <a href="/trinh-do/b1.html">B1</a> → <a href="/trinh-do/b2.html">B2</a> → <a href="/trinh-do/c1.html">C1</a> (C2 hiện có hướng dẫn tự học, chưa có bài học theo bài), hết bài này mới sang bài sau trong cùng một trình độ. Song song với bài học theo trình độ, luyện riêng từng kỹ năng ở <a href="/ky-nang/">Theo kỹ năng (nghe, nói, đọc, viết)</a>. Khi học tới B1, bắt đầu làm quen với <a href="/luyen-thi/">Luyện thi (IELTS, TOEIC, PTE, TOEFL, VSTEP)</a> nếu bạn có mục tiêu thi chứng chỉ.</p>
 <h2>Nhịp học — xem kế hoạch có sẵn của từng trình độ</h2>
 <p>Trang này không đặt ra nhịp học mới — mỗi trình độ đã có kế hoạch của riêng nó, bạn cứ theo đó:</p>
 <ul>
@@ -1619,7 +1634,7 @@ add("/ke-hoach-hoc.html", "Kế hoạch học", "Kế hoạch học tiếng Anh 
 <p>Học xong một trình độ (ví dụ hết 5 bài A1), làm lại bài <a href="/tro-choi/english-level-check.html">English Level Check</a> để xem mình có lên trình độ mới chưa, rồi bắt đầu Bài 1 của trình độ tiếp theo theo bảng ở Bước 2.</p>
 <p><a href="/trinh-do/">← Tất cả trình độ</a> · <a href="/tro-choi/english-level-check.html">Làm bài English Level Check →</a> · <a href="/">← Về trang chủ</a></p>
 """), active="/", eyebrow="Theo trình độ",
-    desc="Kế hoạch học tiếng Anh: làm bài English Level Check trước, bắt đầu đúng trình độ, học theo thứ tự A1 → A2 → B1 → B2, và theo dõi tiến độ ngay trên trang.")
+    desc="Kế hoạch học tiếng Anh: làm bài English Level Check trước, bắt đầu đúng trình độ, học theo thứ tự A1 → A2 → B1 → B2 → C1, và theo dõi tiến độ ngay trên trang.")
 
 # ---------------- Học với David (học 1 kèm 1) ----------------
 # Trang giới thiệu lớp học 1 kèm 1 với David — KHÔNG thay trang chủ (thư viện
@@ -3204,10 +3219,15 @@ add("/quyen-rieng-tu.html", "Quyền riêng tư", "Quyền riêng tư",
 <p>Để chống lạm dụng, địa chỉ IP của bạn được xử lý (băm một chiều, không lưu địa chỉ gốc) nhằm giới hạn lượt dùng: tối đa khoảng 10 tin/giờ và 50 tin/ngày cho mỗi IP. Giới hạn này là xấp xỉ — máy chủ chạy nhiều phiên bản song song, mỗi phiên bản đếm riêng, nên một IP có thể vượt nhẹ giới hạn khi các yêu cầu rơi vào nhiều phiên bản khác nhau.</p>
 <p>Trang không ghi lại (không log) câu hỏi hay bài viết của bạn trên máy chủ của mình. Mọi câu trả lời của AI đều ghi rõ “AI, chưa duyệt” — chưa được giáo viên duyệt.</p>
 </section>
+<section class="section">
+<div class="section-head"><h2>Chứng chỉ hoàn thành khóa học: dữ liệu lưu trên máy chủ</h2></div>
+<p>Khi bạn xin chứng chỉ tại trang <a href="/chung-chi/">Chứng chỉ</a>, máy chủ (Cloudflare KV) lưu một hồ sơ chứng chỉ gồm: tên hiển thị bạn nhập, trình độ, điểm bài kiểm tra cuối cấp, ngày cấp, mã chứng chỉ và email của bạn đã băm một chiều (hash SHA-256 — hồ sơ không lưu email gốc). Dữ liệu này dùng để cấp mã, chống cấp trùng (một email chỉ nhận 1 chứng chỉ cho mỗi trình độ) và để ai có mã cũng xác minh được chứng chỉ tại trang chứng chỉ; trang xác minh không hiển thị email của bạn.</p>
+<p>Hồ sơ chứng chỉ được lưu không thời hạn (để mã còn xác minh được lâu dài). Nếu bạn muốn xóa hồ sơ chứng chỉ của mình, hãy viết thư tới <a href="mailto:david.english.min@gmail.com">david.english.min@gmail.com</a> kèm mã chứng chỉ — xóa xong mã sẽ không còn xác minh được nữa. Tính năng gửi chứng chỉ qua email hiện chưa kích hoạt; khi kích hoạt, email sẽ được gửi qua nhà cung cấp SendGrid và mục này sẽ được cập nhật trước.</p>
+</section>
 <section class="section section-alt">
 <div class="section-head"><h2>Rút lại sự đồng ý và xóa dữ liệu</h2></div>
 <p>Bạn có thể rút lại sự đồng ý bất cứ lúc nào: bấm liên kết “Cài đặt cookie” ở chân trang, rồi bấm “Từ chối”. Thao tác này xóa cookie Google Analytics khỏi trình duyệt của bạn và dừng mọi thu thập tiếp theo ngay lập tức. Dữ liệu đã gửi trước đó được ẩn danh và tự xóa sau tối đa 14 tháng.</p>
-<p>Ngoài GA4, trang chỉ lưu dữ liệu trên chính máy của bạn: tiến độ bài học (bài nào bạn đã đánh dấu học xong), từ vựng đã biết/chưa biết, tiến độ trò chơi và bài kiểm tra được lưu trong trình duyệt của bạn (localStorage), không gửi về máy chủ của chúng tôi. Xóa dữ liệu trình duyệt là xóa luôn các dữ liệu này.</p>
+<p>Ngoài GA4 và hồ sơ chứng chỉ nêu ở mục dưới, tiến độ bài học (bài nào bạn đã đánh dấu học xong), từ vựng đã biết/chưa biết, tiến độ trò chơi và bài kiểm tra được lưu trong trình duyệt của bạn (localStorage), không gửi về máy chủ của chúng tôi. Xóa dữ liệu trình duyệt là xóa luôn các dữ liệu này.</p>
 </section>
 <section class="section section-alt">
 <div class="section-head"><h2>Yêu cầu xóa dữ liệu</h2></div>
@@ -3219,6 +3239,8 @@ add("/quyen-rieng-tu.html", "Quyền riêng tư", "Quyền riêng tư",
 
 if __name__ == "__main__":
     for path, title, h1, body, active, desc, eyebrow, hero, noindex, updated, slim_footer in PAGES:
+        if path.startswith(("/luyen-thi/", "/sach/")) or path == "/tro-choi/index.html":
+            body = body + TRIAL_CTA
         full = page(path, title, h1, body, active, desc, eyebrow, hero, noindex, updated, slim_footer)
         print("wrote", path, os.path.getsize(full), "B")
     print("total pages:", len(PAGES))

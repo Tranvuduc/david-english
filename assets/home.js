@@ -5,7 +5,7 @@
    /api/ping cho bước chứng chỉ (trả JSON {ok:true} mới tính là chạy —
    trang chủ HTML trả về khi worker chưa chạy KHÔNG tính).
    Mọi trạng thái mặc định an toàn khi JS/progress không có: hero = kiểm tra
-   trình độ, bước 1 hiện tại, bước 4 "Sắp có". Không bịa trạng thái nào. */
+   trình độ, bước 1 hiện tại, bước 4 "Bước sau". Không bịa trạng thái nào. */
 (function () {
   'use strict';
 
@@ -59,15 +59,15 @@
 
   function setStep4(live, eligible) {
     if (!live) {
-      setState(4, 'badge badge-soon', 'Sắp có');
-      setNote(4, 'Hệ thống chứng chỉ sắp mở — xem trang chứng chỉ để biết thêm.');
+      setState(4, 'muted', 'Bước sau');
+      setNote(4, 'Cần xong 8 bài C1 + thi cuối cấp ≥80% để nhận chứng chỉ.');
       return;
     }
     if (eligible) {
       setState(4, 'chip-new', 'Đủ điều kiện');
       setNote(4, 'Bạn đã đủ điều kiện — nhận chứng chỉ ngay.');
     } else {
-      setState(4, 'muted', 'Chưa mở');
+      setState(4, 'muted', 'Bước sau');
       setNote(4, 'Cần xong 8 bài C1 + thi cuối cấp ≥80%.');
     }
   }
@@ -154,7 +154,7 @@
       setNote(2, 'Bài tiếp theo: ' + esc(stats.nextLesson.level.toUpperCase())
         + ' — ' + esc(stats.nextLesson.title));
     } else {
-      setState(2, 'muted', 'Chưa mở');
+      setState(2, 'muted', 'Bước sau');
     }
 
     /* Bước 3 — Thi cuối cấp (C1). */
@@ -165,10 +165,10 @@
       setState(3, 'chip-new', 'Bước hiện tại');
       setNote(3, 'Bạn đã học xong 8 bài C1 — làm bài kiểm tra ngay.');
     } else {
-      setState(3, 'muted', 'Chưa mở');
+      setState(3, 'muted', 'Bước sau');
     }
 
-    /* Bước 4 — Nhận chứng chỉ: thăm dò worker, mặc định "Sắp có". */
+    /* Bước 4 — Nhận chứng chỉ: thăm dò worker, mặc định "Bước sau". */
     probeCert(certEligible);
   }
 

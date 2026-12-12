@@ -83,10 +83,15 @@
 <p>Để chống lạm dụng, địa chỉ IP của bạn được xử lý (băm một chiều, không lưu địa chỉ gốc) nhằm giới hạn lượt dùng: tối đa khoảng 10 tin/giờ và 50 tin/ngày cho mỗi IP. Giới hạn này là xấp xỉ — máy chủ chạy nhiều phiên bản song song, mỗi phiên bản đếm riêng, nên một IP có thể vượt nhẹ giới hạn khi các yêu cầu rơi vào nhiều phiên bản khác nhau.</p>
 <p>Trang không ghi lại (không log) câu hỏi hay bài viết của bạn trên máy chủ của mình. Mọi câu trả lời của AI đều ghi rõ “AI, chưa duyệt” — chưa được giáo viên duyệt.</p>
 </section>
+<section class="section">
+<div class="section-head"><h2>Chứng chỉ hoàn thành khóa học: dữ liệu lưu trên máy chủ</h2></div>
+<p>Khi bạn xin chứng chỉ tại trang <a href="/chung-chi/">Chứng chỉ</a>, máy chủ (Cloudflare KV) lưu một hồ sơ chứng chỉ gồm: tên hiển thị bạn nhập, trình độ, điểm bài kiểm tra cuối cấp, ngày cấp, mã chứng chỉ và email của bạn đã băm một chiều (hash SHA-256 — hồ sơ không lưu email gốc). Dữ liệu này dùng để cấp mã, chống cấp trùng (một email chỉ nhận 1 chứng chỉ cho mỗi trình độ) và để ai có mã cũng xác minh được chứng chỉ tại trang chứng chỉ; trang xác minh không hiển thị email của bạn.</p>
+<p>Hồ sơ chứng chỉ được lưu không thời hạn (để mã còn xác minh được lâu dài). Nếu bạn muốn xóa hồ sơ chứng chỉ của mình, hãy viết thư tới <a href="mailto:david.english.min@gmail.com">david.english.min@gmail.com</a> kèm mã chứng chỉ — xóa xong mã sẽ không còn xác minh được nữa. Tính năng gửi chứng chỉ qua email hiện chưa kích hoạt; khi kích hoạt, email sẽ được gửi qua nhà cung cấp SendGrid và mục này sẽ được cập nhật trước.</p>
+</section>
 <section class="section section-alt">
 <div class="section-head"><h2>Rút lại sự đồng ý và xóa dữ liệu</h2></div>
 <p>Bạn có thể rút lại sự đồng ý bất cứ lúc nào: bấm liên kết “Cài đặt cookie” ở chân trang, rồi bấm “Từ chối”. Thao tác này xóa cookie Google Analytics khỏi trình duyệt của bạn và dừng mọi thu thập tiếp theo ngay lập tức. Dữ liệu đã gửi trước đó được ẩn danh và tự xóa sau tối đa 14 tháng.</p>
-<p>Ngoài GA4, trang chỉ lưu dữ liệu trên chính máy của bạn: tiến độ bài học (bài nào bạn đã đánh dấu học xong), từ vựng đã biết/chưa biết, tiến độ trò chơi và bài kiểm tra được lưu trong trình duyệt của bạn (localStorage), không gửi về máy chủ của chúng tôi. Xóa dữ liệu trình duyệt là xóa luôn các dữ liệu này.</p>
+<p>Ngoài GA4 và hồ sơ chứng chỉ nêu ở mục dưới, tiến độ bài học (bài nào bạn đã đánh dấu học xong), từ vựng đã biết/chưa biết, tiến độ trò chơi và bài kiểm tra được lưu trong trình duyệt của bạn (localStorage), không gửi về máy chủ của chúng tôi. Xóa dữ liệu trình duyệt là xóa luôn các dữ liệu này.</p>
 </section>
 <section class="section section-alt">
 <div class="section-head"><h2>Yêu cầu xóa dữ liệu</h2></div>
