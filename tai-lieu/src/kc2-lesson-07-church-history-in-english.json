@@ -1,0 +1,301 @@
+{
+ "slug": "kc2-lesson-07-church-history-in-english",
+ "level": "C2",
+ "lesson_no": 7,
+ "title": "Bài 7: Lịch Sử Hội Thánh Bằng Tiếng Anh",
+ "title_en": "Church History in English",
+ "subtitle": "Bài 7 — Kingdom English C2: Church History in English — tóm tắt, tổng hợp và tường thuật các thời kỳ",
+ "scripture": "Acts 1:8; Hebrews 12:1-2; Jude 3",
+ "grammar_topic": "Summary and synthesis: reporting verbs, paraphrase, and sequencing eras with the past perfect",
+ "pronunciation": "Names and places across church history: confident, consistent pronunciation",
+ "pronunciation_detail": "Rule 1 — choose one pronunciation and keep it. Names such as Augustine, Athanasius, Antioch and Cappadocia have more than one accepted English form. Consistency sounds like knowledge; switching mid-talk sounds like guessing.\n\nRule 2 — stress the syllable English stresses, not the one your first language prefers. a-THAN-a-sius, Au-GUST-ine (or AW-gus-teen in some traditions), AN-ti-och, episco-PA-lian patterns vary; check before you teach, and note your choice in your manuscript.\n\nRule 3 — dates are read in pairs. 325 is 'three twenty-five', 1517 is 'fifteen seventeen', 1900 is 'nineteen hundred'. Practise: the Council of Nicaea in three twenty-five; Wittenberg in fifteen seventeen; Edinburgh in nineteen ten.",
+ "objectives": [
+  "Dùng động từ tường thuật (reporting verbs), diễn đạt lại (paraphrase) và quá khứ hoàn thành để tổng hợp lịch sử.",
+  "Tóm tắt các thời kỳ chính của hội thánh từ Công vụ đến nay bằng tiếng Anh mạch lạc.",
+  "Đọc hiểu bài tổng quan lịch sử hội thánh và trả lời 5 câu hỏi đọc hiểu.",
+  "Nghe hội thoại ôn tập các mốc lịch sử và trả lời 6 câu hỏi nghe."
+ ],
+ "vocabulary": [
+  {
+   "word": "era",
+   "pos": "n",
+   "ipa": "ˈɪə.rə",
+   "vi": "Thời kỳ, kỷ nguyên",
+   "ex": "Each era of the church faced its own defining question."
+  },
+  {
+   "word": "century",
+   "pos": "n",
+   "ipa": "ˈsen.tʃər.i",
+   "vi": "Thế kỷ",
+   "ex": "The fourth century gave the church legal freedom and new dangers."
+  },
+  {
+   "word": "persecution",
+   "pos": "n",
+   "ipa": "ˌpɜː.sɪˈkjuː.ʃən",
+   "vi": "Sự bắt bớ",
+   "ex": "Persecution scattered the church and spread the gospel."
+  },
+  {
+   "word": "martyr",
+   "pos": "n",
+   "ipa": "ˈmɑː.tər",
+   "vi": "Người tử đạo",
+   "ex": "The martyrs witnessed with their blood."
+  },
+  {
+   "word": "council",
+   "pos": "n",
+   "ipa": "ˈkaʊn.səl",
+   "vi": "Công đồng, hội nghị giáo hội",
+   "ex": "The Council of Nicaea confessed Christ as truly God."
+  },
+  {
+   "word": "creed",
+   "pos": "n",
+   "ipa": "kriːd",
+   "vi": "Tín điều, bài tín ngưỡng",
+   "ex": "A creed summarises the faith once delivered."
+  },
+  {
+   "word": "heresy",
+   "pos": "n",
+   "ipa": "ˈher.ə.si",
+   "vi": "Dị giáo, tà thuyết",
+   "ex": "Heresy often forces the church to say precisely what it believes."
+  },
+  {
+   "word": "orthodoxy",
+   "pos": "n",
+   "ipa": "ˈɔː.θə.dɒk.si",
+   "vi": "Chính thống giáo lý",
+   "ex": "Orthodoxy is right belief joined to right worship."
+  },
+  {
+   "word": "monasticism",
+   "pos": "n",
+   "ipa": "məˈnæs.tɪ.sɪ.zəm",
+   "vi": "Phong trào tu viện",
+   "ex": "Monasticism preserved learning through dark centuries."
+  },
+  {
+   "word": "missionary",
+   "pos": "n",
+   "ipa": "ˈmɪʃ.ən.ər.i",
+   "vi": "Nhà truyền giáo",
+   "ex": "Missionaries carried the gospel along trade routes."
+  },
+  {
+   "word": "schism",
+   "pos": "n",
+   "ipa": "ˈskɪz.əm",
+   "vi": "Sự ly giáo, chia rẽ",
+   "ex": "The schism of 1054 divided East and West."
+  },
+  {
+   "word": "reformation",
+   "pos": "n",
+   "ipa": "ˌref.əˈmeɪ.ʃən",
+   "vi": "Phong trào Cải Chánh",
+   "ex": "The Reformation recovered justification by faith alone."
+  },
+  {
+   "word": "revival",
+   "pos": "n",
+   "ipa": "rɪˈvaɪ.vəl",
+   "vi": "Sự phục hưng",
+   "ex": "Revival is ordinary means blessed with extraordinary fruit."
+  },
+  {
+   "word": "denomination",
+   "pos": "n",
+   "ipa": "dɪˌnɒm.ɪˈneɪ.ʃən",
+   "vi": "Hệ phái, giáo phái",
+   "ex": "Denominations multiply where authority is disputed."
+  },
+  {
+   "word": "global South",
+   "pos": "n",
+   "ipa": "ˈɡləʊ.bəl saʊθ",
+   "vi": "Phương Nam toàn cầu (Á, Phi, Mỹ Latinh)",
+   "ex": "The church's centre of gravity has moved to the global South."
+  },
+  {
+   "word": "summarise",
+   "pos": "v",
+   "ipa": "ˈsʌm.ər.aɪz",
+   "vi": "Tóm tắt",
+   "ex": "Summarise an era in one sentence before you judge it."
+  },
+  {
+   "word": "synthesis",
+   "pos": "n",
+   "ipa": "ˈsɪn.θə.sɪs",
+   "vi": "Sự tổng hợp",
+   "ex": "Synthesis shows how separate movements belong to one story."
+  },
+  {
+   "word": "paraphrase",
+   "pos": "v",
+   "ipa": "ˈpær.ə.freɪz",
+   "vi": "Diễn đạt lại bằng lời của mình",
+   "ex": "Paraphrase a creed before you memorise it."
+  },
+  {
+   "word": "reporting verb",
+   "pos": "n",
+   "ipa": "rɪˈpɔː.tɪŋ vɜːb",
+   "vi": "Động từ tường thuật",
+   "ex": "Reporting verbs like 'argued' and 'insisted' carry judgement."
+  },
+  {
+   "word": "contend",
+   "pos": "v",
+   "ipa": "kənˈtend",
+   "vi": "Tranh đấu, giữ vững (đức tin)",
+   "ex": "Jude urges believers to contend for the faith."
+  },
+  {
+   "word": "witness",
+   "pos": "n",
+   "ipa": "ˈwɪt.nəs",
+   "vi": "Nhân chứng, chứng nhân",
+   "ex": "A cloud of witnesses surrounds the running church."
+  },
+  {
+   "word": "endurance",
+   "pos": "n",
+   "ipa": "ɪnˈdjʊə.rəns",
+   "vi": "Sự bền đỗ, kiên trì",
+   "ex": "Run with endurance the race set before us."
+  },
+  {
+   "word": "legacy",
+   "pos": "n",
+   "ipa": "ˈleɡ.ə.si",
+   "vi": "Di sản",
+   "ex": "Every generation inherits a legacy it did not choose."
+  },
+  {
+   "word": "trajectory",
+   "pos": "n",
+   "ipa": "trəˈdʒek.tər.i",
+   "vi": "Quỹ đạo, hướng phát triển",
+   "ex": "Trace the trajectory, not only the turning points."
+  }
+ ],
+ "grammar": [
+  {
+   "title": "Summary and synthesis: reporting verbs, paraphrase, and sequencing eras",
+   "explain": "Summarising history well is a grammatical discipline. Reporting verbs carry your judgement of a source: to say that Athanasius 'argued' is neutral, that he 'insisted' adds pressure, that he 'contended' adds combat, and that he 'admitted' would be a slander. Choose the verb that matches the evidence, because your listener will absorb the judgement without noticing it.\n\nParaphrase is the second discipline: restating a claim in your own syntax proves you have understood it, where quotation can hide incomprehension. A student who can paraphrase the Nicene confession — that the Son is of one being with the Father, not a lesser god — owns it in a way the mere reciter does not.\n\nSequencing eras requires the past perfect. By the time Constantine legalised the church, generations of martyrs had already witnessed with their blood. The past perfect places one past behind another, letting a single sentence hold two centuries in correct relation. Synthesis then binds the summary together: although the forms changed, the same confession travelled — through councils, monasteries, reformations and revivals — to a church now centred in the global South.\n\nTóm tắt tiếng Việt: động từ tường thuật mang phán đoán của người viết, paraphrase chứng tỏ đã hiểu, và quá khứ hoàn thành xếp các thời kỳ đúng thứ tự trong một câu.",
+   "examples": [
+    "Athanasius contended that the Son is truly God, not a lesser being.",
+    "By the time the church was legalised, martyrs had already witnessed for generations.",
+    "The council confessed what the church had always believed.",
+    "Although the forms changed, the same confession travelled.",
+    "Historians argue that monasticism preserved learning through dark centuries.",
+    "She paraphrased the creed before she memorised it."
+   ]
+  }
+ ],
+ "listening": {
+  "audio": "/tai-lieu/kc2/audio/kc2-lesson-07-listening.mp3",
+  "duration_secs": 150,
+  "words": 387,
+  "script": "/tai-lieu/kc2/scripts/kc2-lesson-07-listening-script.txt"
+ },
+ "reading_passage": "The church began as a frightened company in an upper room and within three centuries had become, to the astonishment of its persecutors, the favoured religion of the Roman Empire. That trajectory — from catacombs to cathedral — contains the whole drama of church history in miniature: growth through witness, definition through controversy, danger through success. The apostolic age spread the gospel along trade routes and through households, carried by merchants, slaves and tentmakers as much as by apostles. Persecution, intended to extinguish the movement, scattered it like seed. When the persecutions finally ended and emperors began to favour the church, a new question replaced the old one: not whether Christians would survive, but whether they would remain recognisably Christian now that survival was easy.\n\nThe centuries of the councils answered that question at the level of confession. Faced with teachings that made Christ a lesser god or a merely inspired man, the church learned to say precisely what it had always believed, and the creeds of Nicaea and Chalcedon remain the grammar of orthodoxy. Heresy, in this sense, performed an unintended service: it forced precision. Meanwhile monasticism preserved learning, prayer and mission through the collapse of the western empire, carrying books and the gospel to peoples the legions had never reached. The medieval church that emerged was at once a guardian of civilisation and, in its wealth and power, increasingly a stranger to the poverty of its founder — a tension that would eventually tear it apart.\n\nThe schism between East and West in 1054 and the Reformation five centuries later each claimed, in different ways, to recover a faith obscured. The Reformers' recovery of justification by faith alone and the authority of Scripture reshaped half of Europe and, through printing, made the Bible a book ordinary people could own. Revivals in the eighteenth century and the missionary movement that followed carried the gospel to every continent, often in the baggage of empire and sometimes in defiance of it. By the twentieth century the map had inverted: the church declined in its old European heartlands and grew explosively in Africa, Asia and Latin America, so that the typical Christian today is a woman in the global South.\n\nTo summarise this story in English is to practise a double honesty. The first is factual: eras must be sequenced correctly, claims paraphrased fairly, and reporting verbs chosen without smuggled judgement. The second is theological: the story is neither a triumphal march nor a decline from a golden age, but the record of a confession travelling through cultures, preserved by martyrs and monks, distorted by power, recovered by reformers, and now confessed in more languages than at any point in history. Hebrews calls the earlier generations a cloud of witnesses. Church history, rightly told, makes that cloud visible — and sends the present generation back to its own race with endurance.",
+ "reading_comprehension": [
+  {
+   "q": "What new question replaced persecution when emperors favoured the church?",
+   "a": "Not whether Christians would survive, but whether they would remain recognisably Christian now that survival was easy."
+  },
+  {
+   "q": "What unintended service did heresy perform?",
+   "a": "It forced the church to say precisely what it had always believed, producing the creeds that remain the grammar of orthodoxy."
+  },
+  {
+   "q": "What tension in the medieval church eventually tore it apart?",
+   "a": "It was at once guardian of civilisation and, in wealth and power, increasingly a stranger to the poverty of its founder."
+  },
+  {
+   "q": "How had the map of world Christianity inverted by the twentieth century?",
+   "a": "Decline in old European heartlands and explosive growth in Africa, Asia and Latin America, centring the church in the global South."
+  },
+  {
+   "q": "What double honesty does summarising church history require?",
+   "a": "Factual honesty — correct sequencing, fair paraphrase, unloaded reporting verbs — and theological honesty: neither triumphal march nor decline from a golden age."
+  }
+ ],
+ "listening_questions": [
+  {
+   "q": "What is the Friend preparing, and for whom?",
+   "a": "A twenty-minute church-history talk in English for university students."
+  },
+  {
+   "q": "How does she summarise the first three centuries in one sentence?",
+   "a": "From catacombs to cathedral: growth through witness, definition through controversy, danger through success."
+  },
+  {
+   "q": "Which reporting verb does the Narrator warn her about, and why?",
+   "a": "'Admitted' — it would smuggle in the judgement that Athanasius conceded a fault, when he contended for the faith."
+  },
+  {
+   "q": "What past-perfect sentence does she practise?",
+   "a": "'By the time Constantine legalised the church, generations of martyrs had already witnessed with their blood.'"
+  },
+  {
+   "q": "How does she paraphrase the Nicene confession?",
+   "a": "The Son is of one being with the Father, truly God, not a lesser being."
+  },
+  {
+   "q": "How does the conversation end?",
+   "a": "She decides to end with the cloud of witnesses and send students back to their own race with endurance."
+  }
+ ],
+ "exercises": [
+  {
+   "title": "Exercise 1: Reporting Verbs",
+   "instruction": "Choose the reporting verb that matches the evidence, and explain the judgement each rejected verb would smuggle in.",
+   "items": 6
+  },
+  {
+   "title": "Exercise 2: Sequencing Eras",
+   "instruction": "Combine each pair of events into one sentence using the past perfect.",
+   "items": 6
+  },
+  {
+   "title": "Exercise 3: Paraphrase",
+   "instruction": "Paraphrase each confession or claim in your own syntax without losing precision.",
+   "items": 6
+  },
+  {
+   "title": "Exercise 4: Vocabulary in Context",
+   "instruction": "Complete the era summaries with vocabulary from Section 3.",
+   "items": 8
+  },
+  {
+   "title": "Exercise 5: Listening Comprehension",
+   "instruction": "Listen to the audio (kc2-lesson-07-listening.mp3) twice. Then answer the questions.",
+   "items": 6
+  },
+  {
+   "title": "Exercise 6: Translation Lab (Vietnamese to English)",
+   "instruction": "Translate the historical summaries, keeping eras in correct sequence.",
+   "items": 4
+  }
+ ],
+ "speaking_task": "History talk (5 minutes): Summarise one era of church history for university students — one-sentence summary first, then synthesis with what came before and after. Use at least 6 vocabulary words from Section 3 and two past-perfect sequencing sentences.",
+ "writing_task": "Write a synthesis essay (220-260 words) titled 'From Catacombs to the Global South'. Sequence at least four eras correctly and choose reporting verbs deliberately. Use at least 8 vocabulary words from Section 3.",
+ "homework": {
+  "written": [
+   "A. Summarise each of the four eras in the reading in one sentence of your own.",
+   "B. Write 6 past-perfect sentences sequencing real events in church history.",
+   "C. Paraphrase the first article of a creed you know, then compare your version with the original for precision."
+  ],
+  "listening": "Listen to the audio again. Write down the Friend's one-sentence summary of the first three centuries and her past-perfect sentence exactly.",
+  "memory_verse": "Therefore, since we are surrounded by so great a cloud of witnesses, let us also lay aside every weight, and sin which clings so closely, and let us run with endurance the race that is set before us, — Hebrews 12:1 (ESV)",
+  "memory_verse_vi": ""
+ }
+}

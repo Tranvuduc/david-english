@@ -15,9 +15,12 @@
 
   var SITE = 'https://david-english-5w4.pages.dev';
   var LIMIT = 'Chứng chỉ hoàn thành khóa học trên David English — không phải chứng chỉ chính thức của Cambridge, ETS hay Pearson.';
-  /* B1/B2: {anyOf: [[Kingdom...], [tổng quát...]]} — đủ một trong hai lộ trình. */
+  /* Mọi cấp A1–C2: {anyOf: [[lộ trình 1], [lộ trình 2]]} + LEVEL_TRACKS.
+     Chứng chỉ: đủ bài một lộ trình + bài kiểm tra cuối cấp của chính lộ
+     trình đó đạt 12/15 (tổng quát: de-quiz-v1[level]; Kingdom:
+     de-quiz-v1['k' + level]). */
   var LEVEL_LESSONS = {
-    a1: [
+    a1: { anyOf: [[
       '/hoc/a1/chao-hoi-gioi-thieu.html',
       '/hoc/a1/so-dem-ngay-gio.html',
       '/hoc/a1/gia-dinh-cua-toi.html',
@@ -28,8 +31,19 @@
       '/hoc/a1/hanh-dong-dang-dien-ra.html',
       '/hoc/a1/thoi-quen-hang-ngay.html',
       '/hoc/a1/cong-viec-va-nghe-nghiep.html',
-    ],
-    a2: [
+    ], [
+      '/hoc/kingdom-a1/ka1-lesson-01-god-creates-the-world.html',
+      '/hoc/kingdom-a1/ka1-lesson-02-adam-and-eve-in-the-garden.html',
+      '/hoc/kingdom-a1/ka1-lesson-03-noah-and-the-big-boat.html',
+      '/hoc/kingdom-a1/ka1-lesson-04-abraham-trusts-god.html',
+      '/hoc/kingdom-a1/ka1-lesson-05-joseph-and-his-brothers.html',
+      '/hoc/kingdom-a1/ka1-lesson-06-moses-and-the-burning-bush.html',
+      '/hoc/kingdom-a1/ka1-lesson-07-god-gives-the-ten-words.html',
+      '/hoc/kingdom-a1/ka1-lesson-08-ruth-stays-with-naomi.html',
+      '/hoc/kingdom-a1/ka1-lesson-09-a-baby-in-bethlehem.html',
+      '/hoc/kingdom-a1/ka1-lesson-10-jesus-calls-his-friends.html',
+    ]] },
+    a2: { anyOf: [[
       '/hoc/a2/everyday-english.html',
       '/hoc/a2/mua-sam-hoi-gia.html',
       '/hoc/a2/du-lich-va-ky-nghi.html',
@@ -40,7 +54,18 @@
       '/hoc/a2/ke-hoach-tuong-lai.html',
       '/hoc/a2/trai-nghiem-da-tung.html',
       '/hoc/a2/luat-le-va-loi-khuyen.html',
-    ],
+    ], [
+      '/hoc/kingdom-a2/ka2-lesson-01-daniel-in-babylon.html',
+      '/hoc/kingdom-a2/ka2-lesson-02-esther-saves-her-people.html',
+      '/hoc/kingdom-a2/ka2-lesson-03-jonah-runs-away.html',
+      '/hoc/kingdom-a2/ka2-lesson-04-jesus-heals-a-blind-man.html',
+      '/hoc/kingdom-a2/ka2-lesson-05-the-good-samaritan.html',
+      '/hoc/kingdom-a2/ka2-lesson-06-jesus-feeds-five-thousand.html',
+      '/hoc/kingdom-a2/ka2-lesson-07-zacchaeus-changes.html',
+      '/hoc/kingdom-a2/ka2-lesson-08-jesus-walks-on-water.html',
+      '/hoc/kingdom-a2/ka2-lesson-09-the-empty-tomb.html',
+      '/hoc/kingdom-a2/ka2-lesson-10-the-church-begins.html',
+    ]] },
     b1: { anyOf: [[
       '/hoc/b1/b1-lesson-01-sermon-on-the-mount.html',
       '/hoc/b1/b1-lesson-02-life-of-david.html',
@@ -81,7 +106,7 @@
       '/hoc/b2-tong-quat/kinh-doanh-va-khoi-nghiep.html',
       '/hoc/b2-tong-quat/on-tap-thuyet-trinh-b2.html',
     ]] },
-    c1: [
+    c1: { anyOf: [[
       '/hoc/c1/dam-phan-trong-cong-viec.html',
       '/hoc/c1/dan-dat-cuoc-hop.html',
       '/hoc/c1/doc-so-lieu-va-xu-huong.html',
@@ -89,9 +114,18 @@
       '/hoc/c1/thay-doi-trong-cong-ty.html',
       '/hoc/c1/van-hoa-va-truyen-thong.html',
       '/hoc/c1/tien-bac-va-tuong-lai.html',
-      '/hoc/c1/on-tap-thuyet-trinh-cuoi-cap.html'
-    ],
-    c2: [
+      '/hoc/c1/on-tap-thuyet-trinh-cuoi-cap.html',
+    ], [
+      '/hoc/kingdom-c1/kc1-lesson-01-the-gospel-of-the-kingdom.html',
+      '/hoc/kingdom-c1/kc1-lesson-02-covenant-and-promise.html',
+      '/hoc/kingdom-c1/kc1-lesson-03-the-cross-and-resurrection.html',
+      '/hoc/kingdom-c1/kc1-lesson-04-the-holy-spirit-and-sanctification.html',
+      '/hoc/kingdom-c1/kc1-lesson-05-reading-the-psalms-well.html',
+      '/hoc/kingdom-c1/kc1-lesson-06-faith-and-works.html',
+      '/hoc/kingdom-c1/kc1-lesson-07-the-church-and-culture.html',
+      '/hoc/kingdom-c1/kc1-lesson-08-hope-and-new-creation.html',
+    ]] },
+    c2: { anyOf: [[
       '/hoc/c2/viet-hoc-thuat-chinh-xac.html',
       '/hoc/c2/tranh-luan-tinh-te.html',
       '/hoc/c2/hai-huoc-cham-biem-va-ham-y.html',
@@ -99,8 +133,25 @@
       '/hoc/c2/dam-phan-cap-cao.html',
       '/hoc/c2/dien-thuyet-truoc-dam-dong.html',
       '/hoc/c2/van-ban-phuc-tap.html',
-      '/hoc/c2/on-tap-bai-noi-cuoi-cap.html'
-    ]
+      '/hoc/c2/on-tap-bai-noi-cuoi-cap.html',
+    ], [
+      '/hoc/kingdom-c2/kc2-lesson-01-translating-the-bible-precisely.html',
+      '/hoc/kingdom-c2/kc2-lesson-02-apologetics-with-gentleness.html',
+      '/hoc/kingdom-c2/kc2-lesson-03-preaching-expository-sermons.html',
+      '/hoc/kingdom-c2/kc2-lesson-04-theology-of-suffering-revisited.html',
+      '/hoc/kingdom-c2/kc2-lesson-05-ethics-in-a-plural-age.html',
+      '/hoc/kingdom-c2/kc2-lesson-06-poetry-and-prophecy.html',
+      '/hoc/kingdom-c2/kc2-lesson-07-church-history-in-english.html',
+      '/hoc/kingdom-c2/kc2-lesson-08-capstone-teaching-the-faith.html',
+    ]] }
+  };
+  var LEVEL_TRACKS = {
+    a1: ['general', 'kingdom'],
+    a2: ['general', 'kingdom'],
+    b1: ['kingdom', 'general'],
+    b2: ['kingdom', 'general'],
+    c1: ['general', 'kingdom'],
+    c2: ['general', 'kingdom']
   };
   var LEVEL_NAMES = { a1: 'A1 — Khởi đầu', a2: 'A2 — Sơ cấp', b1: 'B1 — Trung cấp', b2: 'B2 — Trung cao cấp', c1: 'C1 — Nâng cao', c2: 'C2 — Thành thạo' };
   var LEVEL_SUB = { a1: 'Beginner · CEFR A1', a2: 'Elementary · CEFR A2', b1: 'Intermediate · CEFR B1', b2: 'Upper-Intermediate · CEFR B2', c1: 'Advanced · CEFR C1', c2: 'Proficiency · CEFR C2' };
@@ -142,7 +193,10 @@
       + '<p class="label">Đã hoàn thành trình độ</p>'
       + '<p class="level"><b>' + esc(levelName) + '</b> '
       + '<span class="level-sub">(' + esc(sub) + ')</span></p>'
-      + '<p class="desc">Hoàn thành chương trình ' + esc(rec.level.toUpperCase()) + ' (một lộ trình đầy đủ) và bài kiểm tra cuối cấp (đạt '
+      + '<p class="desc">Hoàn thành chương trình ' + esc(rec.level.toUpperCase())
+      + (rec.track === 'kingdom' ? ' — lộ trình Kingdom English'
+         : rec.track === 'general' ? ' — lộ trình tổng quát (General English)' : ' (một lộ trình đầy đủ)')
+      + ' và bài kiểm tra cuối cấp (đạt '
       + esc(rec.score) + '/' + esc(rec.total) + ' — '
       + Math.round(rec.score / rec.total * 100)
       + '%), theo chương trình tiếng Anh miễn phí của David English, giải thích bằng tiếng Việt.</p>'
@@ -164,44 +218,74 @@
     box.className = isError ? 'status-box status-error' : 'status-box';
   }
 
+  function trackQuiz(level, track) {
+    var all = loadJSON('de-quiz-v1');
+    return track === 'kingdom' ? all['k' + level] : all[level];
+  }
+  function quizPassed(quiz) {
+    return !!(quiz && typeof quiz.score === 'number'
+      && quiz.score >= 12 && quiz.total === 15);
+  }
+  /* Lộ trình đủ điều kiện đầu tiên (tổng quát trước, rồi Kingdom), hoặc null. */
+  function eligiblePath(level) {
+    var done = loadJSON('de-progress-v1').done || [];
+    var spec = LEVEL_LESSONS[level];
+    if (!spec) { return null; }
+    var order = ['general', 'kingdom'];
+    for (var i = 0; i < order.length; i++) {
+      var track = order[i];
+      var lessons = spec.anyOf[LEVEL_TRACKS[level].indexOf(track)];
+      var quiz = trackQuiz(level, track);
+      if (lessons.every(function (x) { return done.indexOf(x) !== -1; })
+          && quizPassed(quiz)) {
+        return { track: track, quiz: quiz };
+      }
+    }
+    return null;
+  }
+
   function checklistHTML(level) {
     var done = loadJSON('de-progress-v1').done || [];
-    var quiz = loadJSON('de-quiz-v1')[level];
-    var spec = LEVEL_LESSONS[level] || [];
-    var sets = Array.isArray(spec) ? [spec] : spec.anyOf;
-    var labels = sets.length > 1
-      ? ['Kingdom English ' + level.toUpperCase() + ' (chuyên đề)',
-         level.toUpperCase() + ' tổng quát (General English)']
-      : [level.toUpperCase()];
-    var sections = sets.map(function (lessons, si) {
-      var doneCount = lessons.filter(function (p) { return done.indexOf(p) !== -1; }).length;
-      var items = lessons.map(function (p, i) {
-        var ok = done.indexOf(p) !== -1;
-        return '<li>' + (ok ? '✓ ' : '○ ') + '<a href="' + p + '">Bài ' + (i + 1) + '</a>'
+    var spec = LEVEL_LESSONS[level] || { anyOf: [] };
+    var sections = spec.anyOf.map(function (lessons, si) {
+      var track = LEVEL_TRACKS[level][si];
+      var label = track === 'kingdom'
+        ? 'Kingdom English ' + level.toUpperCase() + ' (chuyên đề)'
+        : level.toUpperCase() + ' tổng quát (General English)';
+      var doneCount = lessons.filter(function (x) { return done.indexOf(x) !== -1; }).length;
+      var items = lessons.map(function (x, i) {
+        var ok = done.indexOf(x) !== -1;
+        return '<li>' + (ok ? '✓ ' : '○ ') + '<a href="' + x + '">Bài ' + (i + 1) + '</a>'
           + (ok ? ' — đã học xong' : ' — chưa đánh dấu xong') + '</li>';
       }).join('');
-      return '<h3>Lộ trình ' + labels[si] + ': ' + doneCount + '/' + lessons.length + ' bài'
-        + (doneCount === lessons.length ? ' — đủ ✓' : '') + '</h3>'
-        + '<ul class="check-list">' + items + '</ul>';
+      var quiz = trackQuiz(level, track);
+      var quizHref = track === 'kingdom'
+        ? '/hoc/kingdom-' + level + '/kiem-tra-cuoi-cap.html'
+        : '/hoc/' + level + '/kiem-tra-cuoi-cap.html';
+      var quizName = track === 'kingdom'
+        ? 'Bài kiểm tra cuối cấp Kingdom English ' + level.toUpperCase()
+        : 'Bài kiểm tra cuối cấp ' + level.toUpperCase() + ' tổng quát';
+      var quizLine;
+      if (quiz && typeof quiz.score === 'number') {
+        var passed = quizPassed(quiz);
+        quizLine = '<li>' + (passed ? '✓ ' : '○ ') + quizName + ': '
+          + quiz.score + '/' + quiz.total
+          + (passed ? ' — đạt (cần 12/15)' : ' — chưa đạt, cần 12/15 trở lên')
+          + ' <a href="' + quizHref + '">Làm lại →</a></li>';
+      } else {
+        quizLine = '<li>○ ' + quizName + ': chưa làm '
+          + '<a href="' + quizHref + '">Làm bài →</a></li>';
+      }
+      var complete = doneCount === lessons.length && quizPassed(quiz);
+      return '<h3>Lộ trình ' + label + ': ' + doneCount + '/' + lessons.length + ' bài'
+        + (complete ? ' — đủ điều kiện ✓' : '') + '</h3>'
+        + '<ul class="check-list">' + items + quizLine + '</ul>';
     }).join('');
-    var quizLine;
-    if (quiz && typeof quiz.score === 'number') {
-      var passed = quiz.score >= 12 && quiz.total === 15;
-      quizLine = '<li>' + (passed ? '✓ ' : '○ ')
-        + 'Bài kiểm tra cuối cấp: ' + quiz.score + '/' + quiz.total
-        + (passed ? ' — đạt (cần 12/15)' : ' — chưa đạt, cần 12/15 trở lên')
-        + ' <a href="/hoc/' + level + '/kiem-tra-cuoi-cap.html">Làm lại →</a></li>';
-    } else {
-      quizLine = '<li>○ Bài kiểm tra cuối cấp: chưa làm '
-        + '<a href="/hoc/' + level + '/kiem-tra-cuoi-cap.html">Làm bài →</a></li>';
-    }
-    var intro = sets.length > 1
-      ? '<p>Học đủ <strong>một trong hai lộ trình</strong> ' + level.toUpperCase()
-        + ' (Kingdom English hoặc ' + level.toUpperCase() + ' tổng quát) + bài kiểm tra cuối cấp '
-        + level.toUpperCase() + ' tổng quát đạt 12/15.</p>'
-      : '';
+    var intro = '<p>Học đủ <strong>một trong hai lộ trình</strong> ' + level.toUpperCase()
+      + ' (tổng quát hoặc Kingdom English) + bài kiểm tra cuối cấp '
+      + '<strong>của chính lộ trình đó</strong> đạt 12/15. Hai lộ trình không cộng dồn với nhau.</p>';
     return '<h2>Điều kiện nhận chứng chỉ ' + level.toUpperCase() + '</h2>' + intro
-      + sections + '<ul class="check-list">' + quizLine + '</ul>'
+      + sections
       + '<p>Tiến độ lưu trên trình duyệt của bạn — học trên máy '
       + 'khác thì đánh dấu lại trên máy đó.</p>';
   }
@@ -209,6 +293,8 @@
   function renderChecklist(level) {
     var box = $('cert-checklist');
     if (box) { box.innerHTML = checklistHTML(level); }
+    var btn = document.querySelector('#cert-form button[type="submit"]');
+    if (btn) { btn.disabled = !eligiblePath(level); }
   }
 
   function verifyMode(code) {
@@ -258,14 +344,21 @@
         showStatus('<p><strong>Email chưa đúng định dạng.</strong></p>', true);
         return;
       }
+      var path = eligiblePath(lv);
+      if (!path) {
+        showStatus('<p><strong>Chưa đủ điều kiện.</strong> Hãy học đủ một lộ trình '
+          + lv.toUpperCase() + ' (tổng quát hoặc Kingdom English) và đạt bài kiểm tra '
+          + 'cuối cấp của chính lộ trình đó 12/15 trở lên — xem danh sách ở trên.</p>', true);
+        return;
+      }
       showStatus('<p>Đang cấp chứng chỉ…</p>', false);
       var done = loadJSON('de-progress-v1').done || [];
-      var quiz = loadJSON('de-quiz-v1')[lv] || {};
+      var quiz = path.quiz;
       fetch('/api/certificate', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({
-          name: name, email: email, level: lv,
+          name: name, email: email, level: lv, track: path.track,
           lessonsDone: done, quiz: { score: quiz.score, total: quiz.total }
         })
       })
@@ -279,7 +372,7 @@
           }
           var rec = {
             code: d.code, name: name, level: lv,
-            levelName: LEVEL_NAMES[lv],
+            levelName: LEVEL_NAMES[lv], track: path.track,
             score: quiz.score, total: quiz.total,
             date: d.issuedDate || new Date().toISOString().slice(0, 10)
           };

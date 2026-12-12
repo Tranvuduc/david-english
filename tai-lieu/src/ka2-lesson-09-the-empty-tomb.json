@@ -1,0 +1,234 @@
+{
+ "slug": "ka2-lesson-09-the-empty-tomb",
+ "level": "A2",
+ "lesson_no": 9,
+ "title": "Bài 9: Ngôi mộ trống",
+ "title_en": "The Empty Tomb",
+ "subtitle": "Bài 9 — Kingdom English A2: The Empty Tomb — John 20 · Ngữ pháp: Past simple irregular verbs review: went, saw, ran, came, told",
+ "scripture": "John 20",
+ "grammar_topic": "Past simple irregular verbs review: went, saw, ran, came, told",
+ "pronunciation": "Irregular past forms: went, saw, ran, came — clear final sounds",
+ "pronunciation_detail": "Động từ bất quy tắc không có đuôi -ed, nên âm cuối rất quan trọng: went /went/, saw /sɔː/, ran /ræn/, came /keɪm/, told /təʊld/, found /faʊnd/. Người Việt thường bỏ âm /t/, /d/ cuối, khiến went nghe như when.\n\nLuyện đọc: Mary went to the tomb. She saw the stone. Peter ran quickly. Jesus came and stood there. Đọc chậm, giữ âm cuối rõ ràng, rồi đọc tự nhiên.",
+ "objectives": [
+  "Ôn và dùng đúng các động từ bất quy tắc thường gặp: go-went, see-saw, run-ran, come-came, tell-told.",
+  "Đọc rõ âm cuối trong went, told, found.",
+  "Đọc và hiểu câu chuyện ngôi mộ trống trong Giăng 20."
+ ],
+ "vocabulary": [
+  {
+   "word": "tomb",
+   "pos": "noun",
+   "ipa": "tuːm",
+   "vi": "ngôi mộ",
+   "ex": "Mary went to the tomb early."
+  },
+  {
+   "word": "stone",
+   "pos": "noun",
+   "ipa": "stəʊn",
+   "vi": "hòn đá",
+   "ex": "The stone was moved away."
+  },
+  {
+   "word": "empty",
+   "pos": "adj",
+   "ipa": "ˈempt.i",
+   "vi": "trống, trống rỗng",
+   "ex": "The tomb was empty."
+  },
+  {
+   "word": "early",
+   "pos": "adv",
+   "ipa": "ˈɜː.li",
+   "vi": "sớm",
+   "ex": "She came early in the morning."
+  },
+  {
+   "word": "dark",
+   "pos": "adj",
+   "ipa": "dɑːk",
+   "vi": "tối",
+   "ex": "It was still dark."
+  },
+  {
+   "word": "run",
+   "pos": "verb",
+   "ipa": "rʌn",
+   "vi": "chạy (ran)",
+   "ex": "Mary ran to tell the disciples."
+  },
+  {
+   "word": "cloth",
+   "pos": "noun",
+   "ipa": "klɒθ",
+   "vi": "vải, khăn vải liệm",
+   "ex": "They saw the linen cloths."
+  },
+  {
+   "word": "angel",
+   "pos": "noun",
+   "ipa": "ˈeɪn.dʒəl",
+   "vi": "thiên sứ",
+   "ex": "Two angels sat in the tomb."
+  },
+  {
+   "word": "cry",
+   "pos": "verb",
+   "ipa": "kraɪ",
+   "vi": "khóc",
+   "ex": "Mary stood outside and cried."
+  },
+  {
+   "word": "gardener",
+   "pos": "noun",
+   "ipa": "ˈɡɑː.dən.ər",
+   "vi": "người làm vườn",
+   "ex": "She thought Jesus was the gardener."
+  },
+  {
+   "word": "name",
+   "pos": "noun",
+   "ipa": "neɪm",
+   "vi": "tên",
+   "ex": "Jesus called her name, Mary."
+  },
+  {
+   "word": "teacher",
+   "pos": "noun",
+   "ipa": "ˈtiː.tʃər",
+   "vi": "thầy, giáo sư (Rabboni)",
+   "ex": "She said, Rabboni, which means Teacher."
+  },
+  {
+   "word": "alive",
+   "pos": "adj",
+   "ipa": "əˈlaɪv",
+   "vi": "sống, còn sống",
+   "ex": "Jesus is alive!"
+  },
+  {
+   "word": "peace",
+   "pos": "noun",
+   "ipa": "piːs",
+   "vi": "bình an",
+   "ex": "Peace be with you."
+  },
+  {
+   "word": "doubt",
+   "pos": "verb",
+   "ipa": "daʊt",
+   "vi": "nghi ngờ",
+   "ex": "Thomas doubted at first."
+  },
+  {
+   "word": "believe",
+   "pos": "verb",
+   "ipa": "bɪˈliːv",
+   "vi": "tin",
+   "ex": "Blessed are those who believe."
+  }
+ ],
+ "grammar": [
+  {
+   "title": "Ôn tập động từ bất quy tắc past simple",
+   "explain": "Nhiều động từ quan trọng nhất trong tiếng Anh là bất quy tắc. Hãy học theo nhóm và dùng trong câu chuyện: go-went, come-came, see-saw, run-ran, tell-told, say-said, find-found, take-took, give-gave, stand-stood, hear-heard, think-thought.\n\nCâu phủ định và câu hỏi vẫn dùng did + nguyên mẫu: Mary did not see Jesus at first. Did Peter run to the tomb? Sau did, không dùng dạng quá khứ: Did she go? (không nói Did she went?).\n\nMẹo học: viết mỗi động từ trong một câu ngắn về câu chuyện: Mary went early. She saw the stone. She ran to Peter. Peter came quickly. Jesus told her, Go and tell my brothers.",
+   "examples": [
+    "Mary went to the tomb early.",
+    "She saw that the stone was moved.",
+    "Peter and John ran to the tomb.",
+    "Jesus came and stood among them."
+   ]
+  }
+ ],
+ "listening": {
+  "audio": "/tai-lieu/ka2/audio/ka2-lesson-09-listening.mp3",
+  "duration_secs": 82,
+  "words": 232,
+  "script": "/tai-lieu/ka2/scripts/ka2-lesson-09-listening-script.txt"
+ },
+ "reading_passage": "Early on Sunday morning, while it was still dark, Mary Magdalene went to the tomb. She saw that the stone was moved away from the entrance. The tomb was empty! Mary ran to Simon Peter and John and told them, \"They have taken the Lord out of the tomb, and we do not know where they put him.\"\n\nPeter and John ran to the tomb. John arrived first and looked in. He saw the linen cloths, but he did not go in. Then Peter came and went inside. He saw the cloths and the cloth that was on Jesus' head, folded by itself. Then John also went in. He saw and believed. The disciples went back home.\n\nBut Mary stood outside the tomb and cried. She looked in and saw two angels in white. They asked, \"Woman, why are you crying?\" She said, \"They have taken my Lord away.\" Then she turned and saw Jesus standing there, but she thought he was the gardener.\n\nJesus said to her, \"Mary.\" She turned and cried, \"Rabboni!\" which means Teacher. Jesus told her, \"Go to my brothers and tell them: I am going up to my Father and your Father.\" Mary went and told the disciples, \"I have seen the Lord!\" That evening, Jesus came and stood among them and said, \"Peace be with you.\" Jesus is alive, and the empty tomb changed the world forever.",
+ "reading_comprehension": [
+  {
+   "q": "1. What did Mary see at the tomb?",
+   "a": "The stone was moved away and the tomb was empty."
+  },
+  {
+   "q": "2. Who ran to the tomb with Peter?",
+   "a": "John."
+  },
+  {
+   "q": "3. Who did Mary think Jesus was at first?",
+   "a": "The gardener."
+  },
+  {
+   "q": "4. What did Mary tell the disciples?",
+   "a": "\"I have seen the Lord!\""
+  }
+ ],
+ "listening_questions": [
+  {
+   "q": "1. When did Mary go to the tomb?",
+   "a": "Early on Sunday morning, while it was still dark."
+  },
+  {
+   "q": "2. What did Mary tell Peter and John?",
+   "a": "That the Lord was taken out of the tomb."
+  },
+  {
+   "q": "3. Who arrived at the tomb first?",
+   "a": "John."
+  },
+  {
+   "q": "4. What did Peter see inside?",
+   "a": "The linen cloths and the head cloth folded by itself."
+  },
+  {
+   "q": "5. How did Mary know it was Jesus?",
+   "a": "He called her name, \"Mary.\""
+  }
+ ],
+ "exercises": [
+  {
+   "title": "Exercise 1: Pronunciation — Final Sounds",
+   "instruction": "Đọc to, giữ âm cuối rõ: went, told, found, stood, heard, thought.",
+   "items": 6
+  },
+  {
+   "title": "Exercise 2: Irregular Verbs Review",
+   "instruction": "Viết dạng quá khứ: go, come, see, run, tell, say, find, take, stand, think.",
+   "items": 10
+  },
+  {
+   "title": "Exercise 3: Story Sentences",
+   "instruction": "Hoàn thành câu chuyện với dạng quá khứ đúng: Mary ___ (go) early. She ___ (see) the stone. She ___ (run) to Peter.",
+   "items": 6
+  },
+  {
+   "title": "Exercise 4: Vocabulary Matching",
+   "instruction": "Nối mỗi từ với nghĩa đúng: tomb, stone, empty, angel, gardener, alive.",
+   "items": 6
+  },
+  {
+   "title": "Exercise 5: Listening Comprehension",
+   "instruction": "Nghe audio (ka2-lesson-09-listening.mp3) hai lần, rồi trả lời các câu hỏi nghe hiểu.",
+   "items": 5
+  },
+  {
+   "title": "Exercise 6: Translation Lab (Vietnamese to English)",
+   "instruction": "Dịch sang tiếng Anh: (1) Ma-ri đi đến ngôi mộ sớm. (2) Bà thấy hòn đá đã bị dời đi. (3) Chúa Giê-xu đang sống!",
+   "items": 3
+  }
+ ],
+ "speaking_task": "Làm việc theo cặp. Kể lại câu chuyện ngôi mộ trống trong 8 câu, dùng ít nhất 6 động từ bất quy tắc. Sau đó thảo luận: Why is the empty tomb important?",
+ "writing_task": "Viết 60-80 từ: \"Good News.\" Viết về một tin tốt bạn đã nhận được. Ai đã nói cho bạn? Bạn đã làm gì? Dùng ít nhất 5 động từ bất quy tắc.",
+ "homework": {
+  "written": [
+   "Viết 6 câu về ngày hôm qua dùng động từ bất quy tắc: went, saw, came, told, found, took.",
+   "Viết 3 câu dùng 3 từ vựng khác nhau của bài (tomb, empty, angel, alive, peace, believe).",
+   "Học thuộc bảng động từ bất quy tắc của bài và tự kiểm tra bằng cách viết lại."
+  ],
+  "listening": "Nghe lại audio. Viết xuống năm động từ bất quy tắc mà bạn nghe được.",
+  "memory_verse": "Blessed are those who have not seen and yet have believed. - John 20:29 (ESV)",
+  "memory_verse_vi": ""
+ }
+}

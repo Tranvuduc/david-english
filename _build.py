@@ -798,7 +798,12 @@ def _hw_list(items):
     return out
 
 
-def b1_lesson_body(d, prev_lesson, next_lesson):
+def b1_lesson_body(d, prev_lesson, next_lesson,
+                   hub_path="/trinh-do/b1.html", hub_label="B1",
+                   prev_default_html='<a href="/hoc/a2/thoi-tiet-va-mua.html">← Ôn lại A2: Thời tiết và mùa</a>',
+                   next_default_html='<a href="/trinh-do/b2.html">Lên trình độ B2 →</a>',
+                   voices="Casper (người dẫn) và Aria (đối thoại)",
+                   pdf_label="Tải PDF bài học (miễn phí, 9 trang)"):
     vocab_rows = "".join(
         f"<tr><td><strong>{_esc(v['word'])}</strong></td>"
         f"<td>{_esc(v.get('pos', ''))}</td>"
@@ -874,10 +879,9 @@ def b1_lesson_body(d, prev_lesson, next_lesson):
     n_lq = len(d.get("listening_questions", []))
     if n_lq:
         listen_sub = (f"Nghe toàn bộ bài, rồi trả lời {n_lq} câu hỏi bên dưới. "
-                      "Giọng đọc: Casper (người dẫn) và Aria (đối thoại).")
+                      f"Giọng đọc: {voices}.")
     else:
-        listen_sub = ("Nghe toàn bộ bài. Giọng đọc: Casper (người dẫn) "
-                      "và Aria (đối thoại).")
+        listen_sub = f"Nghe toàn bộ bài. Giọng đọc: {voices}."
     pron_paras = "".join(
         f"<p>{_esc(p)}</p>\n" for p in _paras(d.get("pronunciation_detail", "")))
     if not pron_paras:
@@ -887,12 +891,12 @@ def b1_lesson_body(d, prev_lesson, next_lesson):
     if prev_lesson:
         nav.append(f"<a href=\"{prev_lesson['_path']}\">← {prev_lesson['title']}</a>")
     else:
-        nav.append("<a href=\"/hoc/a2/thoi-tiet-va-mua.html\">← Ôn lại A2: Thời tiết và mùa</a>")
+        nav.append(prev_default_html)
     if next_lesson:
         nav.append(f"<a href=\"{next_lesson['_path']}\">{next_lesson['title']} →</a>")
     else:
-        nav.append("<a href=\"/trinh-do/b2.html\">Lên trình độ B2 →</a>")
-    nav.append("<a href=\"/trinh-do/b1.html\">← Về trình độ B1</a>")
+        nav.append(next_default_html)
+    nav.append(f"<a href=\"{hub_path}\">← Về trình độ {hub_label}</a>")
     nav.append("<a href=\"/\">← Về trang chủ</a>")
     return f"""
 <p class="lead">{_esc(d.get("subtitle", ""))}</p>
@@ -922,11 +926,11 @@ def b1_lesson_body(d, prev_lesson, next_lesson):
 {extra}
 {f'<section class="section"><div class="section-head"><h2>Đọc hiểu</h2></div>{rc}</section>' if rc else ""}
 <section class="section section-alt">
-<div class="section-head"><h2>Bài tập</h2><p class="section-sub">6 bài tập trong file PDF — đáp án đầy đủ nằm ở cuối PDF.</p></div>
+<div class="section-head"><h2>Bài tập</h2><p class="section-sub">{len(d.get("exercises", []))} bài tập trong file PDF — đáp án đầy đủ nằm ở cuối PDF.</p></div>
 <ul>{exs_html}</ul>
 </section>
 {hw_html}
-<p><a class="btn btn-primary" href="{d['_pdf']}">Tải PDF bài học (miễn phí, 9 trang)</a></p>
+<p><a class="btn btn-primary" href="{d['_pdf']}">{pdf_label}</a></p>
 <p>{' · '.join(nav)}</p>
 """
 
@@ -960,136 +964,13 @@ for _fn in B2_FILES:
 
 
 def b2_lesson_body(d, prev_lesson, next_lesson):
-    vocab_rows = "".join(
-        f"<tr><td><strong>{_esc(v['word'])}</strong></td>"
-        f"<td>{_esc(v.get('pos', ''))}</td>"
-        f"<td>/{_esc(v.get('ipa', ''))}/</td>"
-        f"<td>{_esc(v.get('vi', ''))}</td>"
-        f"<td><em>{_esc(v.get('ex', ''))}</em></td></tr>"
-        for v in d.get("vocabulary", []))
-    grammar_html = ""
-    for g in d.get("grammar", []):
-        exs = "".join(f"<li><em>{_esc(e)}</em></li>" for e in g.get("examples", []))
-        paras = "".join(f"<p>{_esc(p)}</p>\n" for p in _paras(g.get("explain", "")))
-        grammar_html += f"<h3>{_esc(g['title'])}</h3>\n{paras}"
-        if exs:
-            grammar_html += f"<ul>{exs}</ul>\n"
-        if g.get("note"):
-            grammar_html += f"<p><em>{_esc(g['note'])}</em></p>\n"
-    lis = d.get("listening", {})
-    audio_html = ""
-    if lis.get("audio"):
-        audio_html = (
-            f'<audio controls preload="none" src="{lis["audio"]}"></audio>\n'
-            f"<p>Thời lượng: {_mmss(lis.get('duration_secs', 0))} · "
-            f"{lis.get('words', 0)} từ · "
-            f"<a href=\"{lis.get('script', '')}\">Xem transcript (TXT)</a></p>\n")
-    rc = "".join(
-        f"<details><summary><strong>Câu {i}.</strong> {_esc(r['q'])}</summary>"
-        f"<p>Đáp án: {_esc(r['a'])}</p></details>\n"
-        for i, r in enumerate(d.get("reading_comprehension", []), 1))
-    lq = "".join(
-        f"<details><summary><strong>Câu {i}.</strong> {_esc(r['q'])}</summary>"
-        f"<p>Đáp án: {_esc(r['a'])}</p></details>\n"
-        for i, r in enumerate(d.get("listening_questions", []), 1))
-    exs_html = "".join(
-        f"<li><strong>{_esc(e['title'])}.</strong> {_esc(e['instruction'])} "
-        f"({e['items']} câu)</li>"
-        for e in d.get("exercises", []))
-    hw = d.get("homework", {})
-    hw_html = ""
-    if hw:
-        written = hw.get("written", "")
-        listening = hw.get("listening", "")
-        verse = hw.get("memory_verse", "")
-        verse_vi = hw.get("memory_verse_vi", "")
-        hw_html = ("<section class=\"section section-alt\">\n"
-                   "<div class=\"section-head\"><h2>Bài tập về nhà</h2></div>\n"
-                   + (f"<p><strong>Viết:</strong></p>\n{_hw_list(written)}"
-                      if isinstance(written, list) and written else "")
-                   + (f"<p><strong>Viết:</strong> {_esc(written)}</p>\n"
-                      if isinstance(written, str) and written else "")
-                   + (f"<p><strong>Nghe:</strong></p>\n{_hw_list(listening)}"
-                      if isinstance(listening, list) and listening else "")
-                   + (f"<p><strong>Nghe:</strong> {_esc(listening)}</p>\n"
-                      if isinstance(listening, str) and listening else "")
-                   + (f"<p><strong>Câu ghi nhớ:</strong> <em>{_esc(verse)}</em></p>\n" if verse else "")
-                   + ('<p class="muted" style="font-size:13px">Scripture quotations are from the ESV® Bible (The Holy Bible, English Standard Version®), copyright © 2001 by Crossway, a publishing ministry of Good News Publishers. Used by permission. All rights reserved.</p>\n' if "(ESV)" in verse else "")
-                   + (f"<p><em>{_esc(verse_vi)}</em></p>\n" if verse_vi else "")
-                   + "</section>\n")
-    extra = ""
-    if d.get("reading_passage"):
-        passage_paras = "".join(
-            f"<p>{_esc(p)}</p>\n" for p in _paras(d["reading_passage"]))
-        extra += ("<section class=\"section\">\n<div class=\"section-head\">"
-                  "<h2>Bài đọc</h2></div>\n"
-                  f"{passage_paras}</section>\n")
-    if d.get("speaking_task"):
-        extra += ("<section class=\"section section-alt\">\n<div class=\"section-head\">"
-                  "<h2>Nói</h2></div>\n"
-                  f"<p>{_esc(d['speaking_task'])}</p></section>\n")
-    if d.get("writing_task"):
-        extra += ("<section class=\"section\">\n<div class=\"section-head\">"
-                  "<h2>Viết</h2></div>\n"
-                  f"<p>{_esc(d['writing_task'])}</p></section>\n")
-    n_lq = len(d.get("listening_questions", []))
-    if n_lq:
-        listen_sub = (f"Nghe toàn bộ bài, rồi trả lời {n_lq} câu hỏi bên dưới. "
-                      "Giọng đọc: Casper (người dẫn) và Aria (đối thoại).")
-    else:
-        listen_sub = ("Nghe toàn bộ bài. Giọng đọc: Casper (người dẫn) "
-                      "và Aria (đối thoại).")
-    pron_paras = "".join(
-        f"<p>{_esc(p)}</p>\n" for p in _paras(d.get("pronunciation_detail", "")))
-    if not pron_paras:
-        pron_paras = ("<p>Phần luyện phát âm chi tiết nằm trong "
-                      "file PDF bài học.</p>\n")
-    nav = []
-    if prev_lesson:
-        nav.append(f"<a href=\"{prev_lesson['_path']}\">← {prev_lesson['title']}</a>")
-    else:
-        nav.append("<a href=\"/hoc/b1/b1-lesson-12-revelation-hope.html\">← Ôn lại B1: Khải Huyền và Hy Vọng</a>")
-    if next_lesson:
-        nav.append(f"<a href=\"{next_lesson['_path']}\">{next_lesson['title']} →</a>")
-    else:
-        nav.append("<a href=\"/trinh-do/c1.html\">Lên trình độ C1 →</a>")
-    nav.append("<a href=\"/trinh-do/b2.html\">← Về trình độ B2</a>")
-    nav.append("<a href=\"/\">← Về trang chủ</a>")
-    return f"""
-<p class="lead">{_esc(d.get("subtitle", ""))}</p>
-{AI_NOTE}
-{_audio_chip(d)}
-{_done_button(d["_path"])}
-<section class="section">
-<div class="section-head"><h2>Mục tiêu bài học</h2><p class="section-sub">Mục tiêu rút từ chính nội dung bài: ngữ pháp, phát âm và đoạn Kinh Thánh của bài.</p></div>
-<ul>{''.join(f"<li>{_esc(o)}</li>" for o in d.get("objectives", []))}</ul>
-</section>
-<section class="section section-alt">
-<div class="section-head"><h2>Từ vựng</h2><p class="section-sub">{len(d.get("vocabulary", []))} từ — mỗi từ có phiên âm IPA, nghĩa tiếng Việt và câu ví dụ.</p></div>
-<div class="table-wrap"><table><thead><tr><th>Từ</th><th>Loại</th><th>IPA</th><th>Nghĩa</th><th>Ví dụ</th></tr></thead><tbody>{vocab_rows}</tbody></table></div>
-</section>
-<section class="section">
-<div class="section-head"><h2>Ngữ pháp</h2><p class="section-sub">Giải thích và ví dụ từ chính bài học.</p></div>
-{grammar_html}</section>
-<section class="section section-alt">
-<div class="section-head"><h2>Phát âm</h2><p class="section-sub">Luyện phát âm theo bài — nghe audio và đọc to theo.</p></div>
-<p><strong>{_esc(d.get("pronunciation", ""))}</strong></p>
-{pron_paras}<p>Đoạn Kinh Thánh của bài: <strong>{_esc(d.get("scripture", ""))}</strong></p>
-</section>
-<section class="section">
-<div class="section-head"><h2>Bài nghe</h2><p class="section-sub">{listen_sub}</p></div>
-{audio_html}</section>
-{f'<section class="section section-alt"><div class="section-head"><h2>Câu hỏi nghe hiểu</h2></div>{lq}</section>' if lq else ""}
-{extra}
-{f'<section class="section"><div class="section-head"><h2>Đọc hiểu</h2></div>{rc}</section>' if rc else ""}
-<section class="section section-alt">
-<div class="section-head"><h2>Bài tập</h2><p class="section-sub">6 bài tập trong file PDF — đáp án đầy đủ nằm ở cuối PDF.</p></div>
-<ul>{exs_html}</ul>
-</section>
-{hw_html}
-<p><a class="btn btn-primary" href="{d['_pdf']}">Tải PDF bài học (miễn phí, 9 trang)</a></p>
-<p>{' · '.join(nav)}</p>
-"""
+    # Một renderer Kingdom duy nhất (b1_lesson_body) cho mọi cấp Kingdom;
+    # mặc định B2 giữ nguyên output cũ từng byte.
+    return b1_lesson_body(
+        d, prev_lesson, next_lesson,
+        hub_path="/trinh-do/b2.html", hub_label="B2",
+        prev_default_html='<a href="/hoc/b1/b1-lesson-12-revelation-hope.html">← Ôn lại B1: Khải Huyền và Hy Vọng</a>',
+        next_default_html='<a href="/trinh-do/c1.html">Lên trình độ C1 →</a>')
 
 for _i, _d in enumerate(B2_LESSONS):
     _prev = B2_LESSONS[_i - 1] if _i > 0 else None
@@ -1098,6 +979,45 @@ for _i, _d in enumerate(B2_LESSONS):
         b2_lesson_body(_d, _prev, _next),
         active="/", eyebrow="Trình độ B2 — Kingdom English",
         desc=_d.get("subtitle", ""), updated=_date_vn(_d["_src"]))
+
+
+# ---------------- Kingdom English A1/A2/C1/C2 (Phase 2 stage 2c) ----------------
+# tai-lieu/src/k<level>-lesson-*.json (Kingdom schema như B1/B2), audio/PDF/
+# script ở tai-lieu/k<level>/{audio,scripts} + tai-lieu/k<level>/<slug>.pdf.
+# Trang: /hoc/kingdom-<level>/<slug>.html, renderer chung b1_lesson_body,
+# giọng Helio + Questioning Satchel. Prev bài 1 -> hub cấp; next bài cuối ->
+# bài kiểm tra cuối cấp Kingdom của cấp đó.
+KINGDOM_LEVELS = {"ka1": "a1", "ka2": "a2", "kc1": "c1", "kc2": "c2"}
+KINGDOM_LESSONS = {}
+for _k, _lv in KINGDOM_LEVELS.items():
+    _lessons = []
+    for _fn in sorted(os.path.basename(p) for p in _glob.glob(
+            os.path.join(ROOT, "tai-lieu", "src", f"{_k}-lesson-*.json"))):
+        with open(os.path.join(ROOT, "tai-lieu", "src", _fn), encoding="utf-8") as _f:
+            _d = _json.load(_f)
+        _d["_level"] = _lv
+        _d["_track"] = _k
+        _d["_path"] = f"/hoc/kingdom-{_lv}/{_d['slug']}.html"
+        _d["_pdf"] = f"/tai-lieu/{_k}/{_d['slug']}.pdf"
+        _d["_src"] = os.path.join(ROOT, "tai-lieu", "src", _fn)
+        _lessons.append(_d)
+    _lessons.sort(key=lambda x: x.get("lesson_no", 0))
+    KINGDOM_LESSONS[_k] = _lessons
+    for _i, _d in enumerate(_lessons):
+        _prev = _lessons[_i - 1] if _i > 0 else {
+            "_path": f"/trinh-do/{_lv}.html",
+            "title": f"Trình độ {_lv.upper()} — chọn lộ trình"}
+        _next = _lessons[_i + 1] if _i < len(_lessons) - 1 else {
+            "_path": f"/hoc/kingdom-{_lv}/kiem-tra-cuoi-cap.html",
+            "title": f"Bài kiểm tra cuối cấp Kingdom English {_lv.upper()}"}
+        add(_d["_path"], _d["title"], _d["title"],
+            b1_lesson_body(_d, _prev, _next,
+                           hub_path=f"/trinh-do/{_lv}.html",
+                           hub_label=_lv.upper(),
+                           voices="Helio và Questioning Satchel",
+                           pdf_label="Tải PDF bài học (miễn phí)"),
+            active="/", eyebrow=f"Kingdom English {_lv.upper()}",
+            desc=_d.get("subtitle", ""), updated=_date_vn(_d["_src"]))
 
 
 # ---------------- Bài học C1/C2 (tạo từ tai-lieu/src/c1-lesson-*.json, c2-lesson-*.json) ----------------
@@ -1366,7 +1286,8 @@ def _load_final_quiz(level):
     return _d
 
 
-def final_quiz_body(d, level):
+def final_quiz_body(d, level, hub_level=None):
+    hub = hub_level or level
     reading = d.get("reading") or {}
     paras = "".join(f"<p>{_esc(p)}</p>" for p in reading.get("paragraphs", []))
     qs = ""
@@ -1396,7 +1317,7 @@ def final_quiz_body(d, level):
 <div id="fq-result" aria-live="polite"></div>
 </section>
 </div>
-<p><a href="/trinh-do/{level}.html">← Về trình độ {level.upper()}</a> · <a href="/">← Về trang chủ</a></p>
+<p><a href="/trinh-do/{hub}.html">← Về trình độ {hub.upper()}</a> · <a href="/">← Về trang chủ</a></p>
 <script src="/assets/final-quiz.js" defer></script>
 """
 
@@ -1407,6 +1328,18 @@ for _lv in ("a1", "a2", "b1", "b2", "c1", "c2"):
         add(f"/hoc/{_lv}/kiem-tra-cuoi-cap.html", _fq["title"], _fq["title"],
             final_quiz_body(_fq, _lv),
             active="/", eyebrow=f"Trình độ {_lv.upper()}",
+            desc=_fq.get("subtitle", ""), updated=_date_vn(_fq["_src"]))
+
+# Bài kiểm tra cuối cấp Kingdom English A1–C2 (Phase 2 stage 2c):
+# data-level="k<level>" để final-quiz.js lưu de-quiz-v1["k<level>"] riêng
+# với bài kiểm tra tổng quát de-quiz-v1["<level>"].
+for _k, _lv in (("ka1", "a1"), ("ka2", "a2"), ("kb1", "b1"),
+                ("kb2", "b2"), ("kc1", "c1"), ("kc2", "c2")):
+    _fq = _load_final_quiz(_k)
+    if _fq:
+        add(f"/hoc/kingdom-{_lv}/kiem-tra-cuoi-cap.html", _fq["title"], _fq["title"],
+            final_quiz_body(_fq, _k, hub_level=_lv),
+            active="/", eyebrow=f"Kingdom English {_lv.upper()}",
             desc=_fq.get("subtitle", ""), updated=_date_vn(_fq["_src"]))
 
 
@@ -1425,8 +1358,8 @@ def certificate_page_body():
         f'<option value="{lv}">{lv.upper()} — {_cert_names[lv]}</option>'
         for lv in _cert_levels)
     return """
-<p class="lead">Hoàn thành đủ bài học của cấp (A1/A2: 10 bài; B1: 8 bài B1 tổng quát hoặc 12 bài Kingdom English; B2: 8 bài B2 tổng quát hoặc 6 bài Kingdom English; C1/C2: 8 bài) và bài kiểm tra cuối cấp (đạt 12/15 trở lên) để nhận chứng chỉ — xác minh được bằng mã riêng. Ai có mã cũng xác minh được tại trang này.</p>
-<p class="muted">Lưu ý B1/B2: chứng chỉ B1/B2 tính theo một trong hai lộ trình — đủ 8 bài tổng quát HOẶC đủ bài Kingdom English (B1 12 bài, B2 6 bài) — cùng bài kiểm tra cuối cấp B1/B2 tổng quát đạt 12/15 trở lên. Bài kiểm tra cuối cấp riêng cho Kingdom English sẽ đến ở giai đoạn sau.</p>
+<p class="lead">Mỗi trình độ A1–C2 có hai lộ trình: tổng quát (General English) và Kingdom English (chuyên đề Kinh Thánh). Hoàn thành đủ bài của <strong>một trong hai lộ trình</strong> và đạt bài kiểm tra cuối cấp <strong>của chính lộ trình đó</strong> (12/15 trở lên) để nhận chứng chỉ — xác minh được bằng mã riêng. Ai có mã cũng xác minh được tại trang này.</p>
+<p class="muted">Quy tắc tính chứng chỉ (mọi cấp A1–C2): (đủ bài tổng quát + bài kiểm tra cuối cấp tổng quát đạt 12/15) HOẶC (đủ bài Kingdom English + bài kiểm tra cuối cấp Kingdom English đạt 12/15). Số bài mỗi lộ trình: A1/A2 tổng quát 10, Kingdom 10; B1 tổng quát 8, Kingdom 12; B2 tổng quát 8, Kingdom 6; C1/C2 tổng quát 8, Kingdom 8. Một email chỉ nhận 1 chứng chỉ cho mỗi trình độ, dù đi lộ trình nào.</p>
 <style>
 .cert-wrap{font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
 .cert-wrap .toolbar{max-width:900px;margin:0 auto 8px;font-family:system-ui,sans-serif;display:flex;gap:12px;flex-wrap:wrap;align-items:center}
@@ -1507,12 +1440,12 @@ def c_hub_lessons_html(level, lessons, final_quiz_path, final_quiz_title):
     total_vocab = sum(len(l.get("vocabulary", [])) for l in lessons)
     return f"""
 <section class="section">
-<div class="section-head"><h2>Bài học {level.upper()}</h2><p class="section-sub">{len(lessons)} bài học theo nhịp {"American English File Level 5 — mỗi bài có bài đọc, collocation, ngữ pháp, phát âm, nói, viết và quiz" if level == "c1" else "Cambridge C2 Proficiency — mỗi bài có bài đọc, collocation, ngữ pháp, phát âm, nói, viết, bài nghe (audio + transcript), PDF và quiz"}.</p></div>
+<div class="section-head"><h2>Bài học {level.upper()} tổng quát (General English)</h2><p class="section-sub">{len(lessons)} bài học theo nhịp {"American English File Level 5 — mỗi bài có bài đọc, collocation, ngữ pháp, phát âm, nói, viết và quiz" if level == "c1" else "Cambridge C2 Proficiency — mỗi bài có bài đọc, collocation, ngữ pháp, phát âm, nói, viết, bài nghe (audio + transcript), PDF và quiz"}.</p></div>
 {AI_NOTE}
 <p>Tổng cộng: {len(lessons)} bài · {total_vocab} collocation. Học theo thứ tự từ Bài 1 tới Bài {len(lessons)}.</p>
 <ol>{items}</ol>
-<p><strong>Bài kiểm tra cuối cấp:</strong> <a href="{final_quiz_path}">{final_quiz_title}</a> — 15 câu, đạt 12/15 (80%) trở lên mới đủ điều kiện nhận chứng chỉ {level.upper()}.</p>
-<p><a href="/chung-chi/?level={level}">Nhận chứng chỉ {level.upper()} →</a></p>
+<p><strong>Bài kiểm tra cuối cấp:</strong> <a href="{final_quiz_path}">{final_quiz_title} (tổng quát)</a> — 15 câu, đạt 12/15 (80%) trở lên. Đây là một trong hai lộ trình {level.upper()}: đủ 8 bài tổng quát + bài kiểm tra này, HOẶC đủ 8 bài Kingdom English {level.upper()} + bài kiểm tra cuối cấp Kingdom English {level.upper()} (lộ trình chuyên đề bên dưới), là đủ điều kiện nhận chứng chỉ {level.upper()}.</p>
+<p><a href="/chung-chi/?level={level}">Nhận chứng chỉ {level.upper()} →</a> (tính theo một trong hai lộ trình).</p>
 <p>{LEVEL_CHECK_LINE}</p>
 </section>
 """
@@ -1530,7 +1463,7 @@ def general_hub_lessons_html(level, lessons, kingdom_count):
     lv = level.upper()
     return f"""
 <section class="section">
-<div class="section-head"><h2>Bài học {lv} tổng quát (General English)</h2><p class="section-sub">8 bài học {lv} tổng quát cho đời sống, công việc và học tập — mỗi bài có bài đọc, collocation, ngữ pháp, phát âm, nói, viết, bài nghe (audio + transcript), PDF và quiz. Đây là một trong hai lộ trình {lv}: học đủ 8 bài tổng quát HOẶC {kingdom_count} bài Kingdom English (lộ trình chuyên đề bên dưới), rồi đạt bài kiểm tra cuối cấp {lv} tổng quát 12/15 trở lên là đủ điều kiện nhận chứng chỉ {lv}.</p></div>
+<div class="section-head"><h2>Bài học {lv} tổng quát (General English)</h2><p class="section-sub">8 bài học {lv} tổng quát cho đời sống, công việc và học tập — mỗi bài có bài đọc, collocation, ngữ pháp, phát âm, nói, viết, bài nghe (audio + transcript), PDF và quiz. Đây là một trong hai lộ trình {lv}: học đủ 8 bài tổng quát HOẶC {kingdom_count} bài Kingdom English (lộ trình chuyên đề bên dưới), rồi đạt bài kiểm tra cuối cấp của chính lộ trình đó 12/15 trở lên (tổng quát hoặc Kingdom English) là đủ điều kiện nhận chứng chỉ {lv}.</p></div>
 {AI_NOTE}
 <p>Tổng cộng: 8 bài · {total_vocab} collocation · {_mmss(total_secs)} bài nghe. Học theo thứ tự từ Bài 1 tới Bài 8. Giọng đọc: Helio và Questioning Satchel.</p>
 <ol>{items}</ol>
@@ -1557,8 +1490,8 @@ def b2_hub_lessons_html():
 <p>Tổng cộng: 6 bài · {total_vocab} từ vựng · {_mmss(total_secs)} bài nghe. Học theo thứ tự từ Bài 1 tới Bài 6 — tiếp nối mạch B1 (từ Bài Giảng Trên Núi tới Khải Huyền và Hy Vọng) ở mức sâu hơn: sống như khách lạ, đau khổ và hy vọng, khôn ngoan khi quyết định, đổi mới tâm trí, lãnh đạo phục vụ, và truyền giáo trong thế giới đa nguyên. Giọng đọc: Casper (người dẫn) và Aria (đối thoại).</p>
 <ol>{items}</ol>
 <p><strong>Lộ trình gợi ý:</strong> 1 bài/tuần trong 6 tuần (mỗi buổi 45–60 phút). Mỗi bài: học từ vựng → nghe 2 lần (lần 1 không nhìn transcript, lần 2 đối chiếu) → làm bài tập trong PDF → học thuộc câu ghi nhớ.</p>
-<p><strong>Bài kiểm tra cuối cấp:</strong> <a href="/hoc/b2/kiem-tra-cuoi-cap.html">Bài kiểm tra cuối cấp B2</a> — 15 câu, đạt 12/15 (80%) trở lên. Đây là bài kiểm tra cuối cấp B1/B2 tổng quát dùng chung cho cả hai lộ trình; bài kiểm tra cuối cấp riêng cho Kingdom English sẽ đến ở giai đoạn sau.</p>
-<p><a href="/chung-chi/?level=b2">Nhận chứng chỉ B2 →</a> (tính theo một trong hai lộ trình: 8 bài B2 tổng quát hoặc 6 bài Kingdom English ở trên, cộng bài kiểm tra cuối cấp B2 tổng quát đạt 12/15).</p>
+<p><strong>Bài kiểm tra cuối cấp:</strong> <a href="/hoc/kingdom-b2/kiem-tra-cuoi-cap.html">Bài kiểm tra cuối cấp Kingdom English B2</a> — 15 câu, đạt 12/15 (80%) trở lên. (Lộ trình tổng quát có bài kiểm tra riêng: <a href="/hoc/b2/kiem-tra-cuoi-cap.html">Bài kiểm tra cuối cấp B2 tổng quát</a>.)</p>
+<p><a href="/chung-chi/?level=b2">Nhận chứng chỉ B2 →</a> (tính theo một trong hai lộ trình: 8 bài B2 tổng quát + bài kiểm tra tổng quát, hoặc 6 bài Kingdom English ở trên + bài kiểm tra Kingdom English, đều cần đạt 12/15).</p>
 <p>{LEVEL_CHECK_LINE}</p>
 </section>
 """
@@ -1581,8 +1514,32 @@ def b1_hub_lessons_html():
 <p>Tổng cộng: 12 bài · {total_vocab} từ vựng · {_mmss(total_secs)} bài nghe. Học theo thứ tự từ Bài 1 tới Bài 12 — Bài 12 là bài tổng kết toàn khóa. Giọng đọc: Casper (người dẫn) và Aria (đối thoại).</p>
 <ol>{items}</ol>
 <p><strong>Lộ trình gợi ý:</strong> 1 bài/tuần trong 12 tuần (mỗi buổi 45–60 phút). Mỗi bài: học từ vựng → nghe 2 lần (lần 1 không nhìn transcript, lần 2 đối chiếu) → làm bài tập trong PDF → học thuộc câu ghi nhớ.</p>
-<p><strong>Bài kiểm tra cuối cấp:</strong> <a href="/hoc/b1/kiem-tra-cuoi-cap.html">Bài kiểm tra cuối cấp B1</a> — 15 câu, đạt 12/15 (80%) trở lên. Đây là bài kiểm tra cuối cấp B1/B2 tổng quát dùng chung cho cả hai lộ trình; bài kiểm tra cuối cấp riêng cho Kingdom English sẽ đến ở giai đoạn sau.</p>
-<p><a href="/chung-chi/?level=b1">Nhận chứng chỉ B1 →</a> (tính theo một trong hai lộ trình: 8 bài B1 tổng quát hoặc 12 bài Kingdom English ở trên, cộng bài kiểm tra cuối cấp B1 tổng quát đạt 12/15).</p>
+<p><strong>Bài kiểm tra cuối cấp:</strong> <a href="/hoc/kingdom-b1/kiem-tra-cuoi-cap.html">Bài kiểm tra cuối cấp Kingdom English B1</a> — 15 câu, đạt 12/15 (80%) trở lên. (Lộ trình tổng quát có bài kiểm tra riêng: <a href="/hoc/b1/kiem-tra-cuoi-cap.html">Bài kiểm tra cuối cấp B1 tổng quát</a>.)</p>
+<p><a href="/chung-chi/?level=b1">Nhận chứng chỉ B1 →</a> (tính theo một trong hai lộ trình: 8 bài B1 tổng quát + bài kiểm tra tổng quát, hoặc 12 bài Kingdom English ở trên + bài kiểm tra Kingdom English, đều cần đạt 12/15).</p>
+<p>{LEVEL_CHECK_LINE}</p>
+</section>
+"""
+
+
+def kingdom_hub_lessons_html(k, level):
+    lessons = KINGDOM_LESSONS[k]
+    lv = level.upper()
+    items = "".join(
+        f"<li><a href=\"{l['_path']}\">{l['title']}</a> — "
+        f"{l.get('subtitle', '')} · "
+        f"<a href=\"{l['_pdf']}\">PDF</a> · "
+        f"<a href=\"{l['listening']['audio']}\">Nghe ({_mmss(l['listening'].get('duration_secs', 0))})</a></li>"
+        for l in lessons)
+    total_vocab = sum(len(l.get("vocabulary", [])) for l in lessons)
+    total_secs = sum(l["listening"].get("duration_secs", 0) for l in lessons)
+    return f"""
+<section class="section">
+<div class="section-head"><h2>Bài học {lv} — Kingdom English (lộ trình chuyên đề)</h2><p class="section-sub">{len(lessons)} bài học tiếng Anh trình độ {lv} theo chủ đề Kinh Thánh — mỗi bài có từ vựng, ngữ pháp, phát âm, bài nghe (audio + transcript) và file PDF miễn phí. Đây là một trong hai lộ trình {lv}: học đủ {len(lessons)} bài Kingdom English + bài kiểm tra cuối cấp Kingdom English {lv} đạt 12/15, HOẶC đủ bài {lv} tổng quát + bài kiểm tra cuối cấp {lv} tổng quát đạt 12/15, là đủ điều kiện nhận chứng chỉ {lv}.</p></div>
+{AI_NOTE}
+<p>Tổng cộng: {len(lessons)} bài · {total_vocab} từ vựng · {_mmss(total_secs)} bài nghe. Học theo thứ tự từ Bài 1 tới Bài {len(lessons)}. Giọng đọc: Helio và Questioning Satchel.</p>
+<ol>{items}</ol>
+<p><strong>Bài kiểm tra cuối cấp:</strong> <a href="/hoc/kingdom-{level}/kiem-tra-cuoi-cap.html">Bài kiểm tra cuối cấp Kingdom English {lv}</a> — 15 câu, đạt 12/15 (80%) trở lên. (Lộ trình tổng quát có bài kiểm tra riêng: <a href="/hoc/{level}/kiem-tra-cuoi-cap.html">Bài kiểm tra cuối cấp {lv} tổng quát</a>.)</p>
+<p><a href="/chung-chi/?level={level}">Nhận chứng chỉ {lv} →</a> (tính theo một trong hai lộ trình).</p>
 <p>{LEVEL_CHECK_LINE}</p>
 </section>
 """
@@ -1597,7 +1554,7 @@ def level_cards():
     for slug, name, desc in LEVELS:
         if slug in ("a1", "a2"):
             badge = ""
-            note = " Đã có 10 bài học, tài liệu PDF miễn phí và bài kiểm tra cuối cấp."
+            note = f" Hai lộ trình: 10 bài {slug.upper()} tổng quát và 10 bài Kingdom English (chuyên đề), đều kèm PDF + audio miễn phí và bài kiểm tra cuối cấp riêng."
         elif slug == "b1":
             badge = ""
             note = " Hai lộ trình: 8 bài B1 tổng quát và 12 bài Kingdom English (chuyên đề), đều kèm PDF + audio miễn phí và bài kiểm tra cuối cấp."
@@ -1606,11 +1563,11 @@ def level_cards():
             note = " Hai lộ trình: 8 bài B2 tổng quát và 6 bài Kingdom English (chuyên đề), đều kèm PDF + audio miễn phí và bài kiểm tra cuối cấp."
         elif slug == "c1":
             badge = ""
-            note = (" Đã có 8 bài học kèm bài kiểm tra cuối cấp."
+            note = (" Hai lộ trình: 8 bài C1 tổng quát và 8 bài Kingdom English (chuyên đề), đều kèm PDF + audio miễn phí và bài kiểm tra cuối cấp riêng."
                     if C1_LESSONS else " Đã có hướng dẫn học đầy đủ.")
         elif slug == "c2":
             badge = ""
-            note = (" Đã có 8 bài học kèm bài kiểm tra cuối cấp."
+            note = (" Hai lộ trình: 8 bài C2 tổng quát và 8 bài Kingdom English (chuyên đề), đều kèm PDF + audio miễn phí và bài kiểm tra cuối cấp riêng."
                     if C2_LESSONS else " Chưa có bài học theo bài — đã có hướng dẫn tự học.")
         else:
             badge = ""
@@ -1660,8 +1617,9 @@ def level_hub_body(slug, name, desc):
     pdf_cls = "section" if extra else "section section-alt"
     return f"""
 <p class="lead">{desc}</p>
+<p>Trình độ {slug.upper()} có <strong>hai lộ trình</strong>: {slug.upper()} tổng quát (General English, {len(lessons)} bài) và Kingdom English (chuyên đề Kinh Thánh, {len(KINGDOM_LESSONS["k" + slug])} bài). Học đủ một lộ trình + bài kiểm tra cuối cấp của chính lộ trình đó đạt 12/15 là đủ điều kiện nhận chứng chỉ {slug.upper()}.</p>
 <section class="section">
-<div class="section-head"><h2>Bài học</h2></div>
+<div class="section-head"><h2>Bài học {slug.upper()} tổng quát (General English)</h2></div>
 {AI_NOTE}
 <ul>{items}</ul>
 </section>
@@ -1669,10 +1627,10 @@ def level_hub_body(slug, name, desc):
 <div class="section-head"><h2>Tài liệu PDF miễn phí</h2></div>
 <ul>{pdfs}</ul>
 </section>
-{extra}<section class="section">
+{extra}{kingdom_hub_lessons_html("k" + slug, slug)}<section class="section">
 <div class="section-head"><h2>Bài kiểm tra cuối cấp &amp; chứng chỉ</h2></div>
-<p><strong>Bài kiểm tra cuối cấp:</strong> <a href="/hoc/{slug}/kiem-tra-cuoi-cap.html">Bài kiểm tra cuối cấp {slug.upper()}</a> — 15 câu, đạt 12/15 (80%) trở lên, sau khi học đủ {len(lessons)} bài {slug.upper()} ở trên.</p>
-<p><a href="/chung-chi/?level={slug}">Nhận chứng chỉ {slug.upper()} →</a></p>
+<p><strong>Bài kiểm tra cuối cấp:</strong> <a href="/hoc/{slug}/kiem-tra-cuoi-cap.html">Bài kiểm tra cuối cấp {slug.upper()} tổng quát</a> hoặc <a href="/hoc/kingdom-{slug}/kiem-tra-cuoi-cap.html">Bài kiểm tra cuối cấp Kingdom English {slug.upper()}</a> — mỗi bài 15 câu, đạt 12/15 (80%) trở lên, sau khi học đủ bài của lộ trình tương ứng ở trên.</p>
+<p><a href="/chung-chi/?level={slug}">Nhận chứng chỉ {slug.upper()} →</a> (tính theo một trong hai lộ trình).</p>
 </section>
 <p>{LEVEL_CHECK_LINE}</p>
 <p><a href="{nxt[1]}">{nxt[0]} →</a> · <a href="/trinh-do/">← Tất cả trình độ</a> · <a href="/tro-choi/english-level-check.html">Làm bài English Level Check →</a> · <a href="/tro-chuyen-ai.html?q={quote(f"Cho tôi lộ trình học tiếng Anh trình độ {slug.upper()}.", safe="")}">Hỏi AI về lộ trình học →</a></p>
@@ -2047,12 +2005,12 @@ for i, (slug, name, desc) in enumerate(LEVELS):
         # C1 đã có bài học thật: đặt danh sách bài lên đầu trang hướng dẫn.
         _body = c_hub_lessons_html(
             "c1", C1_LESSONS, "/hoc/c1/kiem-tra-cuoi-cap.html",
-            "Bài kiểm tra cuối cấp C1") + _body
+            "Bài kiểm tra cuối cấp C1") + kingdom_hub_lessons_html("kc1", "c1") + _body
     if slug == "c2" and C2_LESSONS:
         # C2 đã có bài học thật: đặt danh sách bài lên đầu trang hướng dẫn.
         _body = c_hub_lessons_html(
             "c2", C2_LESSONS, "/hoc/c2/kiem-tra-cuoi-cap.html",
-            "Bài kiểm tra cuối cấp C2") + _body
+            "Bài kiểm tra cuối cấp C2") + kingdom_hub_lessons_html("kc2", "c2") + _body
     add(f"/trinh-do/{slug}.html", name, name,
         _body + _eta_html(f"/trinh-do/{slug}.html") + _guide_nav(
             prev, next_, ("Tất cả trình độ", "/trinh-do/"),
@@ -3382,13 +3340,13 @@ if __name__ == "__main__":
         {"name": "Trang chủ", "url": "/", "status": "available"},
         {"name": "Bài xếp lớp", "url": "/bai-xep-lop.html", "status": "available", "note": "giới thiệu và dẫn vào bài kiểm tra trình độ thật"},
         {"name": "English Level Check — kiểm tra trình độ", "url": "/tro-choi/english-level-check.html", "status": "available"},
-        {"name": "Trình độ A1", "url": "/trinh-do/a1.html", "status": "available", "lessons": len(LESSONS_BY_LEVEL["a1"])},
-        {"name": "Trình độ A2", "url": "/trinh-do/a2.html", "status": "available", "lessons": len(LESSONS_BY_LEVEL["a2"])},
+        {"name": "Trình độ A1", "url": "/trinh-do/a1.html", "status": "available", "lessons": len(LESSONS_BY_LEVEL["a1"]) + len(KINGDOM_LESSONS["ka1"]), "note": "hai lộ trình: 10 bài A1 tổng quát + 10 bài Kingdom English (chuyên đề), mỗi lộ trình có bài kiểm tra cuối cấp riêng"},
+        {"name": "Trình độ A2", "url": "/trinh-do/a2.html", "status": "available", "lessons": len(LESSONS_BY_LEVEL["a2"]) + len(KINGDOM_LESSONS["ka2"]), "note": "hai lộ trình: 10 bài A2 tổng quát + 10 bài Kingdom English (chuyên đề), mỗi lộ trình có bài kiểm tra cuối cấp riêng"},
         {"name": "Trình độ B1", "url": "/trinh-do/b1.html", "status": "available", "lessons": len(B1_LESSONS) + len(B1G_LESSONS), "note": "hai lộ trình: 8 bài B1 tổng quát + 12 bài Kingdom English (chuyên đề)"},
         {"name": "Trình độ B2", "url": "/trinh-do/b2.html", "status": "available", "lessons": len(B2_LESSONS) + len(B2G_LESSONS), "note": "hai lộ trình: 8 bài B2 tổng quát + 6 bài Kingdom English (chuyên đề)"},
-        {"name": "Trình độ C1", "url": "/trinh-do/c1.html", "status": "available", "lessons": len(C1_LESSONS)} if C1_LESSONS else
+        {"name": "Trình độ C1", "url": "/trinh-do/c1.html", "status": "available", "lessons": len(C1_LESSONS) + len(KINGDOM_LESSONS["kc1"]), "note": "hai lộ trình: 8 bài C1 tổng quát + 8 bài Kingdom English (chuyên đề), mỗi lộ trình có bài kiểm tra cuối cấp riêng"} if C1_LESSONS else
         {"name": "Trình độ C1 (hướng dẫn học)", "url": "/trinh-do/c1.html", "status": "available", "note": "hướng dẫn học, chưa có bài học theo bài"},
-        {"name": "Trình độ C2", "url": "/trinh-do/c2.html", "status": "available", "lessons": len(C2_LESSONS)} if C2_LESSONS else
+        {"name": "Trình độ C2", "url": "/trinh-do/c2.html", "status": "available", "lessons": len(C2_LESSONS) + len(KINGDOM_LESSONS["kc2"]), "note": "hai lộ trình: 8 bài C2 tổng quát + 8 bài Kingdom English (chuyên đề), mỗi lộ trình có bài kiểm tra cuối cấp riêng"} if C2_LESSONS else
         {"name": "Trình độ C2 (hướng dẫn học)", "url": "/trinh-do/c2.html", "status": "available", "note": "hướng dẫn học, chưa có bài học theo bài"},
         {"name": "Lộ trình học (bắt đầu ở đây)", "url": "/lo-trinh.html", "status": "available", "note": "trang bắt đầu duy nhất: kiểm tra trình độ, bắt đầu đúng cấp, thứ tự học A1-C2 và theo dõi tiến độ"},
         {"name": "Học với David (học 1 kèm 1)", "url": "/hoc-voi-david.html", "status": "available", "note": "lớp học 1 kèm 1 với David; học phí và lịch học trao đổi sau khi đánh giá trình độ"},

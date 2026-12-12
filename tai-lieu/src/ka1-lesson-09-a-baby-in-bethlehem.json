@@ -1,0 +1,212 @@
+{
+ "slug": "ka1-lesson-09-a-baby-in-bethlehem",
+ "level": "A1",
+ "lesson_no": 9,
+ "title": "Bài 9: Một em bé ở Bết-lê-hem",
+ "title_en": "A Baby in Bethlehem",
+ "subtitle": "Bài 9 — Kingdom English A1: A Baby in Bethlehem (Luke 2) · Ngữ pháp: There was / There were (past of there is/are)",
+ "scripture": "Luke 2",
+ "grammar_topic": "There was / There were (past of there is/are)",
+ "pronunciation": "Was and were: /wɒz/ and /wɜː/",
+ "pronunciation_detail": "Was đọc là /wɒz/ và were đọc là /wɜː/. Trong câu thường, was/were đọc nhẹ và nhanh: “There was a baby” — was rất nhẹ. Nhưng khi trả lời ngắn, đọc rõ: “Yes, there was.”\n\nLuyện tập: đọc to: There was a baby in Bethlehem. There were shepherds in the field. Was there a room? No, there wasn't. Nghe bài nghe và đọc theo.",
+ "objectives": [
+  "Học và thực hành there was / there were để nói về quá khứ.",
+  "Luyện phát âm was /wɒz/ và were /wɜː/.",
+  "Đọc và hiểu câu chuyện em bé Giê-xu ở Bết-lê-hem (Luke 2) bằng tiếng Anh đơn giản."
+ ],
+ "vocabulary": [
+  {
+   "word": "baby",
+   "pos": "noun",
+   "ipa": "ˈbeɪbi",
+   "vi": "em bé",
+   "ex": "The baby is Jesus."
+  },
+  {
+   "word": "town",
+   "pos": "noun",
+   "ipa": "taʊn",
+   "vi": "thị trấn, thành nhỏ",
+   "ex": "Bethlehem is a small town."
+  },
+  {
+   "word": "room",
+   "pos": "noun",
+   "ipa": "ruːm",
+   "vi": "phòng, chỗ trống",
+   "ex": "There is no room."
+  },
+  {
+   "word": "manger",
+   "pos": "noun",
+   "ipa": "ˈmeɪndʒə",
+   "vi": "máng cỏ",
+   "ex": "The baby is in a manger."
+  },
+  {
+   "word": "shepherd",
+   "pos": "noun",
+   "ipa": "ˈʃepəd",
+   "vi": "người chăn chiên",
+   "ex": "Shepherds are in the field."
+  },
+  {
+   "word": "angel",
+   "pos": "noun",
+   "ipa": "ˈeɪndʒl",
+   "vi": "thiên sứ",
+   "ex": "An angel speaks to them."
+  },
+  {
+   "word": "glory",
+   "pos": "noun",
+   "ipa": "ˈɡlɔːri",
+   "vi": "vinh hiển",
+   "ex": "Glory to God!"
+  },
+  {
+   "word": "peace",
+   "pos": "noun",
+   "ipa": "piːs",
+   "vi": "bình an",
+   "ex": "Peace on earth."
+  },
+  {
+   "word": "savior",
+   "pos": "noun",
+   "ipa": "ˈseɪvjə",
+   "vi": "Đấng Cứu Thế",
+   "ex": "Jesus is the Savior."
+  },
+  {
+   "word": "born",
+   "pos": "adj",
+   "ipa": "bɔːn",
+   "vi": "được sinh ra",
+   "ex": "A baby is born today."
+  },
+  {
+   "word": "visit",
+   "pos": "verb",
+   "ipa": "ˈvɪzɪt",
+   "vi": "thăm, đến thăm",
+   "ex": "The shepherds visit the baby."
+  },
+  {
+   "word": "praise",
+   "pos": "verb",
+   "ipa": "preɪz",
+   "vi": "ngợi khen",
+   "ex": "They praise God."
+  },
+  {
+   "word": "cloth",
+   "pos": "noun",
+   "ipa": "klɒθ",
+   "vi": "vải, khăn vải",
+   "ex": "The baby is in cloths."
+  },
+  {
+   "word": "joy",
+   "pos": "noun",
+   "ipa": "dʒɔɪ",
+   "vi": "niềm vui",
+   "ex": "Great joy for all people."
+  }
+ ],
+ "grammar": [
+  {
+   "title": "There was / There were (Đã có ... ở ...)",
+   "explain": "There was / there were là dạng quá khứ của there is / there are. Dùng there was với một vật số ít trong quá khứ: There was a baby in Bethlehem. There was no room. Dùng there were với nhiều vật: There were shepherds in the field. There were angels in the sky.\n\nCâu phủ định: There wasn't a room. There weren't many people. Câu hỏi: Was there a room? — No, there wasn't. Were there shepherds? — Yes, there were.\n\nSo sánh: Hiện tại: There is a church in my town. Quá khứ: There was a small church here long ago. Chỉ cần đổi is → was, are → were.",
+   "examples": [
+    "There was a baby in Bethlehem.",
+    "There were shepherds in the field.",
+    "There wasn't a room for them.",
+    "Was there an angel? — Yes, there was.",
+    "Were there many people? — Yes, there were."
+   ]
+  }
+ ],
+ "listening": {
+  "audio": "/tai-lieu/ka1/audio/ka1-lesson-09-listening.mp3",
+  "duration_secs": 65,
+  "words": 182,
+  "script": "/tai-lieu/ka1/scripts/ka1-lesson-09-listening-script.txt"
+ },
+ "reading_passage": "Mary and Joseph travel to a small town. The town is Bethlehem. Many people are in Bethlehem, and there is no room for Mary and Joseph. There was no bed for them. So they stay with the animals. There, Mary's baby is born. She puts cloths on the baby and lays him in a manger. The baby's name is Jesus.\n\nThat night, there were shepherds in the fields near Bethlehem. They take care of their sheep. Suddenly, an angel comes to them. The shepherds are afraid. But the angel says, “Do not be afraid. I bring good news of great joy. Today a Savior is born in Bethlehem. He is Christ the Lord. You will find the baby in a manger.”\n\nThen there were many angels in the sky. They praise God and say, “Glory to God in heaven, and peace on earth!” The shepherds hurry to Bethlehem. They find Mary, Joseph, and the baby in the manger. They tell everyone the good news, and they praise God with great joy.",
+ "reading_comprehension": [
+  {
+   "q": "1. Why is the baby in a manger?",
+   "a": "There was no room for Mary and Joseph."
+  },
+  {
+   "q": "2. Who is in the fields that night?",
+   "a": "Shepherds are in the fields with their sheep."
+  },
+  {
+   "q": "3. What good news does the angel bring?",
+   "a": "A Savior is born in Bethlehem; He is Christ the Lord."
+  },
+  {
+   "q": "4. What do the shepherds do after they see the baby?",
+   "a": "They tell everyone the good news and praise God."
+  }
+ ],
+ "listening_questions": [
+  {
+   "q": "1. Why is Jesus in a manger?",
+   "a": "There was no room for Mary and Joseph."
+  },
+  {
+   "q": "2. Who is in the fields that night?",
+   "a": "Shepherds with their sheep."
+  },
+  {
+   "q": "3. What is the angel's good news?",
+   "a": "A Savior is born in Bethlehem."
+  },
+  {
+   "q": "4. What do the angels say?",
+   "a": "Glory to God, and peace on earth!"
+  }
+ ],
+ "exercises": [
+  {
+   "title": "Exercise 1: was or were",
+   "instruction": "Điền was hoặc were: 1) There ___ a baby in Bethlehem. 2) There ___ shepherds in the field. 3) There ___ no room. 4) There ___ many angels. 5) There ___ a manger. 6) There ___ many people in the town.",
+   "items": 6
+  },
+  {
+   "title": "Exercise 2: Present or past",
+   "instruction": "Viết lại ở quá khứ: 1) There is a church here. 2) There are many people. 3) There is no room. 4) There are angels in the sky. 5) There is a baby.",
+   "items": 5
+  },
+  {
+   "title": "Exercise 3: Questions",
+   "instruction": "Trả lời: 1) Was there a room? 2) Were there shepherds? 3) Was there an angel? 4) Were there many angels? 5) Was the baby in a bed?",
+   "items": 5
+  },
+  {
+   "title": "Exercise 4: Vocabulary matching",
+   "instruction": "Nối từ với nghĩa: 1) baby 2) manger 3) shepherd 4) angel 5) peace 6) joy — a) thiên sứ b) niềm vui c) em bé d) bình an e) máng cỏ f) người chăn chiên.",
+   "items": 6
+  },
+  {
+   "title": "Exercise 5: Translate into English",
+   "instruction": "Dịch sang tiếng Anh: 1) Có một em bé ở Bết-lê-hem. 2) Không có phòng cho họ. 3) Có những người chăn chiên ngoài đồng. 4) Chúa Giê-xu là Đấng Cứu Thế. 5) Vinh hiển thuộc về Đức Chúa Trời!",
+   "items": 5
+  }
+ ],
+ "speaking_task": "Talk about last night or your childhood home. Say 5 sentences with there was / there were. Example: There was a small garden at my house. There were many trees. Then ask your friend: Was there a church in your town?",
+ "writing_task": "Write 5 sentences about Bethlehem that night. Use there was / there were. Example: There was a baby in a manger. There were angels in the sky.",
+ "homework": {
+  "written": [
+   "Write 6 sentences: 3 with there was, 3 with there were, about Bethlehem or your home.",
+   "Write the 14 new words and one sentence for 5 words.",
+   "Write the angel's good news in your own simple English: 2-3 sentences."
+  ],
+  "listening": "Listen to the audio two times. Write down 2 sentences with there was and 2 with there were.",
+  "memory_verse": "For unto you is born this day in the city of David a Savior, who is Christ the Lord. - Luke 2:11 (ESV)",
+  "memory_verse_vi": ""
+ }
+}

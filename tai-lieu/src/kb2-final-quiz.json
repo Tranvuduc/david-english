@@ -1,0 +1,196 @@
+{
+ "level": "KB2",
+ "pass_score": 12,
+ "title": "Bài kiểm tra cuối cấp Kingdom English B2",
+ "subtitle": "15 câu — 5 ngữ pháp, 5 từ vựng/collocation, 5 đọc hiểu. Đạt 12/15 (80%) trở lên mới đủ điều kiện nhận chứng chỉ.",
+ "reading": {
+  "title": "Strangers Who Stayed",
+  "paragraphs": [
+   "When the factory closed, many families left the town, but the Nguyen family stayed. They had been living there for fifteen years, and their small church had been praying for the town through every season of loss. Some neighbours thought they were foolish. Work was scarce, the school was shrinking, and young people were moving to the city as fast as buses could carry them. Yet the family believed they had been placed in the town on purpose, like the exiles Peter wrote to, who lived as strangers in places that were not finally their home.",
+   "Staying did not mean standing still. Mr Nguyen opened his workshop two evenings a week to teach teenagers basic repair skills, free of charge. Mrs Nguyen began a reading club for children whose parents worked long hours. When a neighbour's house burned down, the church collected food and clothes within a day, and nobody asked whether the family attended services. When the school needed volunteers for its library, Mrs Nguyen organised a rota of church members, and when elderly neighbours could not reach the clinic, Mr Nguyen drove them in his old truck without being asked twice. Slowly, the town's opinion changed. People who had once mocked the family's faith began to knock on their door in trouble, because they had seen conduct that matched the message.",
+   "Years later, a journalist asked Mr Nguyen whether he regretted staying. He thought for a while before answering. If we had left, he said, we would have been richer, perhaps, but we would not have seen what God did here. He spoke about teenagers who now ran their own shops, about children from the reading club who had finished university, and about neighbours who had become friends. We were strangers here, he said, but strangers can still be good neighbours. Our inheritance is kept in heaven, so we are free to spend our lives on earth for other people."
+  ]
+ },
+ "questions": [
+  {
+   "part": "grammar",
+   "q": "She ___ in this city for five years, and she is still learning the language.",
+   "options": [
+    "lives yesterday",
+    "has been living",
+    "had live",
+    "is live"
+   ],
+   "answer": 1,
+   "explain": "Hành động bắt đầu trong quá khứ và còn tiếp diễn, nhấn mạnh thời lượng: hiện tại hoàn thành tiếp diễn 'has been living' với 'for five years'."
+  },
+  {
+   "part": "grammar",
+   "q": "If we had left the town, we ___ what God did there.",
+   "options": [
+    "will not see",
+    "do not see",
+    "had not see",
+    "would not have seen"
+   ],
+   "answer": 3,
+   "explain": "Câu điều kiện loại 3: If + had + V3, would have + V3 — nói về điều trái với quá khứ."
+  },
+  {
+   "part": "grammar",
+   "q": "The lights are on and his coat is wet. He ___ home in the rain.",
+   "options": [
+    "must have walked",
+    "can't have walked",
+    "should walks",
+    "would walked"
+   ],
+   "answer": 0,
+   "explain": "Suy đoán chắc chắn về quá khứ dùng 'must have + V3'. 'Can't have' nghĩa là chắc chắn không thể đã xảy ra, trái với bằng chứng."
+  },
+  {
+   "part": "grammar",
+   "q": "It is said that the church ___ the town for many years. Choose the reporting passive.",
+   "options": [
+    "serve",
+    "serving yesterday",
+    "has served",
+    "to serve now"
+   ],
+   "answer": 2,
+   "explain": "Cấu trúc bị động tường thuật 'It is said that + mệnh đề' giữ nguyên thì của mệnh đề gốc: 'has served'."
+  },
+  {
+   "part": "grammar",
+   "q": "What the town needed ___ neighbours who would stay.",
+   "options": [
+    "were",
+    "was",
+    "are being",
+    "have been yesterday"
+   ],
+   "answer": 1,
+   "explain": "Câu chẻ 'What... was' nhấn mạnh điều thị trấn cần; chủ ngữ là mệnh đề 'what the town needed' nên động từ số ít 'was'."
+  },
+  {
+   "part": "vocab",
+   "q": "Peter urges believers to live as sojourners and ___, people far from their true home.",
+   "options": [
+    "overseers",
+    "poets",
+    "conquerors",
+    "exiles"
+   ],
+   "answer": 3,
+   "explain": "Exiles là người lưu vong, xa xứ — đúng cặp từ trong 1 Phi-e-rơ 2:11. Các từ còn lại thuộc bài khác và không hợp nghĩa."
+  },
+  {
+   "part": "vocab",
+   "q": "Our inheritance is imperishable, undefiled, and ___, kept in heaven for us.",
+   "options": [
+    "unfading",
+    "fading",
+    "unstable",
+    "violent"
+   ],
+   "answer": 0,
+   "explain": "Ba tính từ trong 1 Phi-e-rơ 1:4 là imperishable, undefiled, unfading — không hư nát, không ô uế, không tàn phai."
+  },
+  {
+   "part": "vocab",
+   "q": "Trust in the Lord and do not ___ on your own understanding.",
+   "options": [
+    "boast",
+    "revile",
+    "lean",
+    "separate"
+   ],
+   "answer": 2,
+   "explain": "Châm Ngôn 3:5: 'do not lean on your own understanding' — đừng nương cậy sự thông sáng của mình."
+  },
+  {
+   "part": "vocab",
+   "q": "The Son of Man came to give his life as a ___ for many.",
+   "options": [
+    "boundary",
+    "ransom",
+    "harvest",
+    "altar"
+   ],
+   "answer": 1,
+   "explain": "Mác 10:45: 'a ransom for many' — giá chuộc cho nhiều người."
+  },
+  {
+   "part": "vocab",
+   "q": "Always be prepared to make a ___ for the hope that is in you, with gentleness and respect.",
+   "options": [
+    "sword",
+    "snare",
+    "famine",
+    "defense"
+   ],
+   "answer": 3,
+   "explain": "1 Phi-e-rơ 3:15: 'make a defense' — sẵn sàng biện hộ, giải thích lý do của niềm hy vọng."
+  },
+  {
+   "part": "reading",
+   "q": "Why did the Nguyen family stay when the factory closed?",
+   "options": [
+    "They believed God had placed them in the town on purpose.",
+    "They could not afford to move.",
+    "The factory promised to reopen.",
+    "Their children refused to leave school."
+   ],
+   "answer": 0,
+   "explain": "Bài đọc nói gia đình tin rằng họ được đặt trong thị trấn có mục đích, như những người lưu đày Phi-e-rơ viết thư cho."
+  },
+  {
+   "part": "reading",
+   "q": "What did Mr Nguyen do two evenings a week?",
+   "options": [
+    "He worked overtime at the factory.",
+    "He drove a bus to the city.",
+    "He taught teenagers repair skills free of charge.",
+    "He studied English online."
+   ],
+   "answer": 2,
+   "explain": "Ông mở xưởng hai buổi tối mỗi tuần dạy thiếu niên kỹ năng sửa chữa miễn phí."
+  },
+  {
+   "part": "reading",
+   "q": "How did the town's opinion of the family change?",
+   "options": [
+    "The town elected Mr Nguyen mayor.",
+    "People began to knock on their door in trouble, having seen conduct matching the message.",
+    "Neighbours stopped speaking to them.",
+    "The church became the largest in the province."
+   ],
+   "answer": 1,
+   "explain": "Hàng xóm từng chế giễu bắt đầu đến gõ cửa khi gặp hoạn nạn, vì họ thấy đời sống khớp với sứ điệp."
+  },
+  {
+   "part": "reading",
+   "q": "What did Mr Nguyen say would have happened if they had left?",
+   "options": [
+    "They would have lost their faith.",
+    "The church would have closed immediately.",
+    "Their children would have failed school.",
+    "They might have been richer but would not have seen what God did in the town."
+   ],
+   "answer": 3,
+   "explain": "Ông nói nếu ra đi họ có lẽ giàu hơn, nhưng sẽ không thấy điều Đức Chúa Trời làm tại thị trấn."
+  },
+  {
+   "part": "reading",
+   "q": "What is the main idea of the passage?",
+   "options": [
+    "Strangers whose inheritance is in heaven are free to spend their lives for their neighbours.",
+    "Christians should leave declining towns quickly.",
+    "Repair skills are the key to church growth.",
+    "Journalists misunderstand small towns."
+   ],
+   "answer": 0,
+   "explain": "Câu kết của ông Nguyễn tóm tắt toàn bài: cơ nghiệp ở trên trời nên tự do sống vì người khác trên đất."
+  }
+ ]
+}

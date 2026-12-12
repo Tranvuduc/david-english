@@ -1,0 +1,212 @@
+{
+ "slug": "ka1-lesson-10-jesus-calls-his-friends",
+ "level": "A1",
+ "lesson_no": 10,
+ "title": "Bài 10: Chúa Giê-xu gọi các bạn của Ngài",
+ "title_en": "Jesus Calls His Friends",
+ "subtitle": "Bài 10 — Kingdom English A1: Jesus Calls His Friends (Matthew 4) · Ngữ pháp: Imperatives and follow: Come, Follow me, Don't be afraid",
+ "scripture": "Matthew 4",
+ "grammar_topic": "Imperatives and follow: Come, Follow me, Don't be afraid",
+ "pronunciation": "Strong imperatives: Come! Follow me! Listen!",
+ "pronunciation_detail": "Câu mệnh lệnh thường nhấn mạnh vào động từ chính và xuống giọng ở cuối: “Come!” ↘ “Follow me!” ↘ “Listen!” ↘. Nhưng mệnh lệnh thân thiện, mời gọi thì giọng nhẹ và ấm hơn: “Come and see.”\n\nLuyện tập: đọc to với giọng rõ ràng: Come! Follow me! Don't be afraid! Listen to me! Sau đó đọc nhẹ nhàng như lời mời: Come and see. Follow me, my friend. Nghe bài nghe và đọc theo.",
+ "objectives": [
+  "Học và thực hành câu mệnh lệnh: Come, Follow me, Don't be afraid.",
+  "Luyện ngữ điệu câu mệnh lệnh mạnh và lời mời thân thiện.",
+  "Đọc và hiểu câu chuyện Chúa Giê-xu gọi các môn đồ đầu tiên (Matthew 4) bằng tiếng Anh đơn giản."
+ ],
+ "vocabulary": [
+  {
+   "word": "follow",
+   "pos": "verb",
+   "ipa": "ˈfɒləʊ",
+   "vi": "theo, đi theo",
+   "ex": "Follow me!"
+  },
+  {
+   "word": "come",
+   "pos": "verb",
+   "ipa": "kʌm",
+   "vi": "đến, hãy đến",
+   "ex": "Come and see."
+  },
+  {
+   "word": "fisherman",
+   "pos": "noun",
+   "ipa": "ˈfɪʃəmən",
+   "vi": "ngư dân, người đánh cá",
+   "ex": "Peter is a fisherman."
+  },
+  {
+   "word": "net",
+   "pos": "noun",
+   "ipa": "net",
+   "vi": "lưới (đánh cá)",
+   "ex": "They leave their nets."
+  },
+  {
+   "word": "lake",
+   "pos": "noun",
+   "ipa": "leɪk",
+   "vi": "hồ",
+   "ex": "Jesus walks by the lake."
+  },
+  {
+   "word": "disciple",
+   "pos": "noun",
+   "ipa": "dɪˈsaɪpl",
+   "vi": "môn đồ",
+   "ex": "Jesus calls His disciples."
+  },
+  {
+   "word": "teach",
+   "pos": "verb",
+   "ipa": "tiːtʃ",
+   "vi": "dạy",
+   "ex": "Jesus teaches the people."
+  },
+  {
+   "word": "heal",
+   "pos": "verb",
+   "ipa": "hiːl",
+   "vi": "chữa lành",
+   "ex": "Jesus heals sick people."
+  },
+  {
+   "word": "sick",
+   "pos": "adj",
+   "ipa": "sɪk",
+   "vi": "bệnh, ốm",
+   "ex": "Sick people come to Jesus."
+  },
+  {
+   "word": "leave",
+   "pos": "verb",
+   "ipa": "liːv",
+   "vi": "bỏ lại, rời bỏ",
+   "ex": "They leave their nets."
+  },
+  {
+   "word": "at once",
+   "pos": "phrase",
+   "ipa": "ət wʌns",
+   "vi": "ngay lập tức",
+   "ex": "They follow Him at once."
+  },
+  {
+   "word": "friend",
+   "pos": "noun",
+   "ipa": "frend",
+   "vi": "bạn",
+   "ex": "Jesus calls His friends."
+  },
+  {
+   "word": "kingdom",
+   "pos": "noun",
+   "ipa": "ˈkɪŋdəm",
+   "vi": "vương quốc, nước",
+   "ex": "The kingdom of heaven is near."
+  },
+  {
+   "word": "near",
+   "pos": "adj",
+   "ipa": "nɪə",
+   "vi": "gần",
+   "ex": "God's kingdom is near."
+  }
+ ],
+ "grammar": [
+  {
+   "title": "Imperatives (Câu mệnh lệnh)",
+   "explain": "Câu mệnh lệnh dùng động từ nguyên mẫu, không có chủ ngữ: Come! Follow me! Listen! Look! Mệnh lệnh có thể là lệnh, lời mời, hoặc lời khuyên: Come and see (lời mời). Be kind (lời khuyên). Sit down, please (lịch sự hơn với please).\n\nMệnh lệnh phủ định: Don't + động từ: Don't be afraid. Don't worry. Don't leave. Chú ý: Don't be afraid dùng be, không dùng are.\n\nMệnh lệnh với Let's để rủ người khác cùng làm: Let's go. Let's pray. Let's follow Jesus. Đây là cách nói rất hữu ích khi mời bạn bè.",
+   "examples": [
+    "Come! Follow me!",
+    "Don't be afraid. God is with you.",
+    "Listen to Jesus. Obey His words.",
+    "Let's pray together.",
+    "Be kind to your friends."
+   ]
+  }
+ ],
+ "listening": {
+  "audio": "/tai-lieu/ka1/audio/ka1-lesson-10-listening.mp3",
+  "duration_secs": 70,
+  "words": 174,
+  "script": "/tai-lieu/ka1/scripts/ka1-lesson-10-listening-script.txt"
+ },
+ "reading_passage": "Jesus begins His work. He goes to Galilee and walks by a big lake. He says to the people, “God's kingdom is near. Turn to God and believe the good news.” Jesus teaches the people about God. He also heals sick people. Many people come to listen to Him.\n\nOne day, Jesus walks by the lake. He sees two brothers, Peter and Andrew. They are fishermen. They throw their nets into the lake to catch fish. Jesus says to them, “Come, follow me. I will make you fishers of men.” At once, Peter and Andrew leave their nets and follow Jesus.\n\nThen Jesus sees two more brothers, James and John. They are in a boat with their father. Jesus calls them too. At once, they leave the boat and their father, and they follow Jesus. These four men are Jesus' first disciples. They listen to Jesus, learn from Him, and tell people about God's kingdom. Jesus still calls people today: “Come, follow me.” They are not great or rich men. They are simple fishermen, but Jesus calls them to follow Him.",
+ "reading_comprehension": [
+  {
+   "q": "1. What does Jesus say to the people?",
+   "a": "God's kingdom is near. Turn to God and believe the good news."
+  },
+  {
+   "q": "2. Who are Peter and Andrew?",
+   "a": "They are fishermen, two brothers by the lake."
+  },
+  {
+   "q": "3. What do Peter and Andrew do when Jesus calls them?",
+   "a": "At once, they leave their nets and follow Jesus."
+  },
+  {
+   "q": "4. How many first disciples does Jesus call in this story?",
+   "a": "Four: Peter, Andrew, James, and John."
+  }
+ ],
+ "listening_questions": [
+  {
+   "q": "1. Where does Jesus walk?",
+   "a": "By a big lake in Galilee."
+  },
+  {
+   "q": "2. Who are Peter and Andrew?",
+   "a": "Fishermen, two brothers."
+  },
+  {
+   "q": "3. What does Jesus say to them?",
+   "a": "Come, follow me. I will make you fishers of men."
+  },
+  {
+   "q": "4. What do the four men do?",
+   "a": "They leave everything and follow Jesus at once."
+  }
+ ],
+ "exercises": [
+  {
+   "title": "Exercise 1: Imperatives",
+   "instruction": "Hoàn thành câu mệnh lệnh: 1) ___ me! (follow) 2) ___ and see. (come) 3) Don't ___ afraid. (be) 4) ___ to Jesus. (listen) 5) ___ kind to your friends. (be) 6) Let's ___ together. (pray)",
+   "items": 6
+  },
+  {
+   "title": "Exercise 2: Don't...",
+   "instruction": "Viết mệnh lệnh phủ định: 1) Be afraid. → Don't be afraid. 2) Worry. 3) Leave your friend. 4) Be angry. 5) Forget God.",
+   "items": 5
+  },
+  {
+   "title": "Exercise 3: Let's...",
+   "instruction": "Viết lời rủ với Let's: 1) pray 2) read the Bible 3) sing 4) help our neighbor 5) follow Jesus.",
+   "items": 5
+  },
+  {
+   "title": "Exercise 4: Vocabulary matching",
+   "instruction": "Nối từ với nghĩa: 1) follow 2) fisherman 3) net 4) disciple 5) heal 6) kingdom — a) lưới b) vương quốc c) đi theo d) chữa lành e) ngư dân f) môn đồ.",
+   "items": 6
+  },
+  {
+   "title": "Exercise 5: Translate into English",
+   "instruction": "Dịch sang tiếng Anh: 1) Hãy đến, theo Ta! 2) Đừng sợ. 3) Chúng ta hãy cầu nguyện cùng nhau. 4) Họ bỏ lưới và theo Chúa Giê-xu. 5) Nước Đức Chúa Trời đã gần.",
+   "items": 5
+  }
+ ],
+ "speaking_task": "Invite your friend. Say 5 imperatives and invitations: Come and see. Let's pray. Don't be afraid. Listen to this story. Follow Jesus with me. Practice with a kind, friendly voice.",
+ "writing_task": "Write a short invitation to a friend: 5 sentences with imperatives. Example: Come to church with me. Listen to the good news. Don't be afraid. Let's pray together.",
+ "homework": {
+  "written": [
+   "Write 6 imperatives: 3 positive (Come..., Listen...) and 3 negative (Don't...).",
+   "Write the 14 new words and one sentence for 5 words.",
+   "Write 3 sentences with Let's... to invite a friend."
+  ],
+  "listening": "Listen to the audio two times. Write down Jesus' words: “Come, follow me.” Say them aloud like an invitation.",
+  "memory_verse": "And he said to them, “Follow me, and I will make you fishers of men.” - Matthew 4:19 (ESV)",
+  "memory_verse_vi": ""
+ }
+}

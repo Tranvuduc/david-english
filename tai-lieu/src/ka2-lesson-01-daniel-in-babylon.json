@@ -1,0 +1,234 @@
+{
+ "slug": "ka2-lesson-01-daniel-in-babylon",
+ "level": "A2",
+ "lesson_no": 1,
+ "title": "Bài 1: Đa-ni-ên ở Ba-by-lôn",
+ "title_en": "Daniel in Babylon",
+ "subtitle": "Bài 1 — Kingdom English A2: Daniel in Babylon — Daniel 1 · Ngữ pháp: Past simple: regular and irregular verbs in storytelling",
+ "scripture": "Daniel 1",
+ "grammar_topic": "Past simple: regular and irregular verbs in storytelling",
+ "pronunciation": "Past simple -ed endings: /t/, /d/, /ɪd/",
+ "pronunciation_detail": "Đuôi -ed có ba cách đọc. Sau âm vô thanh như /k/, /p/, /s/ đọc là /t/: asked, helped, watched. Sau âm hữu thanh và nguyên âm đọc là /d/: prayed, lived, learned. Sau /t/ hoặc /d/ đọc là /ɪd/ và thêm một âm tiết: wanted, decided, needed.\n\nNgười Việt thường bỏ âm cuối, nên câu chuyện quá khứ nghe như hiện tại. Hãy đọc chậm các từ trong bài: asked /ɑːskt/, prayed /preɪd/, decided /dɪˈsaɪdɪd/, served /sɜːvd/, refused /rɪˈfjuːzd/. Đọc mỗi từ hai lần, rồi đọc cả câu: Daniel asked for vegetables and water.",
+ "objectives": [
+  "Kể lại một câu chuyện trong quá khứ bằng past simple (động từ có quy tắc và bất quy tắc).",
+  "Đọc đúng đuôi -ed: /t/, /d/ và /ɪd/.",
+  "Đọc và hiểu câu chuyện Đa-ni-ên 1 bằng tiếng Anh đơn giản."
+ ],
+ "vocabulary": [
+  {
+   "word": "king",
+   "pos": "noun",
+   "ipa": "kɪŋ",
+   "vi": "vua",
+   "ex": "The king lived in a big palace."
+  },
+  {
+   "word": "palace",
+   "pos": "noun",
+   "ipa": "ˈpæl.ɪs",
+   "vi": "cung điện",
+   "ex": "Daniel worked in the king's palace."
+  },
+  {
+   "word": "prisoner",
+   "pos": "noun",
+   "ipa": "ˈprɪz.ən.ər",
+   "vi": "tù nhân",
+   "ex": "The young men were prisoners in Babylon."
+  },
+  {
+   "word": "choose",
+   "pos": "verb",
+   "ipa": "tʃuːz",
+   "vi": "chọn (chose)",
+   "ex": "The king chose four young men."
+  },
+  {
+   "word": "serve",
+   "pos": "verb",
+   "ipa": "sɜːv",
+   "vi": "phục vụ",
+   "ex": "They learned to serve the king."
+  },
+  {
+   "word": "food",
+   "pos": "noun",
+   "ipa": "fuːd",
+   "vi": "thức ăn",
+   "ex": "The king gave them rich food."
+  },
+  {
+   "word": "wine",
+   "pos": "noun",
+   "ipa": "waɪn",
+   "vi": "rượu",
+   "ex": "Daniel did not drink the wine."
+  },
+  {
+   "word": "refuse",
+   "pos": "verb",
+   "ipa": "rɪˈfjuːz",
+   "vi": "từ chối",
+   "ex": "Daniel refused the king's food."
+  },
+  {
+   "word": "vegetables",
+   "pos": "noun",
+   "ipa": "ˈvedʒ.tə.bəlz",
+   "vi": "rau củ",
+   "ex": "He ate vegetables and drank water."
+  },
+  {
+   "word": "healthy",
+   "pos": "adj",
+   "ipa": "ˈhel.θi",
+   "vi": "khỏe mạnh",
+   "ex": "After ten days, they looked healthy."
+  },
+  {
+   "word": "wise",
+   "pos": "adj",
+   "ipa": "waɪz",
+   "vi": "khôn ngoan",
+   "ex": "God made Daniel wise."
+  },
+  {
+   "word": "learn",
+   "pos": "verb",
+   "ipa": "lɜːn",
+   "vi": "học",
+   "ex": "They learned a new language."
+  },
+  {
+   "word": "language",
+   "pos": "noun",
+   "ipa": "ˈlæŋ.ɡwɪdʒ",
+   "vi": "ngôn ngữ",
+   "ex": "Babylon had a different language."
+  },
+  {
+   "word": "pray",
+   "pos": "verb",
+   "ipa": "preɪ",
+   "vi": "cầu nguyện",
+   "ex": "Daniel prayed to God every day."
+  },
+  {
+   "word": "brave",
+   "pos": "adj",
+   "ipa": "breɪv",
+   "vi": "can đảm",
+   "ex": "Daniel was brave and polite."
+  },
+  {
+   "word": "test",
+   "pos": "noun",
+   "ipa": "test",
+   "vi": "sự thử nghiệm, bài kiểm tra",
+   "ex": "The officer agreed to a ten-day test."
+  }
+ ],
+ "grammar": [
+  {
+   "title": "Past simple: kể chuyện đã xảy ra",
+   "explain": "Chúng ta dùng past simple để kể một việc đã kết thúc trong quá khứ. Động từ có quy tắc thêm -ed: ask → asked, pray → prayed, refuse → refused. Nhiều động từ bất quy tắc phải học thuộc: choose → chose, give → gave, eat → ate, drink → drank, teach → taught, become → became.\n\nCâu phủ định: did not (didn't) + động từ nguyên mẫu. Ví dụ: Daniel did not eat the king's food. Lưu ý: sau did not, động từ trở về nguyên mẫu, không thêm -ed.\n\nTừ chỉ thời gian thường gặp: yesterday, last week, in 605 BC, ten days later, after that, then, finally. Khi kể chuyện, hãy nối các câu bằng first, then, after that và finally để câu chuyện rõ ràng.",
+   "examples": [
+    "First, soldiers took Daniel to Babylon.",
+    "Then Daniel asked for vegetables and water.",
+    "He did not drink the king's wine.",
+    "Finally, the king saw that Daniel was wise."
+   ]
+  }
+ ],
+ "listening": {
+  "audio": "/tai-lieu/ka2/audio/ka2-lesson-01-listening.mp3",
+  "duration_secs": 86,
+  "words": 250,
+  "script": "/tai-lieu/ka2/scripts/ka2-lesson-01-listening-script.txt"
+ },
+ "reading_passage": "Daniel was a young man from Jerusalem. One day, soldiers from Babylon came to his city. They took Daniel and his three friends far away from home. The king of Babylon, Nebuchadnezzar, chose clever young men to work in his palace. Daniel and his friends learned a new language. They also learned about the books and ideas of Babylon.\n\nThe king gave the young men rich food and wine from his own table. But Daniel decided not to eat that food. He wanted to obey God, even in a foreign country. So he spoke politely to the officer in charge. \"Please test us for ten days,\" Daniel said. \"Give us only vegetables to eat and water to drink. Then compare us with the other young men.\"\n\nThe officer was afraid, but he agreed to the test. For ten days, Daniel and his friends ate vegetables and drank water. The other young men ate the king's rich food. After ten days, Daniel and his friends looked healthier and stronger than the others. The officer was surprised. From that day, he gave them vegetables instead of the king's food.\n\nGod helped the four friends. He gave them knowledge and wisdom. Daniel also understood dreams and visions. After three years of study, they stood before the king. The king asked them many questions. He found them ten times wiser than all his other advisers. So Daniel served in the palace for many years, and he stayed faithful to God in a strange land.",
+ "reading_comprehension": [
+  {
+   "q": "1. Why did Daniel go to Babylon?",
+   "a": "Soldiers took him there as a prisoner; the king chose him to work in the palace."
+  },
+  {
+   "q": "2. What did Daniel ask the officer for?",
+   "a": "A ten-day test with only vegetables to eat and water to drink."
+  },
+  {
+   "q": "3. How did Daniel and his friends look after ten days?",
+   "a": "Healthier and stronger than the other young men."
+  },
+  {
+   "q": "4. What did God give the four friends?",
+   "a": "Knowledge and wisdom; Daniel also understood dreams and visions."
+  }
+ ],
+ "listening_questions": [
+  {
+   "q": "1. Where did the soldiers take Daniel?",
+   "a": "To Babylon, far away from home."
+  },
+  {
+   "q": "2. What did Daniel learn in Babylon?",
+   "a": "The language and the books of Babylon."
+  },
+  {
+   "q": "3. What did Daniel ask for instead of the king's food?",
+   "a": "Only vegetables and water for ten days."
+  },
+  {
+   "q": "4. How did Daniel and his friends look after the test?",
+   "a": "Healthier and stronger than the other young men."
+  },
+  {
+   "q": "5. What did the king find after three years?",
+   "a": "Daniel and his friends were ten times wiser than his advisers."
+  }
+ ],
+ "exercises": [
+  {
+   "title": "Exercise 1: Pronunciation — -ed Endings",
+   "instruction": "Đọc các từ sau và xếp vào ba nhóm /t/, /d/, /ɪd/: asked, prayed, wanted, helped, lived, decided, watched, served, needed.",
+   "items": 9
+  },
+  {
+   "title": "Exercise 2: Past Simple — Regular Verbs",
+   "instruction": "Viết dạng quá khứ của các động từ: ask, pray, refuse, learn, agree, compare, look, serve.",
+   "items": 8
+  },
+  {
+   "title": "Exercise 3: Past Simple — Irregular Verbs",
+   "instruction": "Hoàn thành câu với dạng quá khứ đúng: choose, give, eat, drink, take, become. Ví dụ: The king chose four young men.",
+   "items": 6
+  },
+  {
+   "title": "Exercise 4: Vocabulary Matching",
+   "instruction": "Nối mỗi từ với nghĩa đúng: palace, prisoner, brave, wise, refuse, healthy.",
+   "items": 6
+  },
+  {
+   "title": "Exercise 5: Listening Comprehension",
+   "instruction": "Nghe audio (ka2-lesson-01-listening.mp3) hai lần, rồi trả lời các câu hỏi nghe hiểu.",
+   "items": 5
+  },
+  {
+   "title": "Exercise 6: Translation Lab (Vietnamese to English)",
+   "instruction": "Dịch sang tiếng Anh tự nhiên, dùng past simple: (1) Đa-ni-ên không ăn thức ăn của vua. (2) Họ học một ngôn ngữ mới. (3) Đức Chúa Trời ban cho họ sự khôn ngoan.",
+   "items": 3
+  }
+ ],
+ "speaking_task": "Làm việc theo cặp. Kể lại câu chuyện Đa-ni-ên trong 6-8 câu bằng past simple. Dùng first, then, after that, finally và ít nhất 5 từ vựng của bài. Sau đó trả lời: Is it easy or hard to obey God at school or at work? Why?",
+ "writing_task": "Viết 60-80 từ: \"A Brave Decision.\" Kể về một lần bạn hoặc một người bạn đã làm điều đúng dù việc đó khó. Dùng ít nhất 6 động từ past simple và 3 từ vựng của bài.",
+ "homework": {
+  "written": [
+   "Viết 5 câu về ngày hôm qua của bạn bằng past simple, có ít nhất 2 động từ bất quy tắc.",
+   "Viết 3 câu dùng 3 từ vựng khác nhau của bài (palace, refuse, brave, wise, healthy, test).",
+   "Viết lại đoạn đầu của bài đọc bằng lời của bạn trong 4 câu past simple."
+  ],
+  "listening": "Nghe lại audio. Viết xuống ba việc Đa-ni-ên đã làm trong cung vua, rồi trả lời: Why did the officer agree to the test?",
+  "memory_verse": "But Daniel resolved that he would not defile himself with the king's food, or with the wine that he drank. - Daniel 1:8 (ESV)",
+  "memory_verse_vi": ""
+ }
+}

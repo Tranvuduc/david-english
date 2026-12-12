@@ -1,0 +1,212 @@
+{
+ "slug": "ka1-lesson-07-god-gives-the-ten-words",
+ "level": "A1",
+ "lesson_no": 7,
+ "title": "Bài 7: Đức Chúa Trời ban Mười Điều Răn",
+ "title_en": "God Gives the Ten Words",
+ "subtitle": "Bài 7 — Kingdom English A1: God Gives the Ten Words (Exodus 20) · Ngữ pháp: Must / mustn't for rules",
+ "scripture": "Exodus 20",
+ "grammar_topic": "Must / mustn't for rules",
+ "pronunciation": "Must and mustn't: strong and weak forms",
+ "pronunciation_detail": "Must trong câu thường đọc nhẹ: /məst/, ví dụ “You must listen” đọc nhanh và nhẹ. Nhưng mustn't luôn đọc rõ và mạnh: /ˈmʌsnt/, vì đây là điều cấm quan trọng. Âm /t/ cuối của mustn't thường rất nhẹ, gần như không nghe thấy.\n\nLuyện tập: đọc to: You must listen to God. You mustn't steal. We must love people. We mustn't lie. Nghe bài nghe và đọc theo.",
+ "objectives": [
+  "Học và thực hành must / mustn't để nói về luật lệ và điều phải làm.",
+  "Luyện phát âm must (nhẹ) và mustn't (mạnh, rõ).",
+  "Đọc và hiểu câu chuyện Đức Chúa Trời ban Mười Điều Răn (Exodus 20) bằng tiếng Anh đơn giản."
+ ],
+ "vocabulary": [
+  {
+   "word": "rule",
+   "pos": "noun",
+   "ipa": "ruːl",
+   "vi": "luật lệ, điều răn",
+   "ex": "God gives ten rules."
+  },
+  {
+   "word": "word",
+   "pos": "noun",
+   "ipa": "wɜːd",
+   "vi": "lời, từ",
+   "ex": "The Ten Words of God."
+  },
+  {
+   "word": "love",
+   "pos": "verb",
+   "ipa": "lʌv",
+   "vi": "yêu thương",
+   "ex": "Love God and love people."
+  },
+  {
+   "word": "steal",
+   "pos": "verb",
+   "ipa": "stiːl",
+   "vi": "ăn trộm, ăn cắp",
+   "ex": "You mustn't steal."
+  },
+  {
+   "word": "lie",
+   "pos": "verb",
+   "ipa": "laɪ",
+   "vi": "nói dối",
+   "ex": "You mustn't lie."
+  },
+  {
+   "word": "kill",
+   "pos": "verb",
+   "ipa": "kɪl",
+   "vi": "giết",
+   "ex": "You mustn't kill."
+  },
+  {
+   "word": "rest",
+   "pos": "verb",
+   "ipa": "rest",
+   "vi": "nghỉ ngơi",
+   "ex": "Rest on the seventh day."
+  },
+  {
+   "word": "parents",
+   "pos": "noun",
+   "ipa": "ˈpeərənts",
+   "vi": "cha mẹ",
+   "ex": "Love your parents."
+  },
+  {
+   "word": "honor",
+   "pos": "verb",
+   "ipa": "ˈɒnə",
+   "vi": "tôn kính, hiếu kính",
+   "ex": "Honor your father and mother."
+  },
+  {
+   "word": "neighbor",
+   "pos": "noun",
+   "ipa": "ˈneɪbə",
+   "vi": "người lân cận, hàng xóm",
+   "ex": "Love your neighbor."
+  },
+  {
+   "word": "thunder",
+   "pos": "noun",
+   "ipa": "ˈθʌndə",
+   "vi": "sấm",
+   "ex": "There is thunder on the mountain."
+  },
+  {
+   "word": "smoke",
+   "pos": "noun",
+   "ipa": "sməʊk",
+   "vi": "khói",
+   "ex": "There is smoke on the mountain."
+  },
+  {
+   "word": "obey",
+   "pos": "verb",
+   "ipa": "əˈbeɪ",
+   "vi": "vâng lời",
+   "ex": "Obey God."
+  },
+  {
+   "word": "heart",
+   "pos": "noun",
+   "ipa": "hɑːt",
+   "vi": "tấm lòng, trái tim",
+   "ex": "Love God with all your heart."
+  }
+ ],
+ "grammar": [
+  {
+   "title": "Must / mustn't (Phải / không được)",
+   "explain": "Dùng must để nói điều bắt buộc phải làm: You must listen to God. We must love our neighbors. Sau must, động từ giữ nguyên dạng: must listen, must love (không thêm -s, không có to).\n\nDùng mustn't (must not) để nói điều bị cấm, không được làm: You mustn't steal. You mustn't lie. Chú ý: mustn't khác don't have to. Mustn't = cấm làm. Don't have to = không cần làm, làm hay không cũng được.\n\nCâu hỏi với must ít dùng ở trình độ A1. Thay vào đó, người ta thường hỏi: Do I have to...? Ví dụ: Do I have to rest today?",
+   "examples": [
+    "You must love God with all your heart.",
+    "You mustn't steal. You mustn't lie.",
+    "We must honor our parents.",
+    "Children must listen to their parents.",
+    "You mustn't kill."
+   ]
+  }
+ ],
+ "listening": {
+  "audio": "/tai-lieu/ka1/audio/ka1-lesson-07-listening.mp3",
+  "duration_secs": 62,
+  "words": 171,
+  "script": "/tai-lieu/ka1/scripts/ka1-lesson-07-listening-script.txt"
+ },
+ "reading_passage": "God brings His people out of Egypt. Now they are free. They come to a big mountain. There is thunder and lightning on the mountain, and there is smoke. The people are afraid. Moses goes up the mountain to meet God.\n\nOn the mountain, God gives Moses ten special words. These are God's rules for His people. The first words are about God: “Love me only. Do not make idols. Use my name with respect. Rest on the seventh day.” God wants His people to love Him with all their hearts.\n\nThe other words are about people: “Honor your father and mother. You mustn't kill. You mustn't steal. You mustn't lie about your neighbor. Do not want your neighbor's house or things.” God's rules teach us two big lessons: love God, and love people. When we obey God's words, we live in peace with God and with each other. The people listen to God's words. They promise to obey. God's words are not heavy rules to make life hard; they are a gift of love for His free people.",
+ "reading_comprehension": [
+  {
+   "q": "1. Where does God give the Ten Words?",
+   "a": "On a big mountain, to Moses."
+  },
+  {
+   "q": "2. What are the first words about?",
+   "a": "They are about God: love Him only, no idols, respect His name, rest on the seventh day."
+  },
+  {
+   "q": "3. Name three things we mustn't do.",
+   "a": "We mustn't kill, steal, or lie."
+  },
+  {
+   "q": "4. What are the two big lessons of God's rules?",
+   "a": "Love God and love people."
+  }
+ ],
+ "listening_questions": [
+  {
+   "q": "1. Where does Moses meet God?",
+   "a": "On a big mountain."
+  },
+  {
+   "q": "2. How many special words does God give?",
+   "a": "God gives ten special words."
+  },
+  {
+   "q": "3. What mustn't we do? Name two things.",
+   "a": "We mustn't kill, steal, or lie. (Any two.)"
+  },
+  {
+   "q": "4. What are God's rules about?",
+   "a": "Love: love God and love people."
+  }
+ ],
+ "exercises": [
+  {
+   "title": "Exercise 1: must or mustn't",
+   "instruction": "Điền must hoặc mustn't: 1) You ___ love God. 2) You ___ steal. 3) Children ___ listen to parents. 4) You ___ lie. 5) We ___ honor our parents. 6) You ___ kill.",
+   "items": 6
+  },
+  {
+   "title": "Exercise 2: Rules for school",
+   "instruction": "Viết 5 luật lệ cho lớp học với must / mustn't: listen, speak, eat, run, help. Ví dụ: You must listen to the teacher.",
+   "items": 5
+  },
+  {
+   "title": "Exercise 3: True or false",
+   "instruction": "Đúng hay sai? 1) God gives ten words. 2) We must steal. 3) We must honor our parents. 4) The people are free now. 5) God's rules are about love.",
+   "items": 5
+  },
+  {
+   "title": "Exercise 4: Vocabulary matching",
+   "instruction": "Nối từ với nghĩa: 1) rule 2) steal 3) lie 4) parents 5) neighbor 6) obey — a) cha mẹ b) vâng lời c) luật lệ d) người lân cận e) ăn trộm f) nói dối.",
+   "items": 6
+  },
+  {
+   "title": "Exercise 5: Translate into English",
+   "instruction": "Dịch sang tiếng Anh: 1) Bạn phải yêu Đức Chúa Trời. 2) Bạn không được ăn trộm. 3) Chúng ta phải hiếu kính cha mẹ. 4) Bạn không được nói dối. 5) Hãy yêu người lân cận của bạn.",
+   "items": 5
+  }
+ ],
+ "speaking_task": "Talk with a friend about rules. Say 3 rules with must and 3 rules with mustn't for your home or school. Example: We must help our parents. We mustn't lie.",
+ "writing_task": "Write 6 sentences about God's Ten Words: 3 with must and 3 with mustn't. Example: We must love God. We mustn't steal.",
+ "homework": {
+  "written": [
+   "Write the Ten Words in simple English, in your own words. One short sentence for each word.",
+   "Write the 14 new words and one sentence for 5 words.",
+   "Write 4 rules for your family with must / mustn't."
+  ],
+  "listening": "Listen to the audio two times. Write down 2 sentences with must and 2 sentences with mustn't.",
+  "memory_verse": "You shall have no other gods before me. - Exodus 20:3 (ESV)",
+  "memory_verse_vi": ""
+ }
+}

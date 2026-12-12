@@ -1,0 +1,301 @@
+{
+ "slug": "kc2-lesson-08-capstone-teaching-the-faith",
+ "level": "C2",
+ "lesson_no": 8,
+ "title": "Bài 8: Tổng Kết — Dạy Đức Tin Cho Người Khác",
+ "title_en": "Capstone: Teaching the Faith",
+ "subtitle": "Bài 8 — Kingdom English C2: Capstone: Teaching the Faith — ôn tập toàn khóa và bài dạy cuối cấp",
+ "scripture": "2 Timothy 2:1-7; 2 Timothy 3:14-4:5",
+ "grammar_topic": "Integrated review: inversion, cleft sentences, hedging and concession in a teaching presentation",
+ "pronunciation": "The teaching voice: authority without volume, warmth without vagueness",
+ "pronunciation_detail": "Rule 1 — authority comes from pace and pause, not volume. Slow down for the sentence that matters, pause after it, and let silence underline it. A teacher who shouts everything emphasises nothing.\n\nRule 2 — warmth is a pitch range, not a smile. Let your voice move: rise for genuine questions, fall for settled conviction, soften for pastoral application. A monotone signals that even the teacher is unconvinced.\n\nRule 3 — end cleanly. The last sentence of a teaching session should be short, slow and final, with a full falling pitch. Practise 2 Timothy 2:2 as a closing charge: 'Entrust to faithful people / what you have heard, / who will be able to teach others also.'",
+ "objectives": [
+  "Tích hợp inversion, cleft sentences, hedging và concession trong một bài dạy hoàn chỉnh.",
+  "Trình bày bài dạy cuối cấp (capstone) truyền lại đức tin cho thế hệ tiếp theo theo 2 Ti-mô-thê 2:2.",
+  "Đọc hiểu bài luận tổng kết và trả lời 5 câu hỏi đọc hiểu.",
+  "Nghe hội thoại chuẩn bị bài dạy cuối cấp và trả lời 6 câu hỏi nghe."
+ ],
+ "vocabulary": [
+  {
+   "word": "capstone",
+   "pos": "n",
+   "ipa": "ˈkæp.stəʊn",
+   "vi": "Bài tổng kết cuối khóa, viên đá đỉnh",
+   "ex": "The capstone gathers everything the course has built."
+  },
+  {
+   "word": "entrust",
+   "pos": "v",
+   "ipa": "ɪnˈtrʌst",
+   "vi": "Giao phó, ủy thác",
+   "ex": "Entrust the faith to faithful people who will teach others."
+  },
+  {
+   "word": "faithful",
+   "pos": "adj",
+   "ipa": "ˈfeɪθ.fəl",
+   "vi": "Trung tín",
+   "ex": "Faithful people, not merely gifted people, carry the chain."
+  },
+  {
+   "word": "generation",
+   "pos": "n",
+   "ipa": "ˌdʒen.əˈreɪ.ʃən",
+   "vi": "Thế hệ",
+   "ex": "Four generations stand inside a single verse."
+  },
+  {
+   "word": "chain",
+   "pos": "n",
+   "ipa": "tʃeɪn",
+   "vi": "Chuỗi, dây chuyền truyền thừa",
+   "ex": "Break the chain and a generation is lost."
+  },
+  {
+   "word": "inversion",
+   "pos": "n",
+   "ipa": "ɪnˈvɜː.ʃən",
+   "vi": "Đảo ngữ",
+   "ex": "Inversion fronts a negative for emphasis: never have we..."
+  },
+  {
+   "word": "cleft sentence",
+   "pos": "n",
+   "ipa": "kleft ˈsen.təns",
+   "vi": "Câu chẻ nhấn mạnh",
+   "ex": "A cleft sentence isolates what matters: it is grace that saves."
+  },
+  {
+   "word": "hedging",
+   "pos": "n",
+   "ipa": "ˈhedʒ.ɪŋ",
+   "vi": "Cách nói giảm đúng mức",
+   "ex": "Hedging calibrates a claim to its evidence."
+  },
+  {
+   "word": "concession",
+   "pos": "n",
+   "ipa": "kənˈseʃ.ən",
+   "vi": "Sự nhượng bộ trong lập luận",
+   "ex": "Concession grants a point without surrendering the argument."
+  },
+  {
+   "word": "signposting",
+   "pos": "n",
+   "ipa": "ˈsaɪn.pəʊ.stɪŋ",
+   "vi": "Câu dẫn đường trong bài dạy",
+   "ex": "Signposting lets listeners follow without a map."
+  },
+  {
+   "word": "precision",
+   "pos": "n",
+   "ipa": "prɪˈsɪʒ.ən",
+   "vi": "Sự chính xác",
+   "ex": "Precision in words is love of the listener."
+  },
+  {
+   "word": "register",
+   "pos": "n",
+   "ipa": "ˈredʒ.ɪ.stər",
+   "vi": "Văn phong",
+   "ex": "Choose register for the room you are actually in."
+  },
+  {
+   "word": "lament",
+   "pos": "n",
+   "ipa": "ləˈment",
+   "vi": "Bài than khóc",
+   "ex": "A teacher must leave room for lament."
+  },
+  {
+   "word": "imagery",
+   "pos": "n",
+   "ipa": "ˈɪm.ɪ.dʒər.i",
+   "vi": "Hình ảnh văn chương",
+   "ex": "Imagery reaches the imagination where despair lives."
+  },
+  {
+   "word": "synthesis",
+   "pos": "n",
+   "ipa": "ˈsɪn.θə.sɪs",
+   "vi": "Sự tổng hợp",
+   "ex": "Synthesis shows how the parts belong to one story."
+  },
+  {
+   "word": "disciple",
+   "pos": "n",
+   "ipa": "dɪˈsaɪ.pəl",
+   "vi": "Môn đồ",
+   "ex": "A disciple is a learner who becomes a teacher."
+  },
+  {
+   "word": "mentor",
+   "pos": "n",
+   "ipa": "ˈmen.tɔːr",
+   "vi": "Người hướng dẫn, cố vấn",
+   "ex": "Paul mentored Timothy across decades and prisons."
+  },
+  {
+   "word": "charge",
+   "pos": "n",
+   "ipa": "tʃɑːdʒ",
+   "vi": "Mệnh lệnh trang trọng, lời ủy thác",
+   "ex": "I charge you in the presence of God: preach the word."
+  },
+  {
+   "word": "endurance",
+   "pos": "n",
+   "ipa": "ɪnˈdjʊə.rəns",
+   "vi": "Sự bền đỗ",
+   "ex": "Endurance is the curriculum nobody wants and everybody needs."
+  },
+  {
+   "word": "soldier",
+   "pos": "n",
+   "ipa": "ˈsəʊl.dʒər",
+   "vi": "Người lính",
+   "ex": "Share in suffering as a good soldier of Christ Jesus."
+  },
+  {
+   "word": "athlete",
+   "pos": "n",
+   "ipa": "ˈæθ.liːt",
+   "vi": "Vận động viên",
+   "ex": "An athlete is not crowned unless he competes according to the rules."
+  },
+  {
+   "word": "farmer",
+   "pos": "n",
+   "ipa": "ˈfɑː.mər",
+   "vi": "Người nông dân",
+   "ex": "The hard-working farmer ought to have the first share of the crops."
+  },
+  {
+   "word": "legacy",
+   "pos": "n",
+   "ipa": "ˈleɡ.ə.si",
+   "vi": "Di sản",
+   "ex": "Your legacy is people who can teach others also."
+  },
+  {
+   "word": "commission",
+   "pos": "v",
+   "ipa": "kəˈmɪʃ.ən",
+   "vi": "Ủy nhiệm, sai phái",
+   "ex": "To commission a teacher is to trust the future to her."
+  }
+ ],
+ "grammar": [
+  {
+   "title": "Integrated review: inversion, cleft sentences, hedging and concession",
+   "explain": "The capstone gathers the course's instruments into one teaching voice. Inversion fronts a negative or limiting adverbial and reverses subject and auxiliary for emphasis: 'Never have we needed precision more.' 'Only by entrusting the faith to others do we keep it.' Used once, inversion is a trumpet; used constantly, it is noise. Cleft sentences isolate the element that carries the argument: 'It is grace, not our precision, that saves.' 'What the church needs is not louder teachers but faithful ones.'\n\nHedging and concession, from Lessons 2 and 5, govern how claims are held: calibrate certainty to evidence, concede the fair point before answering it. Signposting, from Lesson 3, governs how listeners are led. Precision and register, from Lessons 1 and 5, govern word choice. Lament and imagery, from Lessons 4 and 6, govern how suffering and comfort are voiced. Synthesis, from Lesson 7, governs how the whole story is told.\n\nA C2 teacher does not display these tools; she disappears behind them, the way Ezra's Levites disappeared behind the sense of the text. The test of the capstone is not whether the audience admires the English, but whether faithful people leave able to teach others also.\n\nTóm tắt tiếng Việt: bài tổng kết tích hợp đảo ngữ, câu chẻ, hedging, concession, signposting, độ chính xác từ vựng và hình ảnh — người dạy giỏi biến mất sau bản văn để người học dạy lại được cho người khác.",
+   "examples": [
+    "Never have we needed precision more than we do now.",
+    "Only by entrusting the faith to others do we keep it.",
+    "It is grace, not our precision, that saves.",
+    "What the church needs is not louder teachers but faithful ones.",
+    "Much as we value clarity, we must leave room for lament.",
+    "The evidence would seem to suggest that endurance, not talent, finishes the race."
+   ]
+  }
+ ],
+ "listening": {
+  "audio": "/tai-lieu/kc2/audio/kc2-lesson-08-listening.mp3",
+  "duration_secs": 147,
+  "words": 387,
+  "script": "/tai-lieu/kc2/scripts/kc2-lesson-08-listening-script.txt"
+ },
+ "reading_passage": "Paul's second letter to Timothy is a dying man's curriculum. Written from prison, with execution in view, it contains no new doctrines and several unforgettable images: a soldier who does not entangle himself in civilian pursuits, an athlete who competes according to the rules, a hard-working farmer who ought to have the first share of the crops. At its centre stands a chain of four generations compressed into one sentence: what Timothy heard from Paul, in the presence of many witnesses, he must entrust to faithful people, who will be able to teach others also. The faith, in Paul's vision, is not a possession to be guarded in a vault but a deposit to be handed on, and the handing-on is itself the guarding. A generation that receives without transmitting has not preserved the faith; it has merely postponed its loss by one lifetime.\n\nThis capstone lesson gathers a whole course into that single act of entrusting. Precision in translation, gentleness in apologetics, structure in preaching, honesty in lament, conscience in ethics, imagination in poetry, memory in history — each was a facet of one discipline: handling words so that other people can receive, and then give away, what we ourselves received. The grammatical instruments of the course belong to the same discipline. Inversion and cleft sentences exist to place weight where weight belongs. Hedging and concession exist so that claims are held honestly and opponents are heard fairly. Signposting exists so that tired listeners are not lost. None of these is a party trick. Each is a small act of love toward the person who must understand us, and then, one day, teach without us.\n\nThe soldier, athlete and farmer images correct three perennial temptations of teachers. The soldier rebukes distraction: a teacher entangled in every controversy and platform will please neither his commander nor his students. The athlete rebukes shortcuts: there is no crown for competing outside the rules, however impressive the performance. The farmer rebukes impatience: crops grow at the speed of seasons, and a teacher who demands harvest in a week will tear up seedlings to check their roots. Together they describe a vocation that is disciplined, lawful and slow — three adjectives our age finds almost unintelligible, and which the church therefore needs its teachers to embody.\n\nSo the course ends where Paul ends: with a charge. Preach the word; be ready in season and out of season; reprove, rebuke and exhort with complete patience and teaching. The students who finish Kingdom English C2 are not being certified as people who know more English than their neighbours. They are being commissioned as links in a chain — people who can translate precisely, argue gently, preach clearly, lament honestly, decide conscientiously, imagine biblically and remember truthfully, and who will entrust all of it to faithful people, who will teach others also. That is the capstone. Everything else was scaffolding.",
+ "reading_comprehension": [
+  {
+   "q": "How does Paul's chain in 2 Timothy 2:2 define guarding the faith?",
+   "a": "The faith is a deposit to be handed on; the handing-on is itself the guarding, and receiving without transmitting merely postpones its loss by one lifetime."
+  },
+  {
+   "q": "How does the passage gather the whole course into one discipline?",
+   "a": "Precision, gentleness, structure, lament, conscience, imagination and memory are facets of handling words so others can receive and give away what we received."
+  },
+  {
+   "q": "What is each grammatical instrument for, in the passage's account?",
+   "a": "Inversion and clefts place weight; hedging and concession hold claims honestly and hear opponents fairly; signposting keeps tired listeners from being lost."
+  },
+  {
+   "q": "What temptation does each of the soldier, athlete and farmer images correct?",
+   "a": "Distraction, shortcuts, and impatience respectively — describing a vocation disciplined, lawful and slow."
+  },
+  {
+   "q": "What are finishing students commissioned as, rather than certified as?",
+   "a": "Links in a chain who will entrust everything to faithful people who teach others also; the capstone is that entrusting, the rest scaffolding."
+  }
+ ],
+ "listening_questions": [
+  {
+   "q": "What is the Friend preparing for her capstone?",
+   "a": "A fifteen-minute teaching session in English for young leaders, entrusting them to teach others."
+  },
+  {
+   "q": "Which inversion does she practise for her opening?",
+   "a": "'Never have we needed faithful teachers more than we do now.'"
+  },
+  {
+   "q": "What cleft sentence carries her main point?",
+   "a": "'What the church needs is not louder teachers but faithful ones.'"
+  },
+  {
+   "q": "Where does she deliberately hedge and concede?",
+   "a": "She concedes that talent matters, much as she values it, and hedges her claim about endurance to what the evidence suggests."
+  },
+  {
+   "q": "Which of Paul's three images does she choose for her close, and why?",
+   "a": "The farmer, because her young leaders are impatient for harvest and must learn the speed of seasons."
+  },
+  {
+   "q": "How does the conversation end?",
+   "a": "She delivers her closing charge slowly — entrust to faithful people what you have heard — and the Narrator commissions her."
+  }
+ ],
+ "exercises": [
+  {
+   "title": "Exercise 1: Inversion",
+   "instruction": "Rewrite each sentence with inversion after the negative or limiting adverbial.",
+   "items": 6
+  },
+  {
+   "title": "Exercise 2: Cleft Sentences",
+   "instruction": "Rewrite each sentence as a cleft that isolates the element carrying the argument.",
+   "items": 6
+  },
+  {
+   "title": "Exercise 3: Integrated Review",
+   "instruction": "Identify hedging, concession, signposting and fronting in the teaching extract.",
+   "items": 6
+  },
+  {
+   "title": "Exercise 4: Vocabulary in Context",
+   "instruction": "Complete the commissioning charge with vocabulary from Section 3.",
+   "items": 8
+  },
+  {
+   "title": "Exercise 5: Listening Comprehension",
+   "instruction": "Listen to the audio (kc2-lesson-08-listening.mp3) twice. Then answer the questions.",
+   "items": 6
+  },
+  {
+   "title": "Exercise 6: Translation Lab (Vietnamese to English)",
+   "instruction": "Translate the closing charge, using one inversion and one cleft sentence.",
+   "items": 4
+  }
+ ],
+ "speaking_task": "Capstone teaching (8-10 minutes): Teach one passage to young leaders in English. Open with inversion, signpost your route, concede one fair point, hedge one claim, use one biblical image, and close with a commissioning charge. Use at least 8 vocabulary words from Section 3.",
+ "writing_task": "Write your capstone teaching manuscript (350-400 words): a complete session entrusting the faith to faithful people who will teach others also. Integrate inversion, a cleft sentence, hedging, concession and signposting deliberately, and mark each in the margin.",
+ "homework": {
+  "written": [
+   "A. Write your capstone manuscript in full and rehearse it aloud three times, marking pauses and pitch resets.",
+   "B. Choose one person you will entrust with what you have learned this course, and write your plan for teaching them.",
+   "C. Write 150 words reviewing the course: which instrument — precision, hedging, signposting, lament, concession, imagery, synthesis — changed your English most, and why."
+  ],
+  "listening": "Listen to the audio again. Write down the Friend's inversion, her cleft sentence, and her closing charge exactly as spoken.",
+  "memory_verse": "and what you have heard from me in the presence of many witnesses entrust to faithful men, who will be able to teach others also. — 2 Timothy 2:2 (ESV)",
+  "memory_verse_vi": ""
+ }
+}

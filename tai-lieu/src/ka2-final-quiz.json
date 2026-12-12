@@ -1,0 +1,197 @@
+{
+ "level": "KA2",
+ "title": "Bài kiểm tra cuối cấp Kingdom English A2",
+ "subtitle": "15 câu — 5 ngữ pháp, 5 từ vựng/collocation, 5 đọc hiểu. Đạt 12/15 (80%) trở lên mới đủ điều kiện nhận chứng chỉ.",
+ "pass_score": 12,
+ "reading": {
+  "title": "Mai and Mrs Lan's Roof",
+  "paragraphs": [
+   "Mai was a young Christian in a small town in Vietnam. Every Sunday, she went to church. Their pastor often taught them from the Bible: \"Love your neighbour as yourself.\" Mai listened and asked herself, \"Who is my neighbour? And how can I love them with actions, not only with words?\"",
+   "One Saturday, Mai visited Mrs Lan, an old widow near the church. Mrs Lan's house was small and old. When it rained, water came through the roof and made the floor wet. Mai decided to help. She climbed onto the roof with her brother and began to fix the broken sheets. While they were working, a strong rain started. They were wet and cold, but they did not stop until the worst holes were covered.",
+   "The next week, Mai told the youth group about Mrs Lan. Her friends were happy to help. They collected some money, and soon they had enough for new roof sheets. On Saturday, ten young people came to Mrs Lan's house. Some fixed the roof, some cleaned the house, and some cooked a hot meal. Mrs Lan watched them with tears in her eyes. \"I have never seen love like this,\" she said.",
+   "That evening, Mai thanked God. She understood the story of the Good Samaritan better than before. A neighbour is anyone in need near us. We should stop, help, and show mercy, even when it costs us time and money. Mai promised, \"Our group is going to help one family every month.\""
+  ]
+ },
+ "questions": [
+  {
+   "q": "Last Sunday, Daniel ___ to obey God in Babylon.",
+   "options": [
+    "decide",
+    "decided",
+    "decides",
+    "deciding"
+   ],
+   "answer": 1,
+   "explain": "Câu kể việc đã xảy ra trong quá khứ nên dùng past simple: decided.",
+   "part": "grammar"
+  },
+  {
+   "q": "___ Esther speak to the king on the third day?",
+   "options": [
+    "Does",
+    "Was",
+    "Is",
+    "Did"
+   ],
+   "answer": 3,
+   "explain": "Câu hỏi past simple với động từ thường dùng Did + chủ ngữ + động từ nguyên mẫu.",
+   "part": "grammar"
+  },
+  {
+   "q": "Watch out! The boat ___ sink in this storm.",
+   "options": [
+    "is going to",
+    "goes to",
+    "go to",
+    "going"
+   ],
+   "answer": 0,
+   "explain": "Dự đoán dựa trên tình huống hiện tại dùng be going to: is going to sink.",
+   "part": "grammar"
+  },
+  {
+   "q": "Light is ___ than darkness.",
+   "options": [
+    "bright",
+    "brightest",
+    "brighter",
+    "more bright"
+   ],
+   "answer": 2,
+   "explain": "So sánh hơn của tính từ ngắn bright là brighter + than.",
+   "part": "grammar"
+  },
+  {
+   "q": "You look tired. You ___ rest tonight.",
+   "options": [
+    "shoulds",
+    "should",
+    "to should",
+    "should to"
+   ],
+   "answer": 1,
+   "explain": "Lời khuyên dùng should + động từ nguyên mẫu: should rest.",
+   "part": "grammar"
+  },
+  {
+   "q": "A person who is ___ cannot see.",
+   "options": [
+    "brave",
+    "rich",
+    "hungry",
+    "blind"
+   ],
+   "answer": 3,
+   "explain": "Blind nghĩa là mù, không nhìn thấy được (Bài 4).",
+   "part": "vocab"
+  },
+  {
+   "q": "The Samaritan showed ___ to the wounded man.",
+   "options": [
+    "mercy",
+    "danger",
+    "secret",
+    "storm"
+   ],
+   "answer": 0,
+   "explain": "Mercy là lòng thương xót, nhân từ (Bài 5).",
+   "part": "vocab"
+  },
+  {
+   "q": "Zacchaeus ___ a tree because he was too short.",
+   "options": [
+    "rowed",
+    "fasted",
+    "climbed",
+    "shared"
+   ],
+   "answer": 2,
+   "explain": "Climb a tree nghĩa là leo/trèo lên cây (Bài 7).",
+   "part": "vocab"
+  },
+  {
+   "q": "The tomb was ___; Jesus was not there.",
+   "options": [
+    "full",
+    "empty",
+    "angry",
+    "healthy"
+   ],
+   "answer": 1,
+   "explain": "Empty nghĩa là trống, trống rỗng (Bài 9).",
+   "part": "vocab"
+  },
+  {
+   "q": "God gave the believers the ___ of the Holy Spirit.",
+   "options": [
+    "wound",
+    "road",
+    "palace",
+    "gift"
+   ],
+   "answer": 3,
+   "explain": "Gift là món quà, ân tứ; the gift of the Holy Spirit (Bài 10).",
+   "part": "vocab"
+  },
+  {
+   "q": "Why did Mai climb onto the roof of the small house?",
+   "options": [
+    "To fix the roof for Mrs Lan",
+    "To see Jesus better",
+    "To hide from the rain",
+    "To pick fruit from a tree"
+   ],
+   "answer": 0,
+   "explain": "Đoạn 2 nói Mai leo lên mái nhà để sửa mái cho bà Lan.",
+   "part": "reading"
+  },
+  {
+   "q": "What was Mai doing when the rain started?",
+   "options": [
+    "She was cooking rice.",
+    "She was singing in church.",
+    "She was fixing the roof.",
+    "She was riding her bicycle home."
+   ],
+   "answer": 2,
+   "explain": "Đoạn 2: Mai đang sửa mái nhà thì mưa bắt đầu.",
+   "part": "reading"
+  },
+  {
+   "q": "How much money did the youth group collect?",
+   "options": [
+    "A little money for food",
+    "No money at all",
+    "Money for a new bicycle",
+    "Enough money for new roof sheets"
+   ],
+   "answer": 3,
+   "explain": "Đoạn 3 nói nhóm thanh niên quyên góp đủ tiền mua tôn mới cho mái nhà.",
+   "part": "reading"
+  },
+  {
+   "q": "What did Mrs Lan say at the end?",
+   "options": [
+    "\"You should go home now.\"",
+    "\"I have never seen love like this.\"",
+    "\"The roof is still broken.\"",
+    "\"Please come back next year.\""
+   ],
+   "answer": 1,
+   "explain": "Câu cuối đoạn 3 là lời bà Lan nói.",
+   "part": "reading"
+  },
+  {
+   "q": "What is the main lesson of the story?",
+   "options": [
+    "We should love our neighbours with actions, not only words.",
+    "Rich people are always happy.",
+    "Rain is dangerous in Vietnam.",
+    "Young people should not climb roofs."
+   ],
+   "answer": 0,
+   "explain": "Câu chuyện minh họa bài học Người Sa-ma-ri: yêu người lân cận bằng hành động.",
+   "part": "reading"
+  }
+ ]
+}

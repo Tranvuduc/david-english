@@ -1,0 +1,212 @@
+{
+ "slug": "ka1-lesson-01-god-creates-the-world",
+ "level": "A1",
+ "lesson_no": 1,
+ "title": "Bài 1: Đức Chúa Trời tạo dựng thế giới",
+ "title_en": "God Creates the World",
+ "subtitle": "Bài 1 — Kingdom English A1: God Creates the World (Genesis 1) · Ngữ pháp: The verb be: am / is / are",
+ "scripture": "Genesis 1",
+ "grammar_topic": "The verb be: am / is / are",
+ "pronunciation": "The sounds /iː/ and /ɪ/: he, see, big, fish",
+ "pronunciation_detail": "Âm /iː/ dài và căng: he, see, tree, sea. Hãy kéo dài âm một chút và mỉm cười khi nói. Âm /ɪ/ ngắn và thả lỏng: big, fish, in, sit. Đừng kéo dài âm /ɪ/.\n\nLuyện tập: đọc to từng cặp từ: he – big, see – fish, tree – in, sea – sit. Sau đó đọc câu: “He is big.” và “The fish is in the sea.” Đọc chậm trước, rồi đọc nhanh dần. Nghe bài nghe của bài học và đọc theo người dẫn.",
+ "objectives": [
+  "Học và thực hành động từ be: am, is, are trong câu đơn giản.",
+  "Luyện phát âm hai âm /iː/ và /ɪ/ qua các từ của bài.",
+  "Đọc và hiểu câu chuyện Đức Chúa Trời tạo dựng thế giới (Genesis 1) bằng tiếng Anh đơn giản."
+ ],
+ "vocabulary": [
+  {
+   "word": "God",
+   "pos": "noun",
+   "ipa": "ɡɒd",
+   "vi": "Đức Chúa Trời",
+   "ex": "God is good."
+  },
+  {
+   "word": "world",
+   "pos": "noun",
+   "ipa": "wɜːld",
+   "vi": "thế giới",
+   "ex": "The world is big."
+  },
+  {
+   "word": "light",
+   "pos": "noun",
+   "ipa": "laɪt",
+   "vi": "ánh sáng",
+   "ex": "The light is good."
+  },
+  {
+   "word": "day",
+   "pos": "noun",
+   "ipa": "deɪ",
+   "vi": "ngày, ban ngày",
+   "ex": "It is day."
+  },
+  {
+   "word": "night",
+   "pos": "noun",
+   "ipa": "naɪt",
+   "vi": "đêm, ban đêm",
+   "ex": "It is night."
+  },
+  {
+   "word": "sky",
+   "pos": "noun",
+   "ipa": "skaɪ",
+   "vi": "bầu trời",
+   "ex": "The sky is blue."
+  },
+  {
+   "word": "sea",
+   "pos": "noun",
+   "ipa": "siː",
+   "vi": "biển",
+   "ex": "The sea is big."
+  },
+  {
+   "word": "land",
+   "pos": "noun",
+   "ipa": "lænd",
+   "vi": "đất, đất liền",
+   "ex": "The land is dry."
+  },
+  {
+   "word": "tree",
+   "pos": "noun",
+   "ipa": "triː",
+   "vi": "cây",
+   "ex": "The tree is green."
+  },
+  {
+   "word": "sun",
+   "pos": "noun",
+   "ipa": "sʌn",
+   "vi": "mặt trời",
+   "ex": "The sun is hot."
+  },
+  {
+   "word": "moon",
+   "pos": "noun",
+   "ipa": "muːn",
+   "vi": "mặt trăng",
+   "ex": "The moon is white."
+  },
+  {
+   "word": "animal",
+   "pos": "noun",
+   "ipa": "ˈænɪml",
+   "vi": "con vật",
+   "ex": "The animal is small."
+  },
+  {
+   "word": "good",
+   "pos": "adj",
+   "ipa": "ɡʊd",
+   "vi": "tốt, tốt lành",
+   "ex": "God is good."
+  },
+  {
+   "word": "create",
+   "pos": "verb",
+   "ipa": "kriˈeɪt",
+   "vi": "tạo dựng, sáng tạo",
+   "ex": "God creates the world."
+  }
+ ],
+ "grammar": [
+  {
+   "title": "The verb be: am / is / are (Động từ be)",
+   "explain": "Động từ be có ba dạng ở hiện tại: am, is, are. Dùng am với I: I am happy. Dùng is với he, she, it và một người hay một vật: God is good. The sun is hot. Dùng are với you, we, they và nhiều người hay nhiều vật: We are happy. The trees are green.\n\nCâu phủ định: thêm not sau be. I am not sad. It is not night. They are not small. Dạng rút gọn: I'm, he's, she's, it's, we're, they're; isn't, aren't.\n\nCâu hỏi: đưa be lên đầu câu. Is God good? — Yes, He is. Are you happy? — Yes, I am. Am I late? — No, you are not.\n\nLỗi thường gặp: người Việt hay bỏ động từ be vì tiếng Việt không cần: “The sky blue” là sai, phải nói “The sky is blue.” Mỗi câu tiếng Anh cần một động từ.",
+   "examples": [
+    "I am happy. God is good.",
+    "The sky is blue. The sea is big.",
+    "We are friends. They are animals.",
+    "It is not night. It is day.",
+    "Is the tree green? — Yes, it is."
+   ]
+  }
+ ],
+ "listening": {
+  "audio": "/tai-lieu/ka1/audio/ka1-lesson-01-listening.mp3",
+  "duration_secs": 62,
+  "words": 175,
+  "script": "/tai-lieu/ka1/scripts/ka1-lesson-01-listening-script.txt"
+ },
+ "reading_passage": "In the beginning, God creates the world. First, God makes light. The light is day, and the dark is night. God sees the light, and the light is good. Then God makes the sky. The sky is big and blue. Under the sky, God makes the sea and the dry land. The sea is full of water, and the land is dry and good.\n\nNext, God makes green trees and plants on the land. The trees are tall, and the plants are small. Then God makes the sun for the day and the moon for the night. The sun is hot and bright. The moon is white and quiet. God also makes stars in the sky. The stars are small lights in the night.\n\nThen God makes animals. Fish are in the sea, birds are in the sky, and animals are on the land. Last, God makes people. People are special because God makes them like Him. God looks at the world. Everything is very good. On the seventh day, God rests. The world is His gift to us.",
+ "reading_comprehension": [
+  {
+   "q": "1. What does God make first?",
+   "a": "God makes light first."
+  },
+  {
+   "q": "2. What is in the sky in the day and in the night?",
+   "a": "The sun is in the day, and the moon and stars are in the night."
+  },
+  {
+   "q": "3. Where are the fish, the birds, and the animals?",
+   "a": "Fish are in the sea, birds are in the sky, and animals are on the land."
+  },
+  {
+   "q": "4. What does God do on the seventh day?",
+   "a": "God rests on the seventh day."
+  }
+ ],
+ "listening_questions": [
+  {
+   "q": "1. What does God make first?",
+   "a": "God makes light first."
+  },
+  {
+   "q": "2. Where are the fish and the birds?",
+   "a": "Fish are in the sea, and birds are in the sky."
+  },
+  {
+   "q": "3. Why are people special?",
+   "a": "Because God makes them like Him."
+  },
+  {
+   "q": "4. Why does God rest on the seventh day?",
+   "a": "Because the work is finished and the world is complete."
+  }
+ ],
+ "exercises": [
+  {
+   "title": "Exercise 1: am, is, or are",
+   "instruction": "Điền am, is hoặc are: 1) God ___ good. 2) I ___ happy. 3) The trees ___ green. 4) The sun ___ hot. 5) We ___ friends. 6) They ___ animals.",
+   "items": 6
+  },
+  {
+   "title": "Exercise 2: Make it negative",
+   "instruction": "Viết lại câu ở dạng phủ định: 1) It is night. 2) I am sad. 3) The sea is small. 4) They are tired. 5) She is late.",
+   "items": 5
+  },
+  {
+   "title": "Exercise 3: Vocabulary matching",
+   "instruction": "Nối từ với nghĩa đúng: 1) light 2) sky 3) land 4) moon 5) animal 6) create — a) con vật b) bầu trời c) tạo dựng d) ánh sáng e) mặt trăng f) đất liền.",
+   "items": 6
+  },
+  {
+   "title": "Exercise 4: Questions with be",
+   "instruction": "Đặt câu hỏi và trả lời ngắn: 1) Is God good? 2) Are you happy? 3) Is the moon white? 4) Are the stars small? 5) Is it day now?",
+   "items": 5
+  },
+  {
+   "title": "Exercise 5: Translate into English",
+   "instruction": "Dịch sang tiếng Anh: 1) Đức Chúa Trời tốt lành. 2) Bầu trời màu xanh. 3) Tôi vui. 4) Con cá ở trong biển. 5) Thế giới rất tốt.",
+   "items": 5
+  }
+ ],
+ "speaking_task": "Talk with a friend. Say 5 sentences with am, is, are about God's world. Example: The sky is blue. The trees are green. I am happy. Then ask your friend: Are you happy? Is God good?",
+ "writing_task": "Write 5 sentences about the world. Use am, is, are. Example: The sun is hot. The sea is big. I am small, but God is big.",
+ "homework": {
+  "written": [
+   "Write 6 sentences with am, is, are: 2 with am, 2 with is, 2 with are. Example: I am happy. God is good. We are friends.",
+   "Write the 14 new words in your notebook. Write one short sentence for 5 words.",
+   "Draw God's world. Write 4 labels in English: sun, tree, sea, animal."
+  ],
+  "listening": "Listen to the audio two times. Write down 5 words you hear: light, sky, sea, sun, moon. Then say the sentences with the narrator.",
+  "memory_verse": "In the beginning, God created the heavens and the earth. - Genesis 1:1 (ESV)",
+  "memory_verse_vi": ""
+ }
+}

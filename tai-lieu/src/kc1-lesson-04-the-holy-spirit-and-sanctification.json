@@ -1,0 +1,303 @@
+{
+ "slug": "kc1-lesson-04-the-holy-spirit-and-sanctification",
+ "level": "C1",
+ "lesson_no": 4,
+ "title": "Bài 4: Đức Thánh Linh Và Sự Thánh Hoá",
+ "title_en": "The Holy Spirit and Sanctification",
+ "subtitle": "Bài 4 — Kingdom English C1: The Holy Spirit and Sanctification — Romans 8:9-17; Galatians 5:16-25 · Ngữ pháp: Complex sentences: relative, participle and adverbial clauses (câu phức)",
+ "scripture": "Romans 8:9-17; Galatians 5:16-25",
+ "grammar_topic": "Complex sentences: relative, participle and adverbial clauses (câu phức)",
+ "pronunciation": "Chunking long sentences: pausing at clause boundaries",
+ "pronunciation_detail": "Long C1 sentences must be chunked (chia cụm) at clause boundaries, or listeners lose the structure. Pause briefly where a comma or conjunction begins a new clause, and let your voice rise slightly on unfinished chunks and fall on the final one: Those who are led by the Spirit of God / are sons of God.\n\nRelative clauses (mệnh đề quan hệ) are usually spoken as one chunk with reduced stress on who, which and that. Participle clauses (mệnh đề phân từ) at the start of a sentence need a clear pause after them: Having received the Spirit of adoption, / we cry, Abba, Father.\n\nPractice with Romans 8:14-15. Mark the chunks, breathe at the slashes, and keep the main clause strongest: For all who are led by the Spirit of God / are sons of God. / For you did not receive the spirit of slavery / to fall back into fear, / but you have received the Spirit of adoption as sons, / by whom we cry, / Abba! Father!\n\nListen and repeat: sanctification — sự thánh hoá; adoption — sự nhận làm con; indwelling — sự ngự vào; transformation — sự biến đổi.",
+ "objectives": [
+  "Build complex sentences (câu phức) with relative, participle and adverbial clauses without losing clarity.",
+  "Explain Romans 8 and Galatians 5: indwelling, adoption, walking by the Spirit and the fruit of the Spirit.",
+  "Use 24 C1 words and collocations about sanctification and the Christian life.",
+  "Listen to long sentences and identify main clauses, subordinate clauses and discourse markers."
+ ],
+ "vocabulary": [
+  {
+   "word": "sanctification",
+   "pos": "n",
+   "ipa": "ˌsæŋk.tɪ.fɪˈkeɪ.ʃən",
+   "vi": "Sự thánh hoá",
+   "ex": "Sanctification is the Spirit's lifelong work of transformation."
+  },
+  {
+   "word": "indwell",
+   "pos": "v",
+   "ipa": "ɪnˈdwel",
+   "vi": "Ngự vào, ở trong",
+   "ex": "The Spirit indwells every believer."
+  },
+  {
+   "word": "adoption",
+   "pos": "n",
+   "ipa": "əˈdɒp.ʃən",
+   "vi": "Sự nhận làm con nuôi",
+   "ex": "We have received the Spirit of adoption."
+  },
+  {
+   "word": "heir",
+   "pos": "n",
+   "ipa": "eə",
+   "vi": "Người thừa kế",
+   "ex": "If children, then heirs of God."
+  },
+  {
+   "word": "joint heir",
+   "pos": "n phr",
+   "ipa": "dʒɔɪnt eə",
+   "vi": "Người đồng thừa kế",
+   "ex": "We are joint heirs with Christ."
+  },
+  {
+   "word": "mortify",
+   "pos": "v",
+   "ipa": "ˈmɔː.tɪ.faɪ",
+   "vi": "Làm chết, diệt trừ",
+   "ex": "By the Spirit we put to death the deeds of the body."
+  },
+  {
+   "word": "put to death",
+   "pos": "phr v",
+   "ipa": "pʊt tuː deθ",
+   "vi": "Giết chết, diệt trừ",
+   "ex": "Put to death the deeds of the body."
+  },
+  {
+   "word": "flesh",
+   "pos": "n",
+   "ipa": "fleʃ",
+   "vi": "Xác thịt (bản tính tội lỗi)",
+   "ex": "The desires of the flesh oppose the Spirit."
+  },
+  {
+   "word": "walk by the Spirit",
+   "pos": "phr",
+   "ipa": "wɔːk baɪ ðə ˈspɪr.ɪt",
+   "vi": "Bước theo Thánh Linh",
+   "ex": "Walk by the Spirit and you will not gratify the flesh."
+  },
+  {
+   "word": "gratify",
+   "pos": "v",
+   "ipa": "ˈɡræt.ɪ.faɪ",
+   "vi": "Thoả mãn",
+   "ex": "Do not gratify the desires of the flesh."
+  },
+  {
+   "word": "fruit of the Spirit",
+   "pos": "n phr",
+   "ipa": "fruːt ɒv ðə ˈspɪr.ɪt",
+   "vi": "Bông trái của Thánh Linh",
+   "ex": "Love, joy and peace are the fruit of the Spirit."
+  },
+  {
+   "word": "self-control",
+   "pos": "n",
+   "ipa": "ˌself.kənˈtrəʊl",
+   "vi": "Sự tiết độ, tự chủ",
+   "ex": "Self-control is fruit, not merely willpower."
+  },
+  {
+   "word": "gentleness",
+   "pos": "n",
+   "ipa": "ˈdʒen.təl.nəs",
+   "vi": "Sự nhu mì, hiền lành",
+   "ex": "Gentleness is strength under control."
+  },
+  {
+   "word": "forbearance",
+   "pos": "n",
+   "ipa": "fɔːˈbeə.rəns",
+   "vi": "Sự nhẫn nhịn, khoan dung",
+   "ex": "Forbearance bears with difficult people."
+  },
+  {
+   "word": "conviction",
+   "pos": "n",
+   "ipa": "kənˈvɪk.ʃən",
+   "vi": "Sự cáo trách; niềm tin chắc chắn",
+   "ex": "The Spirit brings conviction of sin."
+  },
+  {
+   "word": "intercede",
+   "pos": "v",
+   "ipa": "ˌɪn.təˈsiːd",
+   "vi": "Cầu thay",
+   "ex": "The Spirit intercedes for us in our weakness."
+  },
+  {
+   "word": "groan",
+   "pos": "v/n",
+   "ipa": "ɡrəʊn",
+   "vi": "Rên siết; tiếng rên",
+   "ex": "Creation groans, awaiting redemption."
+  },
+  {
+   "word": "redemption of the body",
+   "pos": "n phr",
+   "ipa": "rɪˈdemp.ʃən ɒv ðə ˈbɒd.i",
+   "vi": "Sự cứu chuộc thân thể",
+   "ex": "We await the redemption of our bodies."
+  },
+  {
+   "word": "conform to",
+   "pos": "phr v",
+   "ipa": "kənˈfɔːm tuː",
+   "vi": "Trở nên giống, đồng hình",
+   "ex": "We are being conformed to the image of the Son."
+  },
+  {
+   "word": "image",
+   "pos": "n",
+   "ipa": "ˈɪm.ɪdʒ",
+   "vi": "Hình ảnh",
+   "ex": "God conforms us to the image of Christ."
+  },
+  {
+   "word": "led by",
+   "pos": "phr",
+   "ipa": "led baɪ",
+   "vi": "Được dẫn dắt bởi",
+   "ex": "All who are led by the Spirit are sons of God."
+  },
+  {
+   "word": "cry out",
+   "pos": "phr v",
+   "ipa": "kraɪ aʊt",
+   "vi": "Kêu lên",
+   "ex": "By the Spirit we cry, Abba, Father."
+  },
+  {
+   "word": "slavery",
+   "pos": "n",
+   "ipa": "ˈsleɪ.və.ri",
+   "vi": "Sự nô lệ",
+   "ex": "You did not receive the spirit of slavery."
+  },
+  {
+   "word": "keep in step with",
+   "pos": "phr",
+   "ipa": "kiːp ɪn step wɪð",
+   "vi": "Bước đi đồng nhịp với",
+   "ex": "Keep in step with the Spirit."
+  }
+ ],
+ "grammar": [
+  {
+   "title": "Complex sentences: relative, participle and adverbial clauses",
+   "explain": "A complex sentence (câu phức) contains one main clause and at least one subordinate clause (mệnh đề phụ). C1 writing combines three clause types accurately.\n\nRelative clauses (mệnh đề quan hệ) define or add information: Those who are led by the Spirit are sons of God (defining, no commas); The Spirit, who indwells believers, intercedes for them (non-defining, commas). Use who for people, which for things, that for either in defining clauses, and whose for possession.\n\nParticiple clauses (mệnh đề phân từ) compress information: Having received the Spirit of adoption, we cry Abba, Father. Being conformed to Christ's image, believers grow in holiness. The subject of the participle clause must match the subject of the main clause; otherwise you produce a dangling participle (phân từ treo), a serious C1 error: Walking by the Spirit, the flesh is defeated is wrong, because the flesh is not walking.\n\nAdverbial clauses (mệnh đề trạng ngữ) show time, reason, condition, concession or purpose: Because the Spirit indwells us, we belong to Christ; although sanctification is lifelong, it is certain; so that we may live, he puts sin to death. Place a comma after a fronted adverbial clause, and keep pronoun reference (sự quy chiếu đại từ) unambiguous throughout.",
+   "examples": [
+    "Those who are led by the Spirit of God are sons of God.",
+    "The Spirit, who indwells every believer, intercedes for us.",
+    "Having received the Spirit of adoption, we cry, Abba, Father.",
+    "Being conformed to the image of the Son, we grow in holiness.",
+    "Because the Spirit indwells us, we belong to Christ.",
+    "Although sanctification is lifelong, its outcome is certain.",
+    "Walk by the Spirit, so that you will not gratify the flesh.",
+    "If children, then heirs: heirs of God and joint heirs with Christ."
+   ]
+  }
+ ],
+ "listening": {
+  "audio": "/tai-lieu/kc1/audio/kc1-lesson-04-listening.mp3",
+  "duration_secs": 155,
+  "words": 384,
+  "script": "/tai-lieu/kc1/scripts/kc1-lesson-04-listening-script.txt"
+ },
+ "reading_passage": "Romans 8 is often called the great chapter of the Spirit, and its opening movement is one of assurance. Anyone who does not have the Spirit of Christ does not belong to him; conversely, those in whom the Spirit dwells are already marked as God's people. The indwelling Spirit is not a reward for advanced Christians but the defining reality of every believer. Sanctification, therefore, begins not with human effort reaching up to God, but with God's own presence taking up residence within his people.\n\nPaul expresses this new identity through the language of adoption. Believers have not received a spirit of slavery leading back into fear, but the Spirit of adoption, by whom they cry, Abba, Father. The cry is intimate without being casual, confident without being presumptuous. Because they are children, they are also heirs, heirs of God and joint heirs with Christ, provided they suffer with him in order to be glorified with him. Adoption thus joins present belonging to future inheritance in a single, rich concept.\n\nGalatians 5 describes the daily mechanics of this life. Walk by the Spirit, Paul commands, and you will not gratify the desires of the flesh. The flesh and the Spirit are opposed to each other, so that believers do not simply do whatever they want. Against this conflict Paul sets the fruit of the Spirit: love, joy, peace, patience, kindness, goodness, faithfulness, gentleness and self-control. Fruit is grown, not manufactured. It appears over seasons, through abiding, and it characterises the whole tree rather than decorating a single branch.\n\nTwo errors must consequently be avoided. The first is passivity, which waits for holiness without obedience, although Paul commands believers actively to put to death the deeds of the body by the Spirit. The second is moralism, which treats the fruit as a self-improvement programme, although fruit grows only from a living root. Keeping in step with the Spirit, as Galatians puts it, is neither drifting nor sprinting ahead; it is attentive, daily responsiveness to the one who indwells, leads and transforms.\n\nFor students, the chapter also models complex syntax. Relative clauses identify who God's children are, participle clauses compress their experience, and adverbial clauses explain purpose and condition. Learning to build such sentences is learning to think with Paul's precision about the Spirit's work. Students should notice, finally, that Paul never treats the Spirit as an impersonal force. He leads, intercedes, bears witness and can be grieved. Personal language matters theologically and grammatically alike, because pronouns, relative clauses and verbs of action all presuppose a person, not a power, at work within the believer's daily life.",
+ "reading_comprehension": [
+  {
+   "q": "1. Who has the Spirit, according to Romans 8?",
+   "a": "Every believer; anyone without the Spirit of Christ does not belong to him, and indwelling is not a reward for advanced Christians."
+  },
+  {
+   "q": "2. What does adoption join together?",
+   "a": "Present belonging (crying Abba, Father) and future inheritance as heirs of God and joint heirs with Christ."
+  },
+  {
+   "q": "3. Why is 'fruit' a fitting image in Galatians 5?",
+   "a": "Fruit is grown, not manufactured; it appears over seasons through abiding and characterises the whole tree."
+  },
+  {
+   "q": "4. What two errors must be avoided, and why?",
+   "a": "Passivity, because Paul commands active putting sin to death; moralism, because fruit grows only from a living root."
+  },
+  {
+   "q": "5. What does 'keep in step with the Spirit' mean?",
+   "a": "Attentive daily responsiveness to the Spirit who indwells, leads and transforms — neither drifting nor sprinting ahead."
+  }
+ ],
+ "listening_questions": [
+  {
+   "q": "1. What defines a believer in Romans 8?",
+   "a": "The indwelling Spirit; anyone without the Spirit of Christ does not belong to him."
+  },
+  {
+   "q": "2. What cry does the Spirit of adoption produce?",
+   "a": "Abba, Father."
+  },
+  {
+   "q": "3. What command does Galatians 5 give, with what promise?",
+   "a": "Walk by the Spirit, and you will not gratify the desires of the flesh."
+  },
+  {
+   "q": "4. Name four fruit of the Spirit mentioned.",
+   "a": "Love, joy, peace, patience, kindness, goodness, faithfulness, gentleness, self-control (any four)."
+  },
+  {
+   "q": "5. What dangling participle error does the Friend make and correct?",
+   "a": "Walking by the Spirit, the flesh is defeated — corrected so the walker is the subject."
+  },
+  {
+   "q": "6. What two errors about sanctification are named?",
+   "a": "Passivity and moralism."
+  }
+ ],
+ "exercises": [
+  {
+   "title": "Exercise 1: Relative Clauses",
+   "instruction": "Combine each pair of sentences with who, which, that or whose; add commas where needed.",
+   "items": 8
+  },
+  {
+   "title": "Exercise 2: Participle Clauses",
+   "instruction": "Rewrite each sentence beginning with a participle clause, keeping subjects matched.",
+   "items": 6
+  },
+  {
+   "title": "Exercise 3: Fix the Dangling Participle",
+   "instruction": "Correct each faulty sentence and explain the error in one line.",
+   "items": 5
+  },
+  {
+   "title": "Exercise 4: Adverbial Clauses",
+   "instruction": "Complete each sentence with because, although, so that or provided that.",
+   "items": 6
+  },
+  {
+   "title": "Exercise 5: Listening — Clause Mapping",
+   "instruction": "Listen twice. Write the main clause of each long sentence you hear.",
+   "items": 6
+  },
+  {
+   "title": "Exercise 6: Ministry Translation Lab (Vietnamese to English)",
+   "instruction": "Translate using relative, participle and adverbial clauses.",
+   "items": 3
+  }
+ ],
+ "speaking_task": "Teaching practice (5 minutes): Explain sanctification to a new believer, avoiding both passivity and moralism. Use at least four complex sentences and six vocabulary items; your partner asks two follow-up questions.",
+ "writing_task": "Write 200-240 words titled 'Fruit, Not Manufacture'. Use at least three relative clauses, two participle clauses and three adverbial clauses, plus adoption, indwell and conform to.",
+ "homework": {
+  "written": [
+   "A. Write 6 complex sentences about your own growth, one of each clause type twice.",
+   "B. Summarise Galatians 5:16-25 in 120 words without listing every vice; focus on the contrast.",
+   "C. Copy Romans 8:14-17 and underline main clauses, circle subordinate clauses."
+  ],
+  "listening": "Listen again and chunk three long sentences with slashes. Then answer: why is fruit grown, not manufactured?",
+  "memory_verse": "For all who are led by the Spirit of God are sons of God. — Romans 8:14 (ESV)",
+  "memory_verse_vi": ""
+ }
+}

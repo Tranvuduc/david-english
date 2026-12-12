@@ -1,0 +1,212 @@
+{
+ "slug": "ka1-lesson-06-moses-and-the-burning-bush",
+ "level": "A1",
+ "lesson_no": 6,
+ "title": "Bài 6: Môi-se và bụi gai cháy",
+ "title_en": "Moses and the Burning Bush",
+ "subtitle": "Bài 6 — Kingdom English A1: Moses and the Burning Bush (Exodus 3) · Ngữ pháp: Questions: What / Where / Who / Why + be and do",
+ "scripture": "Exodus 3",
+ "grammar_topic": "Questions: What / Where / Who / Why + be and do",
+ "pronunciation": "Question intonation: rising and falling",
+ "pronunciation_detail": "Câu hỏi Yes/No thường lên giọng ở cuối: “Are you ready?” ↗. Câu hỏi với What, Where, Who, Why thường xuống giọng ở cuối: “Where are you?” ↘. Lên giọng sai chỗ có thể làm câu nghe thiếu tự nhiên.\n\nLuyện tập: đọc to: Are you Moses? ↗ Who are you? ↘ Where is the bush? ↘ Can you help me? ↗ Why are you afraid? ↘ Nghe bài nghe và đọc theo đúng ngữ điệu.",
+ "objectives": [
+  "Học và thực hành đặt câu hỏi với What, Where, Who, Why.",
+  "Luyện ngữ điệu lên/xuống trong câu hỏi tiếng Anh.",
+  "Đọc và hiểu câu chuyện Môi-se và bụi gai cháy (Exodus 3) bằng tiếng Anh đơn giản."
+ ],
+ "vocabulary": [
+  {
+   "word": "mountain",
+   "pos": "noun",
+   "ipa": "ˈmaʊntɪn",
+   "vi": "ngọn núi",
+   "ex": "Moses is on a mountain."
+  },
+  {
+   "word": "fire",
+   "pos": "noun",
+   "ipa": "ˈfaɪə",
+   "vi": "lửa",
+   "ex": "There is fire in the bush."
+  },
+  {
+   "word": "bush",
+   "pos": "noun",
+   "ipa": "bʊʃ",
+   "vi": "bụi cây, bụi gai",
+   "ex": "The bush is on fire."
+  },
+  {
+   "word": "voice",
+   "pos": "noun",
+   "ipa": "vɔɪs",
+   "vi": "tiếng nói, giọng nói",
+   "ex": "Moses hears a voice."
+  },
+  {
+   "word": "sheep",
+   "pos": "noun",
+   "ipa": "ʃiːp",
+   "vi": "con cừu",
+   "ex": "Moses takes care of sheep."
+  },
+  {
+   "word": "afraid",
+   "pos": "adj",
+   "ipa": "əˈfreɪd",
+   "vi": "sợ hãi",
+   "ex": "Moses is afraid."
+  },
+  {
+   "word": "holy",
+   "pos": "adj",
+   "ipa": "ˈhəʊli",
+   "vi": "thánh, thánh khiết",
+   "ex": "This is holy ground."
+  },
+  {
+   "word": "ground",
+   "pos": "noun",
+   "ipa": "ɡraʊnd",
+   "vi": "mặt đất",
+   "ex": "Take off your shoes."
+  },
+  {
+   "word": "shoe",
+   "pos": "noun",
+   "ipa": "ʃuː",
+   "vi": "giày, dép",
+   "ex": "His shoes are on the ground."
+  },
+  {
+   "word": "send",
+   "pos": "verb",
+   "ipa": "send",
+   "vi": "sai đi, gửi đi",
+   "ex": "God sends Moses."
+  },
+  {
+   "word": "free",
+   "pos": "adj",
+   "ipa": "friː",
+   "vi": "tự do",
+   "ex": "God makes His people free."
+  },
+  {
+   "word": "people",
+   "pos": "noun",
+   "ipa": "ˈpiːpl",
+   "vi": "dân, người dân",
+   "ex": "God's people are in Egypt."
+  },
+  {
+   "word": "hear",
+   "pos": "verb",
+   "ipa": "hɪə",
+   "vi": "nghe thấy",
+   "ex": "God hears His people."
+  },
+  {
+   "word": "answer",
+   "pos": "verb",
+   "ipa": "ˈɑːnsə",
+   "vi": "trả lời, đáp lời",
+   "ex": "Moses answers God."
+  }
+ ],
+ "grammar": [
+  {
+   "title": "Questions with What / Where / Who / Why (Câu hỏi)",
+   "explain": "Câu hỏi với từ để hỏi: What (cái gì), Where (ở đâu), Who (ai), Why (tại sao), When (khi nào), How (như thế nào). Cấu trúc: Từ để hỏi + be + chủ ngữ? What is this? Where is Moses? Who are you? Why are you afraid?\n\nVới động từ thường, dùng do/does: What do you do? Where do you live? Why do you pray? Lưu ý: sau does, động từ không thêm -s: Where does he live? (không nói lives).\n\nCâu hỏi Yes/No không có từ để hỏi: Are you ready? Do you trust God? Can you help me? Trả lời ngắn: Yes, I am. No, I don't. Yes, I can.",
+   "examples": [
+    "What is this? — It is a bush.",
+    "Where is Moses? — He is on a mountain.",
+    "Who are you? — I am Moses.",
+    "Why are you afraid? — Because God is holy.",
+    "Where do you live? — I live in Vietnam."
+   ]
+  }
+ ],
+ "listening": {
+  "audio": "/tai-lieu/ka1/audio/ka1-lesson-06-listening.mp3",
+  "duration_secs": 68,
+  "words": 180,
+  "script": "/tai-lieu/ka1/scripts/ka1-lesson-06-listening-script.txt"
+ },
+ "reading_passage": "Moses lives far from Egypt. He takes care of sheep near a mountain. One day, Moses sees something strange. There is a bush on fire, but the bush does not burn up. Moses asks, “What is this? Why does the bush not burn?” He walks near the bush to look.\n\nThen Moses hears a voice from the bush. The voice says, “Moses, Moses!” Moses answers, “Here I am.” God says, “Take off your shoes. This is holy ground. I am the God of Abraham, Isaac, and Jacob.” Moses is afraid. He hides his face.\n\nGod says, “I see my people in Egypt. They are not free, and they are sad. I hear their cries. Now I send you to Egypt. Go and bring my people out.” Moses asks, “Who am I? Why do you send me?” God answers, “I will be with you.” Moses trusts God and goes to Egypt. Moses does not go alone. God is with him on the long road to Egypt, and God will help him speak to the king and lead the people out.",
+ "reading_comprehension": [
+  {
+   "q": "1. What strange thing does Moses see?",
+   "a": "A bush on fire, but the bush does not burn up."
+  },
+  {
+   "q": "2. Why does Moses take off his shoes?",
+   "a": "Because the ground is holy."
+  },
+  {
+   "q": "3. What does God see and hear in Egypt?",
+   "a": "God sees His people are not free and sad, and He hears their cries."
+  },
+  {
+   "q": "4. What does God promise Moses?",
+   "a": "God promises, “I will be with you.”"
+  }
+ ],
+ "listening_questions": [
+  {
+   "q": "1. What does Moses see near the mountain?",
+   "a": "A bush on fire that does not burn up."
+  },
+  {
+   "q": "2. Why does Moses take off his shoes?",
+   "a": "Because the ground is holy."
+  },
+  {
+   "q": "3. What does Moses ask God?",
+   "a": "Who am I? Why do you send me?"
+  },
+  {
+   "q": "4. Where does Moses go?",
+   "a": "Moses goes to Egypt."
+  }
+ ],
+ "exercises": [
+  {
+   "title": "Exercise 1: What, Where, Who, or Why",
+   "instruction": "Điền từ để hỏi: 1) ___ is this? It is a bush. 2) ___ is Moses? On a mountain. 3) ___ are you? I am Moses. 4) ___ are you afraid? Because God is holy. 5) ___ do you live? In Vietnam. 6) ___ does he do? He takes care of sheep.",
+   "items": 6
+  },
+  {
+   "title": "Exercise 2: Make questions",
+   "instruction": "Đặt câu hỏi cho câu trả lời: 1) ___? I am Anna. 2) ___? He lives in Egypt. 3) ___? It is a rainbow. 4) ___? Because I trust God. 5) ___? She prays every day.",
+   "items": 5
+  },
+  {
+   "title": "Exercise 3: Yes/No questions",
+   "instruction": "Trả lời ngắn: 1) Are you a student? 2) Do you pray every day? 3) Can you swim? 4) Is God good? 5) Do you live in Vietnam?",
+   "items": 5
+  },
+  {
+   "title": "Exercise 4: Vocabulary matching",
+   "instruction": "Nối từ với nghĩa: 1) mountain 2) fire 3) voice 4) afraid 5) holy 6) free — a) thánh b) ngọn núi c) tự do d) lửa e) sợ hãi f) tiếng nói.",
+   "items": 6
+  },
+  {
+   "title": "Exercise 5: Translate into English",
+   "instruction": "Dịch sang tiếng Anh: 1) Đây là cái gì? 2) Môi-se ở đâu? 3) Bạn là ai? 4) Tại sao bạn sợ? 5) Đức Chúa Trời ở cùng Môi-se.",
+   "items": 5
+  }
+ ],
+ "speaking_task": "Ask your friend 5 questions: What is your name? Where do you live? Who is your friend? Why do you learn English? Do you pray every day? Then answer your friend's questions.",
+ "writing_task": "Write 5 questions and answers about you. Example: Where do you live? I live in Vietnam. Why do you learn English? Because I want to read the Bible.",
+ "homework": {
+  "written": [
+   "Write 6 questions with What, Where, Who, Why, and answer them.",
+   "Write the 14 new words and one sentence for 5 words.",
+   "Write 3 questions you want to ask God, in English."
+  ],
+  "listening": "Listen to the audio two times. Write down 3 questions you hear. Read them aloud with good intonation.",
+  "memory_verse": "Then he said, “Do not come near; take your sandals off your feet, for the place on which you are standing is holy ground.” - Exodus 3:5 (ESV)",
+  "memory_verse_vi": ""
+ }
+}

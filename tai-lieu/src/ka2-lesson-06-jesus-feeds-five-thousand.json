@@ -1,0 +1,234 @@
+{
+ "slug": "ka2-lesson-06-jesus-feeds-five-thousand",
+ "level": "A2",
+ "lesson_no": 6,
+ "title": "Bài 6: Chúa Giê-xu nuôi năm ngàn người",
+ "title_en": "Jesus Feeds Five Thousand",
+ "subtitle": "Bài 6 — Kingdom English A2: Jesus Feeds Five Thousand — John 6:1-14 · Ngữ pháp: Quantifiers: much, many, a lot of, some, any, a few, a little",
+ "scripture": "John 6:1-14",
+ "grammar_topic": "Quantifiers: much, many, a lot of, some, any, a few, a little",
+ "pronunciation": "Weak forms of some /səm/ and any; stress on quantity words",
+ "pronunciation_detail": "Some trong câu khẳng định thường đọc nhẹ là /səm/: There is some BREAD. Nhưng từ chỉ số lượng quan trọng như many, much, five được nhấn mạnh: HOW many loaves? There are MANY people.\n\nLuyện đọc: We don't have much food. There are many people here. A boy has some bread and some fish. Chú ý: some đọc nhẹ, many/much đọc rõ và mạnh hơn. Đọc mỗi câu hai lần.",
+ "objectives": [
+  "Dùng đúng much/many/a lot of/some/any/a few/a little với danh từ đếm được và không đếm được.",
+  "Nhấn đúng từ chỉ số lượng và đọc nhẹ some.",
+  "Đọc và hiểu phép lạ Chúa Giê-xu nuôi năm ngàn người."
+ ],
+ "vocabulary": [
+  {
+   "word": "crowd",
+   "pos": "noun",
+   "ipa": "kraʊd",
+   "vi": "đám đông",
+   "ex": "A large crowd followed Jesus."
+  },
+  {
+   "word": "hungry",
+   "pos": "adj",
+   "ipa": "ˈhʌŋ.ɡri",
+   "vi": "đói",
+   "ex": "The people were hungry."
+  },
+  {
+   "word": "loaf",
+   "pos": "noun",
+   "ipa": "ləʊf",
+   "vi": "ổ bánh mì (loaves)",
+   "ex": "A boy had five loaves."
+  },
+  {
+   "word": "barley",
+   "pos": "noun",
+   "ipa": "ˈbɑː.li",
+   "vi": "lúa mạch",
+   "ex": "They were barley loaves."
+  },
+  {
+   "word": "fish",
+   "pos": "noun",
+   "ipa": "fɪʃ",
+   "vi": "cá",
+   "ex": "He also had two fish."
+  },
+  {
+   "word": "enough",
+   "pos": "adj",
+   "ipa": "ɪˈnʌf",
+   "vi": "đủ",
+   "ex": "This is not enough for so many."
+  },
+  {
+   "word": "grass",
+   "pos": "noun",
+   "ipa": "ɡrɑːs",
+   "vi": "cỏ",
+   "ex": "The people sat on the grass."
+  },
+  {
+   "word": "thank",
+   "pos": "verb",
+   "ipa": "θæŋk",
+   "vi": "cảm tạ, cảm ơn",
+   "ex": "Jesus thanked God for the food."
+  },
+  {
+   "word": "share",
+   "pos": "verb",
+   "ipa": "ʃeə",
+   "vi": "chia sẻ",
+   "ex": "Jesus shared the bread with everyone."
+  },
+  {
+   "word": "full",
+   "pos": "adj",
+   "ipa": "fʊl",
+   "vi": "no, đầy",
+   "ex": "Everyone ate and was full."
+  },
+  {
+   "word": "basket",
+   "pos": "noun",
+   "ipa": "ˈbɑː.skɪt",
+   "vi": "cái giỏ, thúng",
+   "ex": "They filled twelve baskets."
+  },
+  {
+   "word": "leftover",
+   "pos": "noun",
+   "ipa": "ˈleftˌəʊ.vər",
+   "vi": "thức ăn thừa, phần còn lại",
+   "ex": "They collected the leftovers."
+  },
+  {
+   "word": "miracle",
+   "pos": "noun",
+   "ipa": "ˈmɪr.ə.kəl",
+   "vi": "phép lạ",
+   "ex": "It was a great miracle."
+  },
+  {
+   "word": "sign",
+   "pos": "noun",
+   "ipa": "saɪn",
+   "vi": "dấu lạ, dấu hiệu",
+   "ex": "The people saw the sign."
+  },
+  {
+   "word": "bread of life",
+   "pos": "phrase",
+   "ipa": "bred əv laɪf",
+   "vi": "bánh của sự sống",
+   "ex": "Jesus said, I am the bread of life."
+  },
+  {
+   "word": "waste",
+   "pos": "verb",
+   "ipa": "weɪst",
+   "vi": "lãng phí",
+   "ex": "Do not waste God's gifts."
+  }
+ ],
+ "grammar": [
+  {
+   "title": "Much, many, some, any: nói về số lượng",
+   "explain": "Many + danh từ đếm được số nhiều: many people, many loaves. Much + danh từ không đếm được: much food, much money, much time. A lot of dùng được với cả hai, thường trong câu khẳng định: a lot of people, a lot of bread.\n\nSome dùng trong câu khẳng định và lời mời/đề nghị: There is some bread. Would you like some fish? Any dùng trong câu phủ định và câu hỏi: We don't have any money. Is there any food?\n\nA few + danh từ đếm được (một vài): a few fish. A little + danh từ không đếm được (một ít): a little bread. How many...? hỏi số lượng đếm được; How much...? hỏi lượng không đếm được hoặc giá tiền.",
+   "examples": [
+    "There are many people here.",
+    "We don't have much food.",
+    "A boy has some bread and a few fish.",
+    "How many baskets did they fill?"
+   ]
+  }
+ ],
+ "listening": {
+  "audio": "/tai-lieu/ka2/audio/ka2-lesson-06-listening.mp3",
+  "duration_secs": 84,
+  "words": 243,
+  "script": "/tai-lieu/ka2/scripts/ka2-lesson-06-listening-script.txt"
+ },
+ "reading_passage": "One day, a large crowd followed Jesus because they saw his miracles. Jesus went up a mountain and sat down with his disciples. He looked at the crowd and asked Philip, \"Where can we buy bread for all these people?\" Philip answered, \"We do not have much money. Even a lot of money is not enough for so many people.\"\n\nAndrew said, \"A boy here has five barley loaves and two fish. But that is only a little food for such a big crowd.\" Jesus said, \"Tell the people to sit down.\" There was a lot of grass there, so about five thousand men sat down, with many women and children too.\n\nJesus took the loaves, thanked God, and shared the bread with everyone. He did the same with the fish. Everyone ate as much as they wanted, and they were all full. Then Jesus told his disciples, \"Collect the leftovers. Do not waste anything.\" They collected the pieces and filled twelve baskets with leftover bread.\n\nThe people saw this sign and said, \"This is truly the Prophet!\" Later, Jesus taught them, \"I am the bread of life. Whoever comes to me will never be hungry.\" A small lunch in Jesus' hands became enough for thousands. God can do much with a little when we give it to him. The disciples learned an important lesson that day: we should give Jesus what we have, thank God, and share with others instead of worrying about what we do not have.",
+ "reading_comprehension": [
+  {
+   "q": "1. Why did the crowd follow Jesus?",
+   "a": "Because they saw his miracles."
+  },
+  {
+   "q": "2. What food did the boy have?",
+   "a": "Five barley loaves and two fish."
+  },
+  {
+   "q": "3. How many baskets of leftovers did the disciples collect?",
+   "a": "Twelve baskets."
+  },
+  {
+   "q": "4. What did Jesus teach later?",
+   "a": "\"I am the bread of life. Whoever comes to me will never be hungry.\""
+  }
+ ],
+ "listening_questions": [
+  {
+   "q": "1. Why did the crowd follow Jesus?",
+   "a": "Because they saw his miracles."
+  },
+  {
+   "q": "2. What did Philip say about money?",
+   "a": "They did not have much money; even a lot was not enough."
+  },
+  {
+   "q": "3. What did the boy have?",
+   "a": "Five barley loaves and two fish."
+  },
+  {
+   "q": "4. What did Jesus do before sharing the bread?",
+   "a": "He thanked God."
+  },
+  {
+   "q": "5. How many baskets of leftovers were there?",
+   "a": "Twelve baskets."
+  }
+ ],
+ "exercises": [
+  {
+   "title": "Exercise 1: Pronunciation — Quantity Stress",
+   "instruction": "Đọc to, nhấn từ chỉ số lượng: HOW many people? Not MUCH food. Some BREAD, a FEW fish.",
+   "items": 4
+  },
+  {
+   "title": "Exercise 2: Much or Many?",
+   "instruction": "Chọn much/many: (1) How ___ people? (2) How ___ money? (3) There are ___ baskets. (4) We don't have ___ time.",
+   "items": 8
+  },
+  {
+   "title": "Exercise 3: Some or Any?",
+   "instruction": "Hoàn thành câu: (1) There is ___ bread. (2) We don't have ___ fish. (3) Is there ___ food? (4) Would you like ___ tea?",
+   "items": 8
+  },
+  {
+   "title": "Exercise 4: Vocabulary Matching",
+   "instruction": "Nối mỗi từ với nghĩa đúng: crowd, loaf, enough, basket, leftover, waste.",
+   "items": 6
+  },
+  {
+   "title": "Exercise 5: Listening Comprehension",
+   "instruction": "Nghe audio (ka2-lesson-06-listening.mp3) hai lần, rồi trả lời các câu hỏi nghe hiểu.",
+   "items": 5
+  },
+  {
+   "title": "Exercise 6: Translation Lab (Vietnamese to English)",
+   "instruction": "Dịch sang tiếng Anh: (1) Có nhiều người ở đây. (2) Chúng ta không có nhiều tiền. (3) Một cậu bé có ít bánh và vài con cá.",
+   "items": 3
+  }
+ ],
+ "speaking_task": "Làm việc theo cặp. Hỏi và trả lời về tủ lạnh/nhà bếp của bạn: How much rice is there? How many eggs are there? Dùng some, any, a few, a little.",
+ "writing_task": "Viết 60-80 từ: \"A Little in God's Hands.\" Viết về một món quà nhỏ bạn có thể chia sẻ. Dùng much/many/some/any ít nhất 4 lần.",
+ "homework": {
+  "written": [
+   "Viết 5 câu về thức ăn trong nhà bạn dùng much, many, some, any, a few.",
+   "Viết 3 câu dùng 3 từ vựng khác nhau của bài (crowd, enough, share, full, basket, miracle).",
+   "Viết 4 câu hỏi How much/How many và tự trả lời."
+  ],
+  "listening": "Nghe lại audio. Viết xuống các con số bạn nghe được (people, loaves, fish, baskets).",
+  "memory_verse": "I am the bread of life; whoever comes to me shall not hunger, and whoever believes in me shall never thirst. - John 6:35 (ESV)",
+  "memory_verse_vi": ""
+ }
+}

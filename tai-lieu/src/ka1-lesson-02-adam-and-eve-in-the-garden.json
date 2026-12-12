@@ -1,0 +1,212 @@
+{
+ "slug": "ka1-lesson-02-adam-and-eve-in-the-garden",
+ "level": "A1",
+ "lesson_no": 2,
+ "title": "Bài 2: A-đam và Ê-va trong vườn",
+ "title_en": "Adam and Eve in the Garden",
+ "subtitle": "Bài 2 — Kingdom English A1: Adam and Eve in the Garden (Genesis 2-3) · Ngữ pháp: There is / There are",
+ "scripture": "Genesis 2-3",
+ "grammar_topic": "There is / There are",
+ "pronunciation": "The sounds /æ/ and /e/: man, apple, bed, red",
+ "pronunciation_detail": "Âm /æ/ mở miệng rộng: man, apple, happy, land. Âm /e/ ngắn và hẹp hơn: bed, red, ten, friend. Người Việt thường đọc hai âm này giống nhau, nên hãy luyện kỹ.\n\nLuyện tập: đọc to từng cặp: man – men, apple – egg, happy – help, land – leg. Sau đó đọc câu: “The man is happy.” và “There is a red apple.” Nghe bài nghe và đọc theo.",
+ "objectives": [
+  "Học và thực hành cấu trúc there is / there are để nói về vật ở một nơi.",
+  "Luyện phát âm hai âm /æ/ và /e/.",
+  "Đọc và hiểu câu chuyện A-đam và Ê-va trong vườn (Genesis 2-3) bằng tiếng Anh đơn giản."
+ ],
+ "vocabulary": [
+  {
+   "word": "garden",
+   "pos": "noun",
+   "ipa": "ˈɡɑːdn",
+   "vi": "khu vườn",
+   "ex": "The garden is beautiful."
+  },
+  {
+   "word": "man",
+   "pos": "noun",
+   "ipa": "mæn",
+   "vi": "người đàn ông",
+   "ex": "The man is Adam."
+  },
+  {
+   "word": "woman",
+   "pos": "noun",
+   "ipa": "ˈwʊmən",
+   "vi": "người phụ nữ",
+   "ex": "The woman is Eve."
+  },
+  {
+   "word": "fruit",
+   "pos": "noun",
+   "ipa": "fruːt",
+   "vi": "trái cây",
+   "ex": "The fruit is sweet."
+  },
+  {
+   "word": "apple",
+   "pos": "noun",
+   "ipa": "ˈæpl",
+   "vi": "quả táo",
+   "ex": "There is an apple on the tree."
+  },
+  {
+   "word": "river",
+   "pos": "noun",
+   "ipa": "ˈrɪvə",
+   "vi": "con sông",
+   "ex": "There is a river in the garden."
+  },
+  {
+   "word": "name",
+   "pos": "noun",
+   "ipa": "neɪm",
+   "vi": "tên",
+   "ex": "Adam gives names to the animals."
+  },
+  {
+   "word": "helper",
+   "pos": "noun",
+   "ipa": "ˈhelpə",
+   "vi": "người giúp đỡ",
+   "ex": "Eve is a helper for Adam."
+  },
+  {
+   "word": "snake",
+   "pos": "noun",
+   "ipa": "sneɪk",
+   "vi": "con rắn",
+   "ex": "There is a snake in the garden."
+  },
+  {
+   "word": "eat",
+   "pos": "verb",
+   "ipa": "iːt",
+   "vi": "ăn",
+   "ex": "Do not eat the fruit."
+  },
+  {
+   "word": "happy",
+   "pos": "adj",
+   "ipa": "ˈhæpi",
+   "vi": "vui, hạnh phúc",
+   "ex": "Adam and Eve are happy."
+  },
+  {
+   "word": "sad",
+   "pos": "adj",
+   "ipa": "sæd",
+   "vi": "buồn",
+   "ex": "Now they are sad."
+  },
+  {
+   "word": "beautiful",
+   "pos": "adj",
+   "ipa": "ˈbjuːtɪfl",
+   "vi": "đẹp",
+   "ex": "The garden is beautiful."
+  },
+  {
+   "word": "listen",
+   "pos": "verb",
+   "ipa": "ˈlɪsn",
+   "vi": "nghe, lắng nghe",
+   "ex": "Listen to God."
+  }
+ ],
+ "grammar": [
+  {
+   "title": "There is / There are (Có ... ở ...)",
+   "explain": "Dùng there is với một vật số ít: There is a tree in the garden. There is a river. Dùng there are với nhiều vật số nhiều: There are many trees. There are animals in the garden.\n\nCâu phủ định: There is not (isn't) a snake here. There are not (aren't) any apples. Câu hỏi: Is there a river in the garden? — Yes, there is. Are there animals? — Yes, there are.\n\nChú ý a/an: dùng a trước âm phụ âm (a tree, a garden), dùng an trước âm nguyên âm (an apple, an animal). Với danh từ số nhiều, dùng some trong câu khẳng định: There are some trees. Dùng any trong câu phủ định và câu hỏi: Are there any trees?",
+   "examples": [
+    "There is a garden. There is a big tree.",
+    "There are many animals in the garden.",
+    "Is there a river? — Yes, there is.",
+    "There isn't a snake in my house.",
+    "Are there any apples? — No, there aren't."
+   ]
+  }
+ ],
+ "listening": {
+  "audio": "/tai-lieu/ka1/audio/ka1-lesson-02-listening.mp3",
+  "duration_secs": 64,
+  "words": 187,
+  "script": "/tai-lieu/ka1/scripts/ka1-lesson-02-listening-script.txt"
+ },
+ "reading_passage": "God makes a beautiful garden. There is a river in the garden, and there are many green trees. The trees have good fruit. God puts the man, Adam, in the garden. Adam takes care of the garden. There are many animals, and Adam gives names to all the animals. But Adam is alone. There is no helper for him.\n\nThen God makes a woman, Eve. Eve is a helper for Adam. Adam is very happy. Adam and Eve live in the garden with God. They eat fruit from the trees. But God says, “Do not eat fruit from one special tree.” There is also a snake in the garden. The snake is not good.\n\nOne day, the snake talks to Eve. Eve listens to the snake. She eats the fruit from the special tree, and Adam eats it too. Now Adam and Eve are sad and afraid. They hide from God. God sends them out of the garden. But God still loves them, and He makes a promise for the future.",
+ "reading_comprehension": [
+  {
+   "q": "1. What is in the garden?",
+   "a": "There is a river, many trees, good fruit, and many animals."
+  },
+  {
+   "q": "2. Why is Adam alone at first?",
+   "a": "There is no helper for him."
+  },
+  {
+   "q": "3. What does God say about one special tree?",
+   "a": "God says, “Do not eat fruit from that tree.”"
+  },
+  {
+   "q": "4. What happens after Adam and Eve eat the fruit?",
+   "a": "They are sad and afraid, and God sends them out of the garden."
+  }
+ ],
+ "listening_questions": [
+  {
+   "q": "1. What is in the garden?",
+   "a": "A river, many green trees, and good fruit."
+  },
+  {
+   "q": "2. Why is Adam alone?",
+   "a": "There is no helper for him."
+  },
+  {
+   "q": "3. Who talks to Eve?",
+   "a": "The snake talks to Eve."
+  },
+  {
+   "q": "4. Does God still love Adam and Eve?",
+   "a": "Yes, He still loves them and makes a promise."
+  }
+ ],
+ "exercises": [
+  {
+   "title": "Exercise 1: There is or there are",
+   "instruction": "Điền there is hoặc there are: 1) ___ a river in the garden. 2) ___ many trees. 3) ___ a snake here. 4) ___ animals in the garden. 5) ___ one special tree. 6) ___ apples on the tree.",
+   "items": 6
+  },
+  {
+   "title": "Exercise 2: a or an",
+   "instruction": "Điền a hoặc an: 1) ___ apple 2) ___ garden 3) ___ animal 4) ___ river 5) ___ helper 6) ___ egg.",
+   "items": 6
+  },
+  {
+   "title": "Exercise 3: Questions",
+   "instruction": "Viết câu hỏi với Is there / Are there: 1) a river in the garden? 2) animals in the garden? 3) a snake in your house? 4) apples on the tree? 5) a helper for Adam?",
+   "items": 5
+  },
+  {
+   "title": "Exercise 4: Vocabulary matching",
+   "instruction": "Nối từ với nghĩa: 1) garden 2) fruit 3) helper 4) snake 5) beautiful 6) listen — a) con rắn b) đẹp c) khu vườn d) lắng nghe e) trái cây f) người giúp đỡ.",
+   "items": 6
+  },
+  {
+   "title": "Exercise 5: Translate into English",
+   "instruction": "Dịch sang tiếng Anh: 1) Có một con sông trong vườn. 2) Có nhiều cây xanh. 3) A-đam vui. 4) Đừng ăn trái cây đó. 5) Đức Chúa Trời vẫn yêu họ.",
+   "items": 5
+  }
+ ],
+ "speaking_task": "Describe your house or your room. Say 5 sentences with there is / there are. Example: There is a bed in my room. There are two windows. Then ask your friend: Is there a garden at your house?",
+ "writing_task": "Write 5 sentences about the garden. Use there is / there are. Example: There is a river in the garden. There are many trees.",
+ "homework": {
+  "written": [
+   "Write 6 sentences about your room with there is / there are.",
+   "Write the 14 new words and one sentence for 5 words.",
+   "Write 3 questions with Is there / Are there, and answer them."
+  ],
+  "listening": "Listen to the audio two times. Write down the words garden, river, snake, helper. Say the sentences with the narrator.",
+  "memory_verse": "Then the LORD God said, “It is not good that the man should be alone; I will make him a helper fit for him.” - Genesis 2:18 (ESV)",
+  "memory_verse_vi": ""
+ }
+}

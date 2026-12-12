@@ -1,0 +1,212 @@
+{
+ "slug": "ka1-lesson-08-ruth-stays-with-naomi",
+ "level": "A1",
+ "lesson_no": 8,
+ "title": "Bài 8: Ru-tơ ở lại với Na-ô-mi",
+ "title_en": "Ruth Stays with Naomi",
+ "subtitle": "Bài 8 — Kingdom English A1: Ruth Stays with Naomi (Ruth 1-2) · Ngữ pháp: Present simple routines: he/she/it + verb-s",
+ "scripture": "Ruth 1-2",
+ "grammar_topic": "Present simple routines: he/she/it + verb-s",
+ "pronunciation": "He/she verb -s and daily routine words",
+ "pronunciation_detail": "Khi chủ ngữ là he, she, it, động từ thêm -s và âm -s này phải nghe rõ: Ruth works, she helps, he lives. Đừng bỏ âm cuối này, vì người nghe cần nó để hiểu chủ ngữ.\n\nLuyện tập: đọc to: Ruth works every day. She helps Naomi. Boaz is kind. He gives food. Sau đó đọc về bạn: I work every day. I help my family. Nghe bài nghe và đọc theo.",
+ "objectives": [
+  "Học và thực hành thì hiện tại đơn với he/she/it + động từ thêm -s.",
+  "Luyện phát âm rõ âm -s cuối động từ với he/she.",
+  "Đọc và hiểu câu chuyện Ru-tơ ở lại với Na-ô-mi (Ruth 1-2) bằng tiếng Anh đơn giản."
+ ],
+ "vocabulary": [
+  {
+   "word": "stay",
+   "pos": "verb",
+   "ipa": "steɪ",
+   "vi": "ở lại",
+   "ex": "Ruth stays with Naomi."
+  },
+  {
+   "word": "leave",
+   "pos": "verb",
+   "ipa": "liːv",
+   "vi": "rời bỏ, rời đi",
+   "ex": "Ruth does not leave Naomi."
+  },
+  {
+   "word": "work",
+   "pos": "verb",
+   "ipa": "wɜːk",
+   "vi": "làm việc",
+   "ex": "Ruth works in the field."
+  },
+  {
+   "word": "field",
+   "pos": "noun",
+   "ipa": "fiːld",
+   "vi": "cánh đồng, ruộng",
+   "ex": "The field is full of grain."
+  },
+  {
+   "word": "grain",
+   "pos": "noun",
+   "ipa": "ɡreɪn",
+   "vi": "hạt lúa, ngũ cốc",
+   "ex": "She picks up grain."
+  },
+  {
+   "word": "bread",
+   "pos": "noun",
+   "ipa": "bred",
+   "vi": "bánh mì",
+   "ex": "They eat bread together."
+  },
+  {
+   "word": "morning",
+   "pos": "noun",
+   "ipa": "ˈmɔːnɪŋ",
+   "vi": "buổi sáng",
+   "ex": "She works in the morning."
+  },
+  {
+   "word": "evening",
+   "pos": "noun",
+   "ipa": "ˈiːvnɪŋ",
+   "vi": "buổi tối",
+   "ex": "She goes home in the evening."
+  },
+  {
+   "word": "together",
+   "pos": "adverb",
+   "ipa": "təˈɡeðə",
+   "vi": "cùng nhau",
+   "ex": "They live together."
+  },
+  {
+   "word": "poor",
+   "pos": "adj",
+   "ipa": "pɔː",
+   "vi": "nghèo",
+   "ex": "Naomi and Ruth are poor."
+  },
+  {
+   "word": "loyal",
+   "pos": "adj",
+   "ipa": "ˈlɔɪəl",
+   "vi": "trung thành, thủy chung",
+   "ex": "Ruth is loyal to Naomi."
+  },
+  {
+   "word": "owner",
+   "pos": "noun",
+   "ipa": "ˈəʊnə",
+   "vi": "chủ, người chủ",
+   "ex": "Boaz is the owner of the field."
+  },
+  {
+   "word": "protect",
+   "pos": "verb",
+   "ipa": "prəˈtekt",
+   "vi": "bảo vệ, che chở",
+   "ex": "Boaz protects Ruth."
+  },
+  {
+   "word": "always",
+   "pos": "adverb",
+   "ipa": "ˈɔːlweɪz",
+   "vi": "luôn luôn",
+   "ex": "God always loves His people."
+  }
+ ],
+ "grammar": [
+  {
+   "title": "Present simple: he/she/it + verb-s (Hiện tại đơn với he/she/it)",
+   "explain": "Với he, she, it, động từ thêm -s hoặc -es: Ruth works. She helps Naomi. He lives in Bethlehem. Động từ kết thúc bằng -ch, -sh, -s, -x, -o thì thêm -es: watches, washes, goes. Động từ kết thúc bằng phụ âm + y thì đổi y thành i rồi thêm -es: study → studies, try → tries.\n\nCâu phủ định: doesn't (does not) + động từ nguyên mẫu: Ruth doesn't leave Naomi. He doesn't work on Sunday. Chú ý: sau doesn't, động từ bỏ -s.\n\nCâu hỏi: Does Ruth work in the field? — Yes, she does. Where does Boaz live? Nhớ quy tắc vàng: -s chỉ xuất hiện một lần — hoặc ở does, hoặc ở động từ, không bao giờ cả hai.",
+   "examples": [
+    "Ruth stays with Naomi. She works every day.",
+    "Boaz owns the field. He protects Ruth.",
+    "Ruth doesn't leave Naomi.",
+    "Does she work in the morning? — Yes, she does.",
+    "He goes home in the evening."
+   ]
+  }
+ ],
+ "listening": {
+  "audio": "/tai-lieu/ka1/audio/ka1-lesson-08-listening.mp3",
+  "duration_secs": 68,
+  "words": 184,
+  "script": "/tai-lieu/ka1/scripts/ka1-lesson-08-listening-script.txt"
+ },
+ "reading_passage": "Naomi is an old woman from Bethlehem. Her husband and her two sons die in a far country. Naomi is sad and poor. She decides to go home to Bethlehem. Her daughter-in-law Ruth says, “I stay with you. Your people are my people, and your God is my God.” Ruth is loyal. She does not leave Naomi.\n\nIn Bethlehem, Ruth works hard every day. She goes to the fields in the morning and picks up grain behind the workers. She works all day and goes home in the evening. She brings grain home, and she and Naomi eat bread together. Ruth always helps Naomi.\n\nThe owner of the field is Boaz. Boaz is a kind man. He sees Ruth and hears about her loyalty. He protects Ruth and gives her food and water. He tells his workers, “Let her pick up a lot of grain.” God takes care of Naomi and Ruth through Boaz. Their sad story becomes a happy story. Naomi smiles again. God is kind, and Ruth's loyalty brings joy back to Naomi's heart.",
+ "reading_comprehension": [
+  {
+   "q": "1. Why is Naomi sad and poor?",
+   "a": "Her husband and her two sons die in a far country."
+  },
+  {
+   "q": "2. What does Ruth say to Naomi?",
+   "a": "“I stay with you. Your people are my people, and your God is my God.”"
+  },
+  {
+   "q": "3. What does Ruth do every day?",
+   "a": "She works in the fields, picks up grain, and brings it home to Naomi."
+  },
+  {
+   "q": "4. How does Boaz help Ruth?",
+   "a": "He protects her and gives her food, water, and a lot of grain."
+  }
+ ],
+ "listening_questions": [
+  {
+   "q": "1. Why does Naomi go home to Bethlehem?",
+   "a": "She is sad and poor; her husband and sons die."
+  },
+  {
+   "q": "2. What does Ruth say to Naomi?",
+   "a": "Your people are my people, and your God is my God."
+  },
+  {
+   "q": "3. What does Ruth do every day?",
+   "a": "She works in the fields and picks up grain."
+  },
+  {
+   "q": "4. How does Boaz help Ruth?",
+   "a": "He protects her and gives her food and water."
+  }
+ ],
+ "exercises": [
+  {
+   "title": "Exercise 1: Add -s or -es",
+   "instruction": "Viết dạng đúng: 1) Ruth ___ (work) every day. 2) She ___ (help) Naomi. 3) He ___ (live) in Bethlehem. 4) Boaz ___ (protect) Ruth. 5) She ___ (go) home in the evening. 6) He ___ (watch) the workers.",
+   "items": 6
+  },
+  {
+   "title": "Exercise 2: doesn't",
+   "instruction": "Viết lại câu phủ định: 1) Ruth leaves Naomi. 2) He works on Sunday. 3) She eats meat. 4) Boaz sells the field. 5) Naomi lives alone.",
+   "items": 5
+  },
+  {
+   "title": "Exercise 3: Questions with Does",
+   "instruction": "Trả lời: 1) Does Ruth work hard? 2) Does Naomi live alone? 3) Does Boaz help Ruth? 4) Does Ruth leave Naomi? 5) Does God take care of them?",
+   "items": 5
+  },
+  {
+   "title": "Exercise 4: Vocabulary matching",
+   "instruction": "Nối từ với nghĩa: 1) stay 2) field 3) grain 4) loyal 5) owner 6) protect — a) cánh đồng b) bảo vệ c) ở lại d) người chủ e) trung thành f) hạt lúa.",
+   "items": 6
+  },
+  {
+   "title": "Exercise 5: Translate into English",
+   "instruction": "Dịch sang tiếng Anh: 1) Ru-tơ ở lại với Na-ô-mi. 2) Cô ấy làm việc mỗi ngày. 3) Bô-ô bảo vệ Ru-tơ. 4) Cô ấy không rời bỏ Na-ô-mi. 5) Đức Chúa Trời chăm sóc họ.",
+   "items": 5
+  }
+ ],
+ "speaking_task": "Talk about a person in your family. Say 5 sentences with he/she + verb-s. Example: My mother works every day. She cooks for us. She always helps me. Then ask your friend about their family.",
+ "writing_task": "Write 5 sentences about your day and 3 sentences about your mother's or father's day. Example: I get up at six. My mother gets up at five. She cooks breakfast.",
+ "homework": {
+  "written": [
+   "Write 6 sentences about a friend or family member with he/she + verb-s.",
+   "Write the 14 new words and one sentence for 5 words.",
+   "Write your daily routine: 5 sentences with in the morning, in the evening, every day."
+  ],
+  "listening": "Listen to the audio two times. Write down 3 sentences with she or he + verb-s.",
+  "memory_verse": "God is our refuge and strength, a very present help in trouble. - Psalm 46:1 (ESV)",
+  "memory_verse_vi": ""
+ }
+}

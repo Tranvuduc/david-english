@@ -1,0 +1,196 @@
+{
+ "level": "KA1",
+ "title": "Bài kiểm tra cuối cấp Kingdom A1",
+ "subtitle": "15 câu — 5 ngữ pháp, 5 từ vựng, 5 đọc hiểu. Đạt 12/15 (80%) trở lên mới đủ điều kiện nhận chứng chỉ.",
+ "pass_score": 12,
+ "reading": {
+  "title": "Hannah and the small church",
+  "paragraphs": [
+   "Hannah lives in a small town with her mother and her little brother. Every Sunday morning, Hannah gets up early. She helps her mother cook breakfast, and then the family walks to a small church near their house. Hannah loves the church. The people there are kind, and they sing happy songs together.",
+   "One Sunday, there is a new family at church. They are poor, and they have no food at home. Hannah sees them and feels sad. After church, she talks to her mother. “We must help them,” she says. “We have bread and fruit at home.” Her mother smiles. “Yes,” she says. “God loves us, and we must love people.”",
+   "That afternoon, Hannah and her brother take bread, fruit, and milk to the new family. The family is very happy. “Thank you,” the father says. “God is good.” Hannah smiles and says, “Come to church with us next Sunday. Let's pray together.” The family comes every Sunday after that. Hannah learns an important lesson: when we follow Jesus, we love God and we help people every day. Every week, Hannah looks for new people at church. She smiles, says hello, and helps them feel at home in God's family."
+  ]
+ },
+ "questions": [
+  {
+   "part": "grammar",
+   "q": "God ___ good, and the world is beautiful.",
+   "options": [
+    "am",
+    "is",
+    "are",
+    "be"
+   ],
+   "answer": 1,
+   "explain": "Chủ ngữ God (số ít, như he) dùng is: God is good."
+  },
+  {
+   "part": "grammar",
+   "q": "There ___ many trees in the garden.",
+   "options": [
+    "is",
+    "am",
+    "are",
+    "be"
+   ],
+   "answer": 2,
+   "explain": "Many trees là số nhiều nên dùng there are."
+  },
+  {
+   "part": "grammar",
+   "q": "Birds can fly, but fish ___ walk.",
+   "options": [
+    "can't",
+    "can",
+    "must",
+    "are"
+   ],
+   "answer": 0,
+   "explain": "Cá không thể đi bộ nên dùng can't (không thể)."
+  },
+  {
+   "part": "grammar",
+   "q": "Ruth ___ Naomi every day.",
+   "options": [
+    "help",
+    "helping",
+    "to help",
+    "helps"
+   ],
+   "answer": 3,
+   "explain": "Chủ ngữ she/Ruth (ngôi thứ ba số ít) thì động từ thêm -s: helps."
+  },
+  {
+   "part": "grammar",
+   "q": "You ___ steal. God's word says no.",
+   "options": [
+    "must",
+    "can",
+    "mustn't",
+    "are"
+   ],
+   "answer": 2,
+   "explain": "Điều bị cấm dùng mustn't (không được): You mustn't steal."
+  },
+  {
+   "part": "vocab",
+   "q": "A rainbow in the sky is God's ___.",
+   "options": [
+    "promise",
+    "boat",
+    "garden",
+    "net"
+   ],
+   "answer": 0,
+   "explain": "Cầu vồng là lời hứa (promise) của Đức Chúa Trời với Nô-ê."
+  },
+  {
+   "part": "vocab",
+   "q": "Joseph's brothers sell him, but Joseph ___ them.",
+   "options": [
+    "steals",
+    "counts",
+    "heals",
+    "forgives"
+   ],
+   "answer": 3,
+   "explain": "Giô-sép tha thứ (forgives) cho các anh của mình."
+  },
+  {
+   "part": "vocab",
+   "q": "The baby Jesus is in a ___ because there is no room.",
+   "options": [
+    "manger",
+    "field",
+    "lake",
+    "mountain"
+   ],
+   "answer": 0,
+   "explain": "Em bé Giê-xu nằm trong máng cỏ (manger)."
+  },
+  {
+   "part": "vocab",
+   "q": "Peter and Andrew are ___. They catch fish.",
+   "options": [
+    "shepherds",
+    "fishermen",
+    "kings",
+    "angels"
+   ],
+   "answer": 1,
+   "explain": "Phi-e-rơ và Anh-rê là ngư dân (fishermen)."
+  },
+  {
+   "part": "vocab",
+   "q": "Ruth is ___ to Naomi. She does not leave her.",
+   "options": [
+    "angry",
+    "hungry",
+    "loyal",
+    "afraid"
+   ],
+   "answer": 2,
+   "explain": "Ru-tơ trung thành, thủy chung (loyal) với Na-ô-mi."
+  },
+  {
+   "part": "reading",
+   "q": "Where does Hannah's family go every Sunday morning?",
+   "options": [
+    "To a small church",
+    "To the market",
+    "To the field",
+    "To a big city"
+   ],
+   "answer": 0,
+   "explain": "Bài đọc nói gia đình Hannah đi bộ đến một nhà thờ nhỏ gần nhà."
+  },
+  {
+   "part": "reading",
+   "q": "Why is the new family sad?",
+   "options": [
+    "They are sick.",
+    "They have no food at home.",
+    "They have no house.",
+    "They lose their son."
+   ],
+   "answer": 1,
+   "explain": "Gia đình mới nghèo và không có thức ăn ở nhà."
+  },
+  {
+   "part": "reading",
+   "q": "What does Hannah take to the new family?",
+   "options": [
+    "Fish and nets",
+    "Grain from the field",
+    "A beautiful coat",
+    "Bread, fruit, and milk"
+   ],
+   "answer": 3,
+   "explain": "Hannah và em trai mang bánh mì, trái cây và sữa đến."
+  },
+  {
+   "part": "reading",
+   "q": "What does Hannah say to the family?",
+   "options": [
+    "“Don't come here.”",
+    "“You must work hard.”",
+    "“Come to church with us. Let's pray together.”",
+    "“Go home now.”"
+   ],
+   "answer": 2,
+   "explain": "Hannah mời gia đình đến nhà thờ và cùng cầu nguyện."
+  },
+  {
+   "part": "reading",
+   "q": "What lesson does Hannah learn?",
+   "options": [
+    "When we follow Jesus, we love God and help people.",
+    "Church is only for rich people.",
+    "Bread is better than fruit.",
+    "Sunday is a day for work."
+   ],
+   "answer": 0,
+   "explain": "Bài học cuối bài: theo Chúa Giê-xu là yêu Đức Chúa Trời và giúp đỡ mọi người mỗi ngày."
+  }
+ ]
+}

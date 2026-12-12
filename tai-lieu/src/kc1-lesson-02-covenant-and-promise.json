@@ -1,0 +1,303 @@
+{
+ "slug": "kc1-lesson-02-covenant-and-promise",
+ "level": "C1",
+ "lesson_no": 2,
+ "title": "Bài 2: Giao Ước Và Lời Hứa",
+ "title_en": "Covenant and Promise",
+ "subtitle": "Bài 2 — Kingdom English C1: Covenant and Promise — Genesis 15:1-6; Hebrews 6:13-20 · Ngữ pháp: Hedging and degrees of certainty in academic English (nói giảm và mức độ chắc chắn)",
+ "scripture": "Genesis 15:1-6; Hebrews 6:13-20",
+ "grammar_topic": "Hedging and degrees of certainty in academic English (nói giảm và mức độ chắc chắn)",
+ "pronunciation": "Intonation for certainty, caution and concession",
+ "pronunciation_detail": "Intonation (ngữ điệu) signals how certain you are. A firm fall at the end of a clause sounds confident: God KEEPS his PROMise. A fall-rise sounds cautious or concessive (nhượng bộ): It MAY be that the text imPLIES this. Hedging words such as perhaps, arguably and would seem to are usually spoken with a slight rise and reduced stress, while the main claim keeps the nuclear stress.\n\nContrast these pairs aloud. Certain: Abraham beLIEVED God. Hedged: Abraham's beLIEF would SEEM to be the FOcus of the PASSage. Certain: This is imPOSSible. Hedged: This is, ARguably, the STRONGest reading.\n\nPractice with Hebrews 6:19. Read it first as a firm confession, then as a cautious academic claim: We have this as a SURE and STEADfast ANchor of the SOUL. Notice how stress on sure, steadfast and anchor carries the certainty the writer intends.\n\nListen and repeat: arguably — có thể lập luận rằng; presumably — có lẽ; in all likelihood — rất có thể; beyond doubt — không nghi ngờ gì.",
+ "objectives": [
+  "Use hedging (nói giảm) and certainty markers accurately, distinguishing evidence, inference and confession.",
+  "Explain Genesis 15 and Hebrews 6: promise, oath, anchor and the impossibility of God lying.",
+  "Use 24 C1 words and collocations about covenant, oath and assurance.",
+  "Listen for degrees of certainty and identify where speakers hedge or commit."
+ ],
+ "vocabulary": [
+  {
+   "word": "covenant",
+   "pos": "n",
+   "ipa": "ˈkʌv.ə.nənt",
+   "vi": "Giao ước",
+   "ex": "God made a covenant with Abraham."
+  },
+  {
+   "word": "promise",
+   "pos": "n/v",
+   "ipa": "ˈprɒm.ɪs",
+   "vi": "Lời hứa; hứa",
+   "ex": "The promise rested on God's character, not Abraham's strength."
+  },
+  {
+   "word": "oath",
+   "pos": "n",
+   "ipa": "əʊθ",
+   "vi": "Lời thề",
+   "ex": "God confirmed his promise with an oath."
+  },
+  {
+   "word": "swear by",
+   "pos": "phr v",
+   "ipa": "sweə baɪ",
+   "vi": "Thề bởi, lấy ai làm chứng",
+   "ex": "Since he had no one greater, God swore by himself."
+  },
+  {
+   "word": "assurance",
+   "pos": "n",
+   "ipa": "əˈʃʊə.rəns",
+   "vi": "Sự bảo đảm, sự chắc chắn",
+   "ex": "The oath gives strong assurance to the heirs."
+  },
+  {
+   "word": "heir",
+   "pos": "n",
+   "ipa": "eə",
+   "vi": "Người thừa kế",
+   "ex": "Abraham's heirs inherit the promise by faith."
+  },
+  {
+   "word": "inherit",
+   "pos": "v",
+   "ipa": "ɪnˈher.ɪt",
+   "vi": "Thừa hưởng",
+   "ex": "Through faith and patience they inherit the promises."
+  },
+  {
+   "word": "steadfast",
+   "pos": "adj",
+   "ipa": "ˈsted.fɑːst",
+   "vi": "Vững chắc, kiên định",
+   "ex": "Hope is a sure and steadfast anchor."
+  },
+  {
+   "word": "anchor",
+   "pos": "n",
+   "ipa": "ˈæŋ.kə",
+   "vi": "Neo, mỏ neo",
+   "ex": "An anchor holds a ship in a storm."
+  },
+  {
+   "word": "offspring",
+   "pos": "n",
+   "ipa": "ˈɒf.sprɪŋ",
+   "vi": "Dòng dõi, con cháu",
+   "ex": "God promised Abraham offspring as numerous as the stars."
+  },
+  {
+   "word": "counted as",
+   "pos": "phr",
+   "ipa": "ˈkaʊn.tɪd æz",
+   "vi": "Được kể là",
+   "ex": "His faith was counted to him as righteousness."
+  },
+  {
+   "word": "righteousness",
+   "pos": "n",
+   "ipa": "ˈraɪ.tʃəs.nəs",
+   "vi": "Sự công chính",
+   "ex": "Faith was counted as righteousness."
+  },
+  {
+   "word": "arguably",
+   "pos": "adv",
+   "ipa": "ˈɑː.ɡju.ə.bli",
+   "vi": "Có thể lập luận rằng",
+   "ex": "This is arguably the strongest reading of the text."
+  },
+  {
+   "word": "presumably",
+   "pos": "adv",
+   "ipa": "prɪˈzjuː.mə.bli",
+   "vi": "Có lẽ, giả định là",
+   "ex": "Presumably the readers faced real pressure to give up."
+  },
+  {
+   "word": "tend to",
+   "pos": "phr",
+   "ipa": "tend tuː",
+   "vi": "Có xu hướng",
+   "ex": "Scholars tend to read Genesis 15 as a covenant ceremony."
+  },
+  {
+   "word": "would seem to",
+   "pos": "phr",
+   "ipa": "wʊd siːm tuː",
+   "vi": "Dường như",
+   "ex": "The passage would seem to emphasise God's initiative."
+  },
+  {
+   "word": "beyond doubt",
+   "pos": "phr",
+   "ipa": "bɪˈjɒnd daʊt",
+   "vi": "Không còn nghi ngờ",
+   "ex": "Beyond doubt, the writer wants his readers to hold fast."
+  },
+  {
+   "word": "immutable",
+   "pos": "adj",
+   "ipa": "ɪˈmjuː.tə.bəl",
+   "vi": "Không thay đổi",
+   "ex": "God's purpose is unchangeable and immutable."
+  },
+  {
+   "word": "unchangeable",
+   "pos": "adj",
+   "ipa": "ʌnˈtʃeɪn.dʒə.bəl",
+   "vi": "Không thể thay đổi",
+   "ex": "Two unchangeable things stand behind the promise."
+  },
+  {
+   "word": "flee for refuge",
+   "pos": "phr",
+   "ipa": "fliː fə ˈref.juːdʒ",
+   "vi": "Chạy đến nơi trú ẩn",
+   "ex": "We who have fled for refuge have strong encouragement."
+  },
+  {
+   "word": "hold fast",
+   "pos": "phr v",
+   "ipa": "həʊld fɑːst",
+   "vi": "Nắm chặt, giữ vững",
+   "ex": "Hold fast to the hope set before us."
+  },
+  {
+   "word": "patience",
+   "pos": "n",
+   "ipa": "ˈpeɪ.ʃəns",
+   "vi": "Sự kiên nhẫn",
+   "ex": "Abraham obtained the promise through patient waiting."
+  },
+  {
+   "word": "guarantee",
+   "pos": "n/v",
+   "ipa": "ˌɡær.ənˈtiː",
+   "vi": "Sự bảo đảm; bảo đảm",
+   "ex": "The oath functions as a guarantee."
+  },
+  {
+   "word": "ratify",
+   "pos": "v",
+   "ipa": "ˈræt.ɪ.faɪ",
+   "vi": "Phê chuẩn, xác nhận chính thức",
+   "ex": "In Genesis 15 God alone ratifies the covenant."
+  }
+ ],
+ "grammar": [
+  {
+   "title": "Hedging and certainty: calibrating your claims",
+   "explain": "Academic English rarely speaks in absolutes. Hedging (nói giảm, làm mềm khẳng định) shows how strong your evidence is. Common hedges: modal verbs (may, might, could), adverbs (perhaps, arguably, presumably, generally), verbs (seem, appear, tend to, suggest), and phrases (in all likelihood, to some extent, would seem to).\n\nCertainty markers (dấu hiệu chắc chắn) do the opposite: clearly, beyond doubt, undoubtedly, it is impossible that. Hebrews 6 itself uses maximum certainty about God: it is impossible for God to lie. A C1 writer must know when the text confesses certainty and when the interpreter should hedge an inference (suy luận).\n\nCompare: Genesis 15 proves God does everything (overclaim). Genesis 15 would seem to emphasise God's sole initiative in ratifying the covenant (hedged, defensible). The evidence suggests... is weaker than The evidence demonstrates...; tends to describes a pattern, not a law.\n\nA useful scale from weak to strong: might possibly, may, would seem to, presumably, in all likelihood, clearly, beyond doubt. Choose the level your evidence earns (mức độ bằng chứng cho phép). Hedging is not cowardice; it is precision. But do not hedge a direct quotation or a confession of faith into vagueness.",
+   "examples": [
+    "This is arguably the clearest covenant ceremony in Genesis.",
+    "The passage would seem to emphasise God's initiative.",
+    "Scholars tend to read the smoking fire pot as God's presence.",
+    "Presumably the first readers were tempted to give up.",
+    "In all likelihood, Abraham understood the promise only in part.",
+    "It is impossible for God to lie (Hebrews 6:18).",
+    "Beyond doubt, the writer wants his readers to hold fast.",
+    "Hope may be tested, but the anchor holds."
+   ]
+  }
+ ],
+ "listening": {
+  "audio": "/tai-lieu/kc1/audio/kc1-lesson-02-listening.mp3",
+  "duration_secs": 141,
+  "words": 364,
+  "script": "/tai-lieu/kc1/scripts/kc1-lesson-02-listening-script.txt"
+ },
+ "reading_passage": "Genesis 15 records one of the most remarkable scenes in Scripture. Abraham, still childless, brings his complaint to God: what will you give me, seeing I continue childless? God's answer is not an explanation but a promise. He takes Abraham outside, shows him the stars, and declares that his offspring shall be like them. Abraham believes the LORD, and his faith is counted to him as righteousness. The sequence matters. Promise precedes performance; belief receives what obedience could never manufacture.\n\nLater in the chapter, God ratifies the covenant in a ceremony of cut animals and a smoking fire pot passing between the pieces. Strikingly, Abraham does not pass between the pieces; God alone does. Interpreters therefore tend to read the scene as an act of divine self-commitment: God binds himself to his own promise. Abraham's role is receptive. He prepares, he waits, he believes, but the guarantee rests entirely on the character of the one who promises.\n\nHebrews 6 returns to this scene for readers under pressure. God, desiring to show the heirs of the promise the unchangeable character of his purpose, guaranteed it with an oath. Since he had no one greater by whom to swear, he swore by himself. Two unchangeable things, promise and oath, stand behind the believer's hope, and it is impossible for God to lie. The writer's conclusion is pastoral rather than abstract: we who have fled for refuge might have strong encouragement to hold fast to the hope set before us.\n\nThat hope, he says, is a sure and steadfast anchor of the soul. An anchor does not remove the storm; it prevents the ship from drifting onto the rocks. Likewise, assurance in Hebrews is not the absence of trouble but stability within it. Arguably, this is why the passage still speaks so powerfully to anxious believers. Their security does not depend on the strength of their grip on God, but on the faithfulness of the God who has bound himself, by promise and by oath, to his people. For students of English, the passage also models intellectual honesty. The writer is utterly certain about God's character, yet patient with frightened readers, urging them rather than shaming them. Certainty and gentleness, it turns out, are not opposites. In academic writing as in pastoral care, the strongest claims are often made most calmly, and the deepest assurance needs no exaggeration to support it. That balance is exactly what careful readers should learn to recognise and imitate in their own speech and writing every day.",
+ "reading_comprehension": [
+  {
+   "q": "1. What is Abraham's complaint, and how does God answer it?",
+   "a": "He is childless; God answers not with an explanation but with a promise of offspring like the stars."
+  },
+  {
+   "q": "2. Why does it matter that God alone passes between the pieces?",
+   "a": "It shows divine self-commitment: God binds himself to his promise, and the guarantee rests on his character."
+  },
+  {
+   "q": "3. What are the two unchangeable things in Hebrews 6?",
+   "a": "God's promise and God's oath, and it is impossible for God to lie."
+  },
+  {
+   "q": "4. What pastoral conclusion does Hebrews draw?",
+   "a": "Those who have fled for refuge have strong encouragement to hold fast to the hope set before them."
+  },
+  {
+   "q": "5. What does the anchor image teach about assurance?",
+   "a": "Assurance is not the absence of storms but stability within them; security rests on God's faithfulness, not the strength of our grip."
+  }
+ ],
+ "listening_questions": [
+  {
+   "q": "1. What question does Abraham bring to God in Genesis 15?",
+   "a": "What will you give me, seeing I continue childless?"
+  },
+  {
+   "q": "2. How does God answer the complaint?",
+   "a": "With a promise: his offspring will be like the stars."
+  },
+  {
+   "q": "3. What happens in the covenant ceremony?",
+   "a": "A smoking fire pot passes between the cut pieces; God alone ratifies the covenant."
+  },
+  {
+   "q": "4. Why does God swear by himself, according to Hebrews 6?",
+   "a": "Because he had no one greater by whom to swear."
+  },
+  {
+   "q": "5. Which hedges does the Friend practise?",
+   "a": "Arguably, would seem to, and tend to (any two)."
+  },
+  {
+   "q": "6. What does the anchor image mean for anxious believers?",
+   "a": "Hope holds them steady in the storm; security depends on God's faithfulness, not their grip."
+  }
+ ],
+ "exercises": [
+  {
+   "title": "Exercise 1: Hedge or Certainty?",
+   "instruction": "Label each sentence hedged or certain, and underline the marker that decides it.",
+   "items": 8
+  },
+  {
+   "title": "Exercise 2: Calibrate the Claim",
+   "instruction": "Rewrite each overclaim at the right level of certainty using arguably, would seem to, tend to or presumably.",
+   "items": 6
+  },
+  {
+   "title": "Exercise 3: Strengthen the Confession",
+   "instruction": "Rewrite each vague sentence as a firm confession using beyond doubt, clearly or it is impossible that.",
+   "items": 5
+  },
+  {
+   "title": "Exercise 4: Vocabulary Collocations",
+   "instruction": "Complete each sentence with swear by, hold fast, flee for refuge, counted as or beyond doubt.",
+   "items": 6
+  },
+  {
+   "title": "Exercise 5: Listening — Degrees of Certainty",
+   "instruction": "Listen twice. Rank the speakers' claims from weakest to strongest.",
+   "items": 6
+  },
+  {
+   "title": "Exercise 6: Ministry Translation Lab (Vietnamese to English)",
+   "instruction": "Translate, choosing hedges or certainty markers as the meaning requires.",
+   "items": 3
+  }
+ ],
+ "speaking_task": "Academic discussion (5 minutes): 'Should preachers hedge?' Argue a position, distinguishing confession, interpretation and speculation. Use at least five hedges and three certainty markers, each appropriately.",
+ "writing_task": "Write 180-220 words on Genesis 15 for a study Bible note. Hedge your inferences, but state the text's own claims firmly. Use covenant, ratify, offspring, assurance and anchor.",
+ "homework": {
+  "written": [
+   "A. Write a certainty scale of 8 markers from weakest to strongest, with one example sentence each.",
+   "B. Summarise Hebrews 6:13-20 in 120 words, keeping the writer's certainty where he has it.",
+   "C. Find three hedges in an English article you read this week; copy the sentences and explain each hedge."
+  ],
+  "listening": "Listen again and list every hedge and certainty marker you hear. Then answer: why can God swear only by himself?",
+  "memory_verse": "We have this as a sure and steadfast anchor of the soul, a hope that enters into the inner place behind the curtain, — Hebrews 6:19 (ESV)",
+  "memory_verse_vi": ""
+ }
+}

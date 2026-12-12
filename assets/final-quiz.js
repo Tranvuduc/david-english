@@ -40,6 +40,11 @@
     var box = document.getElementById('final-quiz');
     if (!box) { return; }
     var level = box.getAttribute('data-level') || '';
+    /* Kingdom final: data-level="k<level>" (lưu de-quiz-v1["k<level>"]);
+       chứng chỉ/hub vẫn theo cấp gốc <level>. */
+    var isKingdom = /^k[a-c][12]$/.test(level);
+    var baseLevel = isKingdom ? level.slice(1) : level;
+    var levelLabel = (isKingdom ? 'Kingdom English ' : '') + baseLevel.toUpperCase();
     var pass = parseInt(box.getAttribute('data-pass'), 10) || 12;
     var gradeBtn = document.getElementById('fq-grade');
     var resetBtn = document.getElementById('fq-reset');
@@ -102,22 +107,22 @@
       var html = '<h3>Kết quả: ' + score + '/' + total + ' (' + pct + '%)</h3>';
       if (score >= pass) {
         html += '<p><strong>Đạt!</strong> Bạn đã đủ điều kiện về điểm kiểm tra cuối cấp '
-          + level.toUpperCase() + ' (cần ' + pass + '/' + total + ').</p>';
+          + levelLabel + ' (cần ' + pass + '/' + total + ').</p>';
         if (CERT_ENABLED) {
-          html += '<p><a class="btn btn-primary" href="/chung-chi/?level=' + level
-            + '">Nhận chứng chỉ ' + level.toUpperCase() + ' →</a></p>';
+          html += '<p><a class="btn btn-primary" href="/chung-chi/?level=' + baseLevel
+            + '">Nhận chứng chỉ ' + baseLevel.toUpperCase() + ' →</a></p>';
         } else {
-          html += '<p>Trang cấp chứng chỉ ' + level.toUpperCase()
+          html += '<p>Trang cấp chứng chỉ ' + baseLevel.toUpperCase()
             + ' sẽ mở ở giai đoạn tiếp theo — điểm của bạn đã được lưu, '
             + 'quay lại trang này sau để nhận chứng chỉ.</p>';
         }
-        html += '<p>Nhớ: để nhận chứng chỉ bạn còn cần đánh dấu đã học xong cả 8 bài '
-          + level.toUpperCase() + ' (xem <a href="/trinh-do/' + level + '.html">trình độ '
-          + level.toUpperCase() + '</a>).</p>';
+        html += '<p>Nhớ: để nhận chứng chỉ bạn còn cần đánh dấu đã học xong đủ bài của lộ trình '
+          + levelLabel + ' (xem <a href="/trinh-do/' + baseLevel + '.html">trình độ '
+          + baseLevel.toUpperCase() + '</a>).</p>';
       } else {
         html += '<p><strong>Chưa đạt.</strong> Bạn cần ít nhất ' + pass + '/' + total
           + ' (80%) để đủ điều kiện nhận chứng chỉ. Ôn lại các bài '
-          + level.toUpperCase() + ' rồi làm lại — không giới hạn số lần làm.</p>';
+          + levelLabel + ' rồi làm lại — không giới hạn số lần làm.</p>';
       }
       if (score < total) {
         html += '<p>Câu sai đã được ghi vào <a href="/so-tay-loi-sai.html">sổ tay lỗi sai</a> để bạn ôn lại.</p>';

@@ -1,0 +1,303 @@
+{
+ "slug": "kc1-lesson-08-hope-and-new-creation",
+ "level": "C1",
+ "lesson_no": 8,
+ "title": "Bài 8: Hy Vọng Và Sự Sáng Tạo Mới",
+ "title_en": "Hope and New Creation",
+ "subtitle": "Bài 8 — Kingdom English C1: Hope and New Creation — Isaiah 65:17-25; Revelation 21:1-7 · Ngữ pháp: Advanced future forms and review: will, be going to, future continuous and perfect (các dạng tương lai nâng cao)",
+ "scripture": "Isaiah 65:17-25; Revelation 21:1-7",
+ "grammar_topic": "Advanced future forms and review: will, be going to, future continuous and perfect (các dạng tương lai nâng cao)",
+ "pronunciation": "Presentation delivery: pace, pause and emphasis for review talks",
+ "pronunciation_detail": "A review presentation (bài thuyết trình ôn tập) succeeds through pace (tốc độ), pause (ngắt nghỉ) and emphasis (nhấn mạnh). Speak slightly slower than conversation, pause at the end of each signposted section, and stress only the words that carry new information. Rushing through memorised text is the most common C1 presentation error.\n\nFuture forms need clear auxiliaries: will be, will have been, is going to. Do not swallow them: God WILL wipe away every tear; death SHALL be no more; we WILL HAVE BEEN transformed. Practise the auxiliaries as separate, audible chunks before joining the sentence.\n\nPractice your closing lines from Revelation 21:4. Pause at each comma, stress the negations, and finish with a firm fall: He will wipe away every TEAR from their EYES, / and DEATH shall be NO MORE, / neither shall there be MOURNING, / nor CRYING, / nor PAIN anymore.\n\nListen and repeat: new creation — sự sáng tạo mới; former things — những điều cũ; dwelling place — nơi ở; make all things new — làm mới mọi sự.",
+ "objectives": [
+  "Use advanced future forms (will, going to, future continuous, future perfect) precisely for promise and prediction.",
+  "Explain Isaiah 65 and Revelation 21: new heavens and earth, God's dwelling, and the end of death and pain.",
+  "Use 24 C1 words and collocations for eschatology and hope, and review the course's key grammar.",
+  "Deliver a review presentation with clear signposting, pace and emphasis."
+ ],
+ "vocabulary": [
+  {
+   "word": "new creation",
+   "pos": "n phr",
+   "ipa": "njuː kriˈeɪʃ.ən",
+   "vi": "Sự sáng tạo mới",
+   "ex": "God promises a new creation, not merely repair."
+  },
+  {
+   "word": "new heavens and earth",
+   "pos": "n phr",
+   "ipa": "njuː ˈhev.ənz ənd ɜːθ",
+   "vi": "Trời mới đất mới",
+   "ex": "Isaiah foresaw new heavens and a new earth."
+  },
+  {
+   "word": "former things",
+   "pos": "n phr",
+   "ipa": "ˈfɔː.mə θɪŋz",
+   "vi": "Những điều cũ, việc trước",
+   "ex": "The former things shall not be remembered."
+  },
+  {
+   "word": "pass away",
+   "pos": "phr v",
+   "ipa": "pɑːs əˈweɪ",
+   "vi": "Qua đi, tiêu tan",
+   "ex": "The first heaven and earth had passed away."
+  },
+  {
+   "word": "dwelling place",
+   "pos": "n phr",
+   "ipa": "ˈdwel.ɪŋ pleɪs",
+   "vi": "Nơi ở, chỗ ngự",
+   "ex": "The dwelling place of God is with man."
+  },
+  {
+   "word": "dwell with",
+   "pos": "phr v",
+   "ipa": "dwel wɪð",
+   "vi": "Ở cùng, ngự cùng",
+   "ex": "God himself will dwell with his people."
+  },
+  {
+   "word": "wipe away",
+   "pos": "phr v",
+   "ipa": "waɪp əˈweɪ",
+   "vi": "Lau sạch",
+   "ex": "He will wipe away every tear."
+  },
+  {
+   "word": "mourning",
+   "pos": "n",
+   "ipa": "ˈmɔː.nɪŋ",
+   "vi": "Sự than khóc, tang chế",
+   "ex": "Neither mourning nor crying shall remain."
+  },
+  {
+   "word": "no more",
+   "pos": "phr",
+   "ipa": "nəʊ mɔː",
+   "vi": "Không còn nữa",
+   "ex": "Death shall be no more."
+  },
+  {
+   "word": "make all things new",
+   "pos": "phr",
+   "ipa": "meɪk ɔːl θɪŋz njuː",
+   "vi": "Làm mới mọi sự",
+   "ex": "Behold, I am making all things new."
+  },
+  {
+   "word": "throne",
+   "pos": "n",
+   "ipa": "θrəʊn",
+   "vi": "Ngai",
+   "ex": "A voice came from the throne."
+  },
+  {
+   "word": "bride",
+   "pos": "n",
+   "ipa": "braɪd",
+   "vi": "Cô dâu, tân nương",
+   "ex": "The holy city is prepared as a bride."
+  },
+  {
+   "word": "adorned",
+   "pos": "adj",
+   "ipa": "əˈdɔːnd",
+   "vi": "Được trang điểm",
+   "ex": "Adorned for her husband."
+  },
+  {
+   "word": "inherit",
+   "pos": "v",
+   "ipa": "ɪnˈher.ɪt",
+   "vi": "Thừa hưởng",
+   "ex": "The one who conquers will inherit these things."
+  },
+  {
+   "word": "conquer",
+   "pos": "v",
+   "ipa": "ˈkɒŋ.kə",
+   "vi": "Chiến thắng, đắc thắng",
+   "ex": "The one who conquers will be God's son."
+  },
+  {
+   "word": "alpha and omega",
+   "pos": "n phr",
+   "ipa": "ˈæl.fə ənd ˈəʊ.mɪ.ɡə",
+   "vi": "An-pha và Ô-mê-ga, đầu và cuối",
+   "ex": "I am the Alpha and the Omega."
+  },
+  {
+   "word": "beginning and end",
+   "pos": "n phr",
+   "ipa": "bɪˈɡɪn.ɪŋ ənd end",
+   "vi": "Khởi đầu và kết thúc",
+   "ex": "God is the beginning and the end."
+  },
+  {
+   "word": "thirsty",
+   "pos": "adj",
+   "ipa": "ˈθɑː.sti",
+   "vi": "Khát",
+   "ex": "To the thirsty I will give from the spring of life."
+  },
+  {
+   "word": "spring of life",
+   "pos": "n phr",
+   "ipa": "sprɪŋ ɒv laɪf",
+   "vi": "Nguồn nước sự sống",
+   "ex": "Water from the spring of the water of life."
+  },
+  {
+   "word": "without payment",
+   "pos": "phr",
+   "ipa": "wɪðˈaʊt ˈpeɪ.mənt",
+   "vi": "Không phải trả giá, miễn phí",
+   "ex": "The water of life is given without payment."
+  },
+  {
+   "word": "eschatology",
+   "pos": "n",
+   "ipa": "ˌes.kəˈtɒl.ə.dʒi",
+   "vi": "Mạt thế học, giáo lý về ngày cuối",
+   "ex": "Eschatology is the doctrine of last things."
+  },
+  {
+   "word": "consummation",
+   "pos": "n",
+   "ipa": "ˌkɒn.səˈmeɪ.ʃən",
+   "vi": "Sự hoàn tất, viên mãn",
+   "ex": "Revelation 21 describes the consummation."
+  },
+  {
+   "word": "anticipation",
+   "pos": "n",
+   "ipa": "ænˌtɪs.ɪˈpeɪ.ʃən",
+   "vi": "Sự trông đợi",
+   "ex": "We live in anticipation of new creation."
+  },
+  {
+   "word": "in the meantime",
+   "pos": "phr",
+   "ipa": "ɪn ðə ˈmiːn.taɪm",
+   "vi": "Trong lúc chờ đợi, meanwhile",
+   "ex": "In the meantime, we work and witness faithfully."
+  }
+ ],
+ "grammar": [
+  {
+   "title": "Advanced future forms: promise, process and completion",
+   "explain": "English has several future forms, and C1 speakers choose between them deliberately. Will + infinitive expresses promise, decision and confident prediction: He will wipe away every tear; death shall be no more (shall adds solemn, legal force in biblical English). Be going to expresses intention and prediction from present evidence: God is going to renew creation, and the resurrection is the evidence already given.\n\nFuture continuous (will be + -ing) describes an action in progress at a future point: In the new creation, God's people will be worshipping without interruption. Future perfect (will have + past participle) looks back from a future point: By then, every tear will have been wiped away; the former things will have passed away. Future perfect continuous emphasises duration: creation will have been groaning until that day.\n\nFor prophecy and promise, will is usually the right choice, because the speaker commits to the outcome. For plans in a presentation, going to sounds natural: I am going to review three themes. For schedules, present simple: the presentation begins at seven.\n\nReview link: this lesson also revises the course. Nominalisation (consummation), hedging (arguably), passives (will have been wiped away), complex sentences, concession (although we wait, we hope) and argument structure all serve one final presentation.",
+   "examples": [
+    "He will wipe away every tear from their eyes.",
+    "Death shall be no more, neither mourning nor pain.",
+    "God is going to make all things new.",
+    "God's people will be worshipping without interruption.",
+    "By then, the former things will have passed away.",
+    "Every tear will have been wiped away by God himself.",
+    "I am going to review three themes from this course.",
+    "Although we wait, we hope with confidence."
+   ]
+  }
+ ],
+ "listening": {
+  "audio": "/tai-lieu/kc1/audio/kc1-lesson-08-listening.mp3",
+  "duration_secs": 160,
+  "words": 390,
+  "script": "/tai-lieu/kc1/scripts/kc1-lesson-08-listening-script.txt"
+ },
+ "reading_passage": "Isaiah 65 looks beyond judgment to a promise almost too large for language. Behold, I create new heavens and a new earth, and the former things shall not be remembered or come into mind. The vision that follows is deliberately earthy: people build houses and inhabit them, plant vineyards and eat their fruit, and enjoy the work of their hands without futility. Long life replaces infant mortality, answered prayer replaces silence, and even the wolf and the lamb feed together. New creation is not escape from the material world but its healing.\n\nRevelation 21 takes up Isaiah's promise and brings it to consummation. John sees a new heaven and a new earth, for the first heaven and the first earth had passed away, and the sea was no more. The holy city comes down out of heaven from God, prepared as a bride adorned for her husband. Then comes the announcement at the centre of the chapter: behold, the dwelling place of God is with man. He will dwell with them, and they will be his people, and God himself will be with them as their God.\n\nThe consequences are stated largely through negation. He will wipe away every tear from their eyes, and death shall be no more, neither shall there be mourning, nor crying, nor pain anymore, for the former things have passed away. Christian hope is often expressed by what will be absent, because the present order is so marked by loss that its removal must be named item by item. Yet the vision is not merely negative. The one seated on the throne declares, behold, I am making all things new, and offers water from the spring of life to the thirsty without payment.\n\nEschatology, the doctrine of last things, therefore shapes present ethics. A people who will inherit such a future can afford honesty about suffering now, generosity with possessions, and patience under slander, because vindication is coming and tears will have been wiped away by God himself. In the meantime, anticipation becomes a form of witness: communities that forgive, share and hope visibly rehearse, in advance, the world they claim is coming.\n\nThis final lesson gathers the course. The kingdom announced in Mark 1, the covenant guaranteed to Abraham, the resurrection of Christ, the indwelling Spirit, the songs of the Psalms, living faith and distinctive engagement all point towards this consummation. To present that hope in clear, structured, well-paced English is a fitting conclusion to Kingdom English C1.",
+ "reading_comprehension": [
+  {
+   "q": "1. How does Isaiah 65 picture new creation?",
+   "a": "Earthily: houses inhabited, vineyards enjoyed, long life, answered prayer, wolf and lamb together — healing of the material world, not escape from it."
+  },
+  {
+   "q": "2. What is the central announcement of Revelation 21?",
+   "a": "The dwelling place of God is with man; he will dwell with them and they will be his people."
+  },
+  {
+   "q": "3. Why is hope expressed through negation?",
+   "a": "Because the present order is marked by loss, so death, mourning, crying and pain must be named as removed item by item."
+  },
+  {
+   "q": "4. How does eschatology shape present ethics?",
+   "a": "Honesty about suffering, generosity and patience, because vindication is coming; anticipation becomes witness."
+  },
+  {
+   "q": "5. How does this lesson gather the course?",
+   "a": "Kingdom, covenant, resurrection, Spirit, Psalms, living faith and engagement all point to this consummation."
+  }
+ ],
+ "listening_questions": [
+  {
+   "q": "1. What does Isaiah 65 promise?",
+   "a": "New heavens and a new earth; former things not remembered; houses, vineyards and long life enjoyed."
+  },
+  {
+   "q": "2. What does John see in Revelation 21?",
+   "a": "A new heaven and earth, the holy city as a bride, and God's dwelling with man."
+  },
+  {
+   "q": "3. What will be no more?",
+   "a": "Death, mourning, crying and pain; every tear wiped away."
+  },
+  {
+   "q": "4. What is offered to the thirsty, and at what price?",
+   "a": "Water from the spring of life, without payment."
+  },
+  {
+   "q": "5. Which future forms does the Friend practise?",
+   "a": "Will, going to, future continuous and future perfect (any three)."
+  },
+  {
+   "q": "6. How should anticipation affect life in the meantime?",
+   "a": "Forgiving, sharing and hoping visibly, rehearsing the coming world as witness."
+  }
+ ],
+ "exercises": [
+  {
+   "title": "Exercise 1: Future Form Choice",
+   "instruction": "Choose will, going to, future continuous or future perfect; justify each choice.",
+   "items": 8
+  },
+  {
+   "title": "Exercise 2: Promise and Prediction",
+   "instruction": "Rewrite each sentence as a solemn promise using will or shall.",
+   "items": 5
+  },
+  {
+   "title": "Exercise 3: Course Review — Grammar",
+   "instruction": "One sentence each: nominalisation, hedge, passive, concession, complex sentence.",
+   "items": 5
+  },
+  {
+   "title": "Exercise 4: Vocabulary in Context",
+   "instruction": "Complete each sentence with a word or phrase from Section 3.",
+   "items": 8
+  },
+  {
+   "title": "Exercise 5: Listening — Future Forms",
+   "instruction": "Listen twice. Note each future form and what it expresses.",
+   "items": 6
+  },
+  {
+   "title": "Exercise 6: Ministry Translation Lab (Vietnamese to English)",
+   "instruction": "Translate, choosing future forms precisely.",
+   "items": 3
+  }
+ ],
+ "speaking_task": "Review presentation (6 minutes): 'The story of Kingdom English C1 in eight lessons.' Trace kingdom, covenant, cross, Spirit, Psalms, faith, culture and new creation. Signpost clearly, use each future form once, and close with Revelation 21:4 read aloud.",
+ "writing_task": "Write your presentation script (280-320 words) for the review talk. Include one nominalisation, one hedge, one passive, one concession and all four future forms, each used accurately.",
+ "homework": {
+  "written": [
+   "A. Write 8 sentences about new creation, two in each future form studied.",
+   "B. Summarise Revelation 21:1-7 in 120 words, keeping the dwelling announcement central.",
+   "C. Prepare and rehearse your review presentation; time it and mark pauses and stress."
+  ],
+  "listening": "Listen again and list the future forms. Then answer: why is hope expressed through negation?",
+  "memory_verse": "He will wipe away every tear from their eyes, and death shall be no more, neither shall there be mourning, nor crying, nor pain anymore, for the former things have passed away. — Revelation 21:4 (ESV)",
+  "memory_verse_vi": ""
+ }
+}

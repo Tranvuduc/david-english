@@ -1,0 +1,301 @@
+{
+ "slug": "kc2-lesson-02-apologetics-with-gentleness",
+ "level": "C2",
+ "lesson_no": 2,
+ "title": "Bài 2: Biện Giáo Với Sự Nhu Mì",
+ "title_en": "Apologetics with Gentleness",
+ "subtitle": "Bài 2 — Kingdom English C2: Apologetics with Gentleness — lập luận tinh tế và cách nói giảm đúng mức",
+ "scripture": "1 Peter 3:13-17; Colossians 4:5-6",
+ "grammar_topic": "Hedging and calibrated claims: modal auxiliaries, tentative verbs and adverbials in argument",
+ "pronunciation": "Intonation for concession and polite disagreement",
+ "pronunciation_detail": "Rule 1 — fall-rise for concession. When you concede a point before answering it, let your voice fall and then rise slightly on the conceded clause: 'That is a FAIR question, / but it assumes...' The fall-rise signals 'I have heard you; more is coming' and keeps the door open.\n\nRule 2 — soften disagreement with a lower pitch range. A sharp high fall on 'No' sounds like a door slamming. Begin lower and slower: 'I would put it rather differently.' Gentleness is audible before it is logical.\n\nRule 3 — stress the hedge, not the claim. In 'That would SEEM to suggest...', a light stress on 'seem' tells the listener exactly how strong your claim is. Practise Colossians 4:6 aloud: 'Let your speech always be GRACIOUS, / seasoned with SALT, / so that you may know / how you ought to answer EACH person.'",
+ "objectives": [
+  "Dùng hedging (nói giảm đúng mức) — động từ khuyết thiếu, động từ dè dặt, trạng từ — để khẳng định vừa đủ bằng chứng.",
+  "Trình bày một lập luận biện giáo có nhượng bộ (concession) mà vẫn giữ sự nhu mì theo 1 Phi-e-rơ 3.",
+  "Đọc hiểu bài luận về biện giáo và trả lời 5 câu hỏi đọc hiểu.",
+  "Nghe hội thoại luyện trả lời câu hỏi khó và trả lời 6 câu hỏi nghe."
+ ],
+ "vocabulary": [
+  {
+   "word": "apologetics",
+   "pos": "n",
+   "ipa": "əˌpɒl.əˈdʒet.ɪks",
+   "vi": "Biện giáo, hộ giáo",
+   "ex": "Apologetics gives reasons for the hope that is in us."
+  },
+  {
+   "word": "defense",
+   "pos": "n",
+   "ipa": "dɪˈfens",
+   "vi": "Sự biện hộ, lời giải thích bảo vệ đức tin",
+   "ex": "Peter calls every believer to be ready to make a defense."
+  },
+  {
+   "word": "gentleness",
+   "pos": "n",
+   "ipa": "ˈdʒen.təl.nəs",
+   "vi": "Sự nhu mì, hiền hòa",
+   "ex": "Gentleness is strength under control, not weakness."
+  },
+  {
+   "word": "hedge",
+   "pos": "v",
+   "ipa": "hedʒ",
+   "vi": "Nói giảm, dè dặt khi khẳng định",
+   "ex": "Scholars hedge claims that outrun their evidence."
+  },
+  {
+   "word": "calibrate",
+   "pos": "v",
+   "ipa": "ˈkæl.ɪ.breɪt",
+   "vi": "Điều chỉnh cho đúng mức",
+   "ex": "Calibrate your certainty to the strength of your evidence."
+  },
+  {
+   "word": "overstate",
+   "pos": "v",
+   "ipa": "ˌəʊ.vəˈsteɪt",
+   "vi": "Nói quá, khẳng định quá mức",
+   "ex": "To overstate a case is to invite its dismissal."
+  },
+  {
+   "word": "understate",
+   "pos": "v",
+   "ipa": "ˌʌn.dəˈsteɪt",
+   "vi": "Nói giảm quá mức, hạ thấp",
+   "ex": "Do not understate what you actually believe."
+  },
+  {
+   "word": "concede",
+   "pos": "v",
+   "ipa": "kənˈsiːd",
+   "vi": "Nhượng bộ, thừa nhận điểm đúng của đối phương",
+   "ex": "Concede the fair point before you answer the hard one."
+  },
+  {
+   "word": "objection",
+   "pos": "n",
+   "ipa": "əbˈdʒek.ʃən",
+   "vi": "Ý kiến phản đối, điều bắt bẻ",
+   "ex": "A serious objection deserves a serious answer."
+  },
+  {
+   "word": "presupposition",
+   "pos": "n",
+   "ipa": "ˌpriː.sʌp.əˈzɪʃ.ən",
+   "vi": "Tiền giả định, điều mặc nhiên cho là đúng",
+   "ex": "Every objection rests on a presupposition worth naming."
+  },
+  {
+   "word": "plausible",
+   "pos": "adj",
+   "ipa": "ˈplɔː.zə.bəl",
+   "vi": "Có vẻ hợp lý, đáng tin",
+   "ex": "A plausible explanation is not yet a proven one."
+  },
+  {
+   "word": "tentative",
+   "pos": "adj",
+   "ipa": "ˈten.tə.tɪv",
+   "vi": "Dè dặt, tạm thời, chưa chắc chắn",
+   "ex": "Offer a tentative answer rather than a false certainty."
+  },
+  {
+   "word": "adverbial",
+   "pos": "n",
+   "ipa": "ædˈvɜː.bi.əl",
+   "vi": "Trạng ngữ",
+   "ex": "Adverbials like 'arguably' fine-tune a claim."
+  },
+  {
+   "word": "arguably",
+   "pos": "adv",
+   "ipa": "ˈɑːɡ.ju.ə.bli",
+   "vi": "Có thể lập luận rằng",
+   "ex": "Arguably, the strongest evidence is the changed life."
+  },
+  {
+   "word": "presumably",
+   "pos": "adv",
+   "ipa": "prɪˈzjuː.mə.bli",
+   "vi": "Có lẽ, chắc hẳn là",
+   "ex": "Presumably the question matters to the questioner."
+  },
+  {
+   "word": "slander",
+   "pos": "v",
+   "ipa": "ˈslɑːn.dər",
+   "vi": "Vu khống, nói xấu",
+   "ex": "Peter expects believers to be slandered for good conduct."
+  },
+  {
+   "word": "revile",
+   "pos": "v",
+   "ipa": "rɪˈvaɪl",
+   "vi": "Chửi rủa, mắng nhiếc",
+   "ex": "Those who revile you may yet be put to shame."
+  },
+  {
+   "word": "conscience",
+   "pos": "n",
+   "ipa": "ˈkɒn.ʃəns",
+   "vi": "Lương tâm",
+   "ex": "A good conscience is part of the argument."
+  },
+  {
+   "word": "gracious",
+   "pos": "adj",
+   "ipa": "ˈɡreɪ.ʃəs",
+   "vi": "Ân cần, đầy ân điển",
+   "ex": "Let your speech always be gracious."
+  },
+  {
+   "word": "seasoned",
+   "pos": "adj",
+   "ipa": "ˈsiː.zənd",
+   "vi": "Được nêm nếm (muối); dày dạn",
+   "ex": "Speech seasoned with salt is never bland or bitter."
+  },
+  {
+   "word": "hostile",
+   "pos": "adj",
+   "ipa": "ˈhɒs.taɪl",
+   "vi": "Thù địch, chống đối",
+   "ex": "A hostile question may hide a wounded heart."
+  },
+  {
+   "word": "dismissive",
+   "pos": "adj",
+   "ipa": "dɪsˈmɪs.ɪv",
+   "vi": "Coi thường, gạt bỏ",
+   "ex": "A dismissive tone loses the listener before the argument begins."
+  },
+  {
+   "word": "persuasive",
+   "pos": "adj",
+   "ipa": "pəˈsweɪ.sɪv",
+   "vi": "Có sức thuyết phục",
+   "ex": "The most persuasive apologetic is a transformed life."
+  },
+  {
+   "word": "integrity",
+   "pos": "n",
+   "ipa": "ɪnˈteɡ.rə.ti",
+   "vi": "Sự chính trực, nhất quán",
+   "ex": "Integrity gives gentleness its credibility."
+  }
+ ],
+ "grammar": [
+  {
+   "title": "Hedging and calibrated claims: modal auxiliaries, tentative verbs and adverbials",
+   "explain": "Hedging is the art of claiming exactly as much as your evidence warrants — no more, and, just as importantly, no less. English offers three main instruments. Modal auxiliaries grade certainty: 'This must be so' asserts; 'This may well be so' leans; 'This might conceivably be so' merely permits. Tentative verbs distance the speaker from the claim: 'The evidence suggests', 'It would seem', 'I would argue'. Adverbials fine-tune from the edge of the sentence: arguably, presumably, in most cases, to a large extent.\n\nIn apologetics, hedging is not evasion; it is honesty about the kind of knowledge on offer. Historical claims, philosophical inferences and personal testimony carry different weights, and a calibrated speaker lets the listener feel the difference. 'The resurrection is the best explanation of the empty tomb' is a strong claim that can be defended. 'Only a fool could doubt it' is not stronger; it is merely ruder, and it usually signals that the speaker has run out of argument.\n\nThe opposite failure is over-hedging, where every sentence retreats behind 'perhaps' and 'sort of' until nothing has actually been said. Peter's instruction holds both edges together: be ready to give a reason, and do it with gentleness and respect. Readiness without gentleness becomes combat; gentleness without readiness becomes silence.\n\nTóm tắt tiếng Việt: hedging là khẳng định vừa đúng mức bằng chứng — dùng may/might/would seem, động từ dè dặt (suggest, appear) và trạng từ (arguably, presumably). Nói quá thì mất uy tín, nói giảm quá thì không còn lập luận.",
+   "examples": [
+    "The evidence would seem to suggest a more complex picture.",
+    "That may well be true, but it does not settle the question.",
+    "Arguably, the strongest argument is the one nobody expected.",
+    "I would put it rather differently, if I may.",
+    "This tends to happen when certainty outruns evidence.",
+    "Presumably the question matters deeply to the person asking it."
+   ]
+  }
+ ],
+ "listening": {
+  "audio": "/tai-lieu/kc2/audio/kc2-lesson-02-listening.mp3",
+  "duration_secs": 148,
+  "words": 395,
+  "script": "/tai-lieu/kc2/scripts/kc2-lesson-02-listening-script.txt"
+ },
+ "reading_passage": "Peter wrote to believers who could expect to be slandered, and his instruction about apologetics is striking for what it refuses to say. He does not tell them to win. He does not promise that a clever answer will silence a hostile neighbour, or that gentleness will be rewarded with a hearing. What he commands is readiness joined to manner: a reason for the hope, offered with gentleness and respect, from a good conscience. The order matters. The hope comes first, because an argument detached from a lived hope is merely a debating technique. The manner comes second, because the manner is itself part of the evidence. A believer who defends a gracious Saviour in a graceless tone has, in the very act of speaking, contradicted his message.\n\nModern apologetics often fails at the level of calibration. One speaker overstates, presenting a plausible historical inference as though it were a laboratory result, and the thoughtful listener quietly discounts everything else he says. Another understates, hedging every sentence until the faith sounds like a tentative hobby that even its holder does not quite believe. Both errors spring from the same root: the speaker is managing his own anxiety rather than serving his listener. The overconfident man fears looking weak; the over-hedging man fears looking foolish. Neither is actually thinking about the person in front of him, whose question may be intellectual, or may be the respectable clothing of grief, guilt or anger at the church.\n\nCalibrated speech begins with concession. To concede a fair point — that Christians have sometimes been cruel, that a particular argument is weaker than its advocates claim, that the question itself is a good one — costs the speaker nothing he cannot afford, and it buys him the one currency apologetics cannot do without: credibility. Listeners forgive an incomplete answer from an honest man far more readily than a complete answer from a man they suspect of hiding something. Concession also clarifies the real disagreement. Most objections rest on presuppositions that have never been examined, and a gentle question — 'What would have to be true for that to follow?' — often does more work than a lecture.\n\nNone of this means that gentleness is vagueness. Peter expects a reason, and reasons can be examined, weighed and found wanting. The believer should know why he believes, should be able to distinguish a strong argument from a merely loud one, and should say plainly where his knowledge ends and his trust begins. That plainness is itself persuasive, because it models the intellectual honesty the sceptic claims to prize. In the end, apologetics with gentleness is not a strategy for winning arguments. It is a form of neighbour-love conducted in sentences, in which the speaker wants the listener's good more than he wants the last word.",
+ "reading_comprehension": [
+  {
+   "q": "What does Peter command, and what does he notably not promise?",
+   "a": "Readiness to give a reason for the hope, with gentleness, respect and a good conscience; he does not promise victory or that gentleness will earn a hearing."
+  },
+  {
+   "q": "Why does the manner of an answer count as part of the evidence?",
+   "a": "Because defending a gracious Saviour in a graceless tone contradicts the message in the very act of speaking."
+  },
+  {
+   "q": "What common root do overstatement and over-hedging share?",
+   "a": "The speaker is managing his own anxiety — fear of looking weak or foolish — rather than serving the listener."
+  },
+  {
+   "q": "What does concession buy the speaker, and why?",
+   "a": "Credibility: listeners forgive an incomplete answer from an honest man more readily than a complete one from a man suspected of hiding something."
+  },
+  {
+   "q": "How does the passage define apologetics with gentleness in its final sentence?",
+   "a": "As a form of neighbour-love conducted in sentences, wanting the listener's good more than the last word."
+  }
+ ],
+ "listening_questions": [
+  {
+   "q": "What question is the Friend afraid of being asked at work?",
+   "a": "Why a good God allows suffering — asked, she fears, in a hostile tone in front of colleagues."
+  },
+  {
+   "q": "What does the Narrator advise her to concede first?",
+   "a": "That the question is a fair one and that Christians have sometimes answered it cruelly or glibly."
+  },
+  {
+   "q": "Which hedged sentence does the Narrator model for her?",
+   "a": "'The evidence would seem to suggest that suffering is not the last word' — claiming exactly what she can defend."
+  },
+  {
+   "q": "What presupposition does the Narrator suggest naming gently?",
+   "a": "That a good God would necessarily prevent all pain now, on our timetable."
+  },
+  {
+   "q": "What does the Friend decide not to do?",
+   "a": "She decides not to overstate, not to aim at winning, and not to hide behind 'perhaps' until nothing is said."
+  },
+  {
+   "q": "How does the conversation end?",
+   "a": "She practises her answer aloud, slowly, and the Narrator says her gentleness is already part of the argument."
+  }
+ ],
+ "exercises": [
+  {
+   "title": "Exercise 1: Calibrate the Claim",
+   "instruction": "Rewrite each over-stated claim with a hedge that matches the evidence given. Then rewrite each over-hedged claim so that it actually says something.",
+   "items": 6
+  },
+  {
+   "title": "Exercise 2: Concession Openers",
+   "instruction": "Complete each reply with a genuine concession before the answer begins.",
+   "items": 6
+  },
+  {
+   "title": "Exercise 3: Modal Grading",
+   "instruction": "Rank the sentences from most to least certain and explain the grading in one line each.",
+   "items": 6
+  },
+  {
+   "title": "Exercise 4: Vocabulary in Context",
+   "instruction": "Complete the dialogue with vocabulary from Section 3.",
+   "items": 8
+  },
+  {
+   "title": "Exercise 5: Listening Comprehension",
+   "instruction": "Listen to the audio (kc2-lesson-02-listening.mp3) twice. Then answer the questions.",
+   "items": 6
+  },
+  {
+   "title": "Exercise 6: Translation Lab (Vietnamese to English)",
+   "instruction": "Translate into natural English, keeping the hedging exactly as strong as the Vietnamese.",
+   "items": 4
+  }
+ ],
+ "speaking_task": "Roleplay (5 minutes): Student A asks a hard question about faith in a mildly hostile tone. Student B concedes one fair point, names one presupposition gently, and answers with calibrated claims. Swap roles. Use at least 6 vocabulary words from Section 3.",
+ "writing_task": "Write a reply (220-260 words) to this objection: 'Religion is just a comfort blanket for people who cannot face reality.' Concede what is fair, hedge where the evidence requires it, and end with gentleness. Use at least 8 vocabulary words from Section 3.",
+ "homework": {
+  "written": [
+   "A. Write 6 calibrated sentences about your faith: 2 strong claims you can defend, 2 hedged with modal auxiliaries, 2 hedged with tentative verbs or adverbials.",
+   "B. Take one argument you have used before and rewrite it twice: once over-stated, once calibrated. Note what changed.",
+   "C. Prepare a 150-word answer to one hard question you genuinely fear, beginning with a concession."
+  ],
+  "listening": "Listen to the audio again. Write down the exact hedged sentence the Narrator models, and note where the Friend's voice changes when she practises her answer.",
+  "memory_verse": "Let your speech always be gracious, seasoned with salt, so that you may know how you ought to answer each person. — Colossians 4:6 (ESV)",
+  "memory_verse_vi": ""
+ }
+}

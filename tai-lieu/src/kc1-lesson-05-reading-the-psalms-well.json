@@ -1,0 +1,303 @@
+{
+ "slug": "kc1-lesson-05-reading-the-psalms-well",
+ "level": "C1",
+ "lesson_no": 5,
+ "title": "Bài 5: Đọc Thi Thiên Cho Đúng",
+ "title_en": "Reading the Psalms Well",
+ "subtitle": "Bài 5 — Kingdom English C1: Reading the Psalms Well — Psalm 1; Psalm 13; Psalm 23; Psalm 100 · Ngữ pháp: The language of metaphor and parallelism (ngôn ngữ ẩn dụ và song đối)",
+ "scripture": "Psalm 1; Psalm 13; Psalm 23; Psalm 100",
+ "grammar_topic": "The language of metaphor and parallelism (ngôn ngữ ẩn dụ và song đối)",
+ "pronunciation": "Rhythm and pausing in poetic parallelism",
+ "pronunciation_detail": "Hebrew poetry (thơ Hê-bơ-rơ) is built on parallelism (song đối): a second line echoes, intensifies or contrasts the first. In English reading, pause briefly between the parallel lines and give matching words matching stress: The LORD is my SHEPherd; / I shall not WANT. He makes me lie down in GREEN PAS tures; / he leads me beside STILL WA ters.\n\nMetaphors (ẩn dụ) need a slight slowing down so listeners can picture them: a tree planted by streams of water; a rock and a fortress; a lamp to my feet. Do not rush the image words; they carry the meaning.\n\nPractice with Psalm 1:2-3. Chunk the lines, stress the images, and let the final clause fall: but his deLIGHT is in the LAW of the LORD, / and on his LAW he MEDitates DAY and NIGHT. / He is like a TREE / PLANTed by STREAMS of WAter.\n\nListen and repeat: parallelism — song đối; metaphor — ẩn dụ; lament — bài than khóc; meditation — sự suy ngẫm.",
+ "objectives": [
+  "Identify psalm genres (thể loại) — hymn, lament, thanksgiving, wisdom, royal — and read each appropriately.",
+  "Analyse metaphor (ẩn dụ) and parallelism (song đối) and explain their effect in academic English.",
+  "Use 24 C1 words and collocations for biblical poetry and worship.",
+  "Listen to a psalm discussion and distinguish literal, metaphorical and structural observations."
+ ],
+ "vocabulary": [
+  {
+   "word": "genre",
+   "pos": "n",
+   "ipa": "ˈʒɒn.rə",
+   "vi": "Thể loại văn học",
+   "ex": "Recognising genre is the first step in reading a psalm."
+  },
+  {
+   "word": "lament",
+   "pos": "n",
+   "ipa": "ləˈment",
+   "vi": "Bài than khóc, lời than van",
+   "ex": "Psalm 13 is a lament that ends in trust."
+  },
+  {
+   "word": "hymn",
+   "pos": "n",
+   "ipa": "hɪm",
+   "vi": "Thánh ca, bài ca ngợi",
+   "ex": "Psalm 100 is a hymn of thanksgiving."
+  },
+  {
+   "word": "thanksgiving",
+   "pos": "n",
+   "ipa": "ˌθæŋksˈɡɪv.ɪŋ",
+   "vi": "Sự tạ ơn",
+   "ex": "Thanksgiving psalms recount God's deliverance."
+  },
+  {
+   "word": "wisdom psalm",
+   "pos": "n phr",
+   "ipa": "ˈwɪz.dəm sɑːm",
+   "vi": "Thi thiên khôn ngoan",
+   "ex": "Psalm 1 is a wisdom psalm contrasting two ways."
+  },
+  {
+   "word": "royal psalm",
+   "pos": "n phr",
+   "ipa": "ˈrɔɪ.əl sɑːm",
+   "vi": "Thi thiên vương giả",
+   "ex": "Royal psalms focus on the king and his reign."
+  },
+  {
+   "word": "metaphor",
+   "pos": "n",
+   "ipa": "ˈmet.ə.fər",
+   "vi": "Ẩn dụ",
+   "ex": "The LORD is my shepherd is a metaphor."
+  },
+  {
+   "word": "simile",
+   "pos": "n",
+   "ipa": "ˈsɪm.ɪ.li",
+   "vi": "So sánh tu từ (như...)",
+   "ex": "He is like a tree is a simile."
+  },
+  {
+   "word": "parallelism",
+   "pos": "n",
+   "ipa": "ˈpær.ə.lel.ɪ.zəm",
+   "vi": "Song đối",
+   "ex": "Parallelism is the basic structure of Hebrew poetry."
+  },
+  {
+   "word": "synonymous",
+   "pos": "adj",
+   "ipa": "sɪˈnɒn.ɪ.məs",
+   "vi": "Đồng nghĩa",
+   "ex": "Synonymous parallelism repeats the idea in new words."
+  },
+  {
+   "word": "antithetic",
+   "pos": "adj",
+   "ipa": "ˌæn.tɪˈθet.ɪk",
+   "vi": "Đối nghịch",
+   "ex": "Antithetic parallelism contrasts the righteous and the wicked."
+  },
+  {
+   "word": "imagery",
+   "pos": "n",
+   "ipa": "ˈɪm.ɪ.dʒə.ri",
+   "vi": "Hình ảnh tu từ",
+   "ex": "Water imagery runs through the Psalter."
+  },
+  {
+   "word": "meditate",
+   "pos": "v",
+   "ipa": "ˈmed.ɪ.teɪt",
+   "vi": "Suy ngẫm",
+   "ex": "On his law he meditates day and night."
+  },
+  {
+   "word": "delight in",
+   "pos": "phr v",
+   "ipa": "dɪˈlaɪt ɪn",
+   "vi": "Vui thích trong",
+   "ex": "His delight is in the law of the LORD."
+  },
+  {
+   "word": "planted",
+   "pos": "adj",
+   "ipa": "ˈplɑːn.tɪd",
+   "vi": "Được trồng",
+   "ex": "Like a tree planted by streams of water."
+  },
+  {
+   "word": "chaff",
+   "pos": "n",
+   "ipa": "tʃɑːf",
+   "vi": "Trấu, rơm rạ",
+   "ex": "The wicked are like chaff that the wind drives away."
+  },
+  {
+   "word": "refuge",
+   "pos": "n",
+   "ipa": "ˈref.juːdʒ",
+   "vi": "Nơi trú ẩn",
+   "ex": "God is our refuge and strength."
+  },
+  {
+   "word": "fortress",
+   "pos": "n",
+   "ipa": "ˈfɔː.trəs",
+   "vi": "Đồn luỹ, thành luỹ",
+   "ex": "The LORD is my rock and my fortress."
+  },
+  {
+   "word": "shepherd",
+   "pos": "n",
+   "ipa": "ˈʃep.əd",
+   "vi": "Người chăn chiên",
+   "ex": "The LORD is my shepherd; I shall not want."
+  },
+  {
+   "word": "valley of the shadow",
+   "pos": "n phr",
+   "ipa": "ˈvæl.i ɒv ðə ˈʃæd.əʊ",
+   "vi": "Thung lũng bóng chết",
+   "ex": "Even in the valley of the shadow, I fear no evil."
+  },
+  {
+   "word": "complaint",
+   "pos": "n",
+   "ipa": "kəmˈpleɪnt",
+   "vi": "Lời than phiền, kêu ca",
+   "ex": "Laments bring honest complaint to God."
+  },
+  {
+   "word": "petition",
+   "pos": "n",
+   "ipa": "pəˈtɪʃ.ən",
+   "vi": "Lời cầu xin",
+   "ex": "Complaint usually leads to petition."
+  },
+  {
+   "word": "vow of praise",
+   "pos": "n phr",
+   "ipa": "vaʊ ɒv preɪz",
+   "vi": "Lời hứa nguyện ngợi khen",
+   "ex": "Many laments end with a vow of praise."
+  },
+  {
+   "word": "acrostic",
+   "pos": "adj/n",
+   "ipa": "əˈkrɒs.tɪk",
+   "vi": "Thơ chữ đầu; bài thơ acrostic",
+   "ex": "Psalm 119 is an acrostic built on the Hebrew alphabet."
+  }
+ ],
+ "grammar": [
+  {
+   "title": "Metaphor and parallelism: how psalms mean",
+   "explain": "Biblical poetry communicates through image and structure. A metaphor (ẩn dụ) speaks of one thing in terms of another: The LORD is my shepherd; God is a rock; your word is a lamp. A simile (so sánh) makes the comparison explicit with like or as: he is like a tree planted by streams of water. Analysing metaphor means asking three questions: what is pictured, what is meant, and what does the picture emphasise that plain statement would miss?\n\nParallelism (song đối) is the pairing of lines. In synonymous parallelism the second line restates the first: The heavens declare the glory of God, and the sky above proclaims his handiwork. In antithetic parallelism the second line contrasts: the LORD knows the way of the righteous, but the way of the wicked will perish. In synthetic or climactic parallelism the second line completes or intensifies the first.\n\nFor academic writing, use precise verbs: the image evokes (gợi lên), suggests, emphasises, contrasts, intensifies. Avoid claiming a metaphor is literal, and avoid flattening it into a single abstract point. A shepherd metaphor evokes guidance, provision, protection and intimacy simultaneously; good analysis holds those together.\n\nGenre (thể loại) governs expectation. A lament moves from complaint through petition to trust; a hymn summons worshippers and gives reasons; a wisdom psalm contrasts two ways of life. Reading a lament as if it were a hymn, or a wisdom psalm as a promise of automatic prosperity, is a category error (lỗi thể loại).",
+   "examples": [
+    "The LORD is my shepherd; I shall not want. (metaphor)",
+    "He is like a tree planted by streams of water. (simile)",
+    "The heavens declare the glory of God, and the sky proclaims his handiwork. (synonymous parallelism)",
+    "The way of the righteous endures, but the way of the wicked perishes. (antithetic parallelism)",
+    "The rock image evokes stability and protection.",
+    "The chaff image emphasises rootlessness and judgment.",
+    "Psalm 13 moves from complaint to petition to trust. (lament structure)",
+    "Psalm 1 contrasts two ways of life. (wisdom genre)"
+   ]
+  }
+ ],
+ "listening": {
+  "audio": "/tai-lieu/kc1/audio/kc1-lesson-05-listening.mp3",
+  "duration_secs": 151,
+  "words": 378,
+  "script": "/tai-lieu/kc1/scripts/kc1-lesson-05-listening-script.txt"
+ },
+ "reading_passage": "The Psalter is not one book in one mood but a library of songs in many genres. Hymns summon the congregation to praise and then supply the reasons. Laments bring complaint and petition to God, often ending in a vow of praise before circumstances have changed. Thanksgiving psalms recount a deliverance already received. Wisdom psalms contrast the way of the righteous with the way of the wicked, while royal psalms focus on the king through whom God rules his people. Recognising genre is therefore the first act of interpretation: it tells the reader what kind of speech this is and what response it seeks.\n\nPsalm 1, placed at the entrance to the collection, is a wisdom psalm built on antithetic parallelism. The blessed person delights in the law of the LORD and meditates on it day and night; the wicked, by contrast, are like chaff that the wind drives away. The central simile is agricultural and patient. A tree planted by streams of water does not strain to produce fruit; it yields fruit in its season because its roots are continuously supplied. Stability, nourishment and fruitfulness are evoked simultaneously, in a way no abstract definition of righteousness could achieve.\n\nPsalm 13 shows the lament pattern with unusual clarity. How long, O LORD, the psalmist asks four times, will you forget me forever? Complaint is honest and unedited. Yet the psalm turns: but I have trusted in your steadfast love. Petition gives way to a vow of praise while the enemy, apparently, is still present. Laments thus teach a grammar of faith in suffering: protest and trust are not alternatives but consecutive movements within one prayer.\n\nPsalm 23 gathers several metaphors into a single confession. The LORD is my shepherd evokes guidance, provision and protection; the valley of the shadow acknowledges real danger without surrendering to it; the prepared table and overflowing cup portray honour in the presence of enemies. To flatten these images into one proposition would be to lose their cumulative force. Poetry means by accumulation and resonance, not only by statement.\n\nReading the Psalms well, then, requires both literary and theological attention. The student asks what genre this is, how the parallel lines relate, and what each image emphasises. Such reading slows us down, which is itself a spiritual discipline. Meditation, after all, is not skimming for information but lingering over words until they reshape the imagination and, through it, the life.",
+ "reading_comprehension": [
+  {
+   "q": "1. Name four psalm genres and what each does.",
+   "a": "Hymn summons praise with reasons; lament brings complaint and petition ending in trust; thanksgiving recounts deliverance; wisdom contrasts two ways; royal focuses on the king (any four)."
+  },
+  {
+   "q": "2. How does Psalm 1 use antithetic parallelism?",
+   "a": "It contrasts the blessed person delighting in God's law, like a planted tree, with the wicked like chaff driven by wind."
+  },
+  {
+   "q": "3. What three things does the tree simile evoke simultaneously?",
+   "a": "Stability, nourishment and fruitfulness."
+  },
+  {
+   "q": "4. What pattern does Psalm 13 follow?",
+   "a": "Complaint (How long?) through petition to trust and a vow of praise before circumstances change."
+  },
+  {
+   "q": "5. Why should Psalm 23's images not be flattened into one proposition?",
+   "a": "Poetry means by accumulation and resonance; shepherd, valley and table each add guidance, danger faced, and honour that one statement would lose."
+  }
+ ],
+ "listening_questions": [
+  {
+   "q": "1. Why is recognising genre the first act of interpretation?",
+   "a": "It tells the reader what kind of speech the psalm is and what response it seeks."
+  },
+  {
+   "q": "2. What genre is Psalm 1, and what contrast does it draw?",
+   "a": "A wisdom psalm contrasting the righteous, like a planted tree, with the wicked, like chaff."
+  },
+  {
+   "q": "3. What question repeats in Psalm 13?",
+   "a": "How long, O LORD? — asked four times."
+  },
+  {
+   "q": "4. How does Psalm 13 end?",
+   "a": "With trust in God's steadfast love and a vow of praise before circumstances change."
+  },
+  {
+   "q": "5. Name two metaphors from Psalm 23.",
+   "a": "The LORD is my shepherd; the valley of the shadow; the prepared table and overflowing cup (any two)."
+  },
+  {
+   "q": "6. What is meditation, according to the dialogue?",
+   "a": "Lingering over words until they reshape the imagination and the life, not skimming for information."
+  }
+ ],
+ "exercises": [
+  {
+   "title": "Exercise 1: Genre Identification",
+   "instruction": "Identify the genre of each psalm extract and give two pieces of evidence.",
+   "items": 6
+  },
+  {
+   "title": "Exercise 2: Parallelism Analysis",
+   "instruction": "Label each pair synonymous, antithetic or climactic, and explain the effect.",
+   "items": 6
+  },
+  {
+   "title": "Exercise 3: Metaphor Analysis",
+   "instruction": "For each metaphor answer: what is pictured, what is meant, what is emphasised?",
+   "items": 5
+  },
+  {
+   "title": "Exercise 4: Vocabulary in Context",
+   "instruction": "Complete each sentence with a word or phrase from Section 3.",
+   "items": 8
+  },
+  {
+   "title": "Exercise 5: Listening — Literal or Metaphorical?",
+   "instruction": "Listen twice. Mark each observation L, M or S (structural).",
+   "items": 6
+  },
+  {
+   "title": "Exercise 6: Ministry Translation Lab (Vietnamese to English)",
+   "instruction": "Translate, preserving the imagery and parallel structure.",
+   "items": 3
+  }
+ ],
+ "speaking_task": "Seminar (5 minutes): Lead a reading of Psalm 13 or Psalm 23. Identify genre, structure and two images, then invite responses. Use evokes, emphasises and contrasts accurately.",
+ "writing_task": "Write 200-240 words analysing Psalm 1's tree and chaff imagery. Discuss genre, antithetic parallelism, and what the images evoke that plain statement would miss.",
+ "homework": {
+  "written": [
+   "A. Choose one psalm, identify its genre, and outline its movement in 6 bullet points.",
+   "B. Analyse three metaphors from the Psalms using the three questions from the grammar section.",
+   "C. Memorise Psalm 1:2-3 and record yourself reading it with correct pausing."
+  ],
+  "listening": "Listen again and note each genre named. Then answer: why are protest and trust consecutive movements, not alternatives?",
+  "memory_verse": "but his delight is in the law of the LORD, and on his law he meditates day and night. — Psalm 1:2 (ESV)",
+  "memory_verse_vi": ""
+ }
+}

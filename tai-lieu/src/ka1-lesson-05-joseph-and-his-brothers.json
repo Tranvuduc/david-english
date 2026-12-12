@@ -1,0 +1,212 @@
+{
+ "slug": "ka1-lesson-05-joseph-and-his-brothers",
+ "level": "A1",
+ "lesson_no": 5,
+ "title": "Bài 5: Giô-sép và các anh em",
+ "title_en": "Joseph and His Brothers",
+ "subtitle": "Bài 5 — Kingdom English A1: Joseph and His Brothers (Genesis 37, 41) · Ngữ pháp: Family words and possessives: my, your, his, her, our, their",
+ "scripture": "Genesis 37, 41",
+ "grammar_topic": "Family words and possessives: my, your, his, her, our, their",
+ "pronunciation": "The sound /ð/: brother, father, mother, this",
+ "pronunciation_detail": "Âm /ð/ là âm khó với người Việt. Đặt đầu lưỡi nhẹ giữa hai hàm răng và thổi hơi có tiếng: brother, father, mother, this, they. Đừng đọc thành /d/ hay /z/.\n\nLuyện tập: đọc to: brother – father – mother – this – they – their. Sau đó đọc câu: “His brother is kind. Their father is old.” Nghe bài nghe và đọc theo, chú ý lưỡi chạm răng.",
+ "objectives": [
+  "Học từ vựng gia đình và tính từ sở hữu: my, your, his, her, our, their.",
+  "Luyện phát âm âm /ð/ trong brother, father, mother.",
+  "Đọc và hiểu câu chuyện Giô-sép và các anh em (Genesis 37, 41) bằng tiếng Anh đơn giản."
+ ],
+ "vocabulary": [
+  {
+   "word": "brother",
+   "pos": "noun",
+   "ipa": "ˈbrʌðə",
+   "vi": "anh/em trai",
+   "ex": "Joseph has many brothers."
+  },
+  {
+   "word": "father",
+   "pos": "noun",
+   "ipa": "ˈfɑːðə",
+   "vi": "cha",
+   "ex": "His father loves him."
+  },
+  {
+   "word": "mother",
+   "pos": "noun",
+   "ipa": "ˈmʌðə",
+   "vi": "mẹ",
+   "ex": "Her mother is kind."
+  },
+  {
+   "word": "son",
+   "pos": "noun",
+   "ipa": "sʌn",
+   "vi": "con trai",
+   "ex": "Joseph is his son."
+  },
+  {
+   "word": "coat",
+   "pos": "noun",
+   "ipa": "kəʊt",
+   "vi": "áo choàng, áo khoác",
+   "ex": "Joseph has a beautiful coat."
+  },
+  {
+   "word": "dream",
+   "pos": "noun",
+   "ipa": "driːm",
+   "vi": "giấc mơ",
+   "ex": "Joseph has a dream."
+  },
+  {
+   "word": "king",
+   "pos": "noun",
+   "ipa": "kɪŋ",
+   "vi": "vua",
+   "ex": "The king has a dream."
+  },
+  {
+   "word": "food",
+   "pos": "noun",
+   "ipa": "fuːd",
+   "vi": "thức ăn, lương thực",
+   "ex": "There is food in Egypt."
+  },
+  {
+   "word": "hungry",
+   "pos": "adj",
+   "ipa": "ˈhʌŋɡri",
+   "vi": "đói",
+   "ex": "The brothers are hungry."
+  },
+  {
+   "word": "angry",
+   "pos": "adj",
+   "ipa": "ˈæŋɡri",
+   "vi": "tức giận",
+   "ex": "His brothers are angry."
+  },
+  {
+   "word": "kind",
+   "pos": "adj",
+   "ipa": "kaɪnd",
+   "vi": "tử tế, nhân hậu",
+   "ex": "Joseph is kind to his brothers."
+  },
+  {
+   "word": "forgive",
+   "pos": "verb",
+   "ipa": "fəˈɡɪv",
+   "vi": "tha thứ",
+   "ex": "Joseph forgives his brothers."
+  },
+  {
+   "word": "sell",
+   "pos": "verb",
+   "ipa": "sel",
+   "vi": "bán",
+   "ex": "They sell Joseph."
+  },
+  {
+   "word": "help",
+   "pos": "verb",
+   "ipa": "help",
+   "vi": "giúp đỡ",
+   "ex": "Joseph helps his family."
+  }
+ ],
+ "grammar": [
+  {
+   "title": "Possessives: my, your, his, her, our, their (Tính từ sở hữu)",
+   "explain": "Tính từ sở hữu đứng trước danh từ để nói vật thuộc về ai: my coat (áo của tôi), your brother (anh của bạn), his father (cha của anh ấy), her mother (mẹ của cô ấy), our family (gia đình của chúng ta), their food (thức ăn của họ).\n\nChú ý: his dùng cho nam, her dùng cho nữ. Joseph and his coat. Sarah and her husband. Đừng nhầm its (của nó) với it's (nó là).\n\nSở hữu cách với 's: Joseph's coat = the coat of Joseph. His father's house. Với danh từ số nhiều kết thúc bằng -s, chỉ thêm dấu ': the brothers' food.",
+   "examples": [
+    "My father is kind. Your mother is happy.",
+    "Joseph has his coat. Sarah loves her husband.",
+    "Our family lives here. Their house is big.",
+    "Joseph's dream is from God.",
+    "His brothers are angry with him."
+   ]
+  }
+ ],
+ "listening": {
+  "audio": "/tai-lieu/ka1/audio/ka1-lesson-05-listening.mp3",
+  "duration_secs": 66,
+  "words": 178,
+  "script": "/tai-lieu/ka1/scripts/ka1-lesson-05-listening-script.txt"
+ },
+ "reading_passage": "Jacob has twelve sons. Joseph is one of his sons. Jacob loves Joseph very much, and he gives Joseph a beautiful coat. Joseph's brothers see the coat, and they are angry. They do not like Joseph. Joseph also has special dreams from God. In his dreams, his brothers bow down to him. This makes his brothers more angry.\n\nOne day, the brothers sell Joseph to some men. The men take Joseph far away to Egypt. Joseph is a servant in Egypt, and later he is in prison. But God is with Joseph. God helps Joseph understand dreams. One day, the king of Egypt has a dream, and Joseph explains it. The king makes Joseph a great leader in Egypt. Joseph stores food for the hungry years.\n\nLater, there is no food in Joseph's home land. His brothers come to Egypt to buy food. They do not know the great leader is their brother Joseph. But Joseph knows them. Joseph is kind to his brothers. He forgives them and gives them food. The whole family comes to live in Egypt. God uses Joseph to save his family.",
+ "reading_comprehension": [
+  {
+   "q": "1. Why are Joseph's brothers angry?",
+   "a": "Their father loves Joseph and gives him a beautiful coat, and Joseph has special dreams."
+  },
+  {
+   "q": "2. What do the brothers do to Joseph?",
+   "a": "They sell Joseph, and men take him to Egypt."
+  },
+  {
+   "q": "3. How does Joseph become a great leader?",
+   "a": "He explains the king's dream, and the king makes him a leader."
+  },
+  {
+   "q": "4. What does Joseph do when his brothers come to Egypt?",
+   "a": "He is kind, forgives them, and gives them food."
+  }
+ ],
+ "listening_questions": [
+  {
+   "q": "1. How many sons does Jacob have?",
+   "a": "Jacob has twelve sons."
+  },
+  {
+   "q": "2. What does Jacob give Joseph?",
+   "a": "A beautiful coat."
+  },
+  {
+   "q": "3. Where do the men take Joseph?",
+   "a": "They take him to Egypt."
+  },
+  {
+   "q": "4. Is Joseph angry with his brothers in Egypt?",
+   "a": "No, he is kind and forgives them."
+  }
+ ],
+ "exercises": [
+  {
+   "title": "Exercise 1: my, your, his, her, our, their",
+   "instruction": "Điền tính từ sở hữu: 1) Joseph and ___ coat. 2) Sarah and ___ husband. 3) I love ___ mother. 4) We live in ___ house. 5) The brothers buy ___ food. 6) Is this ___ book? (bạn)",
+   "items": 6
+  },
+  {
+   "title": "Exercise 2: Family words",
+   "instruction": "Viết từ tiếng Anh: 1) cha 2) mẹ 3) anh trai 4) con trai 5) vợ 6) gia đình.",
+   "items": 6
+  },
+  {
+   "title": "Exercise 3: Possessive 's",
+   "instruction": "Viết lại: 1) the coat of Joseph 2) the dream of the king 3) the house of my father 4) the brothers of Joseph 5) the food of Egypt.",
+   "items": 5
+  },
+  {
+   "title": "Exercise 4: Vocabulary matching",
+   "instruction": "Nối từ với nghĩa: 1) dream 2) king 3) hungry 4) angry 5) forgive 6) sell — a) đói b) bán c) giấc mơ d) tha thứ e) vua f) tức giận.",
+   "items": 6
+  },
+  {
+   "title": "Exercise 5: Translate into English",
+   "instruction": "Dịch sang tiếng Anh: 1) Cha của Giô-sép yêu anh. 2) Các anh của anh tức giận. 3) Giô-sép tha thứ cho các anh. 4) Gia đình chúng tôi sống ở đây. 5) Mẹ của cô ấy tử tế.",
+   "items": 5
+  }
+ ],
+ "speaking_task": "Talk about your family. Say 5 sentences: My father is... My mother is... I have one brother. His name is... Then ask your friend: How many brothers do you have?",
+ "writing_task": "Write 5 sentences about your family. Use my, his, her, our. Example: My mother is kind. Her food is good. Our house is small.",
+ "homework": {
+  "written": [
+   "Write 6 sentences about your family with my, his, her, our, their.",
+   "Write the 14 new words and one sentence for 5 words.",
+   "Write 3 sentences about Joseph: his coat, his dream, his brothers."
+  ],
+  "listening": "Listen to the audio two times. Write down the family words you hear: father, brother, family.",
+  "memory_verse": "The LORD was with Joseph, and he became a successful man, and he was in the house of his Egyptian master. - Genesis 39:2 (ESV)",
+  "memory_verse_vi": ""
+ }
+}

@@ -1,0 +1,212 @@
+{
+ "slug": "ka1-lesson-03-noah-and-the-big-boat",
+ "level": "A1",
+ "lesson_no": 3,
+ "title": "Bài 3: Nô-ê và chiếc thuyền lớn",
+ "title_en": "Noah and the Big Boat",
+ "subtitle": "Bài 3 — Kingdom English A1: Noah and the Big Boat (Genesis 6-9) · Ngữ pháp: Can / can't for ability",
+ "scripture": "Genesis 6-9",
+ "grammar_topic": "Can / can't for ability",
+ "pronunciation": "Can and can't: /kən/ and /kɑːnt/",
+ "pronunciation_detail": "Trong câu thường, can đọc nhẹ và nhanh: /kən/. Ví dụ: “I can swim” đọc gần như “I kən swim”. Nhưng can't đọc rõ và mạnh: /kɑːnt/, có âm /t/ ở cuối. Đây là điểm rất quan trọng: nếu bạn đọc can quá mạnh, người nghe có thể hiểu nhầm thành can't.\n\nLuyện tập: đọc to: I can swim. I can't fly. Noah can build a boat. A fish can't walk. Chú ý âm /t/ cuối trong can't. Nghe bài nghe và đọc theo.",
+ "objectives": [
+  "Học và thực hành can / can't để nói về khả năng.",
+  "Luyện phát âm phân biệt can /kən/ và can't /kɑːnt/.",
+  "Đọc và hiểu câu chuyện Nô-ê và chiếc thuyền lớn (Genesis 6-9) bằng tiếng Anh đơn giản."
+ ],
+ "vocabulary": [
+  {
+   "word": "boat",
+   "pos": "noun",
+   "ipa": "bəʊt",
+   "vi": "chiếc thuyền",
+   "ex": "The boat is very big."
+  },
+  {
+   "word": "rain",
+   "pos": "noun",
+   "ipa": "reɪn",
+   "vi": "mưa",
+   "ex": "There is a lot of rain."
+  },
+  {
+   "word": "water",
+   "pos": "noun",
+   "ipa": "ˈwɔːtə",
+   "vi": "nước",
+   "ex": "Water is everywhere."
+  },
+  {
+   "word": "build",
+   "pos": "verb",
+   "ipa": "bɪld",
+   "vi": "xây dựng, đóng (thuyền)",
+   "ex": "Noah can build a boat."
+  },
+  {
+   "word": "swim",
+   "pos": "verb",
+   "ipa": "swɪm",
+   "vi": "bơi",
+   "ex": "Fish can swim."
+  },
+  {
+   "word": "fly",
+   "pos": "verb",
+   "ipa": "flaɪ",
+   "vi": "bay",
+   "ex": "Birds can fly."
+  },
+  {
+   "word": "walk",
+   "pos": "verb",
+   "ipa": "wɔːk",
+   "vi": "đi bộ",
+   "ex": "Animals can walk."
+  },
+  {
+   "word": "safe",
+   "pos": "adj",
+   "ipa": "seɪf",
+   "vi": "an toàn",
+   "ex": "Noah is safe in the boat."
+  },
+  {
+   "word": "dry",
+   "pos": "adj",
+   "ipa": "draɪ",
+   "vi": "khô",
+   "ex": "Now the land is dry."
+  },
+  {
+   "word": "rainbow",
+   "pos": "noun",
+   "ipa": "ˈreɪnbəʊ",
+   "vi": "cầu vồng",
+   "ex": "There is a rainbow in the sky."
+  },
+  {
+   "word": "promise",
+   "pos": "noun",
+   "ipa": "ˈprɒmɪs",
+   "vi": "lời hứa",
+   "ex": "God makes a promise."
+  },
+  {
+   "word": "family",
+   "pos": "noun",
+   "ipa": "ˈfæməli",
+   "vi": "gia đình",
+   "ex": "Noah and his family are safe."
+  },
+  {
+   "word": "two",
+   "pos": "number",
+   "ipa": "tuː",
+   "vi": "hai",
+   "ex": "Two animals of every kind."
+  },
+  {
+   "word": "kind",
+   "pos": "noun",
+   "ipa": "kaɪnd",
+   "vi": "loại, giống",
+   "ex": "Every kind of animal."
+  }
+ ],
+ "grammar": [
+  {
+   "title": "Can / can't (Có thể / không thể)",
+   "explain": "Dùng can để nói về khả năng: I can swim. Birds can fly. Sau can, động từ giữ nguyên dạng, không thêm -s, không có to: He can swim (không nói “He can to swim” hay “He cans swim”).\n\nCâu phủ định: can't (cannot). Fish can't walk. I can't fly. Câu hỏi: Can you swim? — Yes, I can. / No, I can't. Can Noah build a boat? — Yes, he can.\n\nCan dùng cho mọi chủ ngữ: I can, you can, he can, she can, we can, they can. Rất dễ! Chỉ cần nhớ: can + động từ nguyên mẫu.",
+   "examples": [
+    "I can swim, but I can't fly.",
+    "Birds can fly. Fish can swim.",
+    "Noah can build a big boat.",
+    "Can you speak English? — Yes, I can.",
+    "A snake can't walk. It has no legs."
+   ]
+  }
+ ],
+ "listening": {
+  "audio": "/tai-lieu/ka1/audio/ka1-lesson-03-listening.mp3",
+  "duration_secs": 67,
+  "words": 178,
+  "script": "/tai-lieu/ka1/scripts/ka1-lesson-03-listening-script.txt"
+ },
+ "reading_passage": "People in the world are very bad. But Noah is a good man. Noah loves God and listens to God. God says to Noah, “Build a big boat. Rain is coming. Water will cover the land.” Noah trusts God. He builds a very big boat. It is like a big house on the water.\n\nNoah takes his family into the boat. He also takes two animals of every kind: two dogs, two cats, two birds, and many more. Then the rain comes. It rains and rains. Water is everywhere. The boat is on the water, and Noah and his family are safe inside. Fish can swim, but people and animals cannot live in the water. God keeps them safe in the boat.\n\nAfter a long time, the rain stops. The water goes down, and the land is dry again. Noah and his family come out of the boat. The animals come out too. Then God puts a rainbow in the sky. The rainbow is God's promise: He will never cover the whole world with water again. Noah thanks God.",
+ "reading_comprehension": [
+  {
+   "q": "1. Why does Noah build a big boat?",
+   "a": "Because God tells him rain is coming and water will cover the land."
+  },
+  {
+   "q": "2. Who is in the boat with Noah?",
+   "a": "His family and two animals of every kind."
+  },
+  {
+   "q": "3. Are Noah and his family safe in the water?",
+   "a": "Yes, God keeps them safe in the boat."
+  },
+  {
+   "q": "4. What is the rainbow?",
+   "a": "The rainbow is God's promise never to cover the whole world with water again."
+  }
+ ],
+ "listening_questions": [
+  {
+   "q": "1. Why does Noah build a boat?",
+   "a": "Because God tells him rain is coming."
+  },
+  {
+   "q": "2. How many animals of every kind are in the boat?",
+   "a": "Two animals of every kind."
+  },
+  {
+   "q": "3. Who can swim, and who can't live in the water?",
+   "a": "Fish can swim; people can't live in the water."
+  },
+  {
+   "q": "4. What does God put in the sky?",
+   "a": "God puts a rainbow in the sky."
+  }
+ ],
+ "exercises": [
+  {
+   "title": "Exercise 1: can or can't",
+   "instruction": "Điền can hoặc can't: 1) Birds ___ fly. 2) Fish ___ walk. 3) I ___ speak Vietnamese. 4) A baby ___ read. 5) Noah ___ build a boat. 6) Snakes ___ fly.",
+   "items": 6
+  },
+  {
+   "title": "Exercise 2: Questions with can",
+   "instruction": "Viết câu hỏi và trả lời: 1) Can you swim? 2) Can you fly? 3) Can a dog swim? 4) Can a fish walk? 5) Can you speak English?",
+   "items": 5
+  },
+  {
+   "title": "Exercise 3: About you",
+   "instruction": "Viết 5 câu về bạn với can / can't: swim, cook, sing, drive, speak English. Ví dụ: I can cook. I can't drive.",
+   "items": 5
+  },
+  {
+   "title": "Exercise 4: Vocabulary matching",
+   "instruction": "Nối từ với nghĩa: 1) boat 2) rain 3) safe 4) dry 5) rainbow 6) promise — a) khô b) cầu vồng c) chiếc thuyền d) lời hứa e) mưa f) an toàn.",
+   "items": 6
+  },
+  {
+   "title": "Exercise 5: Translate into English",
+   "instruction": "Dịch sang tiếng Anh: 1) Nô-ê có thể đóng một chiếc thuyền lớn. 2) Cá có thể bơi. 3) Tôi không thể bay. 4) Gia đình Nô-ê an toàn. 5) Cầu vồng là lời hứa của Đức Chúa Trời.",
+   "items": 5
+  }
+ ],
+ "speaking_task": "Talk with a friend about abilities. Ask and answer: Can you swim? Can you cook? Can you sing? Say 3 things you can do and 2 things you can't do.",
+ "writing_task": "Write 6 sentences: 3 with can and 3 with can't. Write about you, animals, and Noah. Example: I can swim. A fish can't walk.",
+ "homework": {
+  "written": [
+   "Write 6 sentences with can / can't about animals. Example: Birds can fly. Dogs can't fly.",
+   "Write the 14 new words and one sentence for 5 words.",
+   "Write 4 questions with Can you...? and answer them for yourself."
+  ],
+  "listening": "Listen to the audio two times. Listen for can and can't. Write down 3 sentences with can or can't.",
+  "memory_verse": "Noah did this; he did all that God commanded him. - Genesis 6:22 (ESV)",
+  "memory_verse_vi": ""
+ }
+}

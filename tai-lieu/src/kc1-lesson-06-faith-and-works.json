@@ -1,0 +1,303 @@
+{
+ "slug": "kc1-lesson-06-faith-and-works",
+ "level": "C1",
+ "lesson_no": 6,
+ "title": "Bài 6: Đức Tin Và Việc Làm",
+ "title_en": "Faith and Works",
+ "subtitle": "Bài 6 — Kingdom English C1: Faith and Works — James 2:14-26; Romans 3:28; Ephesians 2:8-10 · Ngữ pháp: Concession clauses and contrast linkers (mệnh đề nhượng bộ)",
+ "scripture": "James 2:14-26; Romans 3:28; Ephesians 2:8-10",
+ "grammar_topic": "Concession clauses and contrast linkers (mệnh đề nhượng bộ)",
+ "pronunciation": "Contrastive stress in concession and rebuttal",
+ "pronunciation_detail": "Concession (nhượng bộ) in speech is marked by contrastive stress (trọng âm tương phản). Stress the conceded point lightly and the main claim strongly: ALthough works do not SAVE us, / they SHOW our faith is aLIVE. The voice often rises on the although-clause and falls decisively on the main clause.\n\nLinkers carry the logic, so pronounce them clearly: although, even though, nevertheless, however, on the other hand, by contrast. Pause after however and nevertheless when they begin a sentence: HowEVER, / faith without works is DEAD.\n\nPractice with James 2:17 and 2:26, stressing the contrasted terms: So also FAITH by itSELF, / if it does not have WORKS, / is DEAD. For as the BOdy apart from the SPIRit is DEAD, / so also FAITH apart from WORKS is DEAD.\n\nListen and repeat: although — mặc dù; nevertheless — tuy nhiên; by contrast — trái lại; in other words — nói cách khác.",
+ "objectives": [
+  "Use concession clauses (mệnh đề nhượng bộ) and contrast linkers to argue fairly and precisely.",
+  "Explain James 2 alongside Paul: living faith, dead faith, and works as evidence rather than ground.",
+  "Use 24 C1 words and collocations for justification, evidence and obedience.",
+  "Listen to a debate and identify concessions, rebuttals and conclusions."
+ ],
+ "vocabulary": [
+  {
+   "word": "justification",
+   "pos": "n",
+   "ipa": "ˌdʒʌs.tɪ.fɪˈkeɪ.ʃən",
+   "vi": "Sự xưng công chính",
+   "ex": "Justification is by faith, not by works of the law."
+  },
+  {
+   "word": "justify",
+   "pos": "v",
+   "ipa": "ˈdʒʌs.tɪ.faɪ",
+   "vi": "Xưng công chính; biện minh",
+   "ex": "A person is justified by faith apart from works."
+  },
+  {
+   "word": "dead faith",
+   "pos": "n phr",
+   "ipa": "ded feɪθ",
+   "vi": "Đức tin chết",
+   "ex": "Faith without works is dead faith."
+  },
+  {
+   "word": "living faith",
+   "pos": "n phr",
+   "ipa": "ˈlɪv.ɪŋ feɪθ",
+   "vi": "Đức tin sống",
+   "ex": "Living faith inevitably produces obedience."
+  },
+  {
+   "word": "evidence",
+   "pos": "n",
+   "ipa": "ˈev.ɪ.dəns",
+   "vi": "Bằng chứng",
+   "ex": "Works are the evidence of living faith."
+  },
+  {
+   "word": "demonstrate",
+   "pos": "v",
+   "ipa": "ˈdem.ən.streɪt",
+   "vi": "Chứng tỏ, bày tỏ",
+   "ex": "Show me your faith; I will demonstrate mine by works."
+  },
+  {
+   "word": "profess",
+   "pos": "v",
+   "ipa": "prəˈfes",
+   "vi": "Tuyên xưng, tự nhận",
+   "ex": "Some profess faith but show no fruit."
+  },
+  {
+   "word": "mere",
+   "pos": "adj",
+   "ipa": "mɪə",
+   "vi": "Chỉ là, thuần tuý",
+   "ex": "Mere assent is not saving faith."
+  },
+  {
+   "word": "assent",
+   "pos": "n",
+   "ipa": "əˈsent",
+   "vi": "Sự đồng ý về trí tuệ",
+   "ex": "The demons give assent, and shudder."
+  },
+  {
+   "word": "shudder",
+   "pos": "v",
+   "ipa": "ˈʃʌd.ə",
+   "vi": "Run sợ",
+   "ex": "Even the demons believe, and shudder."
+  },
+  {
+   "word": "apart from",
+   "pos": "phr",
+   "ipa": "əˈpɑːt frɒm",
+   "vi": "Ngoài ra, không có",
+   "ex": "Faith apart from works is dead."
+  },
+  {
+   "word": "in other words",
+   "pos": "phr",
+   "ipa": "ɪn ˈʌð.ə wɜːdz",
+   "vi": "Nói cách khác",
+   "ex": "In other words, works prove faith is alive."
+  },
+  {
+   "word": "nevertheless",
+   "pos": "adv",
+   "ipa": "ˌnev.ə.ðəˈles",
+   "vi": "Tuy nhiên",
+   "ex": "Nevertheless, grace produces obedience."
+  },
+  {
+   "word": "although",
+   "pos": "conj",
+   "ipa": "ɔːlˈðəʊ",
+   "vi": "Mặc dù",
+   "ex": "Although works do not save, they show faith."
+  },
+  {
+   "word": "even though",
+   "pos": "conj",
+   "ipa": "ˈiː.vən ðəʊ",
+   "vi": "Mặc dù, dù cho",
+   "ex": "Even though Abraham believed first, his faith acted."
+  },
+  {
+   "word": "by contrast",
+   "pos": "phr",
+   "ipa": "baɪ ˈkɒn.trɑːst",
+   "vi": "Trái lại",
+   "ex": "By contrast, dead faith helps no one."
+  },
+  {
+   "word": "on the other hand",
+   "pos": "phr",
+   "ipa": "ɒn ði ˈʌð.ə hænd",
+   "vi": "Mặt khác",
+   "ex": "On the other hand, Paul stresses grace alone."
+  },
+  {
+   "word": "ground",
+   "pos": "n",
+   "ipa": "ɡraʊnd",
+   "vi": "Nền tảng, căn cứ",
+   "ex": "Christ's work is the ground of justification."
+  },
+  {
+   "word": "instrument",
+   "pos": "n",
+   "ipa": "ˈɪn.strə.mənt",
+   "vi": "Phương tiện, công cụ",
+   "ex": "Faith is the instrument that receives Christ."
+  },
+  {
+   "word": "fruit",
+   "pos": "n",
+   "ipa": "fruːt",
+   "vi": "Bông trái, kết quả",
+   "ex": "Works are fruit, not root."
+  },
+  {
+   "word": "root",
+   "pos": "n",
+   "ipa": "ruːt",
+   "vi": "Rễ, gốc rễ",
+   "ex": "Faith is the root; obedience is the fruit."
+  },
+  {
+   "word": "inevitably",
+   "pos": "adv",
+   "ipa": "ɪnˈev.ɪ.tə.bli",
+   "vi": "Tất yếu, không tránh khỏi",
+   "ex": "Living faith inevitably bears fruit."
+  },
+  {
+   "word": "genuine",
+   "pos": "adj",
+   "ipa": "ˈdʒen.ju.ɪn",
+   "vi": "Thật, chân thật",
+   "ex": "Genuine faith transforms conduct."
+  },
+  {
+   "word": "hypocrisy",
+   "pos": "n",
+   "ipa": "hɪˈpɒk.rə.si",
+   "vi": "Sự giả hình",
+   "ex": "James exposes hypocrisy in the assembly."
+  }
+ ],
+ "grammar": [
+  {
+   "title": "Concession clauses and contrast linkers",
+   "explain": "A concession clause (mệnh đề nhượng bộ) admits a point before the main claim: Although works do not save us, they show that faith is alive. Concession makes argument fair and precise, because the writer shows awareness of the other side.\n\nLinkers: although, even though and though introduce a clause (although + subject + verb). Despite and in spite of take a noun or -ing form: despite his profession, despite professing faith. However, nevertheless and nonetheless link sentences or clauses with a semicolon: Works do not justify; nevertheless, living faith works. By contrast and on the other hand signal comparison; in other words signals reformulation (diễn đạt lại).\n\nWatch punctuation. Although-clause first: comma after it. Although-clause second: usually no comma. However at the start of a sentence needs a comma after it; however in the middle needs commas around it.\n\nTheologically, concession protects both truths. Paul: justified by faith apart from works of the law. James: faith apart from works is dead. A concessive sentence holds them together: Although justification is by faith alone, the faith that justifies is never alone. That single although does serious doctrinal work.",
+   "examples": [
+    "Although works do not save us, they show faith is alive.",
+    "Even though Abraham believed first, his faith acted in obedience.",
+    "Despite professing faith, he showed no compassion.",
+    "Works do not justify; nevertheless, living faith works.",
+    "By contrast, dead faith helps no one in need.",
+    "In other words, works are evidence, not ground.",
+    "Although justification is by faith alone, justifying faith is never alone.",
+    "However strong the profession, fruit must follow."
+   ]
+  }
+ ],
+ "listening": {
+  "audio": "/tai-lieu/kc1/audio/kc1-lesson-06-listening.mp3",
+  "duration_secs": 156,
+  "words": 377,
+  "script": "/tai-lieu/kc1/scripts/kc1-lesson-06-listening-script.txt"
+ },
+ "reading_passage": "James asks a deliberately uncomfortable question. What good is it if someone says he has faith but does not have works? Can that faith save him? His example is painfully concrete. A brother or sister is poorly clothed and lacking daily food, and someone says, go in peace, be warmed and filled, without giving what the body needs. The words are orthodox and useless. So also faith by itself, if it does not have works, is dead.\n\nJames presses further with a comparison that still shocks. You believe that God is one; you do well. Even the demons believe, and shudder. Mere assent to true doctrine, however accurate, is not saving faith, because it produces no love, no obedience and no transformation. The demons have correct theology and a ruined destiny. Genuine faith, by contrast, trusts, receives and acts; it is known by its fruit as surely as a tree is known by what it bears in season.\n\nAbraham and Rahab are then presented as exhibits. Abraham believed God, and it was counted to him as righteousness, yet James says he was justified by works when he offered Isaac. Rahab received the messengers and sent them out another way. In both cases, faith was completed by action, not replaced by it. The works did not create the faith; they demonstrated that the faith was living rather than a corpse awaiting burial.\n\nHow, then, does James relate to Paul, who insists that a person is justified by faith apart from works of the law? Although their vocabulary overlaps, their questions differ. Paul opposes the idea that works are the ground of acceptance with God; James opposes the idea that a workless profession is faith at all. Paul guards the root, James inspects the fruit. Ephesians holds both together: saved by grace through faith, created in Christ Jesus for good works prepared beforehand.\n\nFor the student, the passage is a model of concessive argument. James concedes true belief, then shows its insufficiency when alone. He concedes Abraham's earlier faith, then shows its completion in obedience. Learning to write although-sentences is therefore not a decorative skill. It is how careful thinkers hold two truths together without surrendering either, and how preachers comfort the trembling without flattering the hypocrite. Teachers should handle this text with pastoral care. The trembling believer who fears her faith is dead usually shows, by that very fear, a living conscience James would comfort rather than crush. The complacent professor, by contrast, needs James's severity undiluted. Discernment about audiences is part of faithful exposition, in English as in Vietnamese preaching.",
+ "reading_comprehension": [
+  {
+   "q": "1. What example does James use of useless faith?",
+   "a": "Telling a poorly clothed, hungry brother or sister to be warmed and filled without giving what the body needs."
+  },
+  {
+   "q": "2. Why is the demons' belief insufficient?",
+   "a": "It is mere assent to true doctrine producing no love, obedience or transformation; they believe and shudder."
+  },
+  {
+   "q": "3. How do Abraham and Rahab function in the argument?",
+   "a": "As exhibits: their works completed and demonstrated living faith, not created or replaced it."
+  },
+  {
+   "q": "4. How do James and Paul differ in question?",
+   "a": "Paul opposes works as the ground of acceptance; James opposes workless profession as faith at all. Paul guards the root, James inspects the fruit."
+  },
+  {
+   "q": "5. Why is concessive argument important here?",
+   "a": "It holds two truths together without surrendering either, comforting the trembling without flattering the hypocrite."
+  }
+ ],
+ "listening_questions": [
+  {
+   "q": "1. What uncomfortable question opens James 2?",
+   "a": "What good is it if someone says he has faith but does not have works? Can that faith save him?"
+  },
+  {
+   "q": "2. What concrete example follows?",
+   "a": "Telling a hungry, poorly clothed believer to be warmed and filled without giving help."
+  },
+  {
+   "q": "3. What do even the demons do?",
+   "a": "Believe that God is one, and shudder."
+  },
+  {
+   "q": "4. Which two exhibits does James present?",
+   "a": "Abraham offering Isaac, and Rahab receiving the messengers."
+  },
+  {
+   "q": "5. How does the dialogue reconcile Paul and James?",
+   "a": "Paul guards the root — justification by faith; James inspects the fruit — living faith works."
+  },
+  {
+   "q": "6. What concessive sentence summarises the lesson?",
+   "a": "Although justification is by faith alone, the faith that justifies is never alone."
+  }
+ ],
+ "exercises": [
+  {
+   "title": "Exercise 1: Concession Formation",
+   "instruction": "Combine each pair with although, even though or despite, punctuating correctly.",
+   "items": 8
+  },
+  {
+   "title": "Exercise 2: Linker Choice",
+   "instruction": "Choose however, nevertheless, by contrast or in other words for each gap.",
+   "items": 6
+  },
+  {
+   "title": "Exercise 3: Fair Argument",
+   "instruction": "Write a concession and rebuttal for each claim about faith and works.",
+   "items": 5
+  },
+  {
+   "title": "Exercise 4: Vocabulary in Context",
+   "instruction": "Complete each sentence with a word or phrase from Section 3.",
+   "items": 8
+  },
+  {
+   "title": "Exercise 5: Listening — Concede and Reply",
+   "instruction": "Listen twice. Note each concession and the reply that follows.",
+   "items": 6
+  },
+  {
+   "title": "Exercise 6: Ministry Translation Lab (Vietnamese to English)",
+   "instruction": "Translate using concession clauses and contrast linkers.",
+   "items": 3
+  }
+ ],
+ "speaking_task": "Structured debate (6 minutes): 'Works contribute to justification.' One side argues ground, the other evidence; each speaker must concede one true point from the other side before replying.",
+ "writing_task": "Write 200-240 words reconciling James 2 and Romans 3:28 for a church magazine. Use at least four concession structures and the terms ground, instrument, root and fruit.",
+ "homework": {
+  "written": [
+   "A. Write 6 although-sentences about Christian life, each conceding a real difficulty.",
+   "B. Summarise James 2:14-26 in 120 words, keeping the hungry brother example.",
+   "C. Find two however/nevertheless sentences in your reading; check their punctuation."
+  ],
+  "listening": "Listen again and list every linker. Then answer: why do the demons' correct beliefs not save them?",
+  "memory_verse": "So also faith by itself, if it does not have works, is dead. — James 2:17 (ESV)",
+  "memory_verse_vi": ""
+ }
+}

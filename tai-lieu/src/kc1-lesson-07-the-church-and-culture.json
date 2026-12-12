@@ -1,0 +1,303 @@
+{
+ "slug": "kc1-lesson-07-the-church-and-culture",
+ "level": "C1",
+ "lesson_no": 7,
+ "title": "Bài 7: Hội Thánh Và Văn Hoá",
+ "title_en": "The Church and Culture",
+ "subtitle": "Bài 7 — Kingdom English C1: The Church and Culture — 1 Peter 2:11-17; 1 Peter 3:13-17 · Ngữ pháp: Argument structure: claim, grounds, warrant and rebuttal (cấu trúc lập luận)",
+ "scripture": "1 Peter 2:11-17; 1 Peter 3:13-17",
+ "grammar_topic": "Argument structure: claim, grounds, warrant and rebuttal (cấu trúc lập luận)",
+ "pronunciation": "Signposting intonation in presentations",
+ "pronunciation_detail": "Presentations need signposting (từ chỉ dẫn) spoken with clear intonation so listeners can follow the argument structure. Introduce a claim with a firm fall: My CLAIM is THIS. Signal grounds with a level, listing tone: FIRST, the TEXT says... SECOND, our exPERience conFIRMS... Signal a rebuttal with contrastive stress: HowEVER, this obJECtion igNORES...\n\nPause before and after signposts: in conCLUsion, / the church must be both DIS tinct and ENgaged. Do not swallow therefore, consequently and in summary; they are the joints of your argument.\n\nPractice a thirty-second summary of 1 Peter 3:15. Stress the signposts: FIRST, honour Christ as HOly. SECOND, be prePARED to give a REAson. HowEVER, do it with GENTleness and reSPECT. In conCLUsion, witness is both CONfident and COURteous.\n\nListen and repeat: firstly — thứ nhất; consequently — do đó; in conclusion — kết luận lại; on balance — xét chung.",
+ "objectives": [
+  "Structure an argument (cấu trúc lập luận) with claim, grounds, warrant, concession and rebuttal.",
+  "Explain 1 Peter on honourable conduct, submission, and giving a reason for hope with gentleness.",
+  "Use 24 C1 words and collocations for culture, witness and public life.",
+  "Listen to a presentation and map its argument structure."
+ ],
+ "vocabulary": [
+  {
+   "word": "culture",
+   "pos": "n",
+   "ipa": "ˈkʌl.tʃər",
+   "vi": "Văn hoá",
+   "ex": "The church lives within a culture it did not create."
+  },
+  {
+   "word": "distinctive",
+   "pos": "adj",
+   "ipa": "dɪˈstɪŋk.tɪv",
+   "vi": "Khác biệt, đặc trưng",
+   "ex": "Christian conduct should be distinctive."
+  },
+  {
+   "word": "assimilate",
+   "pos": "v",
+   "ipa": "əˈsɪm.ɪ.leɪt",
+   "vi": "Đồng hoá, hoà tan vào",
+   "ex": "The church must not assimilate to every cultural value."
+  },
+  {
+   "word": "withdraw",
+   "pos": "v",
+   "ipa": "wɪðˈdrɔː",
+   "vi": "Rút lui, tách ra",
+   "ex": "Nor should believers simply withdraw from society."
+  },
+  {
+   "word": "engagement",
+   "pos": "n",
+   "ipa": "ɪnˈɡeɪdʒ.mənt",
+   "vi": "Sự dấn thân, tham gia",
+   "ex": "Faithful engagement combines presence with holiness."
+  },
+  {
+   "word": "honourable conduct",
+   "pos": "n phr",
+   "ipa": "ˈɒn.ər.ə.bəl ˈkɒn.dʌkt",
+   "vi": "Cách ăn ở đáng kính",
+   "ex": "Keep your conduct honourable among unbelievers."
+  },
+  {
+   "word": "slander",
+   "pos": "v/n",
+   "ipa": "ˈslɑːn.dər",
+   "vi": "Vu khống; lời vu khống",
+   "ex": "They may slander you as evildoers."
+  },
+  {
+   "word": "evildoer",
+   "pos": "n",
+   "ipa": "ˈiː.vəlˌduː.ər",
+   "vi": "Kẻ làm ác",
+   "ex": "Live so well that slander is silenced."
+  },
+  {
+   "word": "submit to",
+   "pos": "phr v",
+   "ipa": "səbˈmɪt tuː",
+   "vi": "Phục tùng, vâng phục",
+   "ex": "Submit to human institutions for the Lord's sake."
+  },
+  {
+   "word": "institution",
+   "pos": "n",
+   "ipa": "ˌɪn.stɪˈtjuː.ʃən",
+   "vi": "Thể chế, cơ quan",
+   "ex": "Governors and emperors are human institutions."
+  },
+  {
+   "word": "conscience",
+   "pos": "n",
+   "ipa": "ˈkɒn.ʃəns",
+   "vi": "Lương tâm",
+   "ex": "Keep a good conscience before God and people."
+  },
+  {
+   "word": "defence",
+   "pos": "n",
+   "ipa": "dɪˈfens",
+   "vi": "Sự biện hộ, lời giải trình",
+   "ex": "Be prepared to make a defence for your hope."
+  },
+  {
+   "word": "gentleness",
+   "pos": "n",
+   "ipa": "ˈdʒen.təl.nəs",
+   "vi": "Sự nhu mì",
+   "ex": "Answer with gentleness and respect."
+  },
+  {
+   "word": "respect",
+   "pos": "n",
+   "ipa": "rɪˈspekt",
+   "vi": "Sự tôn trọng",
+   "ex": "Respect for the questioner honours Christ."
+  },
+  {
+   "word": "claim",
+   "pos": "n",
+   "ipa": "kleɪm",
+   "vi": "Luận điểm, khẳng định",
+   "ex": "State your claim in one sentence."
+  },
+  {
+   "word": "grounds",
+   "pos": "n",
+   "ipa": "ɡraʊndz",
+   "vi": "Căn cứ, bằng chứng",
+   "ex": "Grounds are the evidence supporting a claim."
+  },
+  {
+   "word": "warrant",
+   "pos": "n",
+   "ipa": "ˈwɒr.ənt",
+   "vi": "Lý do nối căn cứ với luận điểm",
+   "ex": "The warrant explains why the grounds support the claim."
+  },
+  {
+   "word": "rebuttal",
+   "pos": "n",
+   "ipa": "rɪˈbʌt.əl",
+   "vi": "Sự phản bác",
+   "ex": "A rebuttal answers the strongest objection."
+  },
+  {
+   "word": "objection",
+   "pos": "n",
+   "ipa": "əbˈdʒek.ʃən",
+   "vi": "Sự phản đối, ý kiến chống",
+   "ex": "Anticipate the objection your audience will raise."
+  },
+  {
+   "word": "on balance",
+   "pos": "phr",
+   "ipa": "ɒn ˈbæl.əns",
+   "vi": "Xét chung, cân nhắc mọi mặt",
+   "ex": "On balance, engagement is better than withdrawal."
+  },
+  {
+   "word": "consequently",
+   "pos": "adv",
+   "ipa": "ˈkɒn.sɪ.kwənt.li",
+   "vi": "Do đó, vì vậy",
+   "ex": "Consequently, conduct becomes a form of witness."
+  },
+  {
+   "word": "pluralist",
+   "pos": "adj",
+   "ipa": "ˈplʊə.rə.lɪst",
+   "vi": "Đa nguyên, đa dạng niềm tin",
+   "ex": "We live in an increasingly pluralist society."
+  },
+  {
+   "word": "marginal",
+   "pos": "adj",
+   "ipa": "ˈmɑː.dʒɪ.nəl",
+   "vi": "Bên lề, thiểu số",
+   "ex": "Christians may feel marginal in public life."
+  },
+  {
+   "word": "witness",
+   "pos": "n/v",
+   "ipa": "ˈwɪt.nəs",
+   "vi": "Lời chứng; làm chứng",
+   "ex": "Good deeds are a witness before words are spoken."
+  }
+ ],
+ "grammar": [
+  {
+   "title": "Argument structure: claim, grounds, warrant, rebuttal",
+   "explain": "A C1 argument (lập luận) has identifiable parts. The claim (luận điểm) is what you want the audience to accept. The grounds (căn cứ) are your evidence: texts, facts, examples. The warrant (lý do nối) explains why those grounds support that claim; weak arguments usually hide a weak warrant. A concession admits what is true in the opposing view, and a rebuttal (phản bác) answers the strongest objection rather than a straw man (người rơm, đối thủ giả tạo).\n\nSignposting (từ chỉ dẫn) makes the structure audible: my claim is; firstly, secondly; this suggests that; admittedly; however; consequently; on balance; in conclusion. Each signpost promises a logical move, so use it only when you actually make that move.\n\nExample. Claim: Christians should engage culture rather than withdraw. Grounds: Peter commands honourable conduct among unbelievers and readiness to give a reason for hope. Warrant: both commands presuppose presence among neighbours, not absence from them. Concession: admittedly, engagement risks assimilation. Rebuttal: however, Peter pairs presence with holiness, so distinctiveness is preserved precisely through conduct. Conclusion: on balance, engaged distinctiveness is the Petrine pattern.\n\nPractise mapping arguments before writing them. One sentence for the claim, two or three grounds, an explicit warrant, one honest concession, one rebuttal. Structure first; eloquence second.",
+   "examples": [
+    "My claim is that engagement, not withdrawal, is Peter's pattern.",
+    "Firstly, Peter commands honourable conduct among unbelievers.",
+    "This presupposes presence among neighbours, not absence.",
+    "Admittedly, engagement risks assimilation to cultural values.",
+    "However, Peter pairs presence with holiness and conscience.",
+    "Consequently, conduct itself becomes a form of witness.",
+    "On balance, distinctive engagement best fits the text.",
+    "In conclusion, witness is both confident and courteous."
+   ]
+  }
+ ],
+ "listening": {
+  "audio": "/tai-lieu/kc1/audio/kc1-lesson-07-listening.mp3",
+  "duration_secs": 164,
+  "words": 380,
+  "script": "/tai-lieu/kc1/scripts/kc1-lesson-07-listening-script.txt"
+ },
+ "reading_passage": "First Peter was written to believers who felt marginal in their own cities. They were slandered as evildoers, watched with suspicion, and tempted either to assimilate in order to be accepted or to withdraw in order to be safe. Peter refuses both options. His pattern might be called distinctive engagement: present among neighbours, yet visibly different in conduct, hope and allegiance.\n\nThe first element is honourable conduct. Keep your conduct among the Gentiles honourable, Peter writes, so that when they speak against you as evildoers, they may see your good deeds and glorify God. The argument is practical rather than theoretical. Slander is answered not primarily by protest but by a life that contradicts it over time. Good deeds, done consistently and without display, become a form of witness before any words are spoken.\n\nThe second element is respectful submission within human institutions. Believers are to submit for the Lord's sake to emperors and governors, honour everyone, love the brotherhood, fear God and honour the emperor. The ordering is deliberate. Honour is given widely, fear is reserved for God alone, and love is concentrated within the family of faith. Peter thus teaches a calibrated public ethic, neither revolutionary contempt nor idolatrous obedience.\n\nThe third element is prepared, gentle speech. In your hearts honour Christ the Lord as holy, always being prepared to make a defence to anyone who asks for a reason for the hope that is in you, yet do it with gentleness and respect. Confidence and courtesy are not alternatives. The defence is reasoned, because hope has content; it is gentle, because the questioner is a neighbour, not an enemy to be defeated in debate.\n\nFor churches in pluralist cultures, the implications are searching. Assimilation loses distinctiveness and therefore loses anything worth hearing. Withdrawal preserves purity at the cost of presence and therefore of witness. Peter's alternative is harder and better: a community whose conduct silences slander, whose conscience is clear, and whose speech about hope is both prepared and kind. On balance, that remains the most credible cultural strategy the New Testament offers, because it was designed for believers who had no power except the power of a holy, hopeful life. Students presenting this material should also distinguish description from prescription. Peter describes a marginal community and prescribes conduct for it; he does not promise that good deeds will always silence slander quickly. Faithfulness is commanded regardless of immediate results, and that sober realism protects both the argument and the church from disappointment when witness is costly.",
+ "reading_comprehension": [
+  {
+   "q": "1. What two temptations did Peter's readers face?",
+   "a": "To assimilate in order to be accepted, or to withdraw in order to be safe; Peter refuses both."
+  },
+  {
+   "q": "2. How is slander answered, according to Peter?",
+   "a": "By honourable conduct and good deeds over time that contradict it, so observers glorify God."
+  },
+  {
+   "q": "3. How does Peter order honour, fear and love?",
+   "a": "Honour everyone, fear God alone, love the brotherhood, honour the emperor — a calibrated public ethic."
+  },
+  {
+   "q": "4. What two qualities must a defence of hope combine?",
+   "a": "Reasoned confidence, because hope has content, and gentleness with respect, because the questioner is a neighbour."
+  },
+  {
+   "q": "5. Why are assimilation and withdrawal both inadequate?",
+   "a": "Assimilation loses distinctiveness; withdrawal loses presence and witness. Distinctive engagement keeps both."
+  }
+ ],
+ "listening_questions": [
+  {
+   "q": "1. How did Peter's readers feel in their cities?",
+   "a": "Marginal, slandered as evildoers and watched with suspicion."
+  },
+  {
+   "q": "2. What pattern does the Narrator name?",
+   "a": "Distinctive engagement: present among neighbours yet visibly different."
+  },
+  {
+   "q": "3. How is slander best answered?",
+   "a": "By honourable conduct and good deeds over time."
+  },
+  {
+   "q": "4. What must believers be prepared to do, and how?",
+   "a": "Make a defence for their hope, with gentleness and respect."
+  },
+  {
+   "q": "5. What are the parts of an argument named in the dialogue?",
+   "a": "Claim, grounds, warrant, concession and rebuttal."
+  },
+  {
+   "q": "6. What conclusion is reached on balance?",
+   "a": "Distinctive engagement is the credible Petrine pattern for pluralist cultures."
+  }
+ ],
+ "exercises": [
+  {
+   "title": "Exercise 1: Argument Mapping",
+   "instruction": "Label claim, grounds, warrant, concession and rebuttal in each short argument.",
+   "items": 5
+  },
+  {
+   "title": "Exercise 2: Signposting",
+   "instruction": "Insert firstly, admittedly, however, consequently or on balance into the presentation script.",
+   "items": 8
+  },
+  {
+   "title": "Exercise 3: Strengthen the Warrant",
+   "instruction": "Each argument has a weak warrant; rewrite it explicitly in one sentence.",
+   "items": 5
+  },
+  {
+   "title": "Exercise 4: Vocabulary in Context",
+   "instruction": "Complete each sentence with a word or phrase from Section 3.",
+   "items": 8
+  },
+  {
+   "title": "Exercise 5: Listening — Map the Argument",
+   "instruction": "Listen twice. Complete the argument map: claim, two grounds, concession, rebuttal.",
+   "items": 6
+  },
+  {
+   "title": "Exercise 6: Ministry Translation Lab (Vietnamese to English)",
+   "instruction": "Translate, preserving signposting and argument structure.",
+   "items": 3
+  }
+ ],
+ "speaking_task": "Presentation (5 minutes): 'Distinctive engagement is the church's best cultural strategy.' Use a clear claim, three grounds from 1 Peter, an explicit warrant, one concession and a rebuttal. Signpost every move.",
+ "writing_task": "Write an argumentative essay (240-280 words) on church and culture in Vietnam today. Include claim, grounds, warrant, concession, rebuttal and an on-balance conclusion.",
+ "homework": {
+  "written": [
+   "A. Map one argument from a sermon or article: claim, grounds, warrant, concession, rebuttal.",
+   "B. Write your own 150-word argument for distinctive engagement, signposted throughout.",
+   "C. Prepare a gentle, reasoned answer to one real question about your hope (120 words)."
+  ],
+  "listening": "Listen again and write the signposts in order. Then answer: why are confidence and courtesy not alternatives?",
+  "memory_verse": "but in your hearts honor Christ the Lord as holy, always being prepared to make a defense to anyone who asks you for a reason for the hope that is in you; yet do it with gentleness and respect, — 1 Peter 3:15 (ESV)",
+  "memory_verse_vi": ""
+ }
+}

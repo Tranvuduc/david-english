@@ -1,0 +1,303 @@
+{
+ "slug": "kc1-lesson-03-the-cross-and-resurrection",
+ "level": "C1",
+ "lesson_no": 3,
+ "title": "Bài 3: Thập Tự Giá Và Sự Sống Lại",
+ "title_en": "The Cross and Resurrection",
+ "subtitle": "Bài 3 — Kingdom English C1: The Cross and Resurrection — 1 Corinthians 15:1-8; 1 Corinthians 15:20-26 · Ngữ pháp: The passive voice and reporting structures in formal writing (thể bị động và cấu trúc tường thuật)",
+ "scripture": "1 Corinthians 15:1-8; 1 Corinthians 15:20-26",
+ "grammar_topic": "The passive voice and reporting structures in formal writing (thể bị động và cấu trúc tường thuật)",
+ "pronunciation": "Stress in theological terms and clear articulation of consonant clusters",
+ "pronunciation_detail": "Theological terms (thuật ngữ thần học) often carry stress on a later syllable: resurREction, cruciFIxion, reDEMption, justifiCAtion. Mark the stress before you use a new term in a presentation, and keep unstressed vowels weak so the stressed syllable stands out.\n\nConsonant clusters (cụm phụ âm) must be articulated without inserting an extra vowel: Christ, cross, firstfruits, steadfast. Practise slowly: Christ has been raised; the firstfruits of those who have fallen asleep. Then increase speed while keeping every final consonant audible, especially -t, -d and -st endings in past participles: raised, buried, witnessed.\n\nPractice. Read 1 Corinthians 15:20 aloud three times, stressing the key terms: But in FACT Christ has been RAISED from the DEAD, the FIRSTfruits of those who have FALLen aSLEEP.\n\nListen and repeat: resurrection — sự sống lại; crucifixion — sự đóng đinh; redemption — sự cứu chuộc; firstfruits — trái đầu mùa; eyewitness — nhân chứng tận mắt.",
+ "objectives": [
+  "Use the passive voice (thể bị động) and reporting structures (cấu trúc tường thuật) for formal, evidence-based writing.",
+  "Explain 1 Corinthians 15:1-8 and 15:20-26: received tradition, eyewitnesses, firstfruits and the defeat of death.",
+  "Use 24 C1 words and collocations about the cross, resurrection and historical testimony.",
+  "Listen to an academic dialogue and distinguish reported claims from the speakers' own conclusions."
+ ],
+ "vocabulary": [
+  {
+   "word": "resurrection",
+   "pos": "n",
+   "ipa": "ˌrez.əˈrek.ʃən",
+   "vi": "Sự sống lại",
+   "ex": "The resurrection is the centre of Paul's argument."
+  },
+  {
+   "word": "crucifixion",
+   "pos": "n",
+   "ipa": "ˌkruː.sɪˈfɪk.ʃən",
+   "vi": "Sự đóng đinh trên thập tự",
+   "ex": "The crucifixion was a public, shameful execution."
+  },
+  {
+   "word": "buried",
+   "pos": "adj",
+   "ipa": "ˈber.id",
+   "vi": "Được chôn cất",
+   "ex": "Christ died and was buried."
+  },
+  {
+   "word": "raised",
+   "pos": "adj",
+   "ipa": "reɪzd",
+   "vi": "Được sống lại, được dựng dậy",
+   "ex": "He was raised on the third day."
+  },
+  {
+   "word": "eyewitness",
+   "pos": "n",
+   "ipa": "ˈaɪˌwɪt.nəs",
+   "vi": "Nhân chứng tận mắt",
+   "ex": "Paul lists eyewitnesses who saw the risen Christ."
+  },
+  {
+   "word": "testimony",
+   "pos": "n",
+   "ipa": "ˈtes.tɪ.mə.ni",
+   "vi": "Lời chứng, bằng chứng",
+   "ex": "Their testimony was given at great personal cost."
+  },
+  {
+   "word": "tradition",
+   "pos": "n",
+   "ipa": "trəˈdɪʃ.ən",
+   "vi": "Truyền thống, điều được truyền lại",
+   "ex": "Paul delivered what he also received."
+  },
+  {
+   "word": "hand down",
+   "pos": "phr v",
+   "ipa": "hænd daʊn",
+   "vi": "Truyền lại",
+   "ex": "The creed was handed down within a few years."
+  },
+  {
+   "word": "firstfruits",
+   "pos": "n",
+   "ipa": "ˈfɜːst.fruːts",
+   "vi": "Trái đầu mùa",
+   "ex": "Christ is the firstfruits of those who have fallen asleep."
+  },
+  {
+   "word": "fallen asleep",
+   "pos": "phr",
+   "ipa": "ˈfɔː.lən əˈsliːp",
+   "vi": "Đã ngủ, đã qua đời (ẩn dụ)",
+   "ex": "Believers who have died have fallen asleep in Christ."
+  },
+  {
+   "word": "according to the Scriptures",
+   "pos": "phr",
+   "ipa": "əˈkɔː.dɪŋ tuː ðə ˈskrɪp.tʃəz",
+   "vi": "Theo lời Kinh Thánh",
+   "ex": "He died for our sins according to the Scriptures."
+  },
+  {
+   "word": "in accordance with",
+   "pos": "phr",
+   "ipa": "ɪn əˈkɔː.dəns wɪð",
+   "vi": "Phù hợp với",
+   "ex": "The events happened in accordance with God's purpose."
+  },
+  {
+   "word": "it is claimed that",
+   "pos": "phr",
+   "ipa": "ɪt ɪz kleɪmd ðæt",
+   "vi": "Người ta cho rằng",
+   "ex": "It is claimed that the tomb was empty."
+  },
+  {
+   "word": "is said to",
+   "pos": "phr",
+   "ipa": "ɪz sed tuː",
+   "vi": "Được cho là",
+   "ex": "The creed is said to be very early."
+  },
+  {
+   "word": "vindication",
+   "pos": "n",
+   "ipa": "ˌvɪn.dɪˈkeɪ.ʃən",
+   "vi": "Sự minh oan, sự xác chứng",
+   "ex": "The resurrection is God's vindication of Jesus."
+  },
+  {
+   "word": "atonement",
+   "pos": "n",
+   "ipa": "əˈtəʊn.mənt",
+   "vi": "Sự chuộc tội",
+   "ex": "Christ died for our sins: this is atonement."
+  },
+  {
+   "word": "substitute",
+   "pos": "n",
+   "ipa": "ˈsʌb.stɪ.tjuːt",
+   "vi": "Người thay thế",
+   "ex": "He died as our substitute, in our place."
+  },
+  {
+   "word": "defeat",
+   "pos": "n/v",
+   "ipa": "dɪˈfiːt",
+   "vi": "Sự đánh bại; đánh bại",
+   "ex": "Death itself will finally be defeated."
+  },
+  {
+   "word": "last enemy",
+   "pos": "n phr",
+   "ipa": "lɑːst ˈen.ə.mi",
+   "vi": "Kẻ thù cuối cùng",
+   "ex": "The last enemy to be destroyed is death."
+  },
+  {
+   "word": "reign",
+   "pos": "v",
+   "ipa": "reɪn",
+   "vi": "Cai trị",
+   "ex": "Christ must reign until every enemy is under his feet."
+  },
+  {
+   "word": "subject to",
+   "pos": "phr",
+   "ipa": "ˈsʌb.dʒekt tuː",
+   "vi": "Phục tùng, đặt dưới",
+   "ex": "All things will be subjected to the Son."
+  },
+  {
+   "word": "bodily",
+   "pos": "adj/adv",
+   "ipa": "ˈbɒd.ɪ.li",
+   "vi": "Thuộc thân thể; bằng thân thể",
+   "ex": "Paul insists on a bodily resurrection."
+  },
+  {
+   "word": "incorruptible",
+   "pos": "adj",
+   "ipa": "ˌɪn.kəˈrʌp.tə.bəl",
+   "vi": "Không hư nát",
+   "ex": "The body is raised incorruptible."
+  },
+  {
+   "word": "of first importance",
+   "pos": "phr",
+   "ipa": "ɒv fɜːst ɪmˈpɔː.təns",
+   "vi": "Quan trọng hàng đầu",
+   "ex": "Paul delivered what was of first importance."
+  }
+ ],
+ "grammar": [
+  {
+   "title": "Passive voice and reporting structures",
+   "explain": "The passive voice (thể bị động) is formed with be + past participle: Christ was buried; he was raised; the creed was handed down. Formal writing uses the passive when the agent (người thực hiện) is unknown, obvious, or less important than the event, and when the writer wants an objective tone (giọng khách quan).\n\nNotice the theological passive: he was raised implies an agent, God, without naming him in every clause. Paul can therefore focus attention on Christ and on the event itself. The agent can be added with by when it matters: he was seen by Cephas, then by the twelve.\n\nReporting structures (cấu trúc tường thuật) distance the writer from a claim: It is claimed that the tomb was empty; The creed is said to be very early; Paul is believed to have received the tradition in Jerusalem. The pattern is it is + past participle + that-clause, or subject + is said/believed/thought + to-infinitive.\n\nUse these structures honestly. Reporting language is for claims you are examining, not for hiding your own conclusions. In a sermon you confess, Christ has been raised; in an academic essay you may write, The resurrection is presented by Paul as God's vindication of Jesus. Both are correct, in different registers (văn phong).",
+   "examples": [
+    "Christ died for our sins and was buried.",
+    "He was raised on the third day according to the Scriptures.",
+    "He was seen by Cephas, then by the twelve.",
+    "The tradition was handed down within a few years.",
+    "It is claimed that more than five hundred saw him at once.",
+    "The creed is said to be among the earliest Christian texts.",
+    "Death, the last enemy, will be destroyed.",
+    "All things will be subjected to the Son."
+   ]
+  }
+ ],
+ "listening": {
+  "audio": "/tai-lieu/kc1/audio/kc1-lesson-03-listening.mp3",
+  "duration_secs": 145,
+  "words": 385,
+  "script": "/tai-lieu/kc1/scripts/kc1-lesson-03-listening-script.txt"
+ },
+ "reading_passage": "Paul begins his great resurrection chapter not with speculation but with a reminder. He delivered to the Corinthians what he also received: that Christ died for our sins in accordance with the Scriptures, that he was buried, that he was raised on the third day, and that he appeared to Cephas, then to the twelve. The language of receiving and delivering is the language of tradition carefully handed down. Paul is not inventing a private religious experience; he is passing on a public, checkable testimony.\n\nThe list of eyewitnesses is therefore deliberate. More than five hundred brothers saw the risen Christ at one time, most of whom, Paul notes, were still alive when he wrote. In an ancient culture that valued testimony, this was an invitation to investigate. The claim was falsifiable in principle: witnesses could be questioned, and the tomb, if occupied, could have been produced. Whatever a modern reader concludes, the form of Paul's argument is historical rather than mythical. He appeals to events, names and numbers.\n\nThe cross and the resurrection must also be held together. Christ died for our sins: his death was not merely an example of love or a tragedy of injustice, but an atoning act in which he bore what others deserved. Yet a dead Saviour could save no one. The resurrection is God's vindication of Jesus, the public declaration that his death was accepted and that death itself has been defeated. Remove either event, and the gospel Paul preached collapses into something else entirely.\n\nPaul then reaches for an agricultural image. Christ is the firstfruits of those who have fallen asleep. In Israel's harvest, the firstfruits were the first portion offered to God, guaranteeing that the rest of the harvest would follow. Likewise, Christ's bodily resurrection guarantees the future resurrection of his people. He is not an exception to death's rule but the beginning of its overthrow. He must reign until every enemy is put under his feet, and the last enemy to be destroyed is death.\n\nFor believers, this produces a distinctive hope. Grief is real, because death is an enemy, not a friend. Yet grief is not final, because the enemy's defeat has already begun in the risen Christ. The passive verbs of the chapter carry the theology quietly: he was buried, he was raised, he was seen. God acted, witnesses testified, and the church receives, believes and proclaims what it has been given.",
+ "reading_comprehension": [
+  {
+   "q": "1. What four events does Paul say he received and delivered?",
+   "a": "Christ died for our sins according to the Scriptures, was buried, was raised on the third day, and appeared to Cephas and the twelve."
+  },
+  {
+   "q": "2. Why does Paul list eyewitnesses, including five hundred at once?",
+   "a": "To give public, checkable testimony; most witnesses were still alive and could be questioned, so the claim was falsifiable in principle."
+  },
+  {
+   "q": "3. Why must cross and resurrection be held together?",
+   "a": "His death atoned for sins, and his resurrection is God's vindication showing the death was accepted and death defeated; remove either and the gospel collapses."
+  },
+  {
+   "q": "4. What does 'firstfruits' guarantee?",
+   "a": "As the first portion of harvest guaranteed the rest, Christ's bodily resurrection guarantees the future resurrection of his people."
+  },
+  {
+   "q": "5. How does this hope shape Christian grief?",
+   "a": "Grief is real because death is an enemy, but not final, because its defeat has already begun in the risen Christ."
+  }
+ ],
+ "listening_questions": [
+  {
+   "q": "1. What does Paul say he delivered and received?",
+   "a": "That Christ died for our sins, was buried, was raised on the third day, and appeared to witnesses."
+  },
+  {
+   "q": "2. How many saw Christ at one time, according to Paul?",
+   "a": "More than five hundred brothers at once, most still alive when he wrote."
+  },
+  {
+   "q": "3. What reporting structures does the Friend practise?",
+   "a": "It is claimed that, and is said to be (or similar)."
+  },
+  {
+   "q": "4. Why is the resurrection called God's vindication?",
+   "a": "It publicly declares Jesus' death was accepted and death itself defeated."
+  },
+  {
+   "q": "5. What does firstfruits mean in the dialogue?",
+   "a": "The first portion of the harvest guaranteeing the rest will follow."
+  },
+  {
+   "q": "6. What is the last enemy to be destroyed?",
+   "a": "Death."
+  }
+ ],
+ "exercises": [
+  {
+   "title": "Exercise 1: Passive Formation",
+   "instruction": "Rewrite each active sentence in the passive, adding the agent only where it matters.",
+   "items": 8
+  },
+  {
+   "title": "Exercise 2: Reporting Structures",
+   "instruction": "Rewrite each claim using it is claimed that or is said/believed to.",
+   "items": 6
+  },
+  {
+   "title": "Exercise 3: Register Choice",
+   "instruction": "Decide whether each sentence belongs in a sermon, an essay, or both; justify briefly.",
+   "items": 6
+  },
+  {
+   "title": "Exercise 4: Vocabulary in Context",
+   "instruction": "Complete each sentence with a word or phrase from Section 3.",
+   "items": 8
+  },
+  {
+   "title": "Exercise 5: Listening — Reported or Confessed?",
+   "instruction": "Listen twice. Mark each statement R (reported) or C (confessed by the speaker).",
+   "items": 6
+  },
+  {
+   "title": "Exercise 6: Ministry Translation Lab (Vietnamese to English)",
+   "instruction": "Translate into formal English using passive and reporting structures.",
+   "items": 3
+  }
+ ],
+ "speaking_task": "Academic presentation (4 minutes): 'Paul's argument in 1 Corinthians 15 is historical, not mythical.' Present evidence, report opposing claims fairly using reporting structures, and conclude with your own position.",
+ "writing_task": "Write 200-240 words for a university essay: 'The resurrection as vindication'. Use at least five passive sentences, three reporting structures, and the terms eyewitness, firstfruits and atonement.",
+ "homework": {
+  "written": [
+   "A. Write 8 passive sentences about Easter week, varying the tense (was buried, has been raised, will be destroyed).",
+   "B. Summarise 1 Corinthians 15:20-26 in 120 words, keeping the firstfruits image central.",
+   "C. Find a news article using it is claimed that or is said to; copy two sentences and explain the effect."
+  ],
+  "listening": "Listen again and note every passive verb. Then answer: why does Paul mention that most witnesses were still alive?",
+  "memory_verse": "But in fact Christ has been raised from the dead, the firstfruits of those who have fallen asleep. — 1 Corinthians 15:20 (ESV)",
+  "memory_verse_vi": ""
+ }
+}

@@ -1,0 +1,234 @@
+{
+ "slug": "ka2-lesson-02-esther-saves-her-people",
+ "level": "A2",
+ "lesson_no": 2,
+ "title": "Bài 2: Ê-xơ-tê cứu dân mình",
+ "title_en": "Esther Saves Her People",
+ "subtitle": "Bài 2 — Kingdom English A2: Esther Saves Her People — Esther 1-8 · Ngữ pháp: Past simple questions: Did...? and Wh-questions",
+ "scripture": "Esther 1-8",
+ "grammar_topic": "Past simple questions: Did...? and Wh-questions",
+ "pronunciation": "Question intonation: falling in Wh-questions, rising in yes/no questions",
+ "pronunciation_detail": "Câu hỏi Wh- (What, Where, Why, Who) thường xuống giọng ở cuối: What did Esther DO? ↘ Câu hỏi yes/no thường lên giọng ở cuối: Did she speak to the KING? ↗\n\nHãy luyện hai câu này: Why was Esther afraid? (xuống giọng) — Did the king listen to her? (lên giọng). Người Việt thường đọc mọi câu bằng giọng phẳng; lên/xuống giọng đúng giúp người nghe biết bạn đang hỏi loại câu hỏi nào. Đọc mỗi câu hai lần, lần đầu chậm, lần sau tự nhiên.",
+ "objectives": [
+  "Đặt câu hỏi past simple với Did...? và các từ để hỏi What, Where, Why, Who, When.",
+  "Lên giọng đúng ở câu hỏi yes/no và xuống giọng ở câu hỏi Wh-.",
+  "Đọc và hiểu câu chuyện Ê-xơ-tê cứu dân mình."
+ ],
+ "vocabulary": [
+  {
+   "word": "queen",
+   "pos": "noun",
+   "ipa": "kwiːn",
+   "vi": "hoàng hậu",
+   "ex": "Esther became queen of Persia."
+  },
+  {
+   "word": "beautiful",
+   "pos": "adj",
+   "ipa": "ˈbjuː.tɪ.fəl",
+   "vi": "xinh đẹp",
+   "ex": "Esther was a beautiful young woman."
+  },
+  {
+   "word": "cousin",
+   "pos": "noun",
+   "ipa": "ˈkʌz.ən",
+   "vi": "anh/chị/em họ",
+   "ex": "Mordecai was Esther's cousin."
+  },
+  {
+   "word": "secret",
+   "pos": "noun",
+   "ipa": "ˈsiː.krət",
+   "vi": "bí mật",
+   "ex": "Esther kept her people a secret."
+  },
+  {
+   "word": "enemy",
+   "pos": "noun",
+   "ipa": "ˈen.ə.mi",
+   "vi": "kẻ thù",
+   "ex": "Haman was an enemy of the Jews."
+  },
+  {
+   "word": "plan",
+   "pos": "noun",
+   "ipa": "plæn",
+   "vi": "kế hoạch",
+   "ex": "Haman made an evil plan."
+  },
+  {
+   "word": "destroy",
+   "pos": "verb",
+   "ipa": "dɪˈstrɔɪ",
+   "vi": "tiêu diệt, hủy diệt",
+   "ex": "He wanted to destroy all the Jews."
+  },
+  {
+   "word": "afraid",
+   "pos": "adj",
+   "ipa": "əˈfreɪd",
+   "vi": "sợ hãi",
+   "ex": "Esther was afraid to go to the king."
+  },
+  {
+   "word": "invite",
+   "pos": "verb",
+   "ipa": "ɪnˈvaɪt",
+   "vi": "mời",
+   "ex": "She invited the king to a dinner."
+  },
+  {
+   "word": "dinner",
+   "pos": "noun",
+   "ipa": "ˈdɪn.ər",
+   "vi": "bữa ăn tối, bữa tiệc",
+   "ex": "At the dinner, she told the truth."
+  },
+  {
+   "word": "truth",
+   "pos": "noun",
+   "ipa": "truːθ",
+   "vi": "sự thật",
+   "ex": "Esther told the king the truth."
+  },
+  {
+   "word": "angry",
+   "pos": "adj",
+   "ipa": "ˈæŋ.ɡri",
+   "vi": "tức giận",
+   "ex": "The king was very angry with Haman."
+  },
+  {
+   "word": "save",
+   "pos": "verb",
+   "ipa": "seɪv",
+   "vi": "cứu",
+   "ex": "God used Esther to save her people."
+  },
+  {
+   "word": "people",
+   "pos": "noun",
+   "ipa": "ˈpiː.pəl",
+   "vi": "dân, dân tộc",
+   "ex": "Her people were in danger."
+  },
+  {
+   "word": "danger",
+   "pos": "noun",
+   "ipa": "ˈdeɪn.dʒər",
+   "vi": "nguy hiểm",
+   "ex": "The Jews were in great danger."
+  },
+  {
+   "word": "fast",
+   "pos": "verb",
+   "ipa": "fɑːst",
+   "vi": "kiêng ăn, nhịn ăn cầu nguyện",
+   "ex": "Esther and her people fasted for three days."
+  }
+ ],
+ "grammar": [
+  {
+   "title": "Câu hỏi past simple: Did...? và Wh-questions",
+   "explain": "Câu hỏi yes/no trong quá khứ: Did + chủ ngữ + động từ nguyên mẫu? Ví dụ: Did Esther speak to the king? — Yes, she did. / No, she didn't. Lưu ý: sau Did, động từ trở về nguyên mẫu: Did she go? (không nói Did she went?).\n\nCâu hỏi Wh-: Từ để hỏi + did + chủ ngữ + động từ nguyên mẫu? Ví dụ: Why did Haman hate Mordecai? What did Esther say? When did she go to the king?\n\nTrường hợp đặc biệt với động từ be: Was Esther afraid? Where was Mordecai? Không dùng did với was/were.\n\nTrả lời ngắn: Yes, I did. / No, he didn't. Trả lời đầy đủ khi cần thông tin: She went to the king on the third day.",
+   "examples": [
+    "Did Esther tell the king her secret?",
+    "Why was she afraid?",
+    "What did Haman plan to do?",
+    "Who saved the Jewish people?"
+   ]
+  }
+ ],
+ "listening": {
+  "audio": "/tai-lieu/ka2/audio/ka2-lesson-02-listening.mp3",
+  "duration_secs": 86,
+  "words": 257,
+  "script": "/tai-lieu/ka2/scripts/ka2-lesson-02-listening-script.txt"
+ },
+ "reading_passage": "Esther was a beautiful young Jewish woman. She lived in Persia with her cousin Mordecai. One day, the king chose Esther to be his queen. But Esther did not tell anyone that she was Jewish. Mordecai told her to keep it a secret.\n\nHaman was an important man in the king's palace. He hated Mordecai because Mordecai did not bow down to him. So Haman made an evil plan. He wanted to destroy all the Jewish people in the country. The king did not know the truth, and he agreed to Haman's plan.\n\nMordecai sent a message to Esther: \"You must speak to the king. Perhaps God put you in the palace for this moment.\" Esther was afraid. Nobody could go to the king without an invitation. But she asked her people to fast and pray for three days. Then she went to the king, and he welcomed her.\n\nEsther invited the king and Haman to a dinner. At the second dinner, she told the truth. \"I am Jewish,\" she said. \"Haman wants to destroy my people.\" The king was very angry. He punished Haman and gave Mordecai an important job. Then the king made a new law to protect the Jews. Esther was brave, and God used her to save her people from danger. The Jewish people celebrated with joy, and they still remember Esther's courage every year at the festival of Purim. God was working quietly, even when nobody could see his hand.",
+ "reading_comprehension": [
+  {
+   "q": "1. Why did Esther keep a secret?",
+   "a": "Mordecai told her not to tell anyone that she was Jewish."
+  },
+  {
+   "q": "2. Why did Haman hate Mordecai?",
+   "a": "Because Mordecai did not bow down to him."
+  },
+  {
+   "q": "3. Why was Esther afraid to go to the king?",
+   "a": "Nobody could go to the king without an invitation."
+  },
+  {
+   "q": "4. What happened at the second dinner?",
+   "a": "Esther told the truth; the king punished Haman and protected the Jews."
+  }
+ ],
+ "listening_questions": [
+  {
+   "q": "1. What secret did Esther keep?",
+   "a": "That she was Jewish."
+  },
+  {
+   "q": "2. Why did Haman make his evil plan?",
+   "a": "Because he hated Mordecai, who did not bow down to him."
+  },
+  {
+   "q": "3. What did Esther ask her people to do?",
+   "a": "Fast and pray for three days."
+  },
+  {
+   "q": "4. Where did Esther tell the truth?",
+   "a": "At the second dinner with the king and Haman."
+  },
+  {
+   "q": "5. How did the king protect the Jews?",
+   "a": "He punished Haman and made a new law to protect them."
+  }
+ ],
+ "exercises": [
+  {
+   "title": "Exercise 1: Pronunciation — Question Intonation",
+   "instruction": "Đọc các câu hỏi sau, đánh dấu ↗ (lên giọng) hoặc ↘ (xuống giọng): Did she go? Why was she afraid? What did he say? Was the king angry?",
+   "items": 4
+  },
+  {
+   "title": "Exercise 2: Did...? Questions",
+   "instruction": "Đặt câu hỏi yes/no cho các câu trả lời: (1) Yes, Esther became queen. (2) No, she did not tell her secret. (3) Yes, the king welcomed her.",
+   "items": 6
+  },
+  {
+   "title": "Exercise 3: Wh-Questions",
+   "instruction": "Hoàn thành câu hỏi với What, Why, Who, When, Where: ___ did Haman hate Mordecai? ___ saved the people?",
+   "items": 6
+  },
+  {
+   "title": "Exercise 4: Vocabulary Matching",
+   "instruction": "Nối mỗi từ với nghĩa đúng: queen, cousin, secret, enemy, destroy, danger.",
+   "items": 6
+  },
+  {
+   "title": "Exercise 5: Listening Comprehension",
+   "instruction": "Nghe audio (ka2-lesson-02-listening.mp3) hai lần, rồi trả lời các câu hỏi nghe hiểu.",
+   "items": 5
+  },
+  {
+   "title": "Exercise 6: Translation Lab (Vietnamese to English)",
+   "instruction": "Dịch sang tiếng Anh: (1) Ê-xơ-tê có sợ không? (2) Tại sao Ha-man ghét Mạc-đô-chê? (3) Bà đã cứu dân mình.",
+   "items": 3
+  }
+ ],
+ "speaking_task": "Làm việc theo cặp. Một người đóng vai phóng viên, một người đóng vai Ê-xơ-tê. Phóng viên hỏi ít nhất 5 câu hỏi past simple (Did...? và Wh-). Ê-xơ-tê trả lời bằng câu đầy đủ.",
+ "writing_task": "Viết 60-80 từ: \"For Such a Time as This.\" Viết về một thời điểm quan trọng trong đời bạn. Bạn đã ở đâu? Bạn đã làm gì? Dùng ít nhất 3 câu hỏi past simple trong bài viết của bạn hoặc trong đoạn hội thoại ngắn.",
+ "homework": {
+  "written": [
+   "Viết 5 câu hỏi past simple về câu chuyện Ê-xơ-tê, rồi tự trả lời.",
+   "Viết 3 câu dùng 3 từ vựng khác nhau của bài (queen, secret, enemy, afraid, save, danger).",
+   "Viết 4 câu hỏi về ngày hôm qua của một người bạn, dùng Did, What, Where và Why."
+  ],
+  "listening": "Nghe lại audio. Viết xuống hai câu hỏi Friend đã hỏi và câu trả lời của Narrator.",
+  "memory_verse": "And who knows whether you have not come to the kingdom for such a time as this? - Esther 4:14 (ESV)",
+  "memory_verse_vi": ""
+ }
+}

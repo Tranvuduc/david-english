@@ -1,0 +1,234 @@
+{
+ "slug": "ka2-lesson-03-jonah-runs-away",
+ "level": "A2",
+ "lesson_no": 3,
+ "title": "Bài 3: Giô-na chạy trốn",
+ "title_en": "Jonah Runs Away",
+ "subtitle": "Bài 3 — Kingdom English A2: Jonah Runs Away — Jonah 1-3 · Ngữ pháp: Future: going to for plans, will for decisions and promises",
+ "scripture": "Jonah 1-3",
+ "grammar_topic": "Future: going to for plans, will for decisions and promises",
+ "pronunciation": "Weak forms: going to /ˈɡəʊ.ɪŋ tə/ and will /l/ contractions",
+ "pronunciation_detail": "Trong lời nói tự nhiên, going to thường đọc nhẹ là /ˈɡəʊ.ɪŋ tə/, và will rút gọn thành 'll dính vào chủ ngữ: I'll go, He'll help, God'll forgive — nhưng khi viết trang trọng, hãy viết đầy đủ.\n\nLuyện đọc: I'm going to Nineveh. He's going to run away. I'll obey God. They'll listen. Chú ý: âm /tə/ rất nhẹ và nhanh. Đọc mỗi câu hai lần: một lần chậm và rõ, một lần tự nhiên như người bản xứ.",
+ "objectives": [
+  "Nói về kế hoạch tương lai bằng going to và quyết định/hứa hẹn bằng will.",
+  "Đọc nhẹ going to và dạng rút gọn 'll một cách tự nhiên.",
+  "Đọc và hiểu câu chuyện Giô-na chạy trốn khỏi Đức Chúa Trời."
+ ],
+ "vocabulary": [
+  {
+   "word": "prophet",
+   "pos": "noun",
+   "ipa": "ˈprɒf.ɪt",
+   "vi": "tiên tri",
+   "ex": "Jonah was a prophet of God."
+  },
+  {
+   "word": "run away",
+   "pos": "phrasal verb",
+   "ipa": "rʌn əˈweɪ",
+   "vi": "chạy trốn",
+   "ex": "Jonah ran away from God."
+  },
+  {
+   "word": "ship",
+   "pos": "noun",
+   "ipa": "ʃɪp",
+   "vi": "tàu, thuyền lớn",
+   "ex": "He got on a ship to Tarshish."
+  },
+  {
+   "word": "storm",
+   "pos": "noun",
+   "ipa": "stɔːm",
+   "vi": "cơn bão",
+   "ex": "A great storm came on the sea."
+  },
+  {
+   "word": "sailor",
+   "pos": "noun",
+   "ipa": "ˈseɪ.lər",
+   "vi": "thủy thủ",
+   "ex": "The sailors were very afraid."
+  },
+  {
+   "word": "throw",
+   "pos": "verb",
+   "ipa": "θrəʊ",
+   "vi": "ném, quăng (threw)",
+   "ex": "They threw Jonah into the sea."
+  },
+  {
+   "word": "sea",
+   "pos": "noun",
+   "ipa": "siː",
+   "vi": "biển",
+   "ex": "The sea became calm again."
+  },
+  {
+   "word": "fish",
+   "pos": "noun",
+   "ipa": "fɪʃ",
+   "vi": "cá",
+   "ex": "A great fish swallowed Jonah."
+  },
+  {
+   "word": "swallow",
+   "pos": "verb",
+   "ipa": "ˈswɒl.əʊ",
+   "vi": "nuốt",
+   "ex": "The fish swallowed him whole."
+  },
+  {
+   "word": "inside",
+   "pos": "prep",
+   "ipa": "ɪnˈsaɪd",
+   "vi": "bên trong",
+   "ex": "Jonah prayed inside the fish."
+  },
+  {
+   "word": "obey",
+   "pos": "verb",
+   "ipa": "əˈbeɪ",
+   "vi": "vâng lời",
+   "ex": "This time, Jonah obeyed God."
+  },
+  {
+   "word": "city",
+   "pos": "noun",
+   "ipa": "ˈsɪt.i",
+   "vi": "thành phố",
+   "ex": "Nineveh was a great city."
+  },
+  {
+   "word": "message",
+   "pos": "noun",
+   "ipa": "ˈmes.ɪdʒ",
+   "vi": "sứ điệp, lời nhắn",
+   "ex": "Jonah gave God's message to the city."
+  },
+  {
+   "word": "sorry",
+   "pos": "adj",
+   "ipa": "ˈsɒr.i",
+   "vi": "hối tiếc, ăn năn",
+   "ex": "The people were sorry for their sins."
+  },
+  {
+   "word": "forgive",
+   "pos": "verb",
+   "ipa": "fəˈɡɪv",
+   "vi": "tha thứ",
+   "ex": "God forgave the people of Nineveh."
+  },
+  {
+   "word": "angry",
+   "pos": "adj",
+   "ipa": "ˈæŋ.ɡri",
+   "vi": "tức giận",
+   "ex": "Jonah was angry with God."
+  }
+ ],
+ "grammar": [
+  {
+   "title": "Going to và will: hai cách nói về tương lai",
+   "explain": "Going to + động từ nguyên mẫu dùng cho kế hoạch đã quyết định trước: Jonah is going to run away. I am going to study English tonight. Cấu trúc: am/is/are + going to + verb.\n\nWill + động từ nguyên mẫu dùng cho quyết định ngay lúc nói, lời hứa và dự đoán: I will obey God now. God will forgive them. It will rain tomorrow.\n\nSo sánh: \"I am going to visit Nineveh next week\" (kế hoạch đã có) khác với \"OK, I will go\" (quyết định ngay bây giờ).\n\nPhủ định: is not going to / will not (won't). Câu hỏi: Are you going to obey? Will God forgive them?",
+   "examples": [
+    "Jonah is going to take a ship to Tarshish.",
+    "I will pray inside the fish.",
+    "The people of Nineveh will listen to the message.",
+    "Are you going to run away again?"
+   ]
+  }
+ ],
+ "listening": {
+  "audio": "/tai-lieu/ka2/audio/ka2-lesson-03-listening.mp3",
+  "duration_secs": 86,
+  "words": 245,
+  "script": "/tai-lieu/ka2/scripts/ka2-lesson-03-listening-script.txt"
+ },
+ "reading_passage": "Jonah was a prophet. One day, God said to him, \"Go to the great city of Nineveh. Tell the people there that I see their evil ways.\" But Jonah did not want to go. Nineveh was the city of Israel's enemies. So Jonah decided to run away from God. He went to the sea and got on a ship to Tarshish, far in the opposite direction.\n\nBut God sent a great storm on the sea. The wind blew hard, and the ship was in danger. The sailors were afraid. They threw their goods into the sea, but the storm did not stop. Jonah told them the truth: \"I am running away from God. Throw me into the sea, and it will become calm.\" The sailors did not want to, but finally they threw Jonah into the water. At once, the sea became calm.\n\nGod sent a great fish, and the fish swallowed Jonah. Inside the fish for three days and three nights, Jonah prayed. He said sorry to God and promised to obey. Then the fish threw Jonah onto dry land.\n\nGod spoke to Jonah again: \"Go to Nineveh.\" This time, Jonah obeyed. He walked through the city and gave God's message. The people believed God. They were sorry for their sins and changed their ways. So God forgave Nineveh and did not destroy it. Jonah learned that nobody can run away from God, and God's mercy is bigger than our plans.",
+ "reading_comprehension": [
+  {
+   "q": "1. Why did Jonah run away?",
+   "a": "He did not want to go to Nineveh, the city of Israel's enemies."
+  },
+  {
+   "q": "2. What did the sailors throw into the sea first?",
+   "a": "Their goods, and later Jonah himself."
+  },
+  {
+   "q": "3. What did Jonah do inside the fish?",
+   "a": "He prayed, said sorry to God, and promised to obey."
+  },
+  {
+   "q": "4. Why did God forgive Nineveh?",
+   "a": "The people believed God, were sorry for their sins, and changed their ways."
+  }
+ ],
+ "listening_questions": [
+  {
+   "q": "1. Where did God tell Jonah to go?",
+   "a": "To the great city of Nineveh."
+  },
+  {
+   "q": "2. How did Jonah try to run away?",
+   "a": "He got on a ship to Tarshish."
+  },
+  {
+   "q": "3. What did Jonah tell the sailors to do?",
+   "a": "Throw him into the sea so it would become calm."
+  },
+  {
+   "q": "4. How long was Jonah inside the fish?",
+   "a": "Three days and three nights."
+  },
+  {
+   "q": "5. What did the people of Nineveh do?",
+   "a": "They listened, said sorry, and changed their ways."
+  }
+ ],
+ "exercises": [
+  {
+   "title": "Exercise 1: Pronunciation — Weak Forms",
+   "instruction": "Đọc to: I'm going to obey. He's going to Nineveh. I'll pray. They'll listen. God'll forgive.",
+   "items": 5
+  },
+  {
+   "title": "Exercise 2: Going to — Plans",
+   "instruction": "Hoàn thành câu với am/is/are + going to: (1) Jonah ___ run away. (2) We ___ study tonight. (3) I ___ visit my friend.",
+   "items": 6
+  },
+  {
+   "title": "Exercise 3: Will or Going to?",
+   "instruction": "Chọn will hoặc going to: (1) Watch out! You ___ fall. (2) I have a ticket. I ___ travel tomorrow. (3) OK, I ___ help you now.",
+   "items": 6
+  },
+  {
+   "title": "Exercise 4: Vocabulary Matching",
+   "instruction": "Nối mỗi từ với nghĩa đúng: prophet, storm, sailor, swallow, obey, forgive.",
+   "items": 6
+  },
+  {
+   "title": "Exercise 5: Listening Comprehension",
+   "instruction": "Nghe audio (ka2-lesson-03-listening.mp3) hai lần, rồi trả lời các câu hỏi nghe hiểu.",
+   "items": 5
+  },
+  {
+   "title": "Exercise 6: Translation Lab (Vietnamese to English)",
+   "instruction": "Dịch sang tiếng Anh: (1) Giô-na sắp chạy trốn. (2) Tôi sẽ vâng lời Đức Chúa Trời. (3) Đức Chúa Trời sẽ tha thứ cho họ.",
+   "items": 3
+  }
+ ],
+ "speaking_task": "Làm việc theo cặp. Nói về kế hoạch tuần tới của bạn bằng going to (3 câu), rồi đưa ra 2 lời hứa bằng will. Sau đó thảo luận: Why do people run away from God?",
+ "writing_task": "Viết 60-80 từ: \"My Plans and Promises.\" Viết 3 kế hoạch bằng going to và 2 lời hứa bằng will. Dùng ít nhất 3 từ vựng của bài.",
+ "homework": {
+  "written": [
+   "Viết 4 câu về kế hoạch cuối tuần bằng going to.",
+   "Viết 3 câu hứa hẹn bằng will, ví dụ: I will pray every morning.",
+   "Viết lại câu chuyện Giô-na trong 5 câu, dùng going to và will ít nhất một lần mỗi loại."
+  ],
+  "listening": "Nghe lại audio. Viết xuống một câu going to và một câu will mà bạn nghe được.",
+  "memory_verse": "Salvation belongs to the LORD! - Jonah 2:9 (ESV)",
+  "memory_verse_vi": ""
+ }
+}

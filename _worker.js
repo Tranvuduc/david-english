@@ -13,9 +13,11 @@ const CROCKFORD = "0123456789ABCDEFGHJKMNPQRSTVWXYZ";
 /* Danh sách bài thật của từng cấp — PHẢI khớp assets/progress.js LESSON_ORDER.
    verify-de.py kiểm tra khớp này ở mỗi giai đoạn. */
 const LEVEL_LESSONS = {
-// B1/B2: {anyOf: [[Kingdom...], [tổng quát...]]} — đủ một trong hai lộ
-// trình là đạt; final riêng Kingdom đến ở giai đoạn sau.
-  a1: [
+// Mọi cấp A1–C2: {anyOf: [[lộ trình 1], [lộ trình 2]]} + LEVEL_TRACKS cho
+// biết mỗi bộ thuộc lộ trình nào. Chứng chỉ tính theo MỘT lộ trình đầy đủ:
+// đủ bài của lộ trình đó + bài kiểm tra cuối cấp của chính lộ trình đó
+// đạt 12/15 (client gửi track: "general" | "kingdom", mặc định "general").
+  a1: { anyOf: [[
     "/hoc/a1/chao-hoi-gioi-thieu.html",
     "/hoc/a1/so-dem-ngay-gio.html",
     "/hoc/a1/gia-dinh-cua-toi.html",
@@ -26,8 +28,19 @@ const LEVEL_LESSONS = {
     "/hoc/a1/hanh-dong-dang-dien-ra.html",
     "/hoc/a1/thoi-quen-hang-ngay.html",
     "/hoc/a1/cong-viec-va-nghe-nghiep.html",
-  ],
-  a2: [
+  ], [
+    "/hoc/kingdom-a1/ka1-lesson-01-god-creates-the-world.html",
+    "/hoc/kingdom-a1/ka1-lesson-02-adam-and-eve-in-the-garden.html",
+    "/hoc/kingdom-a1/ka1-lesson-03-noah-and-the-big-boat.html",
+    "/hoc/kingdom-a1/ka1-lesson-04-abraham-trusts-god.html",
+    "/hoc/kingdom-a1/ka1-lesson-05-joseph-and-his-brothers.html",
+    "/hoc/kingdom-a1/ka1-lesson-06-moses-and-the-burning-bush.html",
+    "/hoc/kingdom-a1/ka1-lesson-07-god-gives-the-ten-words.html",
+    "/hoc/kingdom-a1/ka1-lesson-08-ruth-stays-with-naomi.html",
+    "/hoc/kingdom-a1/ka1-lesson-09-a-baby-in-bethlehem.html",
+    "/hoc/kingdom-a1/ka1-lesson-10-jesus-calls-his-friends.html",
+  ]] },
+  a2: { anyOf: [[
     "/hoc/a2/everyday-english.html",
     "/hoc/a2/mua-sam-hoi-gia.html",
     "/hoc/a2/du-lich-va-ky-nghi.html",
@@ -38,7 +51,18 @@ const LEVEL_LESSONS = {
     "/hoc/a2/ke-hoach-tuong-lai.html",
     "/hoc/a2/trai-nghiem-da-tung.html",
     "/hoc/a2/luat-le-va-loi-khuyen.html",
-  ],
+  ], [
+    "/hoc/kingdom-a2/ka2-lesson-01-daniel-in-babylon.html",
+    "/hoc/kingdom-a2/ka2-lesson-02-esther-saves-her-people.html",
+    "/hoc/kingdom-a2/ka2-lesson-03-jonah-runs-away.html",
+    "/hoc/kingdom-a2/ka2-lesson-04-jesus-heals-a-blind-man.html",
+    "/hoc/kingdom-a2/ka2-lesson-05-the-good-samaritan.html",
+    "/hoc/kingdom-a2/ka2-lesson-06-jesus-feeds-five-thousand.html",
+    "/hoc/kingdom-a2/ka2-lesson-07-zacchaeus-changes.html",
+    "/hoc/kingdom-a2/ka2-lesson-08-jesus-walks-on-water.html",
+    "/hoc/kingdom-a2/ka2-lesson-09-the-empty-tomb.html",
+    "/hoc/kingdom-a2/ka2-lesson-10-the-church-begins.html",
+  ]] },
   b1: { anyOf: [[
     "/hoc/b1/b1-lesson-01-sermon-on-the-mount.html",
     "/hoc/b1/b1-lesson-02-life-of-david.html",
@@ -79,7 +103,7 @@ const LEVEL_LESSONS = {
     "/hoc/b2-tong-quat/kinh-doanh-va-khoi-nghiep.html",
     "/hoc/b2-tong-quat/on-tap-thuyet-trinh-b2.html",
   ]] },
-  c1: [
+  c1: { anyOf: [[
     "/hoc/c1/dam-phan-trong-cong-viec.html",
     "/hoc/c1/dan-dat-cuoc-hop.html",
     "/hoc/c1/doc-so-lieu-va-xu-huong.html",
@@ -88,8 +112,17 @@ const LEVEL_LESSONS = {
     "/hoc/c1/van-hoa-va-truyen-thong.html",
     "/hoc/c1/tien-bac-va-tuong-lai.html",
     "/hoc/c1/on-tap-thuyet-trinh-cuoi-cap.html",
-  ],
-  c2: [
+  ], [
+    "/hoc/kingdom-c1/kc1-lesson-01-the-gospel-of-the-kingdom.html",
+    "/hoc/kingdom-c1/kc1-lesson-02-covenant-and-promise.html",
+    "/hoc/kingdom-c1/kc1-lesson-03-the-cross-and-resurrection.html",
+    "/hoc/kingdom-c1/kc1-lesson-04-the-holy-spirit-and-sanctification.html",
+    "/hoc/kingdom-c1/kc1-lesson-05-reading-the-psalms-well.html",
+    "/hoc/kingdom-c1/kc1-lesson-06-faith-and-works.html",
+    "/hoc/kingdom-c1/kc1-lesson-07-the-church-and-culture.html",
+    "/hoc/kingdom-c1/kc1-lesson-08-hope-and-new-creation.html",
+  ]] },
+  c2: { anyOf: [[
     "/hoc/c2/viet-hoc-thuat-chinh-xac.html",
     "/hoc/c2/tranh-luan-tinh-te.html",
     "/hoc/c2/hai-huoc-cham-biem-va-ham-y.html",
@@ -98,7 +131,24 @@ const LEVEL_LESSONS = {
     "/hoc/c2/dien-thuyet-truoc-dam-dong.html",
     "/hoc/c2/van-ban-phuc-tap.html",
     "/hoc/c2/on-tap-bai-noi-cuoi-cap.html",
-  ],
+  ], [
+    "/hoc/kingdom-c2/kc2-lesson-01-translating-the-bible-precisely.html",
+    "/hoc/kingdom-c2/kc2-lesson-02-apologetics-with-gentleness.html",
+    "/hoc/kingdom-c2/kc2-lesson-03-preaching-expository-sermons.html",
+    "/hoc/kingdom-c2/kc2-lesson-04-theology-of-suffering-revisited.html",
+    "/hoc/kingdom-c2/kc2-lesson-05-ethics-in-a-plural-age.html",
+    "/hoc/kingdom-c2/kc2-lesson-06-poetry-and-prophecy.html",
+    "/hoc/kingdom-c2/kc2-lesson-07-church-history-in-english.html",
+    "/hoc/kingdom-c2/kc2-lesson-08-capstone-teaching-the-faith.html",
+  ]] }
+};
+const LEVEL_TRACKS = {
+  a1: ["general", "kingdom"],
+  a2: ["general", "kingdom"],
+  b1: ["kingdom", "general"],
+  b2: ["kingdom", "general"],
+  c1: ["general", "kingdom"],
+  c2: ["general", "kingdom"],
 };
 const LEVEL_NAMES = {
   a1: "A1 — Khởi đầu",
@@ -145,7 +195,7 @@ function handlePing() {
   );
 }
 
-/* POST /api/certificate {name, email, level, lessonsDone:[...paths], quiz:{score,total,date}}
+/* POST /api/certificate {name, email, level, track, lessonsDone:[...paths], quiz:{score,total,date}}
    -> {ok, code, verifyUrl, email_status} | {ok:false, error, message}
    Ràng buộc (plan §5.2): đủ 8 bài của cấp trong de-progress-v1 + final quiz
    >= 80% (de-quiz-v1). Mã: DE-<LEVEL>-<NĂM>-<6 ký tự Crockford base32>.
@@ -178,17 +228,25 @@ async function handleCertificatePost(request, env) {
   if (!LEVEL_LESSONS[level]) {
     return json(400, { ok: false, error: "bad_level", message: "Trình độ chưa có chương trình chứng chỉ." });
   }
+  // Lộ trình: "general" (mặc định) hoặc "kingdom". Bài học + bài kiểm tra
+  // cuối cấp phải thuộc cùng một lộ trình.
+  const track = body.track === undefined ? "general" : body.track;
+  if (track !== "general" && track !== "kingdom") {
+    return json(400, { ok: false, error: "bad_track", message: "Lộ trình chưa đúng (general hoặc kingdom)." });
+  }
   // Kiểm tra điều kiện hoàn thành (chống gian lận tối thiểu, plan §5.2):
   const lessonsDone = Array.isArray(body.lessonsDone) ? body.lessonsDone : [];
   const spec = LEVEL_LESSONS[level];
-  const sets = Array.isArray(spec) ? [spec] : spec.anyOf;
-  const missingSets = sets.map((set) => set.filter((p) => !lessonsDone.includes(p)));
-  if (!missingSets.some((m) => m.length === 0)) {
-    const best = missingSets.reduce((a, b) => (b.length < a.length ? b : a));
-    const message = sets.length > 1
-      ? `Bạn chưa học xong đủ một lộ trình ${level.toUpperCase()}: cần đủ ${sets[1].length} bài ${level.toUpperCase()} tổng quát HOẶC đủ ${sets[0].length} bài Kingdom English ${level.toUpperCase()} (lộ trình gần nhất còn thiếu ${best.length} bài).`
-      : `Bạn chưa đánh dấu học xong đủ ${sets[0].length} bài ${level.toUpperCase()} (còn thiếu ${best.length} bài).`;
-    return json(403, { ok: false, error: "lessons_incomplete", message, missing: best });
+  const sets = spec.anyOf;
+  const set = sets[LEVEL_TRACKS[level].indexOf(track)];
+  const missing = set.filter((p) => !lessonsDone.includes(p));
+  if (missing.length > 0) {
+    const trackName = track === "kingdom"
+      ? `Kingdom English ${level.toUpperCase()}`
+      : `${level.toUpperCase()} tổng quát`;
+    const other = sets[1 - LEVEL_TRACKS[level].indexOf(track)];
+    const message = `Bạn chưa học xong đủ lộ trình ${trackName}: cần đủ ${set.length} bài của lộ trình này (còn thiếu ${missing.length} bài) + bài kiểm tra cuối cấp của chính lộ trình đó đạt ${PASS_SCORE}/${PASS_TOTAL}. Lộ trình còn lại cần đủ ${other.length} bài + bài kiểm tra cuối cấp của lộ trình đó — hai lộ trình không cộng dồn với nhau.`;
+    return json(403, { ok: false, error: "lessons_incomplete", message, missing });
   }
   const quiz = body.quiz && typeof body.quiz === "object" ? body.quiz : {};
   const score = Number(quiz.score);
@@ -197,7 +255,7 @@ async function handleCertificatePost(request, env) {
     return json(403, {
       ok: false,
       error: "quiz_not_passed",
-      message: `Bài kiểm tra cuối cấp ${level.toUpperCase()} cần đạt ít nhất ${PASS_SCORE}/${PASS_TOTAL} (80%).`,
+      message: `Bài kiểm tra cuối cấp ${track === "kingdom" ? "Kingdom English " : ""}${level.toUpperCase()} cần đạt ít nhất ${PASS_SCORE}/${PASS_TOTAL} (80%).`,
     });
   }
   // Rate-limit: tối đa 3 lần cấp/ngày cho mỗi email (kể cả xin lại).
@@ -246,6 +304,7 @@ async function handleCertificatePost(request, env) {
     levelName: LEVEL_NAMES[level],
     score,
     total,
+    track,
     date: today,
     emailHash,
   };
@@ -327,6 +386,7 @@ async function handleVerifyGet(request, env) {
     levelName: rec.levelName,
     score: rec.score,
     total: rec.total,
+    track: rec.track || null,
     date: rec.date,
   });
 }
@@ -370,13 +430,15 @@ const AI_SITE_SECTIONS = [
     "name": "Trình độ A1",
     "url": "/trinh-do/a1.html",
     "status": "available",
-    "lessons": 10
+    "lessons": 20,
+    "note": "hai lộ trình: 10 bài A1 tổng quát + 10 bài Kingdom English (chuyên đề), mỗi lộ trình có bài kiểm tra cuối cấp riêng"
   },
   {
     "name": "Trình độ A2",
     "url": "/trinh-do/a2.html",
     "status": "available",
-    "lessons": 10
+    "lessons": 20,
+    "note": "hai lộ trình: 10 bài A2 tổng quát + 10 bài Kingdom English (chuyên đề), mỗi lộ trình có bài kiểm tra cuối cấp riêng"
   },
   {
     "name": "Trình độ B1",
@@ -396,13 +458,15 @@ const AI_SITE_SECTIONS = [
     "name": "Trình độ C1",
     "url": "/trinh-do/c1.html",
     "status": "available",
-    "lessons": 8
+    "lessons": 16,
+    "note": "hai lộ trình: 8 bài C1 tổng quát + 8 bài Kingdom English (chuyên đề), mỗi lộ trình có bài kiểm tra cuối cấp riêng"
   },
   {
     "name": "Trình độ C2",
     "url": "/trinh-do/c2.html",
     "status": "available",
-    "lessons": 8
+    "lessons": 16,
+    "note": "hai lộ trình: 8 bài C2 tổng quát + 8 bài Kingdom English (chuyên đề), mỗi lộ trình có bài kiểm tra cuối cấp riêng"
   },
   {
     "name": "Lộ trình học (bắt đầu ở đây)",

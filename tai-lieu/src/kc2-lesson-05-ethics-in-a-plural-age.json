@@ -1,0 +1,301 @@
+{
+ "slug": "kc2-lesson-05-ethics-in-a-plural-age",
+ "level": "C2",
+ "lesson_no": 5,
+ "title": "Bài 5: Đạo Đức Trong Thời Đại Đa Nguyên",
+ "title_en": "Ethics in a Plural Age",
+ "subtitle": "Bài 5 — Kingdom English C2: Ethics in a Plural Age — nhượng bộ, văn phong và lương tâm trong Rô-ma 12-14",
+ "scripture": "Romans 12:1-2, 9-21; Romans 14:1-19",
+ "grammar_topic": "Concession and register: albeit, much as, for all that; shifting between formal and plain styles",
+ "pronunciation": "Register in the voice: formal, plain and intimate delivery of the same sentence",
+ "pronunciation_detail": "Rule 1 — formality is audible. A formal delivery slows down, completes its consonants and avoids contractions: 'We do not pass judgement on one another.' A plain delivery contracts and relaxes: 'We don't judge each other.' Neither is better; each belongs to a setting.\n\nRule 2 — concession needs a dip, not a drop. In 'Much as I disagree, I will not despise my brother', let the voice dip on the concession and recover for the main clause. If the concession swallows the sentence, listeners hear surrender; if it is rushed, they hear insincerity.\n\nRule 3 — intimate register lowers volume and pitch range. Romans 12:15, 'Rejoice with those who rejoice, weep with those who weep', should sound like a friend, not a proclamation. Practise the verse three ways: formal, plain, intimate.",
+ "objectives": [
+  "Dùng cấu trúc nhượng bộ nâng cao (albeit, much as, for all that) và chuyển văn phong có chủ đích.",
+  "Phân tích đạo đức Rô-ma 14 về lương tâm, sự yếu đuối và không gây vấp phạm cho anh em.",
+  "Đọc hiểu bài luận về đạo đức trong xã hội đa nguyên và trả lời 5 câu hỏi đọc hiểu.",
+  "Nghe hội thoại về bất đồng trong hội thánh và trả lời 6 câu hỏi nghe."
+ ],
+ "vocabulary": [
+  {
+   "word": "plural",
+   "pos": "adj",
+   "ipa": "ˈplʊə.rəl",
+   "vi": "Đa nguyên, đa dạng",
+   "ex": "A plural age contains many moral visions at once."
+  },
+  {
+   "word": "conscience",
+   "pos": "n",
+   "ipa": "ˈkɒn.ʃəns",
+   "vi": "Lương tâm",
+   "ex": "Do not force a brother to act against his conscience."
+  },
+  {
+   "word": "scruple",
+   "pos": "n",
+   "ipa": "ˈskruː.pəl",
+   "vi": "Sự băn khoăn lương tâm, e ngại đạo đức",
+   "ex": "Scruples deserve respect even when we do not share them."
+  },
+  {
+   "word": "disputable",
+   "pos": "adj",
+   "ipa": "dɪˈspjuː.tə.bəl",
+   "vi": "Có thể tranh luận, không cốt lõi",
+   "ex": "Paul calls food and days disputable matters."
+  },
+  {
+   "word": "concession",
+   "pos": "n",
+   "ipa": "kənˈseʃ.ən",
+   "vi": "Sự nhượng bộ trong lập luận",
+   "ex": "A concession grants a point without surrendering the argument."
+  },
+  {
+   "word": "albeit",
+   "pos": "conj",
+   "ipa": "ɔːlˈbiː.ɪt",
+   "vi": "Mặc dù, tuy rằng (trang trọng)",
+   "ex": "He agreed, albeit reluctantly."
+  },
+  {
+   "word": "despise",
+   "pos": "v",
+   "ipa": "dɪˈspaɪz",
+   "vi": "Khinh thường",
+   "ex": "The strong must not despise the weak."
+  },
+  {
+   "word": "judge",
+   "pos": "v",
+   "ipa": "dʒʌdʒ",
+   "vi": "Xét đoán, phán xét",
+   "ex": "Who are you to judge the servant of another?"
+  },
+  {
+   "word": "stumbling block",
+   "pos": "n",
+   "ipa": "ˈstʌm.blɪŋ blɒk",
+   "vi": "Cớ vấp phạm",
+   "ex": "Do not put a stumbling block in a brother's way."
+  },
+  {
+   "word": "upbuilding",
+   "pos": "n",
+   "ipa": "ˈʌpˌbɪl.dɪŋ",
+   "vi": "Sự gây dựng, xây dựng lẫn nhau",
+   "ex": "Pursue what makes for peace and mutual upbuilding."
+  },
+  {
+   "word": "conviction",
+   "pos": "n",
+   "ipa": "kənˈvɪk.ʃən",
+   "vi": "Sự xác tín, niềm tin vững chắc",
+   "ex": "Each one should be fully convinced in his own mind."
+  },
+  {
+   "word": "liberty",
+   "pos": "n",
+   "ipa": "ˈlɪb.ə.ti",
+   "vi": "Sự tự do (trong Đấng Christ)",
+   "ex": "Liberty is limited by love, not by fear."
+  },
+  {
+   "word": "legalism",
+   "pos": "n",
+   "ipa": "ˈliː.ɡəl.ɪ.zəm",
+   "vi": "Chủ nghĩa luật pháp, giữ luật hình thức",
+   "ex": "Legalism makes disputable matters into tests of faith."
+  },
+  {
+   "word": "licence",
+   "pos": "n",
+   "ipa": "ˈlaɪ.səns",
+   "vi": "Sự buông thả, lạm dụng tự do",
+   "ex": "Licence despises the weak in the name of freedom."
+  },
+  {
+   "word": "hospitality",
+   "pos": "n",
+   "ipa": "ˌhɒs.pɪˈtæl.ə.ti",
+   "vi": "Lòng hiếu khách",
+   "ex": "Seek to show hospitality, Paul commands."
+  },
+  {
+   "word": "overcome",
+   "pos": "v",
+   "ipa": "ˌəʊ.vəˈkʌm",
+   "vi": "Chiến thắng, thắng hơn",
+   "ex": "Overcome evil with good."
+  },
+  {
+   "word": "vengeance",
+   "pos": "n",
+   "ipa": "ˈven.dʒəns",
+   "vi": "Sự báo thù",
+   "ex": "Vengeance is mine, says the Lord."
+  },
+  {
+   "word": "bless",
+   "pos": "v",
+   "ipa": "bles",
+   "vi": "Chúc phước",
+   "ex": "Bless those who persecute you; do not curse them."
+  },
+  {
+   "word": "register",
+   "pos": "n",
+   "ipa": "ˈredʒ.ɪ.stər",
+   "vi": "Văn phong",
+   "ex": "Register shifts signal who we think we are talking to."
+  },
+  {
+   "word": "formal",
+   "pos": "adj",
+   "ipa": "ˈfɔː.məl",
+   "vi": "Trang trọng",
+   "ex": "Formal language suits a written confession of faith."
+  },
+  {
+   "word": "plain",
+   "pos": "adj",
+   "ipa": "pleɪn",
+   "vi": "Giản dị, thẳng thắn",
+   "ex": "Plain speech can carry profound ethics."
+  },
+  {
+   "word": "intimate",
+   "pos": "adj",
+   "ipa": "ˈɪn.tɪ.mət",
+   "vi": "Thân mật, gần gũi",
+   "ex": "Intimate register belongs at the bedside, not the podium."
+  },
+  {
+   "word": "tolerance",
+   "pos": "n",
+   "ipa": "ˈtɒl.ər.əns",
+   "vi": "Sự khoan dung",
+   "ex": "Tolerance without conviction is mere indifference."
+  },
+  {
+   "word": "integrity",
+   "pos": "n",
+   "ipa": "ɪnˈteɡ.rə.ti",
+   "vi": "Sự chính trực nhất quán",
+   "ex": "Integrity holds conviction and gentleness together."
+  }
+ ],
+ "grammar": [
+  {
+   "title": "Concession and register: albeit, much as, for all that",
+   "explain": "Advanced concession grants a point in a way that strengthens, rather than weakens, the main claim. 'Although' is the workhorse, but C2 English has finer tools. 'Albeit' concedes in a compressed, formal aside: 'He agreed, albeit reluctantly.' 'Much as' fronts the concession with emotional weight: 'Much as I value my liberty, I will not use it to wound my brother.' 'For all that' concedes a whole preceding case and then turns: 'For all that, the strong are not free to despise the weak.' Each form signals a different relationship between the conceded point and the claim.\n\nRegister is the companion skill. The same ethical content can be stated formally ('We do not pass judgement on one another'), plainly ('We don't judge each other') or intimately ('Let's not tear each other down over this'). Choosing wrongly is an ethical error, not merely a stylistic one: formal language at a bedside sounds cold, intimate language in a public statement sounds presumptuous, and plain language in a confession of faith may sound careless about things that deserve weight.\n\nRomans 14 itself models both skills. Paul concedes the strong brother's theology — nothing is unclean in itself — and then, for all that, binds his liberty with love. The concession is genuine, the turn is decisive, and the register moves from argument to pastoral appeal without losing authority.\n\nTóm tắt tiếng Việt: nhượng bộ nâng cao dùng albeit (trang trọng, nén), much as (nhấn cảm xúc), for all that (nhượng cả một lập luận rồi quay lại). Văn phong sai chỗ là lỗi đạo đức, không chỉ lỗi phong cách.",
+   "examples": [
+    "He agreed, albeit reluctantly, to change the menu.",
+    "Much as I value my liberty, I will not wound my brother with it.",
+    "For all that, the strong are not free to despise the weak.",
+    "We do not pass judgement on one another any longer.",
+    "Let's not tear each other down over disputable matters.",
+    "Tolerance without conviction is mere indifference."
+   ]
+  }
+ ],
+ "listening": {
+  "audio": "/tai-lieu/kc2/audio/kc2-lesson-05-listening.mp3",
+  "duration_secs": 151,
+  "words": 402,
+  "script": "/tai-lieu/kc2/scripts/kc2-lesson-05-listening-script.txt"
+ },
+ "reading_passage": "A plural age is not simply an age with many opinions. Every age has had those. It is an age in which many moral visions claim public space at once, none can assume the others share its premises, and the law must somehow hold together people who disagree about what a human being is for. Christians sometimes respond to this condition with nostalgia, imagining a past in which their convictions were the common sense of the culture, or with panic, treating every disagreement as persecution. Romans 12 to 14 offers a third way, written to a small, mixed congregation in the capital of an empire that did not share its faith. Paul does not tell the Roman believers to withdraw, nor to seize the culture, nor to soften their convictions until nobody could object. He tells them to be transformed, to bless persecutors, to overcome evil with good, and — hardest of all — to stop despising and judging one another over disputable matters.\n\nThe distinction between disputable matters and the faith itself is the hinge of the argument. Food, days, and by extension a hundred questions of practice on which sincere believers differ, are not nothing; Paul treats conscience with utmost seriousness, and warns that whatever does not proceed from faith is sin for the person who doubts. But neither are they everything. The strong brother, whose theology of liberty is correct, is nevertheless forbidden to use his correctness as a weapon. The weak brother, whose scruples Paul does not share, is nevertheless to be welcomed, not argued into a corner. Truth and love are not competitors here. Truth tells the strong man he is free; love tells him what his freedom is for.\n\nThis is where concession becomes an ethical act and not merely a rhetorical one. To say 'much as I value my liberty, I will not wound my brother with it' is to grant the opposing consideration its full weight before acting. Much public argument in a plural age fails precisely here: each side states its own case at maximum volume and the other's case as a caricature, and then wonders why nobody is persuaded. Paul's pattern is slower and more costly. It requires knowing what the other person actually fears, honouring a conscience one does not share, and accepting limits on one's own freedom for the sake of mutual upbuilding.\n\nNone of this is indifference dressed as tolerance. Paul has convictions and states them plainly; he simply refuses to make every conviction a test of fellowship. In a plural age, that refusal is a form of witness. A community that can disagree without despising, hold liberty without licence, and honour conscience without surrendering truth displays something the surrounding culture rarely manages. It pursues what makes for peace, and discovers that peace, pursued honestly, is itself an argument.",
+ "reading_comprehension": [
+  {
+   "q": "How does the passage define a plural age?",
+   "a": "An age in which many moral visions claim public space at once, none can assume shared premises, and law must hold together people who disagree about what a human being is for."
+  },
+  {
+   "q": "What third way does Paul offer instead of nostalgia or panic?",
+   "a": "Transformation, blessing persecutors, overcoming evil with good, and refusing to despise or judge one another over disputable matters."
+  },
+  {
+   "q": "How do truth and love each speak to the strong brother?",
+   "a": "Truth tells him he is free; love tells him what his freedom is for, forbidding him to use correctness as a weapon."
+  },
+  {
+   "q": "Why does much public argument fail, according to the passage?",
+   "a": "Each side states its own case at maximum volume and the other's as a caricature, without granting the opposing consideration its full weight."
+  },
+  {
+   "q": "Why is refusing to make every conviction a test of fellowship a form of witness?",
+   "a": "Because a community that disagrees without despising and honours conscience without surrendering truth displays what the surrounding culture rarely manages."
+  }
+ ],
+ "listening_questions": [
+  {
+   "q": "What disagreement has split the Friend's church group?",
+   "a": "Whether Christians may eat food offered at a family ancestor ceremony; strong and weak consciences are judging each other."
+  },
+  {
+   "q": "What does the Narrator say Paul concedes to the strong?",
+   "a": "Their theology: nothing is unclean in itself, and their liberty is real."
+  },
+  {
+   "q": "Which concession sentence does the Friend practise?",
+   "a": "'Much as I value my liberty, I will not wound my sister with it.'"
+  },
+  {
+   "q": "What register mistake did the Friend make in her message to the group?",
+   "a": "She used formal, legal language in an intimate pastoral situation, so it sounded cold and judgemental."
+  },
+  {
+   "q": "What practical step do they agree on?",
+   "a": "A shared meal where nobody is forced against conscience, and the disputable matter is discussed without despising."
+  },
+  {
+   "q": "How does the conversation end?",
+   "a": "The Friend rewrites her message in plain, warm register and reads it aloud before sending."
+  }
+ ],
+ "exercises": [
+  {
+   "title": "Exercise 1: Advanced Concession",
+   "instruction": "Rewrite each sentence using albeit, much as, or for all that, as directed.",
+   "items": 6
+  },
+  {
+   "title": "Exercise 2: Register Shift",
+   "instruction": "Rewrite each sentence in the opposite register and note what changes in the relationship.",
+   "items": 6
+  },
+  {
+   "title": "Exercise 3: Disputable or Essential?",
+   "instruction": "Classify each issue and defend the classification in one sentence.",
+   "items": 6
+  },
+  {
+   "title": "Exercise 4: Vocabulary in Context",
+   "instruction": "Complete the pastoral letter with vocabulary from Section 3.",
+   "items": 8
+  },
+  {
+   "title": "Exercise 5: Listening Comprehension",
+   "instruction": "Listen to the audio (kc2-lesson-05-listening.mp3) twice. Then answer the questions.",
+   "items": 6
+  },
+  {
+   "title": "Exercise 6: Translation Lab (Vietnamese to English)",
+   "instruction": "Translate, keeping the concession and the register exactly as intended.",
+   "items": 4
+  }
+ ],
+ "speaking_task": "Mediation practice (5 minutes): Student A holds a strong-conscience position, Student B a weak-conscience position on a disputable matter. Each must concede the other's real concern before stating their own. Use albeit, much as and for all that at least once each.",
+ "writing_task": "Write a pastoral message (220-260 words) to a divided church group about a disputable matter. Concede both sides fairly, shift register deliberately, and end with Romans 14:19 in your own words. Use at least 8 vocabulary words from Section 3.",
+ "homework": {
+  "written": [
+   "A. Write 6 concession sentences: 2 with albeit, 2 with much as, 2 with for all that, all on real disagreements you know.",
+   "B. Take one formal paragraph you have written and rewrite it in plain and intimate registers. Note what each version gains and loses.",
+   "C. Write 120 words distinguishing legalism from licence, with one example of each."
+  ],
+  "listening": "Listen to the audio again. Note the Friend's concession sentence exactly, and describe the register mistake she corrects at the end.",
+  "memory_verse": "So then let us pursue what makes for peace and for mutual upbuilding. — Romans 14:19 (ESV)",
+  "memory_verse_vi": ""
+ }
+}

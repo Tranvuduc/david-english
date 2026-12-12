@@ -13,8 +13,8 @@
 
   var KEY = 'de-progress-v1';
 
-  /* Thứ tự học thật: A1 1–10 → A2 1–10 → B1 tổng quát 1–8 → B2 tổng quát 1–8
-     → B1 Kingdom 1–12 → B2 Kingdom 1–6 → C1 1–8 → C2 1–8 (70 bài). */
+  /* Thứ tự học thật, theo cấp và hai lộ trình (tổng quát rồi Kingdom):
+     A1 10+10 → A2 10+10 → B1 8+12 → B2 8+6 → C1 8+8 → C2 8+8 (106 bài). */
   var LESSON_ORDER = [
     { path: '/hoc/a1/chao-hoi-gioi-thieu.html', title: 'Chào hỏi và giới thiệu bản thân', level: 'a1' },
     { path: '/hoc/a1/so-dem-ngay-gio.html', title: 'Số đếm, ngày và giờ', level: 'a1' },
@@ -26,6 +26,16 @@
     { path: '/hoc/a1/hanh-dong-dang-dien-ra.html', title: 'Hành động đang diễn ra — Present Continuous', level: 'a1' },
     { path: '/hoc/a1/thoi-quen-hang-ngay.html', title: 'Thói quen hằng ngày — Daily Routine', level: 'a1' },
     { path: '/hoc/a1/cong-viec-va-nghe-nghiep.html', title: 'Công việc và nghề nghiệp — Jobs', level: 'a1' },
+    { path: '/hoc/kingdom-a1/ka1-lesson-01-god-creates-the-world.html', title: 'Bài 1: Đức Chúa Trời tạo dựng thế giới', level: 'a1' },
+    { path: '/hoc/kingdom-a1/ka1-lesson-02-adam-and-eve-in-the-garden.html', title: 'Bài 2: A-đam và Ê-va trong vườn', level: 'a1' },
+    { path: '/hoc/kingdom-a1/ka1-lesson-03-noah-and-the-big-boat.html', title: 'Bài 3: Nô-ê và chiếc thuyền lớn', level: 'a1' },
+    { path: '/hoc/kingdom-a1/ka1-lesson-04-abraham-trusts-god.html', title: 'Bài 4: Áp-ra-ham tin cậy Đức Chúa Trời', level: 'a1' },
+    { path: '/hoc/kingdom-a1/ka1-lesson-05-joseph-and-his-brothers.html', title: 'Bài 5: Giô-sép và các anh em', level: 'a1' },
+    { path: '/hoc/kingdom-a1/ka1-lesson-06-moses-and-the-burning-bush.html', title: 'Bài 6: Môi-se và bụi gai cháy', level: 'a1' },
+    { path: '/hoc/kingdom-a1/ka1-lesson-07-god-gives-the-ten-words.html', title: 'Bài 7: Đức Chúa Trời ban Mười Điều Răn', level: 'a1' },
+    { path: '/hoc/kingdom-a1/ka1-lesson-08-ruth-stays-with-naomi.html', title: 'Bài 8: Ru-tơ ở lại với Na-ô-mi', level: 'a1' },
+    { path: '/hoc/kingdom-a1/ka1-lesson-09-a-baby-in-bethlehem.html', title: 'Bài 9: Một em bé ở Bết-lê-hem', level: 'a1' },
+    { path: '/hoc/kingdom-a1/ka1-lesson-10-jesus-calls-his-friends.html', title: 'Bài 10: Chúa Giê-xu gọi các bạn của Ngài', level: 'a1' },
     { path: '/hoc/a2/everyday-english.html', title: 'Everyday English — Tiếng Anh hằng ngày', level: 'a2' },
     { path: '/hoc/a2/mua-sam-hoi-gia.html', title: 'Đi mua sắm và hỏi giá', level: 'a2' },
     { path: '/hoc/a2/du-lich-va-ky-nghi.html', title: 'Du lịch và kỳ nghỉ — Travel and Holidays', level: 'a2' },
@@ -36,6 +46,16 @@
     { path: '/hoc/a2/ke-hoach-tuong-lai.html', title: 'Kế hoạch tương lai — Going to and Will', level: 'a2' },
     { path: '/hoc/a2/trai-nghiem-da-tung.html', title: 'Trải nghiệm đã từng — Present Perfect: Ever and Never', level: 'a2' },
     { path: '/hoc/a2/luat-le-va-loi-khuyen.html', title: 'Luật lệ và lời khuyên — Must, Have to, Should', level: 'a2' },
+    { path: '/hoc/kingdom-a2/ka2-lesson-01-daniel-in-babylon.html', title: 'Bài 1: Đa-ni-ên ở Ba-by-lôn', level: 'a2' },
+    { path: '/hoc/kingdom-a2/ka2-lesson-02-esther-saves-her-people.html', title: 'Bài 2: Ê-xơ-tê cứu dân mình', level: 'a2' },
+    { path: '/hoc/kingdom-a2/ka2-lesson-03-jonah-runs-away.html', title: 'Bài 3: Giô-na chạy trốn', level: 'a2' },
+    { path: '/hoc/kingdom-a2/ka2-lesson-04-jesus-heals-a-blind-man.html', title: 'Bài 4: Chúa Giê-xu chữa người mù', level: 'a2' },
+    { path: '/hoc/kingdom-a2/ka2-lesson-05-the-good-samaritan.html', title: 'Bài 5: Người Sa-ma-ri nhân lành', level: 'a2' },
+    { path: '/hoc/kingdom-a2/ka2-lesson-06-jesus-feeds-five-thousand.html', title: 'Bài 6: Chúa Giê-xu nuôi năm ngàn người', level: 'a2' },
+    { path: '/hoc/kingdom-a2/ka2-lesson-07-zacchaeus-changes.html', title: 'Bài 7: Xa-chê thay đổi', level: 'a2' },
+    { path: '/hoc/kingdom-a2/ka2-lesson-08-jesus-walks-on-water.html', title: 'Bài 8: Chúa Giê-xu đi trên mặt nước', level: 'a2' },
+    { path: '/hoc/kingdom-a2/ka2-lesson-09-the-empty-tomb.html', title: 'Bài 9: Ngôi mộ trống', level: 'a2' },
+    { path: '/hoc/kingdom-a2/ka2-lesson-10-the-church-begins.html', title: 'Bài 10: Hội thánh bắt đầu', level: 'a2' },
     { path: '/hoc/b1-tong-quat/cong-viec-va-doi-song.html', title: 'Công việc và đời sống', level: 'b1' },
     { path: '/hoc/b1-tong-quat/du-lich-tu-tuc.html', title: 'Du lịch tự túc', level: 'b1' },
     { path: '/hoc/b1-tong-quat/suc-khoe-va-thoi-quen.html', title: 'Sức khỏe và thói quen', level: 'b1' },
@@ -44,14 +64,6 @@
     { path: '/hoc/b1-tong-quat/ke-chuyen-hap-dan.html', title: 'Kể chuyện hấp dẫn', level: 'b1' },
     { path: '/hoc/b1-tong-quat/moi-truong-song.html', title: 'Môi trường sống', level: 'b1' },
     { path: '/hoc/b1-tong-quat/on-tap-thuyet-trinh-b1.html', title: 'Ôn tập và thuyết trình B1', level: 'b1' },
-    { path: '/hoc/b2-tong-quat/su-nghiep-va-thang-tien.html', title: 'Sự nghiệp và thăng tiến', level: 'b2' },
-    { path: '/hoc/b2-tong-quat/tranh-luan-va-y-kien.html', title: 'Tranh luận và ý kiến', level: 'b2' },
-    { path: '/hoc/b2-tong-quat/khoa-hoc-va-doi-song.html', title: 'Khoa học và đời sống', level: 'b2' },
-    { path: '/hoc/b2-tong-quat/truyen-thong-va-tin-tuc.html', title: 'Truyền thông và tin tức', level: 'b2' },
-    { path: '/hoc/b2-tong-quat/quan-he-va-xa-hoi.html', title: 'Quan hệ và xã hội', level: 'b2' },
-    { path: '/hoc/b2-tong-quat/uoc-mo-va-dieu-kien.html', title: 'Ước mơ và điều kiện', level: 'b2' },
-    { path: '/hoc/b2-tong-quat/kinh-doanh-va-khoi-nghiep.html', title: 'Kinh doanh và khởi nghiệp', level: 'b2' },
-    { path: '/hoc/b2-tong-quat/on-tap-thuyet-trinh-b2.html', title: 'Ôn tập và thuyết trình B2', level: 'b2' },
     { path: '/hoc/b1/b1-lesson-01-sermon-on-the-mount.html', title: 'Bài 1: Bài Giảng Trên Núi', level: 'b1' },
     { path: '/hoc/b1/b1-lesson-02-life-of-david.html', title: 'Bài 2: Cuộc Đời Đa-vít', level: 'b1' },
     { path: '/hoc/b1/b1-lesson-03-prophets-isaiah.html', title: 'Bài 3: Các Tiên Tri: Ê-sai', level: 'b1' },
@@ -64,6 +76,14 @@
     { path: '/hoc/b1/b1-lesson-10-money-work-contentment.html', title: 'Bài 10: Tiền Bạc, Công Việc & Sự Thỏa Lòng', level: 'b1' },
     { path: '/hoc/b1/b1-lesson-11-mission-nations.html', title: 'Bài 11: Sứ Mạng Đến Với Muôn Dân', level: 'b1' },
     { path: '/hoc/b1/b1-lesson-12-revelation-hope.html', title: 'Bài 12: Khải Huyền và Hy Vọng Sống Động — Ôn Tập Tổng Kết', level: 'b1' },
+    { path: '/hoc/b2-tong-quat/su-nghiep-va-thang-tien.html', title: 'Sự nghiệp và thăng tiến', level: 'b2' },
+    { path: '/hoc/b2-tong-quat/tranh-luan-va-y-kien.html', title: 'Tranh luận và ý kiến', level: 'b2' },
+    { path: '/hoc/b2-tong-quat/khoa-hoc-va-doi-song.html', title: 'Khoa học và đời sống', level: 'b2' },
+    { path: '/hoc/b2-tong-quat/truyen-thong-va-tin-tuc.html', title: 'Truyền thông và tin tức', level: 'b2' },
+    { path: '/hoc/b2-tong-quat/quan-he-va-xa-hoi.html', title: 'Quan hệ và xã hội', level: 'b2' },
+    { path: '/hoc/b2-tong-quat/uoc-mo-va-dieu-kien.html', title: 'Ước mơ và điều kiện', level: 'b2' },
+    { path: '/hoc/b2-tong-quat/kinh-doanh-va-khoi-nghiep.html', title: 'Kinh doanh và khởi nghiệp', level: 'b2' },
+    { path: '/hoc/b2-tong-quat/on-tap-thuyet-trinh-b2.html', title: 'Ôn tập và thuyết trình B2', level: 'b2' },
     { path: '/hoc/b2/b2-lesson-01-living-as-exiles.html', title: 'Bài 1: Sống Như Khách Lạ Trên Đất', level: 'b2' },
     { path: '/hoc/b2/b2-lesson-02-suffering-and-hope.html', title: 'Bài 2: Đau Khổ và Hy Vọng', level: 'b2' },
     { path: '/hoc/b2/b2-lesson-03-wisdom-for-decisions.html', title: 'Bài 3: Sự Khôn Ngoan Cho Quyết Định', level: 'b2' },
@@ -78,6 +98,14 @@
     { path: '/hoc/c1/van-hoa-va-truyen-thong.html', title: 'Văn hóa và truyền thông', level: 'c1' },
     { path: '/hoc/c1/tien-bac-va-tuong-lai.html', title: 'Tiền bạc và tương lai', level: 'c1' },
     { path: '/hoc/c1/on-tap-thuyet-trinh-cuoi-cap.html', title: 'Ôn tập + thuyết trình cuối cấp', level: 'c1' },
+    { path: '/hoc/kingdom-c1/kc1-lesson-01-the-gospel-of-the-kingdom.html', title: 'Bài 1: Phúc Âm Của Vương Quốc', level: 'c1' },
+    { path: '/hoc/kingdom-c1/kc1-lesson-02-covenant-and-promise.html', title: 'Bài 2: Giao Ước Và Lời Hứa', level: 'c1' },
+    { path: '/hoc/kingdom-c1/kc1-lesson-03-the-cross-and-resurrection.html', title: 'Bài 3: Thập Tự Giá Và Sự Sống Lại', level: 'c1' },
+    { path: '/hoc/kingdom-c1/kc1-lesson-04-the-holy-spirit-and-sanctification.html', title: 'Bài 4: Đức Thánh Linh Và Sự Thánh Hoá', level: 'c1' },
+    { path: '/hoc/kingdom-c1/kc1-lesson-05-reading-the-psalms-well.html', title: 'Bài 5: Đọc Thi Thiên Cho Đúng', level: 'c1' },
+    { path: '/hoc/kingdom-c1/kc1-lesson-06-faith-and-works.html', title: 'Bài 6: Đức Tin Và Việc Làm', level: 'c1' },
+    { path: '/hoc/kingdom-c1/kc1-lesson-07-the-church-and-culture.html', title: 'Bài 7: Hội Thánh Và Văn Hoá', level: 'c1' },
+    { path: '/hoc/kingdom-c1/kc1-lesson-08-hope-and-new-creation.html', title: 'Bài 8: Hy Vọng Và Sự Sáng Tạo Mới', level: 'c1' },
     { path: '/hoc/c2/viet-hoc-thuat-chinh-xac.html', title: 'Viết học thuật chính xác', level: 'c2' },
     { path: '/hoc/c2/tranh-luan-tinh-te.html', title: 'Tranh luận tinh tế', level: 'c2' },
     { path: '/hoc/c2/hai-huoc-cham-biem-va-ham-y.html', title: 'Hài hước, châm biếm và hàm ý', level: 'c2' },
@@ -85,10 +113,18 @@
     { path: '/hoc/c2/dam-phan-cap-cao.html', title: 'Đàm phán cấp cao', level: 'c2' },
     { path: '/hoc/c2/dien-thuyet-truoc-dam-dong.html', title: 'Diễn thuyết trước đám đông', level: 'c2' },
     { path: '/hoc/c2/van-ban-phuc-tap.html', title: 'Văn bản phức tạp', level: 'c2' },
-    { path: '/hoc/c2/on-tap-bai-noi-cuoi-cap.html', title: 'Ôn tập và bài nói cuối cấp', level: 'c2' }
+    { path: '/hoc/c2/on-tap-bai-noi-cuoi-cap.html', title: 'Ôn tập và bài nói cuối cấp', level: 'c2' },
+    { path: '/hoc/kingdom-c2/kc2-lesson-01-translating-the-bible-precisely.html', title: 'Bài 1: Dịch Kinh Thánh Chính Xác', level: 'c2' },
+    { path: '/hoc/kingdom-c2/kc2-lesson-02-apologetics-with-gentleness.html', title: 'Bài 2: Biện Giáo Với Sự Nhu Mì', level: 'c2' },
+    { path: '/hoc/kingdom-c2/kc2-lesson-03-preaching-expository-sermons.html', title: 'Bài 3: Giảng Giải Kinh', level: 'c2' },
+    { path: '/hoc/kingdom-c2/kc2-lesson-04-theology-of-suffering-revisited.html', title: 'Bài 4: Thần Học Về Sự Đau Khổ — Nhìn Lại', level: 'c2' },
+    { path: '/hoc/kingdom-c2/kc2-lesson-05-ethics-in-a-plural-age.html', title: 'Bài 5: Đạo Đức Trong Thời Đại Đa Nguyên', level: 'c2' },
+    { path: '/hoc/kingdom-c2/kc2-lesson-06-poetry-and-prophecy.html', title: 'Bài 6: Thơ Ca Và Lời Tiên Tri', level: 'c2' },
+    { path: '/hoc/kingdom-c2/kc2-lesson-07-church-history-in-english.html', title: 'Bài 7: Lịch Sử Hội Thánh Bằng Tiếng Anh', level: 'c2' },
+    { path: '/hoc/kingdom-c2/kc2-lesson-08-capstone-teaching-the-faith.html', title: 'Bài 8: Tổng Kết — Dạy Đức Tin Cho Người Khác', level: 'c2' }
   ];
-  var TOTAL = LESSON_ORDER.length; /* 70 */
-  var LEVEL_TOTALS = { a1: 10, a2: 10, b1: 20, b2: 14, c1: 8, c2: 8 };
+  var TOTAL = LESSON_ORDER.length; /* 106 */
+  var LEVEL_TOTALS = { a1: 20, a2: 20, b1: 20, b2: 14, c1: 16, c2: 16 };
 
   function emptyState() {
     return { done: [], words: {}, streak: { last: null, days: 0 } };

@@ -1,0 +1,301 @@
+{
+ "slug": "kc2-lesson-04-theology-of-suffering-revisited",
+ "level": "C2",
+ "lesson_no": 4,
+ "title": "Bài 4: Thần Học Về Sự Đau Khổ — Nhìn Lại",
+ "title_en": "Theology of Suffering Revisited",
+ "subtitle": "Bài 4 — Kingdom English C2: Theology of Suffering Revisited — hàm ý, than khóc và câu hỏi tu từ trong sách Gióp",
+ "scripture": "Job 1-2; Job 19:25-27; Job 38-42",
+ "grammar_topic": "Implication and lament: rhetorical questions, ellipsis, exclamation and ironic understatement",
+ "pronunciation": "Voice quality in lament: pace, breath and restrained emphasis",
+ "pronunciation_detail": "Rule 1 — lament slows down. Read Job's words at half your normal pace, with full breaths at the line breaks. Speed signals that you want to escape the pain; slowness signals that you are willing to stay with it.\n\nRule 2 — rhetorical questions fall, they do not rise. 'Where were you when I laid the foundation of the earth?' ends with a falling pitch, because God is not requesting information. A rising ending makes it sound like a quiz.\n\nRule 3 — restrain the emphasis. In 'I know that my Redeemer lives', stress 'know' and 'lives' lightly and let the sentence stand. Shouting hope at sufferers is a failure of both pronunciation and love. Practise Job 19:25 in three breath groups.",
+ "objectives": [
+  "Nhận diện hàm ý (implication), câu hỏi tu từ, tỉnh lược và nói giảm mỉa mai trong văn than khóc.",
+  "Phân tích vì sao bạn của Gióp sai dù nói nhiều điều đúng về thần học.",
+  "Đọc hiểu bài luận về sách Gióp và trả lời 5 câu hỏi đọc hiểu.",
+  "Nghe hội thoại về cách an ủi người đau khổ và trả lời 6 câu hỏi nghe."
+ ],
+ "vocabulary": [
+  {
+   "word": "lament",
+   "pos": "n",
+   "ipa": "ləˈment",
+   "vi": "Bài than khóc, lời than vãn",
+   "ex": "A lament brings pain to God instead of hiding it."
+  },
+  {
+   "word": "implication",
+   "pos": "n",
+   "ipa": "ˌɪm.plɪˈkeɪ.ʃən",
+   "vi": "Hàm ý, điều ngụ ý",
+   "ex": "The implication of his comfort was that Job had sinned."
+  },
+  {
+   "word": "rhetorical question",
+   "pos": "n",
+   "ipa": "rɪˈtɒr.ɪ.kəl ˈkwes.tʃən",
+   "vi": "Câu hỏi tu từ",
+   "ex": "God's rhetorical questions silence Job's complaint."
+  },
+  {
+   "word": "ellipsis",
+   "pos": "n",
+   "ipa": "ɪˈlɪp.sɪs",
+   "vi": "Sự tỉnh lược, bỏ lửng câu",
+   "ex": "Ellipsis lets a sentence break where speech breaks."
+  },
+  {
+   "word": "understatement",
+   "pos": "n",
+   "ipa": "ˌʌn.dəˈsteɪt.mənt",
+   "vi": "Cách nói giảm, nói nhẹ đi",
+   "ex": "Ironic understatement can accuse more sharply than shouting."
+  },
+  {
+   "word": "irony",
+   "pos": "n",
+   "ipa": "ˈaɪ.rə.ni",
+   "vi": "Sự mỉa mai, trớ trêu",
+   "ex": "The irony is that the comforters became the accusers."
+  },
+  {
+   "word": "comforter",
+   "pos": "n",
+   "ipa": "ˈkʌm.fə.tər",
+   "vi": "Người an ủi",
+   "ex": "Job called his friends miserable comforters."
+  },
+  {
+   "word": "accuse",
+   "pos": "v",
+   "ipa": "əˈkjuːz",
+   "vi": "Buộc tội, tố cáo",
+   "ex": "To accuse a sufferer is to add a second wound."
+  },
+  {
+   "word": "retribution",
+   "pos": "n",
+   "ipa": "ˌret.rɪˈbjuː.ʃən",
+   "vi": "Sự báo ứng, quả báo",
+   "ex": "Simple retribution theology cannot explain Job."
+  },
+  {
+   "word": "innocent",
+   "pos": "adj",
+   "ipa": "ˈɪn.ə.sənt",
+   "vi": "Vô tội, không có tội",
+   "ex": "The book insists Job was blameless and upright."
+  },
+  {
+   "word": "blameless",
+   "pos": "adj",
+   "ipa": "ˈbleɪm.ləs",
+   "vi": "Không chỗ trách, trọn vẹn",
+   "ex": "Blameless does not mean sinless; it means integrity."
+  },
+  {
+   "word": "ash heap",
+   "pos": "n",
+   "ipa": "æʃ hiːp",
+   "vi": "Đống tro",
+   "ex": "Job sat on the ash heap and scraped his sores."
+  },
+  {
+   "word": "whirlwind",
+   "pos": "n",
+   "ipa": "ˈwɜːl.wɪnd",
+   "vi": "Cơn gió lốc, cơn bão",
+   "ex": "God answered Job out of the whirlwind."
+  },
+  {
+   "word": "foundation",
+   "pos": "n",
+   "ipa": "faʊnˈdeɪ.ʃən",
+   "vi": "Nền móng",
+   "ex": "Where were you when I laid the foundation of the earth?"
+  },
+  {
+   "word": "redeemer",
+   "pos": "n",
+   "ipa": "rɪˈdiː.mər",
+   "vi": "Đấng Cứu Chuộc, người chuộc lại",
+   "ex": "I know that my Redeemer lives."
+  },
+  {
+   "word": "vindicate",
+   "pos": "v",
+   "ipa": "ˈvɪn.dɪ.keɪt",
+   "vi": "Minh oan, chứng tỏ là đúng",
+   "ex": "In the end God vindicated Job, not his friends."
+  },
+  {
+   "word": "protest",
+   "pos": "n",
+   "ipa": "ˈprəʊ.test",
+   "vi": "Sự phản kháng, lời kêu nài",
+   "ex": "Job's protest was faith refusing to let go."
+  },
+  {
+   "word": "silence",
+   "pos": "n",
+   "ipa": "ˈsaɪ.ləns",
+   "vi": "Sự im lặng",
+   "ex": "Seven days of silence were the friends' best ministry."
+  },
+  {
+   "word": "presence",
+   "pos": "n",
+   "ipa": "ˈprez.əns",
+   "vi": "Sự hiện diện",
+   "ex": "Presence comforts where explanations wound."
+  },
+  {
+   "word": "mystery",
+   "pos": "n",
+   "ipa": "ˈmɪs.tər.i",
+   "vi": "Sự huyền nhiệm, điều không giải thích hết",
+   "ex": "Mystery is not the same as meaninglessness."
+  },
+  {
+   "word": "sovereignty",
+   "pos": "n",
+   "ipa": "ˈsɒv.rɪn.ti",
+   "vi": "Chủ quyền (của Đức Chúa Trời)",
+   "ex": "Sovereignty comforts only when joined to goodness."
+  },
+  {
+   "word": "accuser",
+   "pos": "n",
+   "ipa": "əˈkjuː.zər",
+   "vi": "Kẻ buộc tội (Sa-tan)",
+   "ex": "The accuser claimed Job feared God only for profit."
+  },
+  {
+   "word": "integrity",
+   "pos": "n",
+   "ipa": "ɪnˈteɡ.rə.ti",
+   "vi": "Sự chính trực, lòng trọn vẹn",
+   "ex": "Job held fast his integrity under loss."
+  },
+  {
+   "word": "restoration",
+   "pos": "n",
+   "ipa": "ˌres.tərˈeɪ.ʃən",
+   "vi": "Sự phục hồi",
+   "ex": "Restoration came, but the dead children were not replaced."
+  }
+ ],
+ "grammar": [
+  {
+   "title": "Implication and lament: rhetorical questions, ellipsis, exclamation and ironic understatement",
+   "explain": "Lament is a grammar before it is a mood. Its characteristic forms do work that plain statement cannot. The rhetorical question asserts by asking: 'Where were you when I laid the foundation of the earth?' requests no information; it relocates the hearer. Ellipsis — the deliberate breaking-off of a sentence — enacts speech failing under grief: 'I had hoped... but the night came anyway.' The exclamation registers what argument cannot contain: 'Oh that my words were written!'\n\nImplication is lament's sharpest instrument. Job's friends rarely accuse him outright; they imply. 'Remember: who that was innocent ever perished?' is grammatically a question and functionally a verdict. C2 readers must hear both layers, because the same technique operates in modern consolation: 'God must be teaching you something' implies a curriculum, a teacher who chose this pain, and a pupil who needed it — three claims smuggled inside one kind sentence.\n\nIronic understatement completes the set. Job's 'miserable comforters are you all' understates politely and accuses devastatingly. Recognising these forms protects sufferers twice: it stops us misreading Scripture's laments as faithlessness, and it stops us wounding people with implications we never examined.\n\nTóm tắt tiếng Việt: văn than khóc dùng câu hỏi tu từ để khẳng định, tỉnh lược khi lời nói vỡ ra, và hàm ý buộc tội mà không nói thẳng. Đọc ở trình độ C2 là nghe cả hai lớp nghĩa.",
+   "examples": [
+    "Where were you when I laid the foundation of the earth?",
+    "Who that was innocent ever perished? — a question that functions as a verdict.",
+    "I had hoped for rest... but the night came anyway.",
+    "Oh that my words were written in a book!",
+    "Miserable comforters are you all.",
+    "God must be teaching you something — three claims inside one kind sentence."
+   ]
+  }
+ ],
+ "listening": {
+  "audio": "/tai-lieu/kc2/audio/kc2-lesson-04-listening.mp3",
+  "duration_secs": 152,
+  "words": 392,
+  "script": "/tai-lieu/kc2/scripts/kc2-lesson-04-listening-script.txt"
+ },
+ "reading_passage": "The book of Job is the Bible's most sustained refusal of easy explanation. Its opening chapters establish, with almost legal precision, that the sufferer is blameless and upright, a man who fears God and turns away from evil. That verdict is given to the reader before any disaster falls, and it is never withdrawn. Everything that follows must therefore be read inside a boundary the friends never see: whatever Job's suffering means, it is not the simple payment of a hidden sin. The friends, arriving with a theology of retribution that works tolerably well as a general proverb, apply it to a particular man, and in that application their true statements become false comfort. A proverb about the usual order of the world, wielded as a diagnosis of one sufferer's case, turns into accusation.\n\nTheir method is implication. Rarely do they say outright that Job has sinned; instead they ask who that was innocent ever perished, they describe the fate of the wicked at loving length, and they invite Job to draw the conclusion himself. The grammar is interrogative, the function judicial. Job hears both layers perfectly, which is why his replies grow sharper even as his theology remains, in the end, vindicated. His own speech takes the forms of lament: rhetorical questions hurled at heaven, sentences that break off unfinished, exclamations that no committee would approve. The book does not rebuke these forms. It preserves them as Scripture, teaching later sufferers that protest addressed to God is not the opposite of faith but one of its dialects.\n\nWhen God finally speaks from the whirlwind, he does not answer the question Job asked. No ledger is produced, no explanation of the heavenly wager is offered, and the accuser is never mentioned again. Instead Job is interrogated about foundations, seas, dawn and wild animals — a catalogue of a world that is ordered, beautiful and not centred on him. The effect is not humiliation for its own sake. It is relocation. Job discovers that the universe is governed by a wisdom wider than the retribution scheme both he and his friends had assumed, and that the God who governs it has, after all, come to speak with him. Presence, not explanation, is the answer given.\n\nThe restoration that follows must be read with the same care. Job receives new flocks, new children, a long life — and the narrative never pretends that the dead have been replaced, as though children were livestock. Restoration is gift, not compensation, and the book ends without solving the problem it raised. That refusal is its pastoral genius. It gives sufferers a language — lament, protest, implication heard and answered — and it gives comforters a warning written in the friends' seven silent days: their best ministry was presence, and everything they said afterwards made it worse.",
+ "reading_comprehension": [
+  {
+   "q": "What boundary does the opening of Job set for all later interpretation?",
+   "a": "Job is blameless and upright, and that verdict is never withdrawn; his suffering is not simple payment for hidden sin."
+  },
+  {
+   "q": "How do the friends accuse Job without accusing him outright?",
+   "a": "By implication: rhetorical questions and long descriptions of the wicked's fate invite Job to draw the conclusion himself — interrogative grammar, judicial function."
+  },
+  {
+   "q": "What does the book teach about protest addressed to God?",
+   "a": "That it is not the opposite of faith but one of its dialects; lament forms are preserved as Scripture, not rebuked."
+  },
+  {
+   "q": "What answer does God give from the whirlwind, and what does he withhold?",
+   "a": "He gives presence and a vision of a wisely governed world not centred on Job; he withholds any ledger, explanation or mention of the accuser."
+  },
+  {
+   "q": "Why must the restoration not be read as compensation?",
+   "a": "Because new children do not replace the dead; restoration is gift, and the book ends without solving the problem it raised."
+  }
+ ],
+ "listening_questions": [
+  {
+   "q": "Whom has the Friend been visiting, and what went wrong?",
+   "a": "A church member who lost her husband; the Friend offered explanations and watched her withdraw."
+  },
+  {
+   "q": "Which sentence does the Narrator unpack as three hidden claims?",
+   "a": "'God must be teaching you something' — a curriculum, a teacher who chose the pain, and a pupil who needed it."
+  },
+  {
+   "q": "What does the Narrator say was the friends' best ministry in Job?",
+   "a": "Their seven days of silence — presence before explanation."
+  },
+  {
+   "q": "What lament forms does the Friend decide to allow the widow?",
+   "a": "Rhetorical questions, unfinished sentences and protest, without correcting her theology mid-grief."
+  },
+  {
+   "q": "What will the Friend do differently on the next visit?",
+   "a": "Sit, listen, bring food, pray briefly, and let silence do its work."
+  },
+  {
+   "q": "How does the conversation end?",
+   "a": "They read Job 19:25 aloud slowly, and agree that hope whispered is stronger than hope shouted."
+  }
+ ],
+ "exercises": [
+  {
+   "title": "Exercise 1: Hear the Implication",
+   "instruction": "For each comforting sentence, state the hidden claims it implies.",
+   "items": 6
+  },
+  {
+   "title": "Exercise 2: Rhetorical Questions",
+   "instruction": "Rewrite each statement as a rhetorical question that asserts the same point, and note the change in force.",
+   "items": 6
+  },
+  {
+   "title": "Exercise 3: Lament Forms",
+   "instruction": "Identify ellipsis, exclamation and ironic understatement in the extracts, and explain each effect.",
+   "items": 6
+  },
+  {
+   "title": "Exercise 4: Vocabulary in Context",
+   "instruction": "Complete the reflection on Job with vocabulary from Section 3.",
+   "items": 8
+  },
+  {
+   "title": "Exercise 5: Listening Comprehension",
+   "instruction": "Listen to the audio (kc2-lesson-04-listening.mp3) twice. Then answer the questions.",
+   "items": 6
+  },
+  {
+   "title": "Exercise 6: Translation Lab (Vietnamese to English)",
+   "instruction": "Translate the lament sentences, preserving implication rather than explaining it away.",
+   "items": 4
+  }
+ ],
+ "speaking_task": "Pastoral practice (5 minutes): Student A plays a grieving believer who protests and asks rhetorical questions. Student B responds with presence, one honest sentence of hope, and no explanation. Then discuss what B deliberately did not say. Use at least 6 vocabulary words from Section 3.",
+ "writing_task": "Write a reflection (220-260 words) titled 'What Job's Friends Should Have Said'. Analyse their implication, and propose a better ministry. Use at least 8 vocabulary words from Section 3.",
+ "homework": {
+  "written": [
+   "A. Write a short lament of your own (8-10 lines) using one rhetorical question, one ellipsis and one exclamation.",
+   "B. Collect 4 common comforting sentences and unpack the implication of each in writing.",
+   "C. Write 120 words on why presence comforts where explanation wounds, using Job 2:11-13."
+  ],
+  "listening": "Listen to the audio again. Write down the three hidden claims inside 'God must be teaching you something', as the Narrator unpacks them.",
+  "memory_verse": "For I know that my Redeemer lives, and at the last he will stand upon the earth. — Job 19:25 (ESV)",
+  "memory_verse_vi": ""
+ }
+}

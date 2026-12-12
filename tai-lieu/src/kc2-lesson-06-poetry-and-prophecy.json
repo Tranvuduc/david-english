@@ -1,0 +1,301 @@
+{
+ "slug": "kc2-lesson-06-poetry-and-prophecy",
+ "level": "C2",
+ "lesson_no": 6,
+ "title": "Bài 6: Thơ Ca Và Lời Tiên Tri",
+ "title_en": "Poetry and Prophecy",
+ "subtitle": "Bài 6 — Kingdom English C2: Poetry and Prophecy — hình ảnh, ẩn dụ và cấu trúc song đối trong Ê-sai 40",
+ "scripture": "Isaiah 40:1-31",
+ "grammar_topic": "Imagery and metaphor: simile, metaphor, apposition and Hebrew parallelism in English",
+ "pronunciation": "Reading poetry aloud: line, breath and the weight of images",
+ "pronunciation_detail": "Rule 1 — honour the line break. Hebrew poetry is built in paired lines; pause briefly at the end of each line even where there is no punctuation, so the second line can answer the first: 'Comfort, comfort my people, / says your God.'\n\nRule 2 — slow down for the image, not the explanation. In 'they shall mount up with wings like eagles', give 'wings' and 'eagles' their full length. Images rushed past cannot do their work.\n\nRule 3 — let parallelism sound parallel. Match the pace and pitch shape of paired lines: 'they shall run and not be weary; / they shall walk and not faint.' Practise Isaiah 40:31 as four breath groups, each slower than the last.",
+ "objectives": [
+  "Phân tích simile, metaphor, apposition và cấu trúc song đối (parallelism) trong thơ tiên tri.",
+  "Giải thích cách hình ảnh Ê-sai 40 an ủi dân lưu đày mà không hứa hẹn giả tạo.",
+  "Đọc hiểu bài luận về thơ và lời tiên tri và trả lời 5 câu hỏi đọc hiểu.",
+  "Nghe hội thoại đọc Ê-sai 40 và trả lời 6 câu hỏi nghe."
+ ],
+ "vocabulary": [
+  {
+   "word": "prophecy",
+   "pos": "n",
+   "ipa": "ˈprɒf.ə.si",
+   "vi": "Lời tiên tri",
+   "ex": "Prophecy speaks God's word into a present crisis."
+  },
+  {
+   "word": "prophet",
+   "pos": "n",
+   "ipa": "ˈprɒf.ɪt",
+   "vi": "Nhà tiên tri, tiên tri",
+   "ex": "The prophet comforted exiles who thought God had forgotten them."
+  },
+  {
+   "word": "imagery",
+   "pos": "n",
+   "ipa": "ˈɪm.ɪ.dʒər.i",
+   "vi": "Hình ảnh văn chương",
+   "ex": "Isaiah's imagery turns grass, eagles and shepherds into theology."
+  },
+  {
+   "word": "metaphor",
+   "pos": "n",
+   "ipa": "ˈmet.ə.fər",
+   "vi": "Ẩn dụ",
+   "ex": "'All flesh is grass' is a metaphor, not a botany lesson."
+  },
+  {
+   "word": "simile",
+   "pos": "n",
+   "ipa": "ˈsɪm.ɪ.li",
+   "vi": "So sánh tu từ (like/as)",
+   "ex": "'Like eagles' is a simile; the comparison is stated."
+  },
+  {
+   "word": "parallelism",
+   "pos": "n",
+   "ipa": "ˈpær.ə.lel.ɪ.zəm",
+   "vi": "Cấu trúc song đối",
+   "ex": "Parallelism lets the second line answer the first."
+  },
+  {
+   "word": "apposition",
+   "pos": "n",
+   "ipa": "ˌæp.əˈzɪʃ.ən",
+   "vi": "Đồng vị ngữ, cụm giải thích bên cạnh",
+   "ex": "'Your God, the Holy One' uses apposition to rename and reveal."
+  },
+  {
+   "word": "exile",
+   "pos": "n",
+   "ipa": "ˈeɡ.zaɪl",
+   "vi": "Sự lưu đày; người lưu đày",
+   "ex": "Exiles needed comfort that did not deny their loss."
+  },
+  {
+   "word": "comfort",
+   "pos": "v",
+   "ipa": "ˈkʌm.fət",
+   "vi": "An ủi",
+   "ex": "Comfort, comfort my people, says your God."
+  },
+  {
+   "word": "wilderness",
+   "pos": "n",
+   "ipa": "ˈwɪl.də.nəs",
+   "vi": "Đồng vắng, nơi hoang vu",
+   "ex": "A voice cries in the wilderness: prepare the way."
+  },
+  {
+   "word": "grass",
+   "pos": "n",
+   "ipa": "ɡrɑːs",
+   "vi": "Cỏ",
+   "ex": "All flesh is grass, and its beauty fades like a flower."
+  },
+  {
+   "word": "fade",
+   "pos": "v",
+   "ipa": "feɪd",
+   "vi": "Tàn úa, phai tàn",
+   "ex": "The flower fades, but the word of God stands forever."
+  },
+  {
+   "word": "shepherd",
+   "pos": "n",
+   "ipa": "ˈʃep.əd",
+   "vi": "Người chăn chiên",
+   "ex": "He will tend his flock like a shepherd."
+  },
+  {
+   "word": "flock",
+   "pos": "n",
+   "ipa": "flɒk",
+   "vi": "Bầy chiên",
+   "ex": "The shepherd gathers the lambs in his arms."
+  },
+  {
+   "word": "eagle",
+   "pos": "n",
+   "ipa": "ˈiː.ɡəl",
+   "vi": "Chim ưng, đại bàng",
+   "ex": "They shall mount up with wings like eagles."
+  },
+  {
+   "word": "weary",
+   "pos": "adj",
+   "ipa": "ˈwɪə.ri",
+   "vi": "Mệt mỏi, đuối sức",
+   "ex": "The everlasting God does not grow weary."
+  },
+  {
+   "word": "faint",
+   "pos": "v",
+   "ipa": "feɪnt",
+   "vi": "Ngất xỉu, kiệt sức",
+   "ex": "They shall walk and not faint."
+  },
+  {
+   "word": "renew",
+   "pos": "v",
+   "ipa": "rɪˈnjuː",
+   "vi": "Làm mới lại, hồi phục",
+   "ex": "Those who wait for the LORD shall renew their strength."
+  },
+  {
+   "word": "wait",
+   "pos": "v",
+   "ipa": "weɪt",
+   "vi": "Chờ đợi, trông cậy",
+   "ex": "Waiting here is expectant trust, not passivity."
+  },
+  {
+   "word": "incomparable",
+   "pos": "adj",
+   "ipa": "ɪnˈkɒm.pər.ə.bəl",
+   "vi": "Không ai sánh bằng",
+   "ex": "To whom will you compare God, the incomparable One?"
+  },
+  {
+   "word": "idol",
+   "pos": "n",
+   "ipa": "ˈaɪ.dəl",
+   "vi": "Thần tượng",
+   "ex": "An idol must be carried; God carries his people."
+  },
+  {
+   "word": "sovereign",
+   "pos": "adj",
+   "ipa": "ˈsɒv.rɪn",
+   "vi": "Tể trị, có chủ quyền",
+   "ex": "The sovereign LORD comes with might and with tenderness."
+  },
+  {
+   "word": "tenderness",
+   "pos": "n",
+   "ipa": "ˈten.də.nəs",
+   "vi": "Sự dịu dàng, ân cần",
+   "ex": "Might and tenderness meet in the shepherd image."
+  },
+  {
+   "word": "behold",
+   "pos": "v",
+   "ipa": "bɪˈhəʊld",
+   "vi": "Kìa, hãy xem (cổ)",
+   "ex": "Behold your God — the prophet points before he explains."
+  }
+ ],
+ "grammar": [
+  {
+   "title": "Imagery and metaphor: simile, metaphor, apposition and parallelism",
+   "explain": "Biblical poetry argues in images, and C2 reading means knowing what kind of image you are looking at. A simile states its comparison with like or as: 'they shall mount up with wings like eagles.' A metaphor asserts identity and forces the reader to find the point of contact: 'All flesh is grass.' The metaphor is stronger precisely because it is, taken flatly, false; its truth lives in the resemblance it compels us to see — human glory is real, brief, and withered by a breath.\n\nApposition renames in order to reveal: 'the LORD, the everlasting God, the Creator of the ends of the earth' stacks titles until the hearer's small god collapses under the weight. Parallelism, the engine of Hebrew verse, pairs lines so that the second restates, intensifies or completes the first: 'they shall run and not be weary; they shall walk and not faint.' Notice the descent from running to walking: the promise covers not only crisis energy but ordinary endurance.\n\nThe practical rule is to let each image do its own work before translating it into a proposition. Ask first what the picture shows, then what it claims, and only then what it asks of you. Readers who rush to the proposition keep the doctrine and lose the comfort, which in Isaiah 40 is rather the point.\n\nTóm tắt tiếng Việt: simile so sánh công khai (like/as), metaphor khẳng định đồng nhất để buộc người đọc tìm điểm giống, apposition chồng danh xưng để mặc khải, parallelism để dòng thứ hai đáp lại dòng thứ nhất.",
+   "examples": [
+    "All flesh is grass, and all its beauty is like the flower of the field.",
+    "They shall mount up with wings like eagles.",
+    "The LORD, the everlasting God, the Creator of the ends of the earth, does not faint.",
+    "They shall run and not be weary; they shall walk and not faint.",
+    "He will tend his flock like a shepherd; he will gather the lambs in his arms.",
+    "Comfort, comfort my people, says your God."
+   ]
+  }
+ ],
+ "listening": {
+  "audio": "/tai-lieu/kc2/audio/kc2-lesson-06-listening.mp3",
+  "duration_secs": 153,
+  "words": 388,
+  "script": "/tai-lieu/kc2/scripts/kc2-lesson-06-listening-script.txt"
+ },
+ "reading_passage": "Isaiah 40 opens with a command repeated for emphasis — comfort, comfort my people — addressed to a nation that had every reason to believe it had been forgotten. Into that despair the prophet does not bring an explanation of history. He brings images, and the images do the theology. A highway is levelled through the wilderness for a returning King. Grass withers and flowers fade under the breath of the LORD, while his word stands forever. A shepherd gathers lambs in his arms and gently leads those that are with young. An incomparable Creator, who measures the waters in the hollow of his hand, asks to whom his people will compare him, and mocks the idol that must be nailed down so that it does not topple.\n\nEach image corrects a specific temptation of exile. The highway answers the fear that the way home is impossible. The grass answers the fear that Babylon's glory is permanent: empires are vegetation, impressive in season and gone by winter. The shepherd answers the fear that God's power, if it exists, must be remote and crushing; the same chapter that calls him Creator of the ends of the earth pictures him carrying lambs against his chest. The mockery of idols answers the temptation to hedge bets, to keep a small manageable god in reserve in case the great one has retired. Poetry, in other words, is not decoration laid over doctrine. It is doctrine aimed at the imagination, where despair actually lives.\n\nThe chapter's most famous promise arrives, significantly, at the end of an argument about weariness. Even youths shall faint and be weary, and young men shall fall exhausted — the prophet concedes the strongest case first. Then the turn: but they who wait for the LORD shall renew their strength. Waiting here is not passivity, nor is it the clenched endurance of people who have no choice. It is expectant trust directed at a particular God whose character the chapter has spent thirty verses rebuilding. The images that follow descend deliberately: mounting up with wings like eagles, running without weariness, walking without fainting. The sequence moves from the spectacular to the ordinary, and the ordinary is the greater miracle. Anyone can be carried by a crisis; to walk, day after unremarkable day, and not faint, requires a strength that is renewed rather than merely spent.\n\nFor modern readers the discipline of Isaiah 40 is to receive the images before reducing them. A metaphor flattened into a proposition may remain true and cease to comfort, the way a photograph of bread does not feed anyone. The prophet points before he explains — behold your God — and the pointing is part of the meaning. Poetry and prophecy together teach the church that God addresses not only the mind that analyses but the imagination that despairs, and that comfort, to be real, must be pictured before it can be believed.",
+ "reading_comprehension": [
+  {
+   "q": "How does each major image in Isaiah 40 answer a specific temptation of exile?",
+   "a": "The highway answers impossibility, grass answers Babylon's seeming permanence, the shepherd answers fear of remote power, and idol-mockery answers the temptation to hedge bets."
+  },
+  {
+   "q": "Why is poetry not decoration over doctrine, according to the passage?",
+   "a": "Because it is doctrine aimed at the imagination, where despair actually lives."
+  },
+  {
+   "q": "What does 'waiting' mean in the promise, and what does it not mean?",
+   "a": "Expectant trust directed at a particular God; not passivity and not clenched endurance."
+  },
+  {
+   "q": "Why does the sequence eagles, running, walking descend, and why is the last the greater miracle?",
+   "a": "It moves from spectacular to ordinary; crisis can carry anyone, but walking day after day without fainting requires renewed strength."
+  },
+  {
+   "q": "What happens when a metaphor is flattened into a proposition?",
+   "a": "It may remain true and cease to comfort, like a photograph of bread that feeds no one."
+  }
+ ],
+ "listening_questions": [
+  {
+   "q": "Why has the Friend been reading Isaiah 40 every night?",
+   "a": "She is exhausted from caring for her mother and feels forgotten; the chapter's comfort reaches her."
+  },
+  {
+   "q": "What distinction does the Narrator draw between simile and metaphor?",
+   "a": "A simile states its comparison with like or as; a metaphor asserts identity and forces the reader to find the point of contact."
+  },
+  {
+   "q": "Which image answers her fear that God's power is remote?",
+   "a": "The shepherd who gathers lambs in his arms, in the same chapter that calls God Creator of the ends of the earth."
+  },
+  {
+   "q": "What does the Narrator say waiting is not?",
+   "a": "Not passivity and not clenched endurance, but expectant trust."
+  },
+  {
+   "q": "Why does the promise end with walking rather than flying?",
+   "a": "Because ordinary endurance — walking and not fainting — is the greater, daily miracle."
+  },
+  {
+   "q": "How does the conversation end?",
+   "a": "They read verse 31 aloud in four slow breath groups, and she decides to picture the comfort before analysing it."
+  }
+ ],
+ "exercises": [
+  {
+   "title": "Exercise 1: Simile or Metaphor?",
+   "instruction": "Classify each image and state the point of contact it forces the reader to find.",
+   "items": 6
+  },
+  {
+   "title": "Exercise 2: Parallelism",
+   "instruction": "Complete each second line so that it restates, intensifies or completes the first, and label which it does.",
+   "items": 6
+  },
+  {
+   "title": "Exercise 3: Apposition",
+   "instruction": "Rewrite each sentence with stacked apposition that reveals more than the plain title.",
+   "items": 6
+  },
+  {
+   "title": "Exercise 4: Vocabulary in Context",
+   "instruction": "Complete the meditation on Isaiah 40 with vocabulary from Section 3.",
+   "items": 8
+  },
+  {
+   "title": "Exercise 5: Listening Comprehension",
+   "instruction": "Listen to the audio (kc2-lesson-06-listening.mp3) twice. Then answer the questions.",
+   "items": 6
+  },
+  {
+   "title": "Exercise 6: Translation Lab (Vietnamese to English)",
+   "instruction": "Translate the poetic sentences, preserving the images rather than explaining them away.",
+   "items": 4
+  }
+ ],
+ "speaking_task": "Poetry reading (4 minutes): Read Isaiah 40:28-31 aloud honouring line breaks and parallelism, then explain one image — what it shows, what it claims, what it asks of you. Use at least 6 vocabulary words from Section 3.",
+ "writing_task": "Write a meditation (220-260 words) on one image from Isaiah 40 for a weary believer. Let the image work before you state the doctrine. Use at least 8 vocabulary words from Section 3.",
+ "homework": {
+  "written": [
+   "A. Choose three metaphors from the Psalms or Isaiah. For each, write the point of contact and what flattening it would lose.",
+   "B. Write 6 parallel line-pairs of your own: 2 restating, 2 intensifying, 2 completing.",
+   "C. Write 120 words on why comfort must be pictured before it can be believed."
+  ],
+  "listening": "Listen to the audio again. Note how the Narrator distinguishes simile from metaphor, and write down the four breath groups of verse 31.",
+  "memory_verse": "but they who wait for the LORD shall renew their strength; they shall mount up with wings like eagles; they shall run and not be weary; they shall walk and not faint. — Isaiah 40:31 (ESV)",
+  "memory_verse_vi": ""
+ }
+}

@@ -1,0 +1,234 @@
+{
+ "slug": "ka2-lesson-04-jesus-heals-a-blind-man",
+ "level": "A2",
+ "lesson_no": 4,
+ "title": "Bài 4: Chúa Giê-xu chữa người mù",
+ "title_en": "Jesus Heals a Blind Man",
+ "subtitle": "Bài 4 — Kingdom English A2: Jesus Heals a Blind Man — John 9 · Ngữ pháp: Comparatives and superlatives: bigger, more beautiful, the best",
+ "scripture": "John 9",
+ "grammar_topic": "Comparatives and superlatives: bigger, more beautiful, the best",
+ "pronunciation": "Comparative endings and stress: BIGger, HAPpier, more beauTIful",
+ "pronunciation_detail": "Tính từ ngắn thêm -er và trọng âm giữ nguyên: big → BIGger, happy → HAPpier, strong → STRONger. Tính từ dài dùng more: more beautiful, more important — trọng âm nằm ở tính từ chính, không nằm ở more.\n\nLuyện đọc: The light is brighter than the darkness. This is the happiest day of my life. Chú ý âm cuối /r/ nhẹ trong bigger, brighter. Đọc mỗi câu hai lần, nhấn vào tính từ so sánh.",
+ "objectives": [
+  "So sánh hai người/vật bằng comparatives và nói điều nhất bằng superlatives.",
+  "Đọc đúng trọng âm trong bigger, happier và more beautiful.",
+  "Đọc và hiểu câu chuyện Chúa Giê-xu chữa người mù trong Giăng 9."
+ ],
+ "vocabulary": [
+  {
+   "word": "blind",
+   "pos": "adj",
+   "ipa": "blaɪnd",
+   "vi": "mù, khiếm thị",
+   "ex": "The man was blind from birth."
+  },
+  {
+   "word": "birth",
+   "pos": "noun",
+   "ipa": "bɜːθ",
+   "vi": "sự sinh ra",
+   "ex": "He could not see from birth."
+  },
+  {
+   "word": "mud",
+   "pos": "noun",
+   "ipa": "mʌd",
+   "vi": "bùn",
+   "ex": "Jesus made mud with his saliva."
+  },
+  {
+   "word": "wash",
+   "pos": "verb",
+   "ipa": "wɒʃ",
+   "vi": "rửa, tắm rửa",
+   "ex": "Go and wash in the pool."
+  },
+  {
+   "word": "pool",
+   "pos": "noun",
+   "ipa": "puːl",
+   "vi": "hồ, bể nước",
+   "ex": "He washed in the pool of Siloam."
+  },
+  {
+   "word": "see",
+   "pos": "verb",
+   "ipa": "siː",
+   "vi": "thấy, nhìn thấy (saw)",
+   "ex": "Now I can see!"
+  },
+  {
+   "word": "light",
+   "pos": "noun",
+   "ipa": "laɪt",
+   "vi": "ánh sáng",
+   "ex": "Jesus is the light of the world."
+  },
+  {
+   "word": "darkness",
+   "pos": "noun",
+   "ipa": "ˈdɑːk.nəs",
+   "vi": "bóng tối",
+   "ex": "Light is stronger than darkness."
+  },
+  {
+   "word": "neighbour",
+   "pos": "noun",
+   "ipa": "ˈneɪ.bər",
+   "vi": "người hàng xóm",
+   "ex": "His neighbours were surprised."
+  },
+  {
+   "word": "surprised",
+   "pos": "adj",
+   "ipa": "səˈpraɪzd",
+   "vi": "ngạc nhiên",
+   "ex": "Everyone was surprised and happy."
+  },
+  {
+   "word": "leader",
+   "pos": "noun",
+   "ipa": "ˈliː.dər",
+   "vi": "người lãnh đạo",
+   "ex": "The religious leaders asked questions."
+  },
+  {
+   "word": "heal",
+   "pos": "verb",
+   "ipa": "hiːl",
+   "vi": "chữa lành",
+   "ex": "Jesus healed the blind man."
+  },
+  {
+   "word": "miracle",
+   "pos": "noun",
+   "ipa": "ˈmɪr.ə.kəl",
+   "vi": "phép lạ",
+   "ex": "It was a wonderful miracle."
+  },
+  {
+   "word": "believe",
+   "pos": "verb",
+   "ipa": "bɪˈliːv",
+   "vi": "tin",
+   "ex": "The man believed in Jesus."
+  },
+  {
+   "word": "worship",
+   "pos": "verb",
+   "ipa": "ˈwɜː.ʃɪp",
+   "vi": "thờ phượng",
+   "ex": "He worshipped Jesus."
+  },
+  {
+   "word": "sinner",
+   "pos": "noun",
+   "ipa": "ˈsɪn.ər",
+   "vi": "người có tội",
+   "ex": "They called Jesus a sinner."
+  }
+ ],
+ "grammar": [
+  {
+   "title": "Comparatives và superlatives: so sánh hơn và nhất",
+   "explain": "Tính từ ngắn: thêm -er + than. Ví dụ: bright → brighter than, strong → stronger than, big → bigger than (gấp đôi phụ âm cuối), happy → happier than (y đổi thành i).\n\nTính từ dài (2 âm tiết trở lên, trừ happy/easy): more + tính từ + than. Ví dụ: more beautiful than, more important than.\n\nSuperlative (nhất): the + tính từ-est hoặc the most + tính từ: the happiest day, the most wonderful miracle. Bất quy tắc: good → better → the best; bad → worse → the worst.\n\nLưu ý: luôn có the trước superlative, và than sau comparative khi so sánh hai đối tượng.",
+   "examples": [
+    "Light is brighter than darkness.",
+    "This is the happiest day of my life.",
+    "Jesus is more important than the leaders' rules.",
+    "Seeing is better than blindness."
+   ]
+  }
+ ],
+ "listening": {
+  "audio": "/tai-lieu/ka2/audio/ka2-lesson-04-listening.mp3",
+  "duration_secs": 86,
+  "words": 247,
+  "script": "/tai-lieu/ka2/scripts/ka2-lesson-04-listening-script.txt"
+ },
+ "reading_passage": "One day, Jesus saw a man who was blind from birth. His disciples asked, \"Teacher, who sinned, this man or his parents?\" Jesus answered, \"Nobody sinned. This happened so that God's work can be seen in his life. I am the light of the world.\"\n\nThen Jesus made mud and put it on the man's eyes. \"Go and wash in the pool of Siloam,\" he said. The man went and washed. When he came back, he could see! His neighbours were very surprised. \"Is this the same man?\" they asked. \"He looks different now.\" But the man said, \"I am the man. I was blind, but now I see.\"\n\nThe religious leaders asked him many questions. They were angry because Jesus healed him on the Sabbath. Some leaders said, \"Jesus is a sinner.\" But the man answered bravely, \"I do not know about that. One thing I know: I was blind, and now I see.\" The leaders became angrier and threw him out.\n\nLater, Jesus found the man again. \"Do you believe in the Son of Man?\" Jesus asked. \"Who is he, sir?\" the man said. Jesus answered, \"You have seen him. He is speaking to you now.\" The man said, \"Lord, I believe,\" and he worshipped Jesus. For this man, it was the happiest and most wonderful day of his life. Jesus, the light of the world, is brighter than all darkness.",
+ "reading_comprehension": [
+  {
+   "q": "1. Why was the man blind, according to Jesus?",
+   "a": "Not because of sin; so that God's work could be seen in his life."
+  },
+  {
+   "q": "2. What did Jesus tell the man to do?",
+   "a": "Go and wash in the pool of Siloam."
+  },
+  {
+   "q": "3. Why were the religious leaders angry?",
+   "a": "Because Jesus healed the man on the Sabbath."
+  },
+  {
+   "q": "4. What did the man do when he met Jesus again?",
+   "a": "He said, \"Lord, I believe,\" and worshipped Jesus."
+  }
+ ],
+ "listening_questions": [
+  {
+   "q": "1. How long was the man blind?",
+   "a": "From birth."
+  },
+  {
+   "q": "2. What did Jesus put on the man's eyes?",
+   "a": "Mud."
+  },
+  {
+   "q": "3. Where did the man wash?",
+   "a": "In the pool of Siloam."
+  },
+  {
+   "q": "4. Why were the leaders angry?",
+   "a": "Because Jesus healed him on the Sabbath."
+  },
+  {
+   "q": "5. What did the man say to Jesus at the end?",
+   "a": "\"Lord, I believe,\" and he worshipped Jesus."
+  }
+ ],
+ "exercises": [
+  {
+   "title": "Exercise 1: Pronunciation — Comparative Stress",
+   "instruction": "Đọc to và nhấn đúng: BIGger, HAPpier, STRONger, more beauTIful, the BEST day.",
+   "items": 5
+  },
+  {
+   "title": "Exercise 2: Comparatives",
+   "instruction": "Viết dạng so sánh hơn: bright, strong, happy, big, beautiful, important. Ví dụ: bright → brighter.",
+   "items": 6
+  },
+  {
+   "title": "Exercise 3: Superlatives",
+   "instruction": "Hoàn thành câu với superlative: (1) This is ___ (happy) day. (2) Jesus is ___ (good) teacher. (3) It was ___ (wonderful) miracle.",
+   "items": 6
+  },
+  {
+   "title": "Exercise 4: Vocabulary Matching",
+   "instruction": "Nối mỗi từ với nghĩa đúng: blind, mud, pool, darkness, heal, miracle.",
+   "items": 6
+  },
+  {
+   "title": "Exercise 5: Listening Comprehension",
+   "instruction": "Nghe audio (ka2-lesson-04-listening.mp3) hai lần, rồi trả lời các câu hỏi nghe hiểu.",
+   "items": 5
+  },
+  {
+   "title": "Exercise 6: Translation Lab (Vietnamese to English)",
+   "instruction": "Dịch sang tiếng Anh: (1) Ánh sáng sáng hơn bóng tối. (2) Đây là ngày hạnh phúc nhất. (3) Trước đây tôi mù, nay tôi thấy.",
+   "items": 3
+  }
+ ],
+ "speaking_task": "Làm việc theo cặp. So sánh hai thành phố, hai món ăn và hai mùa bằng comparatives. Sau đó nói về \"the best day of my life\" trong 4-5 câu.",
+ "writing_task": "Viết 60-80 từ: \"Now I See.\" Viết về một điều tốt đẹp Chúa đã làm cho bạn. Dùng ít nhất 3 comparatives và 1 superlative.",
+ "homework": {
+  "written": [
+   "Viết 5 câu so sánh về gia đình hoặc thành phố của bạn.",
+   "Viết 3 câu dùng 3 từ vựng khác nhau của bài (blind, light, darkness, heal, believe, worship).",
+   "Viết dạng comparative và superlative của: good, bad, happy, big, beautiful, easy."
+  ],
+  "listening": "Nghe lại audio. Viết xuống hai câu so sánh mà bạn nghe được.",
+  "memory_verse": "One thing I do know, that though I was blind, now I see. - John 9:25 (ESV)",
+  "memory_verse_vi": ""
+ }
+}

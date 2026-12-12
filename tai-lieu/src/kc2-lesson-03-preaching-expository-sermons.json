@@ -1,0 +1,301 @@
+{
+ "slug": "kc2-lesson-03-preaching-expository-sermons",
+ "level": "C2",
+ "lesson_no": 3,
+ "title": "Bài 3: Giảng Giải Kinh",
+ "title_en": "Preaching Expository Sermons",
+ "subtitle": "Bài 3 — Kingdom English C2: Preaching Expository Sermons — cấu trúc diễn ngôn và dẫn dắt người nghe",
+ "scripture": "Nehemiah 8:1-10; 2 Timothy 4:1-5",
+ "grammar_topic": "Discourse structure: signposting, given-to-new information flow, and fronting for emphasis",
+ "pronunciation": "Pacing, pause and pitch movement in public reading and preaching",
+ "pronunciation_detail": "Rule 1 — one idea per breath group. Long sentences must be broken at clause boundaries, not at random. Mark your manuscript with slashes where you will breathe, and never let speed steal the pauses: a pause is where understanding happens.\n\nRule 2 — pitch resets signal a new movement. When you move from text to explanation, or explanation to application, let your pitch rise slightly and slow down for the signpost sentence: 'So what does this mean for us?' Listeners navigate by ear.\n\nRule 3 — land the landing. The final sentence of a sermon should be slower, lower and quieter than what preceded it, not louder. Practise Nehemiah 8:10: 'Do not be grieved, / for the joy of the LORD / is your strength.'",
+ "objectives": [
+  "Dùng signposting và dòng thông tin given-to-new để dẫn dắt người nghe qua một bài giảng giải kinh.",
+  "Phân tích cấu trúc một bài giảng: đọc, giải nghĩa, áp dụng — theo Nê-hê-mi 8.",
+  "Đọc hiểu bài luận về giảng giải kinh và trả lời 5 câu hỏi đọc hiểu.",
+  "Nghe hội thoại chuẩn bị bài giảng và trả lời 6 câu hỏi nghe."
+ ],
+ "vocabulary": [
+  {
+   "word": "expository",
+   "pos": "adj",
+   "ipa": "ɪkˈspɒz.ɪ.tər.i",
+   "vi": "Giải kinh, phơi bày nghĩa của bản văn",
+   "ex": "Expository preaching lets the text set the agenda."
+  },
+  {
+   "word": "exposition",
+   "pos": "n",
+   "ipa": "ˌek.spəˈzɪʃ.ən",
+   "vi": "Bài giảng giải kinh; sự trình bày",
+   "ex": "His exposition followed the argument of the chapter."
+  },
+  {
+   "word": "text",
+   "pos": "n",
+   "ipa": "tekst",
+   "vi": "Bản văn, đoạn Kinh Thánh được giảng",
+   "ex": "The text, not the preacher's hobby, chooses the theme."
+  },
+  {
+   "word": "context",
+   "pos": "n",
+   "ipa": "ˈkɒn.tekst",
+   "vi": "Ngữ cảnh",
+   "ex": "A text without a context is a pretext."
+  },
+  {
+   "word": "signposting",
+   "pos": "n",
+   "ipa": "ˈsaɪn.pəʊ.stɪŋ",
+   "vi": "Câu dẫn đường, báo hiệu cấu trúc",
+   "ex": "Signposting tells listeners where the sermon is going."
+  },
+  {
+   "word": "transition",
+   "pos": "n",
+   "ipa": "trænˈzɪʃ.ən",
+   "vi": "Câu chuyển ý",
+   "ex": "A clumsy transition loses the congregation for a minute."
+  },
+  {
+   "word": "main point",
+   "pos": "n",
+   "ipa": "meɪn pɔɪnt",
+   "vi": "Ý chính",
+   "ex": "State the main point in one sentence or lose it."
+  },
+  {
+   "word": "application",
+   "pos": "n",
+   "ipa": "ˌæp.lɪˈkeɪ.ʃən",
+   "vi": "Sự áp dụng vào đời sống",
+   "ex": "Application answers the question, 'So what?'"
+  },
+  {
+   "word": "illustration",
+   "pos": "n",
+   "ipa": "ˌɪl.əˈstreɪ.ʃən",
+   "vi": "Ví dụ minh họa",
+   "ex": "An illustration is a window, not the house."
+  },
+  {
+   "word": "congregation",
+   "pos": "n",
+   "ipa": "ˌkɒŋ.ɡrɪˈɡeɪ.ʃən",
+   "vi": "Hội chúng",
+   "ex": "The congregation wept when they understood the Law."
+  },
+  {
+   "word": "pulpit",
+   "pos": "n",
+   "ipa": "ˈpʊl.pɪt",
+   "vi": "Bục giảng",
+   "ex": "Ezra stood on a wooden platform above the people."
+  },
+  {
+   "word": "manuscript",
+   "pos": "n",
+   "ipa": "ˈmæn.jə.skrɪpt",
+   "vi": "Bản thảo bài giảng",
+   "ex": "He preached from a full manuscript, but not like a robot."
+  },
+  {
+   "word": "outline",
+   "pos": "n",
+   "ipa": "ˈaʊt.laɪn",
+   "vi": "Dàn ý",
+   "ex": "A clear outline is a kindness to tired listeners."
+  },
+  {
+   "word": "introduction",
+   "pos": "n",
+   "ipa": "ˌɪn.trəˈdʌk.ʃən",
+   "vi": "Phần mở đầu",
+   "ex": "The introduction should raise the need the text meets."
+  },
+  {
+   "word": "conclusion",
+   "pos": "n",
+   "ipa": "kənˈkluː.ʒən",
+   "vi": "Phần kết luận",
+   "ex": "Land the conclusion; do not circle the airport."
+  },
+  {
+   "word": "exhort",
+   "pos": "v",
+   "ipa": "ɪɡˈzɔːt",
+   "vi": "Khuyên giục, nài khuyên",
+   "ex": "Paul charges Timothy to exhort with complete patience."
+  },
+  {
+   "word": "reprove",
+   "pos": "v",
+   "ipa": "rɪˈpruːv",
+   "vi": "Quở trách, sửa dạy",
+   "ex": "Preaching must sometimes reprove as well as comfort."
+  },
+  {
+   "word": "rebuke",
+   "pos": "v",
+   "ipa": "rɪˈbjuːk",
+   "vi": "Quở mắng, khiển trách",
+   "ex": "Rebuke without love hardens the hearer."
+  },
+  {
+   "word": "in season",
+   "pos": "phr",
+   "ipa": "ɪn ˈsiː.zən",
+   "vi": "Đúng lúc, thuận tiện (và trái mùa)",
+   "ex": "Preach the word in season and out of season."
+  },
+  {
+   "word": "clarity",
+   "pos": "n",
+   "ipa": "ˈklær.ə.ti",
+   "vi": "Sự rõ ràng",
+   "ex": "Clarity is not the enemy of depth."
+  },
+  {
+   "word": "weight",
+   "pos": "n",
+   "ipa": "weɪt",
+   "vi": "Sức nặng, tầm quan trọng",
+   "ex": "Let the text carry its own weight."
+  },
+  {
+   "word": "audience",
+   "pos": "n",
+   "ipa": "ˈɔː.di.əns",
+   "vi": "Người nghe",
+   "ex": "Know your audience without flattering it."
+  },
+  {
+   "word": "rhetoric",
+   "pos": "n",
+   "ipa": "ˈret.ər.ɪk",
+   "vi": "Tu từ, thuật hùng biện",
+   "ex": "Rhetoric should serve the text, not replace it."
+  },
+  {
+   "word": "faithfulness",
+   "pos": "n",
+   "ipa": "ˈfeɪθ.fəl.nəs",
+   "vi": "Sự trung tín",
+   "ex": "Faithfulness is measured by the text, not the applause."
+  }
+ ],
+ "grammar": [
+  {
+   "title": "Discourse structure: signposting, given-to-new flow, and fronting",
+   "explain": "A sermon is heard once, at speaking speed, by people who cannot scroll back. Discourse structure is therefore not decoration; it is mercy. Signposting sentences announce the route: 'The text makes three moves: it exposes, it explains, and it comforts.' Each transition then collects what has been established before opening the next movement: 'If the Law first exposes us, it does not leave us exposed.'\n\nWithin sentences, English prefers given-to-new flow: begin with what the listener already holds, end with the new weight. 'Ezra opened the book' is neutral; 'The book, Ezra opened before all the people' fronts the object and makes the book the topic. Fronting — moving an element to the front of the clause — is the preacher's tool for emphasis without shouting: 'Do not be grieved, for the joy of the LORD is your strength' fronts the command; 'Your strength, the joy of the LORD is' would be unnatural, and knowing why is C2 control.\n\nThe same discipline governs paragraphs. Each movement of the sermon should open with its claim, develop it from the text, and close by handing the listener to the next movement. When hearers can summarise your structure on the way home, the structure has done its work.\n\nTóm tắt tiếng Việt: bài giảng nghe một lần nên cần signposting báo đường, dòng thông tin từ cái đã biết đến cái mới, và fronting để nhấn mạnh mà không cần la lớn.",
+   "examples": [
+    "The text makes three moves: it exposes, it explains, it comforts.",
+    "If the Law first exposes us, it does not leave us exposed.",
+    "This joy, Nehemiah calls the people's strength.",
+    "What the people needed was not less truth, but clearer truth.",
+    "So what does this mean for us, here, this week?",
+    "Not information alone, but understanding, made the people weep."
+   ]
+  }
+ ],
+ "listening": {
+  "audio": "/tai-lieu/kc2/audio/kc2-lesson-03-listening.mp3",
+  "duration_secs": 144,
+  "words": 381,
+  "script": "/tai-lieu/kc2/scripts/kc2-lesson-03-listening-script.txt"
+ },
+ "reading_passage": "When Ezra stood on the wooden platform and opened the book, the people stood up. That small choreography contains a whole theology of preaching. The book was above the people, the reader was its servant, and the congregation's posture announced that something was about to be received, not performed. The Levites then did the unglamorous work that expository preaching has required ever since: they read clearly, and they gave the sense, so that the people understood the reading. Reading without sense-giving leaves hearers admiring a locked door. Sense-giving without reading leaves them with the preacher's opinions in biblical dress. The exposition held the two together, and the result was not boredom but grief, then joy, then a feast.\n\nExpository preaching is often misunderstood as a style — verse by verse, three points, a long introduction about the Greek. In fact it is a submission. The preacher allows the text to set the agenda, to choose the theme, the proportions and the tone. A passage that comforts must not be preached as a warning merely because the preacher arrived in a warning mood; a passage that rebukes must not be softened into encouragement because visitors are present. This submission is what makes exposition both harder and freer than topical preaching. Harder, because the preacher cannot skip the verse that complicates his outline. Freer, because he is released from inventing something to say. The text has already said it; his task is to make it heard.\n\nStructure serves that hearing. Because a sermon is received by ear, at speed, by tired people, its architecture must be audible. Signposting is not a concession to weak listeners; it is respect for how minds actually follow an argument. The preacher who announces his route, collects each movement before opening the next, and lets his sentences flow from the given to the new is not simplifying the truth. He is refusing to make his own cleverness the obstacle between the text and the congregation. Illustrations, likewise, are windows: they let light in, but nobody lives in a window. An illustration that is remembered while the text is forgotten has failed, however warmly it was received.\n\nThe end of exposition is not information but response. Nehemiah's hearers wept, and then were sent away to eat, drink and share, because understanding had reached the affections and the will. Paul charges Timothy to preach the word in season and out of season, to reprove, rebuke and exhort with complete patience and teaching. Patience is the telling word. The expositor trusts the text to do, over years, what manipulation cannot do in a morning. His faithfulness is measured not by applause, nor even by immediate visible results, but by whether the sense of Scripture was given clearly enough that ordinary people could understand, and understanding, obey.",
+ "reading_comprehension": [
+  {
+   "q": "What two activities did the Levites combine, and what happens when either is missing?",
+   "a": "They read clearly and gave the sense. Reading without sense-giving leaves a locked door; sense-giving without reading leaves the preacher's opinions in biblical dress."
+  },
+  {
+   "q": "Why is expository preaching described as a submission rather than a style?",
+   "a": "Because the preacher lets the text set the agenda, theme, proportions and tone, instead of imposing his own mood or outline."
+  },
+  {
+   "q": "Why must a sermon's architecture be audible?",
+   "a": "Because it is heard once, at speaking speed, by tired people who cannot scroll back; signposting respects how minds follow an argument."
+  },
+  {
+   "q": "When has an illustration failed, however warmly received?",
+   "a": "When the illustration is remembered and the text is forgotten — a window is for light, not for living in."
+  },
+  {
+   "q": "By what measure is the expositor's faithfulness judged?",
+   "a": "Not by applause or immediate results, but by whether Scripture's sense was given clearly enough for ordinary people to understand and obey."
+  }
+ ],
+ "listening_questions": [
+  {
+   "q": "What passage is the Friend preparing to preach, and what is her problem?",
+   "a": "Nehemiah 8; she has forty minutes of material but no audible structure, so listeners will get lost."
+  },
+  {
+   "q": "What one-sentence main point does the Narrator help her find?",
+   "a": "God's word, clearly understood, turns grief into joy and strength."
+  },
+  {
+   "q": "What three movements does she decide on?",
+   "a": "The book opened, the sense given, and the people sent to feast and share."
+  },
+  {
+   "q": "What signpost sentence does she practise for the application?",
+   "a": "'So what does this mean for us, here, this week?' — said slowly, with a pitch reset."
+  },
+  {
+   "q": "What does she cut from her manuscript, and why?",
+   "a": "A long illustration about her travels, because it was a window people would live in and forget the text."
+  },
+  {
+   "q": "How does the conversation end?",
+   "a": "She reads her conclusion aloud, slower and lower, and they agree the landing finally lands."
+  }
+ ],
+ "exercises": [
+  {
+   "title": "Exercise 1: Signposting",
+   "instruction": "Write signpost sentences for each transition in the outline provided.",
+   "items": 6
+  },
+  {
+   "title": "Exercise 2: Given-to-New Flow",
+   "instruction": "Reorder each pair of sentences so the second begins with given information and ends with the new weight.",
+   "items": 6
+  },
+  {
+   "title": "Exercise 3: Fronting for Emphasis",
+   "instruction": "Front the underlined element to create emphasis, or explain why fronting would be unnatural.",
+   "items": 6
+  },
+  {
+   "title": "Exercise 4: Vocabulary in Context",
+   "instruction": "Complete the sermon outline with vocabulary from Section 3.",
+   "items": 8
+  },
+  {
+   "title": "Exercise 5: Listening Comprehension",
+   "instruction": "Listen to the audio (kc2-lesson-03-listening.mp3) twice. Then answer the questions.",
+   "items": 6
+  },
+  {
+   "title": "Exercise 6: Translation Lab (Vietnamese to English)",
+   "instruction": "Translate the sermon sentences into English with clear signposting.",
+   "items": 4
+  }
+ ],
+ "speaking_task": "Preaching practice (5 minutes): Deliver the opening and first movement of a sermon on Nehemiah 8:8-10. Announce your route, signpost each transition, and land your final sentence slowly. Use at least 6 vocabulary words from Section 3.",
+ "writing_task": "Write a sermon outline with full signpost sentences (220-260 words) for Nehemiah 8:1-10: main point in one sentence, three movements, one application. Use at least 8 vocabulary words from Section 3.",
+ "homework": {
+  "written": [
+   "A. Listen to or read one sermon this week and write its audible structure: main point, movements, signposts. Note where you got lost, if anywhere.",
+   "B. Write 6 fronted sentences for emphasis, each from a different biblical text.",
+   "C. Draft a 150-word sermon conclusion that lands slowly: no new material, one clear call to respond."
+  ],
+  "listening": "Listen to the audio again. Write down the Friend's one-sentence main point and her three movements, in order.",
+  "memory_verse": "They read from the book, from the Law of God, clearly, and they gave the sense, so that the people understood the reading. — Nehemiah 8:8 (ESV)",
+  "memory_verse_vi": ""
+ }
+}

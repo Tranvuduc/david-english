@@ -1,0 +1,234 @@
+{
+ "slug": "ka2-lesson-05-the-good-samaritan",
+ "level": "A2",
+ "lesson_no": 5,
+ "title": "Bài 5: Người Sa-ma-ri nhân lành",
+ "title_en": "The Good Samaritan",
+ "subtitle": "Bài 5 — Kingdom English A2: The Good Samaritan — Luke 10:25-37 · Ngữ pháp: Should / shouldn't for advice; must and have to (intro)",
+ "scripture": "Luke 10:25-37",
+ "grammar_topic": "Should / shouldn't for advice; must and have to (intro)",
+ "pronunciation": "Weak should /ʃəd/ and shouldn't /ˈʃʊd.ənt/ in natural speech",
+ "pronunciation_detail": "Trong lời nói tự nhiên, should thường đọc nhẹ là /ʃəd/: You should HELP him. Trọng âm nằm ở động từ chính, không nằm ở should. Shouldn't đọc là /ˈʃʊd.ənt/, âm cuối rất nhẹ.\n\nLuyện đọc: We should love our neighbours. You shouldn't walk past. He should stop and help. Đọc mỗi câu hai lần: một lần chậm, một lần tự nhiên với should đọc nhẹ.",
+ "objectives": [
+  "Đưa lời khuyên bằng should/shouldn't và nói bổn phận bằng must/have to.",
+  "Đọc nhẹ should trong câu một cách tự nhiên.",
+  "Đọc và hiểu dụ ngôn Người Sa-ma-ri nhân lành."
+ ],
+ "vocabulary": [
+  {
+   "word": "neighbour",
+   "pos": "noun",
+   "ipa": "ˈneɪ.bər",
+   "vi": "người lân cận, hàng xóm",
+   "ex": "Love your neighbour as yourself."
+  },
+  {
+   "word": "road",
+   "pos": "noun",
+   "ipa": "rəʊd",
+   "vi": "con đường",
+   "ex": "A man travelled on the road to Jericho."
+  },
+  {
+   "word": "robber",
+   "pos": "noun",
+   "ipa": "ˈrɒb.ər",
+   "vi": "kẻ cướp",
+   "ex": "Robbers attacked the man."
+  },
+  {
+   "word": "attack",
+   "pos": "verb",
+   "ipa": "əˈtæk",
+   "vi": "tấn công",
+   "ex": "They attacked him and took his money."
+  },
+  {
+   "word": "wound",
+   "pos": "noun",
+   "ipa": "wuːnd",
+   "vi": "vết thương",
+   "ex": "His wounds were very bad."
+  },
+  {
+   "word": "half-dead",
+   "pos": "adj",
+   "ipa": "ˌhɑːf ˈded",
+   "vi": "nửa sống nửa chết",
+   "ex": "They left him half-dead."
+  },
+  {
+   "word": "priest",
+   "pos": "noun",
+   "ipa": "priːst",
+   "vi": "thầy tế lễ",
+   "ex": "A priest saw him but walked past."
+  },
+  {
+   "word": "walk past",
+   "pos": "phrasal verb",
+   "ipa": "wɔːk pɑːst",
+   "vi": "đi ngang qua (không dừng lại)",
+   "ex": "The priest walked past on the other side."
+  },
+  {
+   "word": "compassion",
+   "pos": "noun",
+   "ipa": "kəmˈpæʃ.ən",
+   "vi": "lòng thương xót",
+   "ex": "The Samaritan had compassion on him."
+  },
+  {
+   "word": "oil",
+   "pos": "noun",
+   "ipa": "ɔɪl",
+   "vi": "dầu",
+   "ex": "He put oil and wine on the wounds."
+  },
+  {
+   "word": "donkey",
+   "pos": "noun",
+   "ipa": "ˈdɒŋ.ki",
+   "vi": "con lừa",
+   "ex": "He put the man on his donkey."
+  },
+  {
+   "word": "inn",
+   "pos": "noun",
+   "ipa": "ɪn",
+   "vi": "quán trọ",
+   "ex": "He took him to an inn."
+  },
+  {
+   "word": "innkeeper",
+   "pos": "noun",
+   "ipa": "ˈɪnˌkiː.pər",
+   "vi": "chủ quán trọ",
+   "ex": "He paid the innkeeper two coins."
+  },
+  {
+   "word": "pay",
+   "pos": "verb",
+   "ipa": "peɪ",
+   "vi": "trả tiền (paid)",
+   "ex": "I will pay you when I return."
+  },
+  {
+   "word": "mercy",
+   "pos": "noun",
+   "ipa": "ˈmɜː.si",
+   "vi": "lòng thương xót, nhân từ",
+   "ex": "Show mercy to people in need."
+  },
+  {
+   "word": "in need",
+   "pos": "phrase",
+   "ipa": "ɪn niːd",
+   "vi": "đang cần giúp đỡ",
+   "ex": "Help people in need."
+  }
+ ],
+ "grammar": [
+  {
+   "title": "Should: lời khuyên; must/have to: bổn phận",
+   "explain": "Should + động từ nguyên mẫu dùng để khuyên: You should help people in need. Phủ định: shouldn't: We shouldn't walk past. Câu hỏi: Should I stop?\n\nMust + động từ nguyên mẫu mạnh hơn, là bổn phận do người nói cảm nhận: I must help him now. Have to diễn tả bổn phận từ bên ngoài (luật lệ, hoàn cảnh): He has to go to hospital.\n\nLưu ý: sau should/must/have to, động từ luôn ở dạng nguyên mẫu, không thêm -s hay -ed: She should stop (không nói should stops).\n\nMustn't = cấm (không được làm), khác với don't have to = không cần phải làm.",
+   "examples": [
+    "We should love our neighbours.",
+    "You shouldn't walk past a person in need.",
+    "I must stop and help him.",
+    "He has to rest at the inn."
+   ]
+  }
+ ],
+ "listening": {
+  "audio": "/tai-lieu/ka2/audio/ka2-lesson-05-listening.mp3",
+  "duration_secs": 84,
+  "words": 240,
+  "script": "/tai-lieu/ka2/scripts/ka2-lesson-05-listening-script.txt"
+ },
+ "reading_passage": "One day, a teacher of the law asked Jesus, \"Teacher, what must I do to have eternal life?\" Jesus answered with a question: \"What does the law say?\" The man replied, \"Love the Lord your God with all your heart, and love your neighbour as yourself.\" \"You are right,\" Jesus said. \"Do this and you will live.\" But the man wanted to justify himself, so he asked, \"And who is my neighbour?\"\n\nJesus told a story. A man travelled on the road from Jerusalem to Jericho. Robbers attacked him, took his money and clothes, and left him half-dead. A priest came down the road. He saw the man, but he walked past on the other side. A Levite also came, looked, and walked past.\n\nThen a Samaritan came. Jews and Samaritans did not like each other. But when the Samaritan saw the man, he had compassion. He put oil and wine on the wounds and bandaged them. He put the man on his donkey and took him to an inn. The next day, he gave the innkeeper two coins and said, \"Take care of him. I will pay you more when I return.\"\n\nJesus asked, \"Which of these three was a neighbour to the man?\" The teacher answered, \"The one who showed mercy.\" Jesus said, \"Go and do the same.\" Our neighbour is anyone in need, and we should stop, help, and show mercy, even when it costs us time and money.",
+ "reading_comprehension": [
+  {
+   "q": "1. What question did the teacher ask Jesus?",
+   "a": "\"What must I do to have eternal life?\" and later \"Who is my neighbour?\""
+  },
+  {
+   "q": "2. What did the priest and the Levite do?",
+   "a": "They saw the man but walked past on the other side."
+  },
+  {
+   "q": "3. How did the Samaritan help the man?",
+   "a": "He bandaged his wounds with oil and wine, took him to an inn, and paid the innkeeper."
+  },
+  {
+   "q": "4. What did Jesus tell the teacher at the end?",
+   "a": "\"Go and do the same\" — show mercy like the Samaritan."
+  }
+ ],
+ "listening_questions": [
+  {
+   "q": "1. What did the robbers do to the man?",
+   "a": "They attacked him, took his money and clothes, and left him half-dead."
+  },
+  {
+   "q": "2. Who walked past the man?",
+   "a": "A priest and a Levite."
+  },
+  {
+   "q": "3. What did the Samaritan put on the wounds?",
+   "a": "Oil and wine."
+  },
+  {
+   "q": "4. Where did the Samaritan take the man?",
+   "a": "To an inn, on his donkey."
+  },
+  {
+   "q": "5. Who was a neighbour to the man, according to Jesus' question?",
+   "a": "The one who showed mercy — the Samaritan."
+  }
+ ],
+ "exercises": [
+  {
+   "title": "Exercise 1: Pronunciation — Weak Should",
+   "instruction": "Đọc to với should đọc nhẹ /ʃəd/: We should HELP. You shouldn't WALK past. He should STOP.",
+   "items": 3
+  },
+  {
+   "title": "Exercise 2: Should / Shouldn't",
+   "instruction": "Hoàn thành câu khuyên: (1) You are sick. You ___ rest. (2) We ___ ignore people in need. (3) He ___ pray every day.",
+   "items": 6
+  },
+  {
+   "title": "Exercise 3: Must, Have to, Should",
+   "instruction": "Chọn từ đúng: (1) It is the law. You ___ stop. (2) I feel ill. I ___ see a doctor. (3) You look tired. You ___ sleep early.",
+   "items": 6
+  },
+  {
+   "title": "Exercise 4: Vocabulary Matching",
+   "instruction": "Nối mỗi từ với nghĩa đúng: robber, wound, priest, compassion, inn, mercy.",
+   "items": 6
+  },
+  {
+   "title": "Exercise 5: Listening Comprehension",
+   "instruction": "Nghe audio (ka2-lesson-05-listening.mp3) hai lần, rồi trả lời các câu hỏi nghe hiểu.",
+   "items": 5
+  },
+  {
+   "title": "Exercise 6: Translation Lab (Vietnamese to English)",
+   "instruction": "Dịch sang tiếng Anh: (1) Chúng ta nên yêu người lân cận. (2) Bạn không nên đi ngang qua. (3) Tôi phải giúp anh ấy.",
+   "items": 3
+  }
+ ],
+ "speaking_task": "Làm việc theo cặp. Đưa lời khuyên cho các tình huống: một người bạn bị bệnh, một người hàng xóm già sống một mình, một bạn học buồn. Dùng should/shouldn't ít nhất 5 lần.",
+ "writing_task": "Viết 60-80 từ: \"A Good Neighbour.\" Viết về một người đã giúp bạn hoặc một lần bạn giúp người khác. Dùng should ít nhất 2 lần và 3 từ vựng của bài.",
+ "homework": {
+  "written": [
+   "Viết 5 câu khuyên bằng should/shouldn't cho một người bạn mới học tiếng Anh.",
+   "Viết 3 câu dùng 3 từ vựng khác nhau của bài (neighbour, compassion, mercy, wound, inn, in need).",
+   "Viết 3 câu với must, have to và mustn't về luật giao thông hoặc nội quy trường học."
+  ],
+  "listening": "Nghe lại audio. Viết xuống hai câu có should hoặc shouldn't mà bạn nghe được.",
+  "memory_verse": "You shall love the Lord your God with all your heart and with all your soul and with all your strength and with all your mind, and your neighbor as yourself. - Luke 10:27 (ESV)",
+  "memory_verse_vi": ""
+ }
+}
