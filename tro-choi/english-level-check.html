@@ -112,6 +112,8 @@ a:hover{color:var(--navy-dark);text-decoration:underline}
 </style>
 <div id="dhero-wrap" style="max-width:680px;margin-inline:auto"><figure class="dhero"><img src="/assets/games/english-level-check-banner.jpg" loading="lazy" decoding="async" alt="A staircase rising to a sunrise from an open book" width="1400" height="800" decoding="async"></figure></div>
 <main id="app"></main>
+<div id="placement-funnel" class="wrap" hidden></div>
+<script src="/assets/placement-funnel.js" defer></script>
 
 <script>
 /* =====================================================================
@@ -717,6 +719,8 @@ function showResult(){
   document.getElementById("re").onclick=function(){window.scrollTo(0,0);intro(T.id)};
   document.getElementById("sw").onclick=function(){window.scrollTo(0,0);pickTrack()};
   if(!pending&&st.log.length){saveRes(T.id,{label:T.resultPrefix+" "+d.big,date:new Date().toLocaleDateString()})}
+  var pf=document.getElementById("placement-funnel");if(pf){pf.hidden=false}
+  if(window.DEPlacementFunnel){window.DEPlacementFunnel.render()}
 }
 function finish(){
   if(st.done)return;st.done=true;clearInterval(st.tid);stopSpeech();

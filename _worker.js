@@ -486,6 +486,12 @@ const AI_SITE_SECTIONS = [
     "status": "available"
   },
   {
+    "name": "Luyện nói shadowing",
+    "url": "/ky-nang/luyen-noi.html",
+    "status": "available",
+    "note": "12 bài shadowing A2-C1: nghe giọng mẫu, ghi âm giọng của bạn ngay trên trình duyệt, nghe so sánh A/B; bản ghi không tải lên máy chủ, không chấm điểm AI"
+  },
+  {
     "name": "Luyện thi (IELTS, TOEIC, PTE, TOEFL, VSTEP)",
     "url": "/luyen-thi/",
     "status": "available"

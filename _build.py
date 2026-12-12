@@ -315,7 +315,7 @@ COOKIE_BANNER = """<div id="cookie-banner" class="cookie-banner" role="dialog" a
 COOKIE_SCRIPT = '<script src="/assets/cookie-consent.js"></script>'  # Phase 1: JS dùng chung (GA4 id nằm trong file)
 
 
-def page(path, title, h1, body_html, active="/", desc=None, eyebrow=None, hero=None, noindex=False, updated=None, slim_footer=False):
+def page(path, title, h1, body_html, active="/", desc=None, eyebrow=None, hero=None, noindex=False, updated=None, slim_footer=False, extra_scripts=()):
     d = desc or derive_desc(body_html)
     desc_esc = htmlmod.escape(d, quote=True)
     title_esc = htmlmod.escape(title, quote=True)
@@ -373,6 +373,8 @@ def page(path, title, h1, body_html, active="/", desc=None, eyebrow=None, hero=N
             )
         else:
             head_html = f"<h1>{h1}</h1>{lead_html}"
+    extra_scripts_html = "".join(
+        f'<script src="{src}" defer></script>\n' for src in extra_scripts)
     html = f"""<!DOCTYPE html>
 <html lang="vi">
 <head>
@@ -429,7 +431,7 @@ def page(path, title, h1, body_html, active="/", desc=None, eyebrow=None, hero=N
 <script src="{CHAT_JS}" defer></script>
 <script src="{PROGRESS_JS}" defer></script>
 <script src="{RETENTION_JS}" defer></script>
-{COOKIE_BANNER}
+{extra_scripts_html}{COOKIE_BANNER}
 {cookie_script}
 </body>
 </html>
@@ -482,8 +484,8 @@ def soon(title, lines, extra="", parent=None, prev=None, next=None, ai_question=
 PAGES = []
 
 
-def add(path, title, h1, body, active="/", desc=None, eyebrow=None, hero=None, noindex=False, updated=None, slim_footer=False):
-    PAGES.append((path, title, h1, body, active, desc, eyebrow, hero, noindex, updated, slim_footer))
+def add(path, title, h1, body, active="/", desc=None, eyebrow=None, hero=None, noindex=False, updated=None, slim_footer=False, extra_scripts=()):
+    PAGES.append((path, title, h1, body, active, desc, eyebrow, hero, noindex, updated, slim_footer, extra_scripts))
 
 
 # ---------------- Trang chủ ----------------
@@ -563,7 +565,8 @@ add("/bai-xep-lop.html", "Bài xếp lớp", "Bài xếp lớp",
 <li><strong>C2:</strong> 8 bài thành thạo + bài kiểm tra cuối cấp để nhận chứng chỉ hoàn thành — xem <a href="/trinh-do/c2.html">trình độ C2</a>.</li>
 </ul>
 <p><a href="/lo-trinh.html">Xem lộ trình học theo trình độ →</a></p>
-</section>""", active="/", eyebrow="Bài xếp lớp", desc="Bài xếp lớp tiếng Anh miễn phí: kiểm tra tự thích ứng khoảng 15 phút, ước lượng trình độ A1–C2 và gợi ý lộ trình học phù hợp.")
+<div id="placement-funnel"></div>
+</section>""", active="/", eyebrow="Bài xếp lớp", extra_scripts=("/assets/placement-funnel.js",), desc="Bài xếp lớp tiếng Anh miễn phí: kiểm tra tự thích ứng khoảng 15 phút, ước lượng trình độ A1–C2 và gợi ý lộ trình học phù hợp.")
 
 
 # (Trước đây có ETA "sắp bổ sung" kèm ngày cho các trang hướng dẫn — đã bỏ
@@ -2037,6 +2040,8 @@ add("/ky-nang/index.html", "Theo kỹ năng", "Luyện từng kỹ năng",
 <div class="cards">
 """ + "".join(
         f'<article class="card card-skill">{card_icon(SKILL_ICONS[slug])}<h2><a href="/ky-nang/{slug}.html">{name}</a></h2><p>{desc}</p></article>'
+        + (f'<article class="card card-skill">{card_icon("mic")}<h2><a href="/ky-nang/luyen-noi.html">Luyện nói shadowing</a></h2><p>Nghe giọng mẫu A2–C1, ghi âm giọng của bạn và nghe so sánh A/B — ngay trên trình duyệt, không tải bản ghi lên máy chủ.</p></article>'
+           if slug == "noi" else "")
         for slug, name, desc in SKILLS
     ) + """
 </div>
@@ -2124,7 +2129,7 @@ Tom: Three days. I wish we could have stayed longer, but I had to come back for 
 <p><strong>1. Nói theo cụm, không nói theo từ.</strong> Học và dùng các cụm mở đầu: <em>In my opinion…</em> (ý kiến), <em>First of all… / On top of that…</em> (liệt kê), <em>To be honest…</em> (thú nhận), <em>What I mean is…</em> (giải thích lại), <em>Let me put it this way…</em> (diễn đạt lại). Mỗi cụm là một "viên gạch" — có sẵn gạch thì xây câu nhanh.</p>
 <p><strong>2. Kỹ thuật 4-3-2.</strong> Chọn một chủ đề, nói về nó trong 4 phút. Nói lại chủ đề đó trong 3 phút. Nói lại lần nữa trong 2 phút. Mỗi lần rút ngắn, bạn buộc phải nói gọn và trôi chảy hơn — đây là kỹ thuật luyện trôi chảy nổi tiếng, chỉ cần một chủ đề và một chiếc đồng hồ.</p>
 <p><strong>3. Ghi âm và nghe lại.</strong> Nói 1–2 phút về một chủ đề, ghi âm lại, nghe lại và tự chấm: chỗ nào ngập ngừng? Chỗ nào sai thì? Chỗ nào phát âm chưa rõ? Sửa một lỗi mỗi lần, không sửa tất cả cùng lúc.</p>
-<p><strong>4. Shadowing.</strong> Nghe một câu tiếng Anh rồi lặp lại ngay với cùng ngữ điệu và tốc độ. Bắt đầu với câu ngắn, tốc độ chậm; tăng dần. Shadowing luyện cả phát âm, ngữ điệu và phản xạ cùng lúc — xem thêm ở <a href="/ky-nang/nghe.html">hướng dẫn luyện nghe</a>.</p>
+<p><strong>4. Shadowing.</strong> Nghe một câu tiếng Anh rồi lặp lại ngay với cùng ngữ điệu và tốc độ. Bắt đầu với câu ngắn, tốc độ chậm; tăng dần. Shadowing luyện cả phát âm, ngữ điệu và phản xạ cùng lúc — xem thêm ở <a href="/ky-nang/nghe.html">hướng dẫn luyện nghe</a>. Luyện ngay với audio mẫu và ghi âm so sánh tại <a href="/ky-nang/luyen-noi.html">trang luyện nói shadowing</a>.</p>
 <p><strong>5. Phát âm: trọng âm quan trọng hơn từng âm.</strong> Người Việt thường phát âm từng âm khá tốt nhưng sai trọng âm từ và trọng âm câu. Nhớ: <em>PHOtograph</em> nhưng <em>phoTOgraphy</em>; trong câu, từ mang thông tin chính được nhấn mạnh (<em>I bought a RED car</em> — nhấn RED vì màu xe là thông tin mới). Nói đúng trọng âm thì người nghe hiểu bạn ngay cả khi vài âm chưa chuẩn.</p>
 <h2>Ví dụ: trả lời câu hỏi giới thiệu bản thân</h2>
 <p>Câu hỏi: <em>"Tell me about yourself."</em> — câu hỏi mở đầu của hầu hết buổi phỏng vấn và phần thi nói. Đừng trả lời bằng danh sách (<em>I am 25. I live in Hanoi. I like music.</em>). Hãy trả lời bằng một câu chuyện ngắn có cấu trúc: hiện tại → quá khứ → tương lai.</p>
@@ -2238,6 +2243,35 @@ for i, (slug, name, desc) in enumerate(SKILLS):
             prev, next_, ("Tất cả kỹ năng", "/ky-nang/"),
             f"Làm sao để luyện {name.lower()} tiếng Anh hiệu quả?"),
         active="/", eyebrow="Theo kỹ năng", desc=desc)
+
+# ---------------- Luyện nói shadowing (Phase 2 stage 4) ----------------
+# Ghi âm + so sánh A/B ngay trên trình duyệt (assets/shadowing.js):
+# bản ghi không rời khỏi thiết bị, không chấm điểm AI.
+add("/ky-nang/luyen-noi.html", "Luyện nói shadowing", "Luyện nói shadowing",
+    """
+<p class="lead">Nghe giọng mẫu, nói theo đúng ngữ điệu, ghi âm giọng của bạn rồi nghe so sánh A/B. Mười hai bài từ A2 đến C1, dùng audio của chính các bài học trên trang.</p>
+<p><span class="chip chip-ai">AI, chưa duyệt</span> Bài học do AI soạn thảo, chưa được giáo viên duyệt — hãy đối chiếu với sách và giáo viên của bạn.</p>
+<style>
+#shadowing-app audio{width:100%;max-width:560px}
+#shadowing-app select{font:inherit;padding:8px;border-radius:8px;border:1px solid #b9d2cb;max-width:100%}
+#shadowing-app .de-shadow-filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px}
+#shadowing-app .de-shadow-timer{font-variant-numeric:tabular-nums;font-weight:700;margin-left:8px}
+</style>
+<section class="section">
+<div class="section-head"><h2>Shadowing là gì?</h2></div>
+<p>Shadowing là nghe một câu tiếng Anh rồi lặp lại ngay với cùng ngữ điệu và tốc độ, như cái bóng đi theo giọng mẫu. Cách này luyện cùng lúc phát âm, trọng âm, ngữ điệu và phản xạ — những thứ đọc thầm không luyện được. Bắt đầu với bài A2 ngắn khoảng 20 giây; bài B1/C1 dài khoảng 2 phút thì luyện từng đoạn 3–4 câu: nghe một câu, tạm dừng, nói theo, ghi âm đoạn đó rồi nghe so sánh.</p>
+<p><strong>Nói thật về công cụ này:</strong> trang không chấm điểm phát âm bằng AI. Bản ghi âm chỉ nằm trên thiết bị của bạn, không tải lên máy chủ; đóng trang là mất. Muốn giáo viên nghe và sửa thật, hãy tải bản ghi về và gửi David qua Zalo.</p>
+</section><section class="section section-alt">
+<div class="section-head"><h2>Luyện ngay</h2></div>
+<div id="shadowing-app"></div>
+<noscript><p>Trang luyện nói cần JavaScript để phát audio mẫu và ghi âm. Bạn vẫn nghe được audio trong từng bài học ở <a href="/lo-trinh.html">lộ trình học</a>.</p></noscript>
+</section><section class="section">
+<div class="section-head"><h2>Học tiếp ở đâu?</h2></div>
+<p>Đọc thêm <a href="/ky-nang/noi.html">hướng dẫn luyện nói</a> (kỹ thuật 4-3-2, cụm từ sẵn, lỗi thường gặp) và <a href="/ky-nang/nghe.html">hướng dẫn luyện nghe</a>. Chưa biết trình độ của mình? Làm <a href="/bai-xep-lop.html">bài xếp lớp</a> trước để chọn bài shadowing đúng cấp.</p>
+</section><p><a href="/ky-nang/noi.html">← Nói</a> · <a href="/ky-nang/">← Tất cả kỹ năng</a> · <a href="/">← Về trang chủ</a></p>
+""", active="/", eyebrow="Kỹ năng",
+    desc="Luyện nói shadowing: nghe giọng mẫu A2–C1, ghi âm giọng của bạn ngay trên trình duyệt và nghe so sánh A/B. Không chấm điểm AI, bản ghi không rời khỏi thiết bị.",
+    extra_scripts=("/assets/shadowing.js",))
 
 # ---------------- Luyện thi ----------------
 # Hướng dẫn sử dụng sách đã có sẵn cho IELTS và TOEIC — gắn vào trang luyện thi.
@@ -3414,9 +3448,14 @@ add("/quyen-rieng-tu.html", "Quyền riêng tư", "Quyền riêng tư",
 <p>Hồ sơ chứng chỉ được lưu không thời hạn (để mã còn xác minh được lâu dài). Nếu bạn muốn xóa hồ sơ chứng chỉ của mình, hãy viết thư tới <a href="mailto:david.english.min@gmail.com">david.english.min@gmail.com</a> kèm mã chứng chỉ — xóa xong mã sẽ không còn xác minh được nữa. Tính năng gửi chứng chỉ qua email hiện chưa kích hoạt; khi kích hoạt, email sẽ được gửi qua nhà cung cấp SendGrid và mục này sẽ được cập nhật trước.</p>
 </section>
 <section class="section section-alt">
+<div class="section-head"><h2>Luyện nói shadowing và mục tiêu học: chỉ lưu trên thiết bị của bạn</h2></div>
+<p>Trang luyện nói shadowing (/ky-nang/luyen-noi.html) dùng micro của bạn để ghi âm giọng nói ngay trong trình duyệt, chỉ khi bạn bấm nút ghi âm và cho phép trình duyệt dùng micro. Bản ghi âm chỉ nằm trong bộ nhớ của trang trên thiết bị của bạn: không được tải lên máy chủ của chúng tôi, không gửi cho nhà cung cấp AI nào, và sẽ mất khi bạn đóng trang. Trang không chấm điểm phát âm. Nếu bạn tự tải bản ghi về và gửi cho David qua Zalo, việc gửi đó diễn ra trong ứng dụng Zalo và tuân theo chính sách của Zalo.</p>
+<p>Mục tiêu học bạn chọn sau bài xếp lớp (ví dụ giao tiếp, luyện thi hay công việc) được lưu trong trình duyệt của bạn (localStorage, khóa “de-goal-v1”), cùng với kết quả bài xếp lớp gần nhất, để trang gợi ý cấp độ và bài học đầu tiên phù hợp. Dữ liệu này không gửi về máy chủ; xóa dữ liệu trình duyệt là xóa luôn.</p>
+</section>
+<section class="section">
 <div class="section-head"><h2>Rút lại sự đồng ý và xóa dữ liệu</h2></div>
 <p>Bạn có thể rút lại sự đồng ý bất cứ lúc nào: bấm liên kết “Cài đặt cookie” ở chân trang, rồi bấm “Từ chối”. Thao tác này xóa cookie Google Analytics khỏi trình duyệt của bạn và dừng mọi thu thập tiếp theo ngay lập tức. Dữ liệu đã gửi trước đó được ẩn danh và tự xóa sau tối đa 14 tháng.</p>
-<p>Ngoài GA4 và hồ sơ chứng chỉ nêu ở mục dưới, tiến độ bài học (bài nào bạn đã đánh dấu học xong), chuỗi ngày học, sổ tay lỗi sai (câu trả lời sai để ôn lại), từ vựng đã biết/chưa biết, tiến độ trò chơi và bài kiểm tra được lưu trong trình duyệt của bạn (localStorage), không gửi về máy chủ của chúng tôi. Xóa dữ liệu trình duyệt là xóa luôn các dữ liệu này.</p>
+<p>Ngoài GA4 và hồ sơ chứng chỉ nêu ở mục dưới, tiến độ bài học (bài nào bạn đã đánh dấu học xong), chuỗi ngày học, sổ tay lỗi sai (câu trả lời sai để ôn lại), từ vựng đã biết/chưa biết, mục tiêu học, tiến độ trò chơi và bài kiểm tra được lưu trong trình duyệt của bạn (localStorage), không gửi về máy chủ của chúng tôi. Xóa dữ liệu trình duyệt là xóa luôn các dữ liệu này.</p>
 </section>
 <section class="section section-alt">
 <div class="section-head"><h2>Yêu cầu xóa dữ liệu</h2></div>
@@ -3427,10 +3466,10 @@ add("/quyen-rieng-tu.html", "Quyền riêng tư", "Quyền riêng tư",
     desc="Chính sách quyền riêng tư của David English: Google Analytics thu thập gì, dữ liệu gửi cho nhà cung cấp AI (Groq, Google Gemini) gồm những gì, lưu bao lâu, và cách rút lại sự đồng ý.")
 
 if __name__ == "__main__":
-    for path, title, h1, body, active, desc, eyebrow, hero, noindex, updated, slim_footer in PAGES:
+    for path, title, h1, body, active, desc, eyebrow, hero, noindex, updated, slim_footer, extra_scripts in PAGES:
         if path.startswith(("/luyen-thi/", "/sach/")) or path in ("/tro-choi/index.html", "/bai-xep-lop.html"):
             body = body + TRIAL_CTA
-        full = page(path, title, h1, body, active, desc, eyebrow, hero, noindex, updated, slim_footer)
+        full = page(path, title, h1, body, active, desc, eyebrow, hero, noindex, updated, slim_footer, extra_scripts)
         print("wrote", path, os.path.getsize(full), "B")
     print("total pages:", len(PAGES))
     # Sitemap: chỉ các trang được index (không noindex), trang chủ trước.
@@ -3470,6 +3509,7 @@ if __name__ == "__main__":
         {"name": "Lộ trình học (bắt đầu ở đây)", "url": "/lo-trinh.html", "status": "available", "note": "trang bắt đầu duy nhất: kiểm tra trình độ, bắt đầu đúng cấp, thứ tự học A1-C2 và theo dõi tiến độ"},
         {"name": "Học với David (học 1 kèm 1)", "url": "/hoc-voi-david.html", "status": "available", "note": "lớp học 1 kèm 1 với David; học phí và lịch học trao đổi sau khi đánh giá trình độ"},
         {"name": "Theo kỹ năng (Nghe, Nói, Đọc, Viết)", "url": "/ky-nang/", "status": "available"},
+        {"name": "Luyện nói shadowing", "url": "/ky-nang/luyen-noi.html", "status": "available", "note": "12 bài shadowing A2-C1: nghe giọng mẫu, ghi âm giọng của bạn ngay trên trình duyệt, nghe so sánh A/B; bản ghi không tải lên máy chủ, không chấm điểm AI"},
         {"name": "Luyện thi (IELTS, TOEIC, PTE, TOEFL, VSTEP)", "url": "/luyen-thi/", "status": "available"},
         {"name": "Đề luyện tập TOEIC/IELTS/PTE", "url": "/luyen-thi/", "status": "available", "note": "24 đề luyện tập tự biên soạn, 8 đề mỗi kỳ thi (TOEIC 20 câu/đề mục tiêu khoảng 450-750, IELTS Reading 15 câu/đề band 5.5-7.0, PTE 15 câu/đề mục tiêu khoảng 50-70) tại /luyen-thi/toeic/de-01.html tới de-08.html và tương tự cho ielts/pte; chấm điểm thô + giải thích trên trang, không phải đề thi thật, không quy đổi ra điểm thi chính thức"},
         {"name": "Trẻ em", "url": "/tre-em.html", "status": "available"},
