@@ -1,0 +1,195 @@
+{
+  "track": "pte",
+  "set": 2,
+  "title": "PTE Practice Set 2 — Sức khỏe",
+  "subtitle": "Bài luyện tập tự biên soạn, không phải đề thi thật. Mục tiêu khoảng 55 điểm PTE.",
+  "minutes": 20,
+  "sections": [
+    {
+      "name": "Reading — Fill in the Blanks",
+      "instructions": "Đọc đoạn văn và chọn từ/cụm từ đúng nhất cho mỗi chỗ trống (1)–(5).",
+      "passage": "Regular exercise is one of the simplest ways to protect your health. Adults should aim for at least thirty minutes of moderate activity on most days of the week. Walking, cycling, and swimming are all (1) ______ choices because they are gentle on the joints. Exercise strengthens the heart, improves mood, and helps people (2) ______ a healthy weight. It can also reduce the risk of diseases such as diabetes and high blood pressure. People who have not exercised for a long time should start (3) ______ and increase intensity gradually. Choosing an activity you enjoy makes it more likely that you will (4) ______ with it over the long term. Even small changes, such as taking the stairs instead of the lift, can make a real (5) ______.",
+      "questions": [
+        {
+          "q": "PTE Practice Set 2 — Sức khỏe — blank (1): choose the best word or phrase.",
+          "options": [
+            "excellently",
+            "excellence",
+            "excellent",
+            "excel"
+          ],
+          "answer": 2,
+          "explain": "Trước danh từ 'choices' cần tính từ 'excellent'."
+        },
+        {
+          "q": "PTE Practice Set 2 — Sức khỏe — blank (2): choose the best word or phrase.",
+          "options": [
+            "maintaining",
+            "maintain",
+            "maintains",
+            "maintained"
+          ],
+          "answer": 1,
+          "explain": "Sau 'helps people' dùng động từ nguyên mẫu 'maintain'."
+        },
+        {
+          "q": "PTE Practice Set 2 — Sức khỏe — blank (3): choose the best word or phrase.",
+          "options": [
+            "slow",
+            "slowly",
+            "slowness",
+            "slower than"
+          ],
+          "answer": 1,
+          "explain": "Bổ nghĩa cho 'start' cần trạng từ 'slowly'."
+        },
+        {
+          "q": "PTE Practice Set 2 — Sức khỏe — blank (4): choose the best word or phrase.",
+          "options": [
+            "sticking",
+            "sticks",
+            "stick",
+            "stuck"
+          ],
+          "answer": 2,
+          "explain": "Cụm 'stick with something' nghĩa là kiên trì với việc gì; sau 'will' dùng nguyên mẫu."
+        },
+        {
+          "q": "PTE Practice Set 2 — Sức khỏe — blank (5): choose the best word or phrase.",
+          "options": [
+            "different",
+            "differently",
+            "differ",
+            "difference"
+          ],
+          "answer": 3,
+          "explain": "Cụm 'make a difference' nghĩa là tạo khác biệt."
+        }
+      ]
+    },
+    {
+      "name": "Reading — Re-order Paragraphs (dạng trắc nghiệm rút gọn)",
+      "instructions": "Mỗi câu có 4 câu văn đánh số 1–4 bị xáo trộn. Chọn thứ tự đúng để tạo thành đoạn văn hợp lý. Đây là dạng rút gọn để luyện tập, không phải định dạng kéo-thả của bài thi thật.",
+      "passage": null,
+      "questions": [
+        {
+          "q": "Choose the correct order: (1) He started walking to work instead of taking the bus. (2) Within a few months, he felt fitter and slept better. (3) Mr. Hung wanted to improve his health. (4) He also reduced sugary drinks.",
+          "options": [
+            "3-1-4-2",
+            "3-4-1-2",
+            "1-3-4-2",
+            "3-1-2-4"
+          ],
+          "answer": 0,
+          "explain": "Mục tiêu cải thiện sức khỏe, đi bộ đi làm, giảm đồ uống có đường, rồi kết quả khỏe và ngủ tốt hơn."
+        },
+        {
+          "q": "Choose the correct order: (1) Wash your hands with soap for twenty seconds. (2) This simple habit prevents many illnesses. (3) Germs spread easily through touch. (4) Especially before eating and after coughing.",
+          "options": [
+            "1-3-4-2",
+            "3-4-1-2",
+            "3-1-4-2",
+            "3-1-2-4"
+          ],
+          "answer": 2,
+          "explain": "Vi trùng lây qua tiếp xúc, rửa tay bằng xà phòng, đặc biệt trước ăn/sau ho, thói quen này phòng bệnh."
+        },
+        {
+          "q": "Choose the correct order: (1) As a result, she recovered quickly. (2) The doctor advised her to rest and drink water. (3) Lan had a high fever and a sore throat. (4) She stayed home from work for two days.",
+          "options": [
+            "3-2-4-1",
+            "3-4-2-1",
+            "2-3-4-1",
+            "3-2-1-4"
+          ],
+          "answer": 0,
+          "explain": "Lan sốt và đau họng, bác sĩ khuyên nghỉ và uống nước, ở nhà hai ngày, hồi phục nhanh."
+        },
+        {
+          "q": "Choose the correct order: (1) However, too much coffee can disturb sleep. (2) Coffee helps many people feel alert in the morning. (3) Experts suggest avoiding it in the evening. (4) One or two cups a day is fine for most adults.",
+          "options": [
+            "2-4-1-3",
+            "2-1-4-3",
+            "4-2-1-3",
+            "2-4-3-1"
+          ],
+          "answer": 0,
+          "explain": "Cà phê giúp tỉnh táo, một hai tách là ổn, nhưng quá nhiều hại giấc ngủ nên tránh buổi tối."
+        },
+        {
+          "q": "Choose the correct order: (1) First, warm up for five minutes. (2) Finally, stretch to relax your muscles. (3) Then run at a steady pace. (4) This routine reduces the risk of injury.",
+          "options": [
+            "1-3-2-4",
+            "1-2-3-4",
+            "3-1-2-4",
+            "1-3-4-2"
+          ],
+          "answer": 0,
+          "explain": "Khởi động, chạy đều, giãn cơ cuối buổi; thói quen này giảm chấn thương."
+        }
+      ]
+    },
+    {
+      "name": "Listening — Transcript Practice",
+      "instructions": "Đọc transcript bài giảng ngắn tự biên soạn dưới đây (transcript để luyện nghe đọc theo — bài này không có audio) và trả lời câu hỏi.",
+      "passage": "Transcript — The Importance of Breakfast\n\nHello everyone. Today we will discuss why breakfast matters. After a night without food, your body needs energy to start the day. People who eat breakfast usually concentrate better at school and work. A healthy breakfast might include eggs, whole-grain bread, fruit, or yoghurt. In contrast, skipping breakfast can lead to overeating later in the day, because hunger becomes difficult to control. Some people say they have no time in the morning, but a simple breakfast can be prepared in five minutes. Preparing food the night before, such as overnight oats, is another easy solution. Remember, breakfast does not need to be large; it just needs to be nutritious.",
+      "questions": [
+        {
+          "q": "Why does the body need breakfast?",
+          "options": [
+            "It needs to avoid all fruit.",
+            "It needs coffee to concentrate.",
+            "It needs a large meal every morning.",
+            "It needs energy after a night without food."
+          ],
+          "answer": 3,
+          "explain": "Bài giảng nói sau đêm không ăn, cơ thể cần năng lượng bắt đầu ngày."
+        },
+        {
+          "q": "What benefit of breakfast is mentioned?",
+          "options": [
+            "Faster running speed",
+            "Less need for sleep",
+            "Better concentration at school and work",
+            "Improved eyesight"
+          ],
+          "answer": 2,
+          "explain": "Người ăn sáng thường tập trung tốt hơn."
+        },
+        {
+          "q": "Which foods are given as healthy breakfast examples?",
+          "options": [
+            "Cake and sugary drinks",
+            "Fried snacks only",
+            "Coffee alone",
+            "Eggs, whole-grain bread, fruit, or yoghurt"
+          ],
+          "answer": 3,
+          "explain": "Bài liệt kê trứng, bánh mì nguyên cám, trái cây hoặc sữa chua."
+        },
+        {
+          "q": "What can skipping breakfast lead to?",
+          "options": [
+            "Better concentration",
+            "Overeating later in the day",
+            "Lower hunger all day",
+            "More free time at work"
+          ],
+          "answer": 1,
+          "explain": "Bỏ bữa sáng có thể ăn quá nhiều sau đó vì đói khó kiểm soát."
+        },
+        {
+          "q": "What solution is suggested for busy people?",
+          "options": [
+            "Skip breakfast every day.",
+            "Eat only at lunch.",
+            "Buy expensive supplements.",
+            "Prepare food the night before, such as overnight oats."
+          ],
+          "answer": 3,
+          "explain": "Bài gợi ý chuẩn bị từ tối hôm trước như yến mạch qua đêm."
+        }
+      ]
+    }
+  ]
+}

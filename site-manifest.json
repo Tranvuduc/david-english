@@ -82,6 +82,12 @@
       "status": "available"
     },
     {
+      "name": "Đề luyện tập TOEIC/IELTS/PTE",
+      "url": "/luyen-thi/",
+      "status": "available",
+      "note": "24 đề luyện tập tự biên soạn, 8 đề mỗi kỳ thi (TOEIC 20 câu/đề mục tiêu khoảng 450-750, IELTS Reading 15 câu/đề band 5.5-7.0, PTE 15 câu/đề mục tiêu khoảng 50-70) tại /luyen-thi/toeic/de-01.html tới de-08.html và tương tự cho ielts/pte; chấm điểm thô + giải thích trên trang, không phải đề thi thật, không quy đổi ra điểm thi chính thức"
+    },
+    {
       "name": "Trẻ em",
       "url": "/tre-em.html",
       "status": "available"

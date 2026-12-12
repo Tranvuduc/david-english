@@ -1,0 +1,250 @@
+{
+  "track": "toeic",
+  "set": 5,
+  "title": "TOEIC Practice Set 5 — Logistics và vận chuyển",
+  "subtitle": "Bài luyện tập tự biên soạn, không phải đề thi thật. Mục tiêu khoảng 650 điểm TOEIC.",
+  "minutes": 25,
+  "sections": [
+    {
+      "name": "Part 5 — Incomplete Sentences",
+      "instructions": "Chọn đáp án đúng nhất để hoàn thành mỗi câu. Đây là bài luyện tập tự biên soạn, không phải đề thi thật.",
+      "passage": null,
+      "questions": [
+        {
+          "q": "The shipment was delayed because the port was ______ due to the storm.",
+          "options": [
+            "closed",
+            "closing",
+            "close",
+            "closure"
+          ],
+          "answer": 0,
+          "explain": "Sau 'was' cần tính từ/phân từ 'closed' (đã đóng); 'closure' là danh từ."
+        },
+        {
+          "q": "Warehouse staff must inspect each carton ______ it is loaded onto the truck.",
+          "options": [
+            "despite",
+            "instead of",
+            "unless",
+            "before"
+          ],
+          "answer": 3,
+          "explain": "Kiểm tra trước khi bốc lên xe nên dùng 'before'."
+        },
+        {
+          "q": "Our delivery service covers ______ province in the Mekong Delta.",
+          "options": [
+            "each of",
+            "every",
+            "all of the",
+            "much"
+          ],
+          "answer": 1,
+          "explain": "Trước danh từ số ít 'province' dùng 'every'; 'all of the' cần danh từ số nhiều hoặc không đếm được."
+        },
+        {
+          "q": "The supplier promised to deliver the materials ______ schedule.",
+          "options": [
+            "on",
+            "in",
+            "at",
+            "by"
+          ],
+          "answer": 0,
+          "explain": "Cụm 'on schedule' nghĩa là đúng tiến độ."
+        },
+        {
+          "q": "Fuel costs have risen sharply, ______ the company is reviewing its delivery fees.",
+          "options": [
+            "but",
+            "despite",
+            "unless",
+            "so"
+          ],
+          "answer": 3,
+          "explain": "Quan hệ kết quả dùng 'so'; 'despite/unless' sai cấu trúc ở đây."
+        },
+        {
+          "q": "Please label the boxes ______ so drivers can identify them quickly.",
+          "options": [
+            "clear",
+            "clarity",
+            "clearer than",
+            "clearly"
+          ],
+          "answer": 3,
+          "explain": "Bổ nghĩa cho 'label' cần trạng từ 'clearly'."
+        },
+        {
+          "q": "The new warehouse is ______ larger than the facility we rented last year.",
+          "options": [
+            "considerable",
+            "consider",
+            "considerably",
+            "consideration"
+          ],
+          "answer": 2,
+          "explain": "Bổ nghĩa cho tính từ so sánh 'larger' cần trạng từ 'considerably'."
+        },
+        {
+          "q": "Goods ______ in damaged packaging should be reported immediately.",
+          "options": [
+            "receiving",
+            "received",
+            "receive",
+            "receives"
+          ],
+          "answer": 1,
+          "explain": "Rút gọn bị động: hàng được nhận trong bao bì hư hỏng nên dùng 'received'."
+        },
+        {
+          "q": "The tracking system allows customers ______ their orders in real time.",
+          "options": [
+            "follow",
+            "following",
+            "to follow",
+            "followed"
+          ],
+          "answer": 2,
+          "explain": "Cấu trúc 'allow someone to do something' nên dùng 'to follow'."
+        },
+        {
+          "q": "We need to hire additional drivers ______ the peak season in December.",
+          "options": [
+            "during",
+            "among",
+            "between",
+            "for"
+          ],
+          "answer": 3,
+          "explain": "Thuê thêm tài xế cho mùa cao điểm dùng 'for the peak season'."
+        }
+      ]
+    },
+    {
+      "name": "Part 6 — Text Completion",
+      "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi chỗ trống (1)–(4).",
+      "passage": "Dear Mr. Khang,\n\nWe are writing to inform you that your order of office chairs will be delivered (1) ______ two separate shipments. The first shipment will arrive on Monday, and the remaining chairs will follow (2) ______ Friday. This change is necessary because our supplier could not provide the full quantity (3) ______ once. We sincerely apologize for any inconvenience and will waive the delivery fee (4) ______ compensation.\n\nSincerely,\nViet Office Supplies",
+      "questions": [
+        {
+          "q": "TOEIC Practice Set 5 — Logistics và vận chuyển — blank (1): choose the best word or phrase.",
+          "options": [
+            "in",
+            "on",
+            "at",
+            "with"
+          ],
+          "answer": 0,
+          "explain": "Giao hàng trong hai đợt dùng 'in two separate shipments'."
+        },
+        {
+          "q": "TOEIC Practice Set 5 — Logistics và vận chuyển — blank (2): choose the best word or phrase.",
+          "options": [
+            "in",
+            "at",
+            "on",
+            "by"
+          ],
+          "answer": 2,
+          "explain": "Thứ Sáu cụ thể dùng 'on Friday'."
+        },
+        {
+          "q": "TOEIC Practice Set 5 — Logistics và vận chuyển — blank (3): choose the best word or phrase.",
+          "options": [
+            "at",
+            "in",
+            "on",
+            "for"
+          ],
+          "answer": 0,
+          "explain": "Cụm 'at once' nghĩa là cùng một lúc."
+        },
+        {
+          "q": "TOEIC Practice Set 5 — Logistics và vận chuyển — blank (4): choose the best word or phrase.",
+          "options": [
+            "like",
+            "as",
+            "for",
+            "with"
+          ],
+          "answer": 1,
+          "explain": "Cụm 'as compensation' nghĩa là để bồi thường."
+        }
+      ]
+    },
+    {
+      "name": "Part 7 — Reading Comprehension",
+      "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
+      "passage": "NOTICE TO CUSTOMERS — Mekong Express\n\nMekong Express will change its delivery schedule during the Tet holiday. From 25 January to 2 February, our offices will operate with reduced staff, and deliveries to rural areas may take two extra days. City deliveries will continue as normal, except on 29 and 30 January, when all offices will be closed. Customers who need urgent delivery before the holiday should send their packages by 20 January. Normal service will resume on 3 February. We thank you for your understanding and wish you a happy new year.",
+      "questions": [
+        {
+          "q": "Why will deliveries be slower during Tet?",
+          "options": [
+            "Roads will be closed all week.",
+            "Customers will send more packages.",
+            "Offices will have fewer staff.",
+            "Drivers will take training courses."
+          ],
+          "answer": 2,
+          "explain": "Bài nói văn phòng hoạt động với ít nhân viên hơn nên giao hàng nông thôn chậm thêm hai ngày."
+        },
+        {
+          "q": "Which deliveries may take two extra days?",
+          "options": [
+            "City deliveries",
+            "Urgent deliveries",
+            "Deliveries to rural areas",
+            "International deliveries"
+          ],
+          "answer": 2,
+          "explain": "Bài ghi giao hàng về khu vực nông thôn có thể chậm thêm hai ngày."
+        },
+        {
+          "q": "When will all offices be closed?",
+          "options": [
+            "From 25 January to 2 February",
+            "On 29 and 30 January",
+            "On 20 January",
+            "On 3 February"
+          ],
+          "answer": 1,
+          "explain": "Bài ghi mọi văn phòng đóng cửa ngày 29 và 30/1."
+        },
+        {
+          "q": "By when should urgent packages be sent?",
+          "options": [
+            "25 January",
+            "20 January",
+            "2 February",
+            "3 February"
+          ],
+          "answer": 1,
+          "explain": "Khách cần giao gấp trước lễ nên gửi trước 20/1."
+        },
+        {
+          "q": "When does normal service resume?",
+          "options": [
+            "30 January",
+            "25 January",
+            "20 January",
+            "3 February"
+          ],
+          "answer": 3,
+          "explain": "Bài ghi dịch vụ bình thường trở lại ngày 3/2."
+        },
+        {
+          "q": "What is the notice mainly about?",
+          "options": [
+            "Holiday delivery schedule changes",
+            "A new delivery company",
+            "Higher delivery fees",
+            "Job openings for drivers"
+          ],
+          "answer": 0,
+          "explain": "Thông báo nói về thay đổi lịch giao hàng dịp Tết."
+        }
+      ]
+    }
+  ]
+}

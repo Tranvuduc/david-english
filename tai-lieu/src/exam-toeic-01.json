@@ -1,0 +1,250 @@
+{
+  "track": "toeic",
+  "set": 1,
+  "title": "TOEIC Practice Set 1 — Văn phòng cơ bản",
+  "subtitle": "Bài luyện tập tự biên soạn, không phải đề thi thật. Mục tiêu khoảng 450 điểm TOEIC.",
+  "minutes": 25,
+  "sections": [
+    {
+      "name": "Part 5 — Incomplete Sentences",
+      "instructions": "Chọn đáp án đúng nhất để hoàn thành mỗi câu. Đây là bài luyện tập tự biên soạn, không phải đề thi thật.",
+      "passage": null,
+      "questions": [
+        {
+          "q": "Ms. Lan ______ the report to her manager yesterday afternoon.",
+          "options": [
+            "send",
+            "sends",
+            "sent",
+            "sending"
+          ],
+          "answer": 2,
+          "explain": "Quá khứ đơn vì có 'yesterday afternoon' nên dùng 'sent'; 'send/sends' là hiện tại, 'sending' thiếu trợ động từ."
+        },
+        {
+          "q": "The meeting will start ______ 9 a.m. in Room 204.",
+          "options": [
+            "at",
+            "in",
+            "on",
+            "by"
+          ],
+          "answer": 0,
+          "explain": "Giờ cụ thể dùng giới từ 'at'; 'in/on' dùng cho tháng/ngày, 'by' nghĩa là trước hạn."
+        },
+        {
+          "q": "Please keep your desk ______ so visitors feel welcome.",
+          "options": [
+            "tidily",
+            "tidiness",
+            "tidier than",
+            "tidy"
+          ],
+          "answer": 3,
+          "explain": "Sau 'keep + tân ngữ' cần tính từ 'tidy' (gọn gàng); các lựa chọn còn lại sai loại từ hoặc thiếu đối tượng so sánh."
+        },
+        {
+          "q": "Our office is ______ the bank and the post office.",
+          "options": [
+            "among",
+            "inside",
+            "between",
+            "across"
+          ],
+          "answer": 2,
+          "explain": "Giữa hai địa điểm dùng 'between'; 'among' dùng cho nhiều vật, 'inside/across' sai nghĩa."
+        },
+        {
+          "q": "Mr. Tuan is responsible ______ checking the daily sales figures.",
+          "options": [
+            "to",
+            "with",
+            "for",
+            "of"
+          ],
+          "answer": 2,
+          "explain": "Cụm cố định 'responsible for' nghĩa là chịu trách nhiệm về việc gì."
+        },
+        {
+          "q": "The new printer is much ______ than the old one.",
+          "options": [
+            "fast",
+            "fastest",
+            "faster",
+            "fastly"
+          ],
+          "answer": 2,
+          "explain": "Có 'than' nên dùng so sánh hơn 'faster'; 'fastest' là so sánh nhất, 'fastly' không phải từ đúng."
+        },
+        {
+          "q": "You should save your work ______ you turn off the computer.",
+          "options": [
+            "until",
+            "before",
+            "during",
+            "since"
+          ],
+          "answer": 1,
+          "explain": "Lưu bài trước khi tắt máy nên dùng 'before'; các từ còn lại sai quan hệ thời gian."
+        },
+        {
+          "q": "There are ______ chairs in the meeting room for twenty people.",
+          "options": [
+            "much",
+            "any",
+            "every",
+            "enough"
+          ],
+          "answer": 3,
+          "explain": "Trước danh từ đếm được số nhiều 'chairs' và nghĩa 'đủ' dùng 'enough'; 'much' dùng cho danh từ không đếm được."
+        },
+        {
+          "q": "The manager asked us ______ the client before Friday.",
+          "options": [
+            "to call",
+            "call",
+            "calling",
+            "called"
+          ],
+          "answer": 0,
+          "explain": "Cấu trúc 'ask someone to do something' nên dùng 'to call'."
+        },
+        {
+          "q": "This folder contains the invoices ______ last month.",
+          "options": [
+            "at",
+            "for",
+            "by",
+            "from"
+          ],
+          "answer": 3,
+          "explain": "Hóa đơn của tháng trước dùng 'from last month'; các lựa chọn còn lại sai giới từ."
+        }
+      ]
+    },
+    {
+      "name": "Part 6 — Text Completion",
+      "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi chỗ trống (1)–(4).",
+      "passage": "Dear team,\n\nOur office will move to a new building next month. The new office is larger and has (1) ______ meeting rooms than our current one. Please pack your personal items in the boxes (2) ______ we will provide next Monday. If you need help, contact Ms. Hoa (3) ______ extension 12. We hope the move will make our work (4) ______ and more comfortable.\n\nThank you,\nOffice Manager",
+      "questions": [
+        {
+          "q": "TOEIC Practice Set 1 — Văn phòng cơ bản — blank (1): choose the best word or phrase.",
+          "options": [
+            "much",
+            "most",
+            "more",
+            "many than"
+          ],
+          "answer": 2,
+          "explain": "Trước danh từ đếm được 'meeting rooms' và có 'than' nên dùng 'more'."
+        },
+        {
+          "q": "TOEIC Practice Set 1 — Văn phòng cơ bản — blank (2): choose the best word or phrase.",
+          "options": [
+            "who",
+            "that",
+            "where",
+            "what"
+          ],
+          "answer": 1,
+          "explain": "Đại từ quan hệ thay cho vật 'boxes' dùng 'that'; 'who' cho người, 'where' cho nơi chốn."
+        },
+        {
+          "q": "TOEIC Practice Set 1 — Văn phòng cơ bản — blank (3): choose the best word or phrase.",
+          "options": [
+            "in",
+            "at",
+            "on",
+            "for"
+          ],
+          "answer": 1,
+          "explain": "Số máy lẻ dùng 'at extension 12'; các lựa chọn còn lại sai giới từ."
+        },
+        {
+          "q": "TOEIC Practice Set 1 — Văn phòng cơ bản — blank (4): choose the best word or phrase.",
+          "options": [
+            "easier",
+            "easy",
+            "easily",
+            "easiest"
+          ],
+          "answer": 0,
+          "explain": "Song song với 'more comfortable' và có nghĩa so sánh nên dùng 'easier'."
+        }
+      ]
+    },
+    {
+      "name": "Part 7 — Reading Comprehension",
+      "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
+      "passage": "NOTICE — Staff Canteen\n\nFrom Monday, 3 June, the staff canteen will open at 7:30 a.m. instead of 8:00 a.m. Breakfast will be served until 9:30 a.m. Lunch hours will not change. Staff who arrive early for training can now buy coffee and bread before their classes. The canteen will still close at 2:00 p.m. Please show your staff card when you pay to receive the staff discount.",
+      "questions": [
+        {
+          "q": "What is changing from 3 June?",
+          "options": [
+            "The canteen will open earlier.",
+            "Lunch will be served later.",
+            "The canteen will close earlier.",
+            "Staff cards will no longer be accepted."
+          ],
+          "answer": 0,
+          "explain": "Thông báo nói căng-tin mở 7:30 thay vì 8:00, tức mở sớm hơn; giờ trưa và giờ đóng cửa không đổi."
+        },
+        {
+          "q": "Until what time is breakfast served?",
+          "options": [
+            "7:30 a.m.",
+            "8:00 a.m.",
+            "2:00 p.m.",
+            "9:30 a.m."
+          ],
+          "answer": 3,
+          "explain": "Bài ghi bữa sáng phục vụ đến 9:30; 2:00 là giờ đóng cửa."
+        },
+        {
+          "q": "Who can buy coffee before classes?",
+          "options": [
+            "Staff arriving early for training",
+            "Visitors without staff cards",
+            "Customers of the bank",
+            "Managers only"
+          ],
+          "answer": 0,
+          "explain": "Bài nhắc nhân viên đến sớm để đào tạo có thể mua cà phê và bánh trước giờ học."
+        },
+        {
+          "q": "What must staff show to get a discount?",
+          "options": [
+            "A training schedule",
+            "Their staff card",
+            "A receipt from June",
+            "Their manager's letter"
+          ],
+          "answer": 1,
+          "explain": "Câu cuối yêu cầu trình thẻ nhân viên khi trả tiền để được giảm giá."
+        },
+        {
+          "q": "When does the canteen close?",
+          "options": [
+            "At 9:30 a.m.",
+            "At 2:00 p.m.",
+            "At noon",
+            "At 8:00 a.m."
+          ],
+          "answer": 1,
+          "explain": "Bài ghi rõ căng-tin vẫn đóng lúc 2:00 chiều."
+        },
+        {
+          "q": "Why was this notice written?",
+          "options": [
+            "To advertise a new restaurant",
+            "To ask staff to cook breakfast",
+            "To cancel morning training",
+            "To inform staff about new canteen hours"
+          ],
+          "answer": 3,
+          "explain": "Mục đích của thông báo là báo giờ mở cửa mới cho nhân viên."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,195 @@
+{
+  "track": "pte",
+  "set": 5,
+  "title": "PTE Practice Set 5 — Kinh doanh",
+  "subtitle": "Bài luyện tập tự biên soạn, không phải đề thi thật. Mục tiêu khoảng 62 điểm PTE.",
+  "minutes": 20,
+  "sections": [
+    {
+      "name": "Reading — Fill in the Blanks",
+      "instructions": "Đọc đoạn văn và chọn từ/cụm từ đúng nhất cho mỗi chỗ trống (1)–(5).",
+      "passage": "Small businesses play a vital role in Vietnam's economy. They create jobs in local communities and often provide services that large companies (1) ______ to offer. However, starting a business involves significant risk. Owners must research their market carefully and ensure they have enough (2) ______ to survive the first year. Many new businesses fail not because their idea is poor, but because they run out of cash. Keeping accurate financial records is therefore (3) ______. Successful owners also listen closely to customers and adapt their products when demand (4) ______. With careful planning and persistence, a small business can grow into a (5) ______ enterprise that supports many families.",
+      "questions": [
+        {
+          "q": "PTE Practice Set 5 — Kinh doanh — blank (1): choose the best word or phrase.",
+          "options": [
+            "neglect",
+            "neglecting",
+            "neglects",
+            "neglected"
+          ],
+          "answer": 0,
+          "explain": "Chủ ngữ số nhiều 'large companies' đi với 'neglect to offer'."
+        },
+        {
+          "q": "PTE Practice Set 5 — Kinh doanh — blank (2): choose the best word or phrase.",
+          "options": [
+            "capitals",
+            "capital",
+            "capitally",
+            "capitol"
+          ],
+          "answer": 1,
+          "explain": "Cần danh từ không đếm được 'capital' nghĩa là vốn."
+        },
+        {
+          "q": "PTE Practice Set 5 — Kinh doanh — blank (3): choose the best word or phrase.",
+          "options": [
+            "essentially",
+            "essence",
+            "essentials",
+            "essential"
+          ],
+          "answer": 3,
+          "explain": "Sau 'is therefore' cần tính từ 'essential'."
+        },
+        {
+          "q": "PTE Practice Set 5 — Kinh doanh — blank (4): choose the best word or phrase.",
+          "options": [
+            "change",
+            "changing",
+            "changed",
+            "changes"
+          ],
+          "answer": 3,
+          "explain": "Chủ ngữ 'demand' số ít, hiện tại đơn nên 'changes'."
+        },
+        {
+          "q": "PTE Practice Set 5 — Kinh doanh — blank (5): choose the best word or phrase.",
+          "options": [
+            "thriving",
+            "thrive",
+            "thrives",
+            "throve"
+          ],
+          "answer": 0,
+          "explain": "Trước danh từ 'enterprise' cần tính từ 'thriving' (phát triển mạnh)."
+        }
+      ]
+    },
+    {
+      "name": "Reading — Re-order Paragraphs (dạng trắc nghiệm rút gọn)",
+      "instructions": "Mỗi câu có 4 câu văn đánh số 1–4 bị xáo trộn. Chọn thứ tự đúng để tạo thành đoạn văn hợp lý. Đây là dạng rút gọn để luyện tập, không phải định dạng kéo-thả của bài thi thật.",
+      "passage": null,
+      "questions": [
+        {
+          "q": "Choose the correct order: (1) As a result, sales doubled within a year. (2) The bakery began selling cakes online. (3) Customers ordered through social media. (4) The owner hired two more bakers.",
+          "options": [
+            "2-4-3-1",
+            "3-2-4-1",
+            "2-3-4-1",
+            "2-3-1-4"
+          ],
+          "answer": 2,
+          "explain": "Bán bánh trực tuyến, khách đặt qua mạng xã hội, thuê thêm thợ, doanh số tăng gấp đôi."
+        },
+        {
+          "q": "Choose the correct order: (1) First, identify your target customers. (2) Then study what competitors offer. (3) Finally, set a price that covers your costs. (4) This process forms the basis of a business plan.",
+          "options": [
+            "2-1-3-4",
+            "1-3-2-4",
+            "1-2-3-4",
+            "1-2-4-3"
+          ],
+          "answer": 2,
+          "explain": "Xác định khách mục tiêu, nghiên cứu đối thủ, định giá, tạo nền tảng kế hoạch kinh doanh."
+        },
+        {
+          "q": "Choose the correct order: (1) However, growth also brought challenges. (2) The company expanded into three new cities. (3) Hiring and training staff took time. (4) Profits rose steadily.",
+          "options": [
+            "2-4-1-3",
+            "2-1-4-3",
+            "4-2-1-3",
+            "2-4-3-1"
+          ],
+          "answer": 0,
+          "explain": "Mở rộng sang ba thành phố, lợi nhuận tăng, nhưng tăng trưởng mang thách thức tuyển và đào tạo."
+        },
+        {
+          "q": "Choose the correct order: (1) Good customer service builds loyalty. (2) Satisfied customers recommend the business to friends. (3) This word of mouth is powerful advertising. (4) It costs far less than television commercials.",
+          "options": [
+            "2-1-3-4",
+            "1-3-2-4",
+            "1-2-4-3",
+            "1-2-3-4"
+          ],
+          "answer": 3,
+          "explain": "Dịch vụ tốt tạo trung thành, khách giới thiệu bạn bè, truyền miệng là quảng cáo mạnh và rẻ."
+        },
+        {
+          "q": "Choose the correct order: (1) The manager noticed that queues were longest at noon. (2) She added an extra cashier during lunch hours. (3) Waiting times fell immediately. (4) Customers reported higher satisfaction.",
+          "options": [
+            "2-1-3-4",
+            "1-3-2-4",
+            "1-2-3-4",
+            "1-2-4-3"
+          ],
+          "answer": 2,
+          "explain": "Hàng đợi dài nhất buổi trưa, thêm thu ngân giờ trưa, thời gian chờ giảm, khách hài lòng hơn."
+        }
+      ]
+    },
+    {
+      "name": "Listening — Transcript Practice",
+      "instructions": "Đọc transcript bài giảng ngắn tự biên soạn dưới đây (transcript để luyện nghe đọc theo — bài này không có audio) và trả lời câu hỏi.",
+      "passage": "Transcript — Marketing to Young Consumers\n\nGood morning. Today's topic is marketing to young consumers. Young buyers spend a great deal of time on social media, so brands increasingly advertise there rather than on television. Short, entertaining videos are especially effective because they can be shared quickly among friends. Young consumers also value authenticity; they distrust advertisements that look too polished or make unrealistic promises. Reviews and recommendations from ordinary users often influence them more than celebrity endorsements. Finally, many young buyers care about environmental and social issues, and they prefer brands that act responsibly. Companies that ignore these preferences risk losing an entire generation of customers.",
+      "questions": [
+        {
+          "q": "Where do brands increasingly advertise to young buyers?",
+          "options": [
+            "On television only",
+            "On social media",
+            "In newspapers",
+            "On radio only"
+          ],
+          "answer": 1,
+          "explain": "Bài giảng nói thương hiệu quảng cáo trên mạng xã hội thay vì truyền hình."
+        },
+        {
+          "q": "Why are short videos effective?",
+          "options": [
+            "They are expensive to produce.",
+            "They look very polished.",
+            "They avoid social media.",
+            "They can be shared quickly among friends."
+          ],
+          "answer": 3,
+          "explain": "Video ngắn giải trí được chia sẻ nhanh giữa bạn bè."
+        },
+        {
+          "q": "What do young consumers distrust?",
+          "options": [
+            "Reviews from ordinary users",
+            "Overly polished ads with unrealistic promises",
+            "Brands that act responsibly",
+            "Short entertaining videos"
+          ],
+          "answer": 1,
+          "explain": "Người trẻ không tin quảng cáo quá bóng bẩy hoặc hứa hẹn phi thực tế."
+        },
+        {
+          "q": "What influences young buyers more than celebrity endorsements?",
+          "options": [
+            "Television commercials",
+            "Reviews and recommendations from ordinary users",
+            "Polished advertisements",
+            "Unrealistic promises"
+          ],
+          "answer": 1,
+          "explain": "Đánh giá từ người dùng thường ảnh hưởng hơn người nổi tiếng quảng cáo."
+        },
+        {
+          "q": "What do many young buyers prefer?",
+          "options": [
+            "Brands that ignore their preferences",
+            "The cheapest brands in all cases",
+            "Brands that act responsibly on social and environmental issues",
+            "Brands that advertise only on television"
+          ],
+          "answer": 2,
+          "explain": "Nhiều người trẻ thích thương hiệu hành động có trách nhiệm."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,250 @@
+{
+  "track": "toeic",
+  "set": 8,
+  "title": "TOEIC Practice Set 8 — Quản lý và hợp đồng",
+  "subtitle": "Bài luyện tập tự biên soạn, không phải đề thi thật. Mục tiêu khoảng 750 điểm TOEIC.",
+  "minutes": 25,
+  "sections": [
+    {
+      "name": "Part 5 — Incomplete Sentences",
+      "instructions": "Chọn đáp án đúng nhất để hoàn thành mỗi câu. Đây là bài luyện tập tự biên soạn, không phải đề thi thật.",
+      "passage": null,
+      "questions": [
+        {
+          "q": "The contract will remain in effect ______ either party gives thirty days' written notice.",
+          "options": [
+            "despite",
+            "instead of",
+            "unless",
+            "because of"
+          ],
+          "answer": 2,
+          "explain": "Hợp đồng còn hiệu lực trừ khi một bên thông báo nên dùng 'unless'."
+        },
+        {
+          "q": "Senior managers are accountable ______ the results of their departments.",
+          "options": [
+            "for",
+            "to",
+            "with",
+            "at"
+          ],
+          "answer": 0,
+          "explain": "Cụm 'accountable for' nghĩa là chịu trách nhiệm về."
+        },
+        {
+          "q": "The proposal was rejected ______ it failed to address the client's main concerns.",
+          "options": [
+            "because of",
+            "because",
+            "despite",
+            "in spite of"
+          ],
+          "answer": 1,
+          "explain": "Sau chỗ trống là mệnh đề nên dùng 'because'."
+        },
+        {
+          "q": "All confidential documents should be stored in a ______ location.",
+          "options": [
+            "securely",
+            "security",
+            "securing",
+            "secure"
+          ],
+          "answer": 3,
+          "explain": "Trước danh từ 'location' cần tính từ 'secure'."
+        },
+        {
+          "q": "The company has adopted a policy ______ employees to work from home two days a week.",
+          "options": [
+            "allowed",
+            "allow",
+            "allows",
+            "allowing"
+          ],
+          "answer": 3,
+          "explain": "Rút gọn mệnh đề quan hệ chủ động: chính sách cho phép nhân viên nên dùng 'allowing'."
+        },
+        {
+          "q": "Negotiations were ______ difficult, but both sides eventually reached an agreement.",
+          "options": [
+            "extremely",
+            "extreme",
+            "extremity",
+            "extremes"
+          ],
+          "answer": 0,
+          "explain": "Bổ nghĩa cho tính từ 'difficult' cần trạng từ 'extremely'."
+        },
+        {
+          "q": "The director insisted ______ reviewing the final draft herself.",
+          "options": [
+            "to",
+            "for",
+            "at",
+            "on"
+          ],
+          "answer": 3,
+          "explain": "Cụm 'insist on doing something' nghĩa là khăng khăng làm gì."
+        },
+        {
+          "q": "Products must comply ______ international safety standards before they can be exported.",
+          "options": [
+            "with",
+            "to",
+            "for",
+            "at"
+          ],
+          "answer": 0,
+          "explain": "Cụm 'comply with' nghĩa là tuân thủ."
+        },
+        {
+          "q": "______ the initial setbacks, the project was completed ahead of schedule.",
+          "options": [
+            "Although",
+            "Because",
+            "Despite",
+            "Unless"
+          ],
+          "answer": 2,
+          "explain": "Sau chỗ trống là cụm danh từ và nghĩa tương phản nên dùng 'Despite'."
+        },
+        {
+          "q": "The audit revealed several areas ______ procedures could be improved.",
+          "options": [
+            "which",
+            "who",
+            "what",
+            "where"
+          ],
+          "answer": 3,
+          "explain": "Mệnh đề quan hệ chỉ nơi/lĩnh vực 'areas' nên dùng 'where'."
+        }
+      ]
+    },
+    {
+      "name": "Part 6 — Text Completion",
+      "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi chỗ trống (1)–(4).",
+      "passage": "Dear Ms. Anh,\n\nWe are pleased to confirm the terms of our agreement for consulting services. Our team will begin work on 1 March and will provide weekly progress reports (1) ______ the project. Fees will be invoiced monthly and are payable (2) ______ thirty days of the invoice date. Either party may terminate the agreement by giving (3) ______ notice at least two weeks in advance. Please sign and return one copy of this letter to indicate your (4) ______ of these terms.\n\nSincerely,\nDelta Consulting",
+      "questions": [
+        {
+          "q": "TOEIC Practice Set 8 — Quản lý và hợp đồng — blank (1): choose the best word or phrase.",
+          "options": [
+            "among",
+            "throughout",
+            "between",
+            "since"
+          ],
+          "answer": 1,
+          "explain": "Trong suốt dự án dùng 'throughout the project'."
+        },
+        {
+          "q": "TOEIC Practice Set 8 — Quản lý và hợp đồng — blank (2): choose the best word or phrase.",
+          "options": [
+            "among",
+            "between",
+            "within",
+            "since"
+          ],
+          "answer": 2,
+          "explain": "Thanh toán trong vòng ba mươi ngày dùng 'within'."
+        },
+        {
+          "q": "TOEIC Practice Set 8 — Quản lý và hợp đồng — blank (3): choose the best word or phrase.",
+          "options": [
+            "write",
+            "written",
+            "writing",
+            "writes"
+          ],
+          "answer": 1,
+          "explain": "Trước danh từ 'notice' cần tính từ 'written' (thông báo bằng văn bản)."
+        },
+        {
+          "q": "TOEIC Practice Set 8 — Quản lý và hợp đồng — blank (4): choose the best word or phrase.",
+          "options": [
+            "accept",
+            "accepted",
+            "acceptable",
+            "acceptance"
+          ],
+          "answer": 3,
+          "explain": "Sau 'your' cần danh từ 'acceptance' (sự chấp nhận)."
+        }
+      ]
+    },
+    {
+      "name": "Part 7 — Reading Comprehension",
+      "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
+      "passage": "EMAIL\nFrom: Operations Director\nTo: Regional Managers\nSubject: New Quality Standards\n\nStarting in April, all regional offices must follow updated quality standards for customer service. Response times to customer emails should not exceed one business day, and complaints must be recorded in the central system within twenty-four hours. To support this change, the company will provide online training in March and appoint a quality coordinator in each region. Managers should review current procedures and report any obstacles to me by 10 March so that we can address them before the standards take effect.",
+      "questions": [
+        {
+          "q": "When do the new quality standards start?",
+          "options": [
+            "In March",
+            "In April",
+            "By 10 March",
+            "Within twenty-four hours"
+          ],
+          "answer": 1,
+          "explain": "Bài ghi tiêu chuẩn mới bắt đầu từ tháng Tư."
+        },
+        {
+          "q": "How quickly should staff respond to customer emails?",
+          "options": [
+            "Within twenty-four hours of a complaint",
+            "By 10 March",
+            "Within one business day",
+            "In early April"
+          ],
+          "answer": 2,
+          "explain": "Thời gian phản hồi email không quá một ngày làm việc."
+        },
+        {
+          "q": "What must be recorded in the central system?",
+          "options": [
+            "Customer complaints",
+            "Training schedules",
+            "Email passwords",
+            "Regional budgets"
+          ],
+          "answer": 0,
+          "explain": "Khiếu nại phải được ghi vào hệ thống trung tâm trong 24 giờ."
+        },
+        {
+          "q": "What support will the company provide?",
+          "options": [
+            "Online training and quality coordinators",
+            "New computers for all staff",
+            "Extra holiday days",
+            "A larger central office"
+          ],
+          "answer": 0,
+          "explain": "Công ty cung cấp đào tạo trực tuyến và điều phối viên chất lượng mỗi khu vực."
+        },
+        {
+          "q": "By when should managers report obstacles?",
+          "options": [
+            "1 April",
+            "24 hours",
+            "10 March",
+            "End of April"
+          ],
+          "answer": 2,
+          "explain": "Quản lý báo cáo trở ngại trước 10/3."
+        },
+        {
+          "q": "Why should obstacles be reported early?",
+          "options": [
+            "So training can be cancelled",
+            "So they can be addressed before April",
+            "So emails can be delayed",
+            "So coordinators can be removed"
+          ],
+          "answer": 1,
+          "explain": "Báo cáo sớm để xử lý trước khi tiêu chuẩn có hiệu lực."
+        }
+      ]
+    }
+  ]
+}

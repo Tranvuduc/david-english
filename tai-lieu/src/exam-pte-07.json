@@ -1,0 +1,195 @@
+{
+  "track": "pte",
+  "set": 7,
+  "title": "PTE Practice Set 7 — Khoa học",
+  "subtitle": "Bài luyện tập tự biên soạn, không phải đề thi thật. Mục tiêu khoảng 68 điểm PTE.",
+  "minutes": 20,
+  "sections": [
+    {
+      "name": "Reading — Fill in the Blanks",
+      "instructions": "Đọc đoạn văn và chọn từ/cụm từ đúng nhất cho mỗi chỗ trống (1)–(5).",
+      "passage": "Scientific research depends on careful observation and honest reporting. When scientists conduct an experiment, they must control variables so that only one factor (1) ______ at a time. If several factors change together, it becomes impossible to know which one caused the (2) ______ result. Researchers also repeat experiments to check whether findings are (3) ______ rather than accidental. Before publication, studies are usually reviewed by other experts, a process known as peer review. This system helps catch errors, although it cannot guarantee that every published claim is (4) ______. Over time, however, repeated testing allows reliable knowledge to (5) ______ while false ideas are gradually abandoned.",
+      "questions": [
+        {
+          "q": "PTE Practice Set 7 — Khoa học — blank (1): choose the best word or phrase.",
+          "options": [
+            "change",
+            "changing",
+            "changed",
+            "changes"
+          ],
+          "answer": 3,
+          "explain": "Chủ ngữ 'one factor' số ít nên 'changes'."
+        },
+        {
+          "q": "PTE Practice Set 7 — Khoa học — blank (2): choose the best word or phrase.",
+          "options": [
+            "observe",
+            "observing",
+            "observed",
+            "observation"
+          ],
+          "answer": 2,
+          "explain": "Trước danh từ 'result' cần tính từ/phân từ 'observed'."
+        },
+        {
+          "q": "PTE Practice Set 7 — Khoa học — blank (3): choose the best word or phrase.",
+          "options": [
+            "consistently",
+            "consistent",
+            "consistency",
+            "consist"
+          ],
+          "answer": 1,
+          "explain": "Sau 'are' cần tính từ 'consistent' (nhất quán)."
+        },
+        {
+          "q": "PTE Practice Set 7 — Khoa học — blank (4): choose the best word or phrase.",
+          "options": [
+            "correctly",
+            "correct",
+            "correction",
+            "correctness"
+          ],
+          "answer": 1,
+          "explain": "Sau 'is' cần tính từ 'correct'."
+        },
+        {
+          "q": "PTE Practice Set 7 — Khoa học — blank (5): choose the best word or phrase.",
+          "options": [
+            "accumulate",
+            "accumulating",
+            "accumulates",
+            "accumulated"
+          ],
+          "answer": 0,
+          "explain": "Sau 'allows reliable knowledge to' dùng nguyên mẫu 'accumulate'."
+        }
+      ]
+    },
+    {
+      "name": "Reading — Re-order Paragraphs (dạng trắc nghiệm rút gọn)",
+      "instructions": "Mỗi câu có 4 câu văn đánh số 1–4 bị xáo trộn. Chọn thứ tự đúng để tạo thành đoạn văn hợp lý. Đây là dạng rút gọn để luyện tập, không phải định dạng kéo-thả của bài thi thật.",
+      "passage": null,
+      "questions": [
+        {
+          "q": "Choose the correct order: (1) As a result, doctors could treat the disease earlier. (2) Researchers developed a new blood test. (3) The test detected warning signs years in advance. (4) Trials confirmed its accuracy.",
+          "options": [
+            "2-3-4-1",
+            "2-4-3-1",
+            "3-2-4-1",
+            "2-3-1-4"
+          ],
+          "answer": 0,
+          "explain": "Phát triển xét nghiệm máu, phát hiện dấu hiệu sớm, thử nghiệm xác nhận độ chính xác, bác sĩ điều trị sớm hơn."
+        },
+        {
+          "q": "Choose the correct order: (1) First, form a hypothesis. (2) Then design an experiment to test it. (3) Finally, analyse the results. (4) This sequence lies at the heart of scientific method.",
+          "options": [
+            "2-1-3-4",
+            "1-3-2-4",
+            "1-2-4-3",
+            "1-2-3-4"
+          ],
+          "answer": 3,
+          "explain": "Đưa giả thuyết, thiết kế thí nghiệm, phân tích kết quả; trình tự cốt lõi của phương pháp khoa học."
+        },
+        {
+          "q": "Choose the correct order: (1) However, correlation does not prove causation. (2) Ice-cream sales rise in summer. (3) So do cases of sunburn. (4) Both are linked to hot weather.",
+          "options": [
+            "2-4-3-1",
+            "2-3-4-1",
+            "3-2-4-1",
+            "2-3-1-4"
+          ],
+          "answer": 1,
+          "explain": "Doanh số kem tăng mùa hè, cháy nắng cũng tăng, cả hai liên quan thời tiết nóng; tương quan không chứng minh nhân quả — câu 'however' chốt ý cuối."
+        },
+        {
+          "q": "Choose the correct order: (1) Telescopes collect light from distant objects. (2) Larger mirrors gather more light. (3) This allows astronomers to see fainter galaxies. (4) Space telescopes avoid atmospheric distortion altogether.",
+          "options": [
+            "1-2-3-4",
+            "2-1-3-4",
+            "1-3-2-4",
+            "1-2-4-3"
+          ],
+          "answer": 0,
+          "explain": "Kính thiên văn thu ánh sáng, gương lớn thu nhiều hơn, thấy thiên hà mờ hơn, kính không gian tránh méo khí quyển."
+        },
+        {
+          "q": "Choose the correct order: (1) The vaccine was tested on volunteers. (2) No serious side effects were observed. (3) Regulators then approved it for general use. (4) Millions of doses were produced within months.",
+          "options": [
+            "2-1-3-4",
+            "1-2-3-4",
+            "1-3-2-4",
+            "1-2-4-3"
+          ],
+          "answer": 1,
+          "explain": "Thử nghiệm trên tình nguyện viên, không tác dụng phụ nghiêm trọng, cơ quan quản lý phê duyệt, sản xuất hàng triệu liều."
+        }
+      ]
+    },
+    {
+      "name": "Listening — Transcript Practice",
+      "instructions": "Đọc transcript bài giảng ngắn tự biên soạn dưới đây (transcript để luyện nghe đọc theo — bài này không có audio) và trả lời câu hỏi.",
+      "passage": "Transcript — Why the Sky Is Blue\n\nGood morning, class. Today we will answer a question children often ask: why is the sky blue? Sunlight looks white, but it is actually made of many colours. When sunlight enters the Earth's atmosphere, it collides with tiny molecules of gas. Blue light has shorter waves than other colours, so it is scattered in all directions much more strongly. This scattered blue light reaches our eyes from every part of the sky, making it appear blue. At sunset, sunlight travels through more atmosphere, so most blue light is scattered away before reaching us. The remaining light looks orange and red, which is why sunsets have such warm colours.",
+      "questions": [
+        {
+          "q": "What is sunlight actually made of?",
+          "options": [
+            "Only blue light",
+            "White molecules",
+            "Many colours",
+            "Orange and red light only"
+          ],
+          "answer": 2,
+          "explain": "Ánh sáng mặt trời gồm nhiều màu dù trông trắng."
+        },
+        {
+          "q": "What happens when sunlight enters the atmosphere?",
+          "options": [
+            "It turns into water vapour.",
+            "It stops travelling.",
+            "It becomes invisible.",
+            "It collides with tiny gas molecules."
+          ],
+          "answer": 3,
+          "explain": "Ánh sáng va chạm với phân tử khí nhỏ trong khí quyển."
+        },
+        {
+          "q": "Why is blue light scattered more strongly?",
+          "options": [
+            "It travels more slowly.",
+            "It is produced by the ocean.",
+            "It has shorter waves than other colours.",
+            "It collides with clouds only."
+          ],
+          "answer": 2,
+          "explain": "Ánh sáng xanh có bước sóng ngắn hơn nên tán xạ mạnh hơn."
+        },
+        {
+          "q": "Why does the sky appear blue?",
+          "options": [
+            "Scattered blue light reaches our eyes from all directions.",
+            "The ocean reflects onto clouds.",
+            "Gas molecules are painted blue.",
+            "Sunlight is blue at noon only."
+          ],
+          "answer": 0,
+          "explain": "Ánh sáng xanh tán xạ đến mắt từ mọi hướng."
+        },
+        {
+          "q": "Why do sunsets look orange and red?",
+          "options": [
+            "The sun changes colour in the evening.",
+            "Clouds produce orange light.",
+            "Blue light becomes stronger at sunset.",
+            "Most blue light is scattered away, leaving warm colours."
+          ],
+          "answer": 3,
+          "explain": "Lúc hoàng hôn ánh sáng đi qua nhiều khí quyển hơn, xanh tán xạ hết, còn cam đỏ."
+        }
+      ]
+    }
+  ]
+}

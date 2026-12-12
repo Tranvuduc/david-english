@@ -1,0 +1,250 @@
+{
+  "track": "toeic",
+  "set": 7,
+  "title": "TOEIC Practice Set 7 — Tài chính và cuộc họp",
+  "subtitle": "Bài luyện tập tự biên soạn, không phải đề thi thật. Mục tiêu khoảng 700 điểm TOEIC.",
+  "minutes": 25,
+  "sections": [
+    {
+      "name": "Part 5 — Incomplete Sentences",
+      "instructions": "Chọn đáp án đúng nhất để hoàn thành mỗi câu. Đây là bài luyện tập tự biên soạn, không phải đề thi thật.",
+      "passage": null,
+      "questions": [
+        {
+          "q": "The board postponed the decision ______ more financial data became available.",
+          "options": [
+            "despite",
+            "instead of",
+            "unless",
+            "until"
+          ],
+          "answer": 3,
+          "explain": "Hoãn quyết định cho đến khi có thêm dữ liệu nên dùng 'until'."
+        },
+        {
+          "q": "Quarterly revenue rose ______ 12 percent compared with the same period last year.",
+          "options": [
+            "with",
+            "at",
+            "by",
+            "on"
+          ],
+          "answer": 2,
+          "explain": "Tăng thêm một lượng dùng 'rise by 12 percent'."
+        },
+        {
+          "q": "Shareholders are entitled ______ vote on major company decisions.",
+          "options": [
+            "for",
+            "with",
+            "to",
+            "at"
+          ],
+          "answer": 2,
+          "explain": "Cụm 'be entitled to do something' nghĩa là có quyền làm gì."
+        },
+        {
+          "q": "The accountant reviewed the figures ______ before submitting the report.",
+          "options": [
+            "carefully",
+            "careful",
+            "care",
+            "carefulness"
+          ],
+          "answer": 0,
+          "explain": "Bổ nghĩa cho 'reviewed' cần trạng từ 'carefully'."
+        },
+        {
+          "q": "Expenses must be approved ______ advance by the finance department.",
+          "options": [
+            "on",
+            "at",
+            "with",
+            "in"
+          ],
+          "answer": 3,
+          "explain": "Cụm cố định 'in advance' nghĩa là trước."
+        },
+        {
+          "q": "The merger is expected ______ significant savings for both companies.",
+          "options": [
+            "to generate",
+            "generate",
+            "generating",
+            "generated"
+          ],
+          "answer": 0,
+          "explain": "Cấu trúc 'be expected to do something' nên dùng 'to generate'."
+        },
+        {
+          "q": "Investors reacted ______ to the announcement of lower profits.",
+          "options": [
+            "negative",
+            "negativity",
+            "negate",
+            "negatively"
+          ],
+          "answer": 3,
+          "explain": "Bổ nghĩa cho 'reacted' cần trạng từ 'negatively'."
+        },
+        {
+          "q": "The committee consists ______ five members from different departments.",
+          "options": [
+            "with",
+            "from",
+            "by",
+            "of"
+          ],
+          "answer": 3,
+          "explain": "Cụm 'consist of' nghĩa là bao gồm."
+        },
+        {
+          "q": "______ rising costs, the company maintained its profit margin last year.",
+          "options": [
+            "Although",
+            "Despite",
+            "Because",
+            "Unless"
+          ],
+          "answer": 1,
+          "explain": "Sau chỗ trống là cụm danh từ 'rising costs' và nghĩa tương phản nên dùng 'Despite'."
+        },
+        {
+          "q": "The minutes of the meeting will be circulated ______ all participants tomorrow.",
+          "options": [
+            "to",
+            "for",
+            "at",
+            "with"
+          ],
+          "answer": 0,
+          "explain": "Gửi biên bản tới người tham dự dùng 'circulate to'."
+        }
+      ]
+    },
+    {
+      "name": "Part 6 — Text Completion",
+      "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi chỗ trống (1)–(4).",
+      "passage": "Dear colleagues,\n\nThe finance department has introduced a new procedure for claiming travel expenses. From now on, employees must submit receipts (1) ______ seven days of returning from a business trip. Claims submitted late may not be (2) ______. Managers are responsible for checking that each claim is accurate (3) ______ approving it. The new procedure is intended to reduce errors and speed up (4) ______ processing.\n\nFinance Department",
+      "questions": [
+        {
+          "q": "TOEIC Practice Set 7 — Tài chính và cuộc họp — blank (1): choose the best word or phrase.",
+          "options": [
+            "among",
+            "within",
+            "between",
+            "since"
+          ],
+          "answer": 1,
+          "explain": "Trong vòng bảy ngày dùng 'within seven days'."
+        },
+        {
+          "q": "TOEIC Practice Set 7 — Tài chính và cuộc họp — blank (2): choose the best word or phrase.",
+          "options": [
+            "reimburse",
+            "reimbursed",
+            "reimbursing",
+            "reimbursement"
+          ],
+          "answer": 1,
+          "explain": "Sau 'may not be' cần phân từ bị động 'reimbursed' (được hoàn tiền)."
+        },
+        {
+          "q": "TOEIC Practice Set 7 — Tài chính và cuộc họp — blank (3): choose the best word or phrase.",
+          "options": [
+            "despite",
+            "unless",
+            "before",
+            "instead of"
+          ],
+          "answer": 2,
+          "explain": "Kiểm tra trước khi phê duyệt nên dùng 'before'."
+        },
+        {
+          "q": "TOEIC Practice Set 7 — Tài chính và cuộc họp — blank (4): choose the best word or phrase.",
+          "options": [
+            "payment",
+            "pay",
+            "paid",
+            "payable"
+          ],
+          "answer": 0,
+          "explain": "Trước 'processing' cần danh từ bổ nghĩa 'payment processing' (xử lý thanh toán)."
+        }
+      ]
+    },
+    {
+      "name": "Part 7 — Reading Comprehension",
+      "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
+      "passage": "MEMO\nTo: Department Managers\nFrom: Chief Financial Officer\nSubject: Budget Planning for Next Year\n\nDepartment managers are asked to submit their budget proposals for next year by 15 November. Each proposal should include expected staffing costs, equipment purchases, and training expenses. Because energy prices have increased, departments should also suggest ways to reduce electricity use. Proposals that exceed last year's budget by more than five percent must include a written justification. The finance team will review all proposals in late November and meet with managers in early December to finalize the budget.",
+      "questions": [
+        {
+          "q": "By when must budget proposals be submitted?",
+          "options": [
+            "Early December",
+            "Late November",
+            "15 November",
+            "Next year"
+          ],
+          "answer": 2,
+          "explain": "Bài yêu cầu nộp đề xuất ngân sách trước 15/11."
+        },
+        {
+          "q": "What should each proposal include?",
+          "options": [
+            "Only electricity bills",
+            "Staffing, equipment, and training costs",
+            "Last year's sales figures",
+            "Names of new customers"
+          ],
+          "answer": 1,
+          "explain": "Đề xuất gồm chi phí nhân sự, thiết bị và đào tạo."
+        },
+        {
+          "q": "Why should departments suggest ways to save electricity?",
+          "options": [
+            "Energy prices have increased.",
+            "The office will move next year.",
+            "Staff numbers will fall.",
+            "Equipment is too old."
+          ],
+          "answer": 0,
+          "explain": "Bài nêu giá năng lượng tăng nên cần giảm điện."
+        },
+        {
+          "q": "What is required for proposals over five percent above last year's budget?",
+          "options": [
+            "Approval from customers",
+            "A new department manager",
+            "An electricity report",
+            "A written justification"
+          ],
+          "answer": 3,
+          "explain": "Đề xuất vượt quá 5% phải kèm giải trình bằng văn bản."
+        },
+        {
+          "q": "When will the finance team meet managers?",
+          "options": [
+            "By 15 November",
+            "In early December",
+            "In late November only",
+            "At the end of next year"
+          ],
+          "answer": 1,
+          "explain": "Bài ghi họp với quản lý vào đầu tháng 12 để chốt ngân sách."
+        },
+        {
+          "q": "Who wrote the memo?",
+          "options": [
+            "A department manager",
+            "The finance team intern",
+            "The Chief Financial Officer",
+            "An electricity supplier"
+          ],
+          "answer": 2,
+          "explain": "Đầu thư ghi người gửi là Giám đốc tài chính."
+        }
+      ]
+    }
+  ]
+}

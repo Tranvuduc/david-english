@@ -1,0 +1,250 @@
+{
+  "track": "toeic",
+  "set": 2,
+  "title": "TOEIC Practice Set 2 — Du lịch và khách sạn",
+  "subtitle": "Bài luyện tập tự biên soạn, không phải đề thi thật. Mục tiêu khoảng 500 điểm TOEIC.",
+  "minutes": 25,
+  "sections": [
+    {
+      "name": "Part 5 — Incomplete Sentences",
+      "instructions": "Chọn đáp án đúng nhất để hoàn thành mỗi câu. Đây là bài luyện tập tự biên soạn, không phải đề thi thật.",
+      "passage": null,
+      "questions": [
+        {
+          "q": "Guests can check in ______ they arrive at the hotel.",
+          "options": [
+            "despite",
+            "unless",
+            "instead of",
+            "as soon as"
+          ],
+          "answer": 3,
+          "explain": "Nghĩa 'ngay khi đến' dùng 'as soon as'; các từ còn lại sai nghĩa và cấu trúc."
+        },
+        {
+          "q": "The flight to Da Nang was delayed ______ heavy rain.",
+          "options": [
+            "because",
+            "although",
+            "because of",
+            "so that"
+          ],
+          "answer": 2,
+          "explain": "Sau chỗ trống là cụm danh từ 'heavy rain' nên dùng 'because of'; 'because' cần mệnh đề."
+        },
+        {
+          "q": "Please ______ your passport ready at the front desk.",
+          "options": [
+            "have",
+            "make",
+            "do",
+            "be having"
+          ],
+          "answer": 0,
+          "explain": "Cụm 'have something ready' nghĩa là chuẩn bị sẵn; các lựa chọn còn lại không hợp cấu trúc."
+        },
+        {
+          "q": "Our tour guide speaks English ______ and clearly.",
+          "options": [
+            "fluent",
+            "fluency",
+            "more fluent",
+            "fluently"
+          ],
+          "answer": 3,
+          "explain": "Bổ nghĩa cho động từ 'speaks' cần trạng từ 'fluently'."
+        },
+        {
+          "q": "The hotel offers a free shuttle ______ the airport every hour.",
+          "options": [
+            "at",
+            "for go",
+            "to",
+            "with"
+          ],
+          "answer": 2,
+          "explain": "Xe đưa đón đến sân bay dùng 'shuttle to the airport'."
+        },
+        {
+          "q": "If you book early, you ______ a lower room rate.",
+          "options": [
+            "will get",
+            "would have got",
+            "gets yesterday",
+            "getting"
+          ],
+          "answer": 0,
+          "explain": "Câu điều kiện loại 1: If + hiện tại, mệnh đề chính dùng 'will get'."
+        },
+        {
+          "q": "The museum is closed on Mondays, ______ visitors should plan another day.",
+          "options": [
+            "but",
+            "or else not",
+            "despite",
+            "so"
+          ],
+          "answer": 3,
+          "explain": "Quan hệ kết quả dùng 'so'; 'despite' cần cụm danh từ, 'but' chỉ tương phản."
+        },
+        {
+          "q": "Ms. Mai has worked at this travel agency ______ 2019.",
+          "options": [
+            "for",
+            "since",
+            "from",
+            "until"
+          ],
+          "answer": 1,
+          "explain": "Mốc thời gian 2019 dùng 'since' với hiện tại hoàn thành; 'for' dùng cho khoảng thời gian."
+        },
+        {
+          "q": "The rooms on the top floor have a beautiful ______ of the sea.",
+          "options": [
+            "view",
+            "look at",
+            "sightseeing",
+            "vision test"
+          ],
+          "answer": 0,
+          "explain": "Cụm 'a view of the sea' nghĩa là tầm nhìn ra biển."
+        },
+        {
+          "q": "Travelers are advised ______ valuables in the hotel safe.",
+          "options": [
+            "keep",
+            "keeping",
+            "to keep",
+            "kept"
+          ],
+          "answer": 2,
+          "explain": "Cấu trúc 'be advised to do something' nên dùng 'to keep'."
+        }
+      ]
+    },
+    {
+      "name": "Part 6 — Text Completion",
+      "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi chỗ trống (1)–(4).",
+      "passage": "Dear Mr. Nam,\n\nThank you for booking a room at Sunrise Hotel. Your room will be ready (1) ______ 2 p.m. on Friday. Breakfast is included in the price, and you can enjoy it (2) ______ the restaurant on the first floor. If you plan to arrive late, please let us know (3) ______ advance so we can keep your room. We look forward to (4) ______ you soon.\n\nBest regards,\nSunrise Hotel",
+      "questions": [
+        {
+          "q": "TOEIC Practice Set 2 — Du lịch và khách sạn — blank (1): choose the best word or phrase.",
+          "options": [
+            "since",
+            "from",
+            "at",
+            "for"
+          ],
+          "answer": 1,
+          "explain": "Phòng sẵn sàng từ 2 giờ chiều dùng 'from 2 p.m.'."
+        },
+        {
+          "q": "TOEIC Practice Set 2 — Du lịch và khách sạn — blank (2): choose the best word or phrase.",
+          "options": [
+            "at",
+            "in",
+            "on",
+            "by"
+          ],
+          "answer": 1,
+          "explain": "Ăn sáng trong nhà hàng dùng 'in the restaurant'."
+        },
+        {
+          "q": "TOEIC Practice Set 2 — Du lịch và khách sạn — blank (3): choose the best word or phrase.",
+          "options": [
+            "at",
+            "in",
+            "on",
+            "with"
+          ],
+          "answer": 1,
+          "explain": "Cụm cố định 'in advance' nghĩa là trước, báo trước."
+        },
+        {
+          "q": "TOEIC Practice Set 2 — Du lịch và khách sạn — blank (4): choose the best word or phrase.",
+          "options": [
+            "welcome",
+            "welcomed",
+            "welcoming",
+            "welcomes"
+          ],
+          "answer": 2,
+          "explain": "Sau 'look forward to' dùng V-ing nên chọn 'welcoming'."
+        }
+      ]
+    },
+    {
+      "name": "Part 7 — Reading Comprehension",
+      "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
+      "passage": "EMAIL\nFrom: Green Travel Agency\nTo: Ms. Linh Pham\nSubject: Your trip to Hue\n\nDear Ms. Pham,\n\nYour train tickets to Hue are confirmed for Saturday, 12 October. The train leaves Hanoi at 7:00 a.m. and arrives in Hue at about 6:30 p.m. A driver will meet you at Hue station and take you to your hotel. Please bring the printed tickets and your ID card. If you want to change the return date, contact us at least two days before your return trip. A change fee may apply.\n\nThank you for choosing Green Travel.",
+      "questions": [
+        {
+          "q": "Where is Ms. Pham travelling to?",
+          "options": [
+            "Hanoi",
+            "Hue",
+            "Da Nang",
+            "Ho Chi Minh City"
+          ],
+          "answer": 1,
+          "explain": "Vé tàu đi Huế và tàu đến Huế lúc 6:30 tối."
+        },
+        {
+          "q": "What time does the train leave Hanoi?",
+          "options": [
+            "6:30 p.m.",
+            "12 October",
+            "Two days before the trip",
+            "7:00 a.m."
+          ],
+          "answer": 3,
+          "explain": "Bài ghi tàu rời Hà Nội lúc 7:00 sáng."
+        },
+        {
+          "q": "Who will meet Ms. Pham at the station?",
+          "options": [
+            "A driver",
+            "A tour guide",
+            "Ms. Linh Pham",
+            "A hotel manager"
+          ],
+          "answer": 0,
+          "explain": "Bài nói tài xế sẽ đón cô tại ga Huế."
+        },
+        {
+          "q": "What should Ms. Pham bring?",
+          "options": [
+            "A change fee",
+            "A hotel key",
+            "Printed tickets and her ID card",
+            "A printed map of Hanoi"
+          ],
+          "answer": 2,
+          "explain": "Bài yêu cầu mang vé in sẵn và thẻ căn cước."
+        },
+        {
+          "q": "When must she contact the agency to change her return date?",
+          "options": [
+            "On 12 October",
+            "After arriving at the hotel",
+            "At 7:00 a.m. on Saturday",
+            "At least two days before the return trip"
+          ],
+          "answer": 3,
+          "explain": "Bài ghi liên hệ ít nhất hai ngày trước chuyến về."
+        },
+        {
+          "q": "What may happen if she changes the return date?",
+          "options": [
+            "She may have to pay a fee.",
+            "Her hotel will be cancelled.",
+            "The train will leave earlier.",
+            "A driver will not meet her."
+          ],
+          "answer": 0,
+          "explain": "Bài nói có thể áp dụng phí đổi vé."
+        }
+      ]
+    }
+  ]
+}

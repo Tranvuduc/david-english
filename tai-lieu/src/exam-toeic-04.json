@@ -1,0 +1,250 @@
+{
+  "track": "toeic",
+  "set": 4,
+  "title": "TOEIC Practice Set 4 — Nhân sự và đào tạo",
+  "subtitle": "Bài luyện tập tự biên soạn, không phải đề thi thật. Mục tiêu khoảng 600 điểm TOEIC.",
+  "minutes": 25,
+  "sections": [
+    {
+      "name": "Part 5 — Incomplete Sentences",
+      "instructions": "Chọn đáp án đúng nhất để hoàn thành mỗi câu. Đây là bài luyện tập tự biên soạn, không phải đề thi thật.",
+      "passage": null,
+      "questions": [
+        {
+          "q": "Applicants should submit their resumes ______ the deadline stated in the advertisement.",
+          "options": [
+            "before",
+            "until",
+            "despite",
+            "instead"
+          ],
+          "answer": 0,
+          "explain": "Nộp hồ sơ trước hạn chót dùng 'before the deadline'."
+        },
+        {
+          "q": "The training program is designed ______ new employees learn company procedures.",
+          "options": [
+            "helping",
+            "helps",
+            "helped",
+            "to help"
+          ],
+          "answer": 3,
+          "explain": "Cấu trúc 'be designed to do something' nên dùng 'to help'."
+        },
+        {
+          "q": "Ms. Dung was promoted ______ she consistently exceeded her targets.",
+          "options": [
+            "because",
+            "because of",
+            "despite",
+            "in spite"
+          ],
+          "answer": 0,
+          "explain": "Sau chỗ trống là mệnh đề nên dùng 'because'; 'because of/despite' cần cụm danh từ."
+        },
+        {
+          "q": "Employees are encouraged to participate ______ the annual health check.",
+          "options": [
+            "on",
+            "at",
+            "to",
+            "in"
+          ],
+          "answer": 3,
+          "explain": "Cụm 'participate in' nghĩa là tham gia vào."
+        },
+        {
+          "q": "The interview panel was impressed by how ______ the candidate answered the questions.",
+          "options": [
+            "confident",
+            "confidence",
+            "confidently",
+            "confident of"
+          ],
+          "answer": 2,
+          "explain": "Bổ nghĩa cho 'answered' cần trạng từ 'confidently'."
+        },
+        {
+          "q": "All staff members must complete the safety course ______ the end of March.",
+          "options": [
+            "until",
+            "since",
+            "by",
+            "from"
+          ],
+          "answer": 2,
+          "explain": "Hoàn thành trước hạn cuối tháng Ba dùng 'by the end of March'."
+        },
+        {
+          "q": "The company offers flexible hours, ______ allows parents to pick up their children earlier.",
+          "options": [
+            "what",
+            "which",
+            "who",
+            "where"
+          ],
+          "answer": 1,
+          "explain": "Mệnh đề quan hệ bổ sung cho cả ý trước, dùng 'which'; 'who' cho người, 'where' cho nơi chốn."
+        },
+        {
+          "q": "A ______ knowledge of English is required for this position.",
+          "options": [
+            "work",
+            "working",
+            "worked",
+            "worker"
+          ],
+          "answer": 1,
+          "explain": "Cụm 'a working knowledge' nghĩa là kiến thức đủ dùng trong công việc."
+        },
+        {
+          "q": "The manager gave ______ feedback so the team could improve the proposal.",
+          "options": [
+            "construct",
+            "construction",
+            "constructively",
+            "constructive"
+          ],
+          "answer": 3,
+          "explain": "Trước danh từ 'feedback' cần tính từ 'constructive' (mang tính xây dựng)."
+        },
+        {
+          "q": "New hires will be assigned a mentor ______ their first three months.",
+          "options": [
+            "while",
+            "during",
+            "among",
+            "between"
+          ],
+          "answer": 1,
+          "explain": "Trong suốt ba tháng đầu dùng 'during'; 'while' cần mệnh đề."
+        }
+      ]
+    },
+    {
+      "name": "Part 6 — Text Completion",
+      "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi chỗ trống (1)–(4).",
+      "passage": "MEMO\nTo: All Department Heads\nSubject: Annual Performance Reviews\n\nPerformance reviews will take place during the first two weeks of November. Managers should schedule a meeting with each employee and discuss both achievements and areas (1) ______ improvement. Employees are asked to complete a self-assessment form (2) ______ their meeting. The completed forms should then be submitted to Human Resources (3) ______ 20 November. If you have questions about the process, please contact Ms. Phuong, (4) ______ will be happy to assist you.",
+      "questions": [
+        {
+          "q": "TOEIC Practice Set 4 — Nhân sự và đào tạo — blank (1): choose the best word or phrase.",
+          "options": [
+            "of",
+            "for",
+            "at",
+            "with"
+          ],
+          "answer": 1,
+          "explain": "Cụm 'areas for improvement' nghĩa là những điểm cần cải thiện."
+        },
+        {
+          "q": "TOEIC Practice Set 4 — Nhân sự và đào tạo — blank (2): choose the best word or phrase.",
+          "options": [
+            "before",
+            "despite",
+            "unless",
+            "instead of"
+          ],
+          "answer": 0,
+          "explain": "Hoàn thành phiếu tự đánh giá trước buổi họp nên dùng 'before'."
+        },
+        {
+          "q": "TOEIC Practice Set 4 — Nhân sự và đào tạo — blank (3): choose the best word or phrase.",
+          "options": [
+            "since",
+            "from",
+            "until",
+            "by"
+          ],
+          "answer": 3,
+          "explain": "Nộp trước hạn 20/11 dùng 'by 20 November'."
+        },
+        {
+          "q": "TOEIC Practice Set 4 — Nhân sự và đào tạo — blank (4): choose the best word or phrase.",
+          "options": [
+            "which",
+            "where",
+            "who",
+            "what"
+          ],
+          "answer": 2,
+          "explain": "Mệnh đề quan hệ chỉ người Ms. Phuong nên dùng 'who'."
+        }
+      ]
+    },
+    {
+      "name": "Part 7 — Reading Comprehension",
+      "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
+      "passage": "EMAIL\nFrom: Human Resources\nTo: All Staff\nSubject: English Classes for Employees\n\nThe company will offer free English classes for employees starting next month. Classes will be held on Tuesday and Thursday evenings from 6:00 to 7:30 p.m. in Training Room B. There will be two levels: elementary and intermediate. Employees who wish to join should take a short placement test on Friday afternoon so we can put them in the right class. Places are limited to twenty employees per class. To register, reply to this email by Wednesday. Priority will be given to staff who deal with foreign customers.",
+      "questions": [
+        {
+          "q": "When will the English classes be held?",
+          "options": [
+            "On Friday afternoons",
+            "Every weekday morning",
+            "On Tuesday and Thursday evenings",
+            "On Wednesday evenings"
+          ],
+          "answer": 2,
+          "explain": "Bài ghi lớp học tối thứ Ba và thứ Năm, 6:00–7:30."
+        },
+        {
+          "q": "Why should employees take a placement test?",
+          "options": [
+            "To be placed in the right level",
+            "To become English teachers",
+            "To receive a certificate",
+            "To register for the class"
+          ],
+          "answer": 0,
+          "explain": "Bài kiểm tra xếp lớp giúp xếp học viên vào đúng trình độ."
+        },
+        {
+          "q": "How many employees can join each class?",
+          "options": [
+            "Twenty",
+            "Two",
+            "Thirty",
+            "Seven"
+          ],
+          "answer": 0,
+          "explain": "Bài ghi giới hạn hai mươi nhân viên mỗi lớp."
+        },
+        {
+          "q": "How can employees register?",
+          "options": [
+            "By visiting Training Room B",
+            "By replying to the email",
+            "By taking the placement test",
+            "By calling a foreign customer"
+          ],
+          "answer": 1,
+          "explain": "Bài hướng dẫn trả lời email trước thứ Tư để đăng ký."
+        },
+        {
+          "q": "Who will receive priority?",
+          "options": [
+            "New employees only",
+            "Managers of each department",
+            "Staff who work with foreign customers",
+            "Employees in the elementary class"
+          ],
+          "answer": 2,
+          "explain": "Bài nói ưu tiên nhân viên làm việc với khách nước ngoài."
+        },
+        {
+          "q": "What is the main purpose of the email?",
+          "options": [
+            "To cancel evening training",
+            "To introduce a new manager",
+            "To ask staff to teach English",
+            "To announce free English classes for staff"
+          ],
+          "answer": 3,
+          "explain": "Email thông báo lớp tiếng Anh miễn phí cho nhân viên."
+        }
+      ]
+    }
+  ]
+}

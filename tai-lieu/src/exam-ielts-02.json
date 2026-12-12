@@ -1,0 +1,188 @@
+{
+  "track": "ielts",
+  "set": 2,
+  "title": "IELTS Reading Practice Set 2 — Giấc ngủ và sức khỏe",
+  "subtitle": "Luyện đọc học thuật tự biên soạn, không phải đề thi thật. Mục tiêu khoảng band 5.5–6.0.",
+  "minutes": 25,
+  "sections": [
+    {
+      "name": "Reading Passage",
+      "instructions": "Đọc bài viết học thuật tự biên soạn dưới đây và trả lời câu hỏi. Với câu True/False/Not Given: True = đúng với bài, False = trái với bài, Not given = bài không nói tới.",
+      "passage": "Sleep is one of the most basic human needs, yet many people do not get enough of it. Adults generally need between seven and nine hours of sleep each night, while teenagers may need even more. Despite this, busy work schedules, late-night phone use, and bright city lights often push bedtime later and later. The result is a population that is frequently tired but rarely treats sleep as a priority.\n\nDuring sleep, the body and brain carry out essential repairs. Muscles recover from the day's activity, and the immune system produces substances that help fight infection. The brain, meanwhile, organises memories formed during the day. Students who sleep well after studying usually remember new information better than those who stay up all night revising. Sleep, in other words, is not wasted time; it is an active process that supports learning and health.\n\nLack of sleep has clear negative effects. People who are tired find it harder to concentrate and make more mistakes at work or school. Their mood may also suffer, making them more irritable with family and colleagues. Over a long period, regularly sleeping too little is linked with a higher risk of obesity, diabetes, and heart disease. Drivers who have not slept enough are also more likely to have accidents, because tiredness slows their reactions.\n\nFortunately, improving sleep does not usually require expensive treatment. Health experts recommend keeping a regular bedtime, even at weekends, and avoiding screens for at least half an hour before bed. The blue light from phones and tablets can trick the brain into thinking it is still daytime. A cool, dark, and quiet bedroom also helps, as does avoiding coffee in the late afternoon and evening.\n\nSome people, however, suffer from sleep disorders such as insomnia, which makes it difficult to fall asleep or stay asleep. For them, simple habits may not be enough, and medical advice should be sought. Treatment might involve therapy that changes unhelpful thoughts about sleep, rather than relying only on sleeping pills.\n\nIn a culture that often praises hard work and long hours, sleep can seem like a luxury. The evidence suggests the opposite: regular, sufficient sleep is one of the cheapest and most effective ways to protect both body and mind.",
+      "questions": [
+        {
+          "q": "How much sleep do adults generally need?",
+          "options": [
+            "Exactly six hours",
+            "More than ten hours",
+            "As little as possible",
+            "Between seven and nine hours"
+          ],
+          "answer": 3,
+          "explain": "Bài ghi người lớn thường cần 7–9 giờ mỗi đêm."
+        },
+        {
+          "q": "Why do many people go to bed late, according to the passage?",
+          "options": [
+            "Work schedules, phone use, and bright lights",
+            "Loud neighbours in every city",
+            "Long daytime naps at school",
+            "Expensive bedroom furniture"
+          ],
+          "answer": 0,
+          "explain": "Bài nêu lịch làm việc bận, dùng điện thoại khuya và ánh sáng thành phố."
+        },
+        {
+          "q": "True / False / Not Given: The brain organises memories during sleep.",
+          "options": [
+            "False",
+            "Not given",
+            "True only for teenagers",
+            "True"
+          ],
+          "answer": 3,
+          "explain": "Bài nói não sắp xếp ký ức hình thành trong ngày khi ngủ."
+        },
+        {
+          "q": "True / False / Not Given: Staying up all night revising helps students remember better.",
+          "options": [
+            "False",
+            "True",
+            "Not given",
+            "Not given because exams are not mentioned"
+          ],
+          "answer": 0,
+          "explain": "Bài nói học sinh ngủ tốt nhớ tốt hơn người thức trắng đêm ôn bài, nên khẳng định này sai."
+        },
+        {
+          "q": "Which health problems are linked with long-term lack of sleep?",
+          "options": [
+            "Broken bones and allergies",
+            "Poor eyesight only",
+            "Skin problems only",
+            "Obesity, diabetes, and heart disease"
+          ],
+          "answer": 3,
+          "explain": "Bài liệt kê béo phì, tiểu đường và bệnh tim."
+        },
+        {
+          "q": "True / False / Not Given: Health experts recommend avoiding screens before bed.",
+          "options": [
+            "False",
+            "Not given",
+            "True",
+            "True only at weekends"
+          ],
+          "answer": 2,
+          "explain": "Bài khuyên tránh màn hình ít nhất nửa giờ trước khi ngủ."
+        },
+        {
+          "q": "True / False / Not Given: The passage gives the exact number of people with insomnia in Vietnam.",
+          "options": [
+            "True",
+            "False",
+            "False, because insomnia does not exist",
+            "Not given"
+          ],
+          "answer": 3,
+          "explain": "Bài không đưa con số người mất ngủ ở Việt Nam."
+        },
+        {
+          "q": "What can blue light from phones do?",
+          "options": [
+            "Repair muscles faster",
+            "Trick the brain into thinking it is daytime",
+            "Improve memory directly",
+            "Replace the need for sleep"
+          ],
+          "answer": 1,
+          "explain": "Bài nói ánh sáng xanh đánh lừa não rằng vẫn là ban ngày."
+        },
+        {
+          "q": "What treatment is mentioned for insomnia?",
+          "options": [
+            "Only sleeping pills",
+            "Drinking coffee in the evening",
+            "Therapy that changes unhelpful thoughts about sleep",
+            "Staying in bed all day"
+          ],
+          "answer": 2,
+          "explain": "Bài nhắc liệu pháp thay đổi suy nghĩ không có ích về giấc ngủ."
+        },
+        {
+          "q": "What is the writer's final message?",
+          "options": [
+            "Sleep is a luxury for rich people.",
+            "Enough sleep is a cheap and effective way to protect health.",
+            "Hard work matters more than sleep.",
+            "Only students need regular sleep."
+          ],
+          "answer": 1,
+          "explain": "Kết luận: ngủ đủ giấc là cách rẻ và hiệu quả bảo vệ cơ thể và tinh thần."
+        }
+      ]
+    },
+    {
+      "name": "Vocabulary and Grammar in Context",
+      "instructions": "Chọn đáp án đúng nhất. Các câu này luyện từ vựng trong ngữ cảnh và ngữ pháp liên quan tới bài đọc.",
+      "passage": null,
+      "questions": [
+        {
+          "q": "In the passage, 'priority' is closest in meaning to:",
+          "options": [
+            "something expensive",
+            "something treated as important",
+            "a medical treatment",
+            "a daily habit"
+          ],
+          "answer": 1,
+          "explain": "'Priority' là điều được coi là quan trọng, ưu tiên."
+        },
+        {
+          "q": "The word 'irritable' means:",
+          "options": [
+            "very sleepy in the morning",
+            "physically strong",
+            "easily annoyed",
+            "calm and patient"
+          ],
+          "answer": 2,
+          "explain": "'Irritable' nghĩa là dễ cáu gắt."
+        },
+        {
+          "q": "Choose the correct sentence (about students and sleep):",
+          "options": [
+            "Students who sleeps well usually remembers better.",
+            "Students who sleeping well usually remember better.",
+            "Students who sleep well usually remember better.",
+            "Students who sleep well usually remembering better."
+          ],
+          "answer": 2,
+          "explain": "Chủ ngữ số nhiều 'students' đi với 'sleep' và 'remember'."
+        },
+        {
+          "q": "In 'it is still daytime', 'it' refers to:",
+          "options": [
+            "the time of day the brain perceives",
+            "the phone",
+            "the bedroom",
+            "the treatment"
+          ],
+          "answer": 0,
+          "explain": "Não tưởng rằng vẫn là ban ngày; 'it' chỉ thời gian trong ngày."
+        },
+        {
+          "q": "Choose the correct form: 'Tiredness slows reactions, so drivers ______ more accidents.'",
+          "options": [
+            "may have",
+            "has yesterday",
+            "having",
+            "is have"
+          ],
+          "answer": 0,
+          "explain": "Sau chủ ngữ số nhiều 'drivers' dùng 'may have'."
+        }
+      ]
+    }
+  ]
+}

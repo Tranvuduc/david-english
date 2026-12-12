@@ -1,0 +1,250 @@
+{
+  "track": "toeic",
+  "set": 3,
+  "title": "TOEIC Practice Set 3 — Bán lẻ và khách hàng",
+  "subtitle": "Bài luyện tập tự biên soạn, không phải đề thi thật. Mục tiêu khoảng 550 điểm TOEIC.",
+  "minutes": 25,
+  "sections": [
+    {
+      "name": "Part 5 — Incomplete Sentences",
+      "instructions": "Chọn đáp án đúng nhất để hoàn thành mỗi câu. Đây là bài luyện tập tự biên soạn, không phải đề thi thật.",
+      "passage": null,
+      "questions": [
+        {
+          "q": "Customers who spend over two million dong will receive a ______ gift.",
+          "options": [
+            "complimentary",
+            "complementary",
+            "compliment",
+            "complimented"
+          ],
+          "answer": 0,
+          "explain": "Cần tính từ bổ nghĩa cho 'gift'; 'complimentary' nghĩa là miễn phí/tặng kèm, còn 'compliment' là danh từ/động từ khen."
+        },
+        {
+          "q": "The store manager decided ______ the opening hours during the holiday season.",
+          "options": [
+            "extend",
+            "extending",
+            "extended",
+            "to extend"
+          ],
+          "answer": 3,
+          "explain": "Sau 'decide' dùng to-infinitive: decide to extend."
+        },
+        {
+          "q": "All returned items must be in their ______ packaging.",
+          "options": [
+            "original",
+            "origin",
+            "originate",
+            "originally"
+          ],
+          "answer": 0,
+          "explain": "Trước danh từ 'packaging' cần tính từ 'original' (bao bì gốc)."
+        },
+        {
+          "q": "Sales increased ______ after the new branch opened in Can Tho.",
+          "options": [
+            "significant",
+            "significance",
+            "significantly",
+            "signify"
+          ],
+          "answer": 2,
+          "explain": "Bổ nghĩa cho động từ 'increased' cần trạng từ 'significantly'."
+        },
+        {
+          "q": "Please check the price tag ______ you ask the cashier for help.",
+          "options": [
+            "despite",
+            "before",
+            "unless",
+            "instead"
+          ],
+          "answer": 1,
+          "explain": "Kiểm tra thẻ giá trước khi hỏi thu ngân nên dùng 'before'."
+        },
+        {
+          "q": "The new shoes are available ______ black, white, and gray.",
+          "options": [
+            "on",
+            "at",
+            "in",
+            "with"
+          ],
+          "answer": 2,
+          "explain": "Màu sắc sản phẩm dùng giới từ 'in': available in black."
+        },
+        {
+          "q": "Neither the manager nor the assistants ______ in the store this morning.",
+          "options": [
+            "were",
+            "was",
+            "is being",
+            "has"
+          ],
+          "answer": 0,
+          "explain": "Chủ ngữ gần động từ nhất là 'assistants' số nhiều, quá khứ 'this morning' nên dùng 'were'."
+        },
+        {
+          "q": "We apologize for any ______ caused by the delayed delivery.",
+          "options": [
+            "inconvenient",
+            "inconveniently",
+            "convenience",
+            "inconvenience"
+          ],
+          "answer": 3,
+          "explain": "Sau 'any' cần danh từ; xin lỗi vì sự bất tiện là 'inconvenience', trái nghĩa với 'convenience'."
+        },
+        {
+          "q": "The report ______ by the sales team will be presented tomorrow.",
+          "options": [
+            "preparing",
+            "prepared",
+            "prepare",
+            "prepares"
+          ],
+          "answer": 1,
+          "explain": "Rút gọn mệnh đề bị động: báo cáo được chuẩn bị bởi đội bán hàng nên dùng 'prepared'."
+        },
+        {
+          "q": "If the product is faulty, customers can exchange it ______ thirty days.",
+          "options": [
+            "among",
+            "between",
+            "within",
+            "since"
+          ],
+          "answer": 2,
+          "explain": "Trong vòng ba mươi ngày dùng 'within thirty days'."
+        }
+      ]
+    },
+    {
+      "name": "Part 6 — Text Completion",
+      "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi chỗ trống (1)–(4).",
+      "passage": "Dear valued customer,\n\nThank you for shopping at Minh Anh Electronics. We are pleased to announce that our new store in Binh Duong will open (1) ______ Saturday, 15 June. During the first week, customers will receive a 10 percent discount (2) ______ all televisions and refrigerators. Our staff will also provide free advice to help you choose the product that best (3) ______ your needs. We look forward to (4) ______ you at our new store.\n\nMinh Anh Electronics",
+      "questions": [
+        {
+          "q": "TOEIC Practice Set 3 — Bán lẻ và khách hàng — blank (1): choose the best word or phrase.",
+          "options": [
+            "in",
+            "at",
+            "by",
+            "on"
+          ],
+          "answer": 3,
+          "explain": "Ngày cụ thể thứ Bảy dùng giới từ 'on'."
+        },
+        {
+          "q": "TOEIC Practice Set 3 — Bán lẻ và khách hàng — blank (2): choose the best word or phrase.",
+          "options": [
+            "in",
+            "at",
+            "on",
+            "for"
+          ],
+          "answer": 2,
+          "explain": "Giảm giá trên một mặt hàng dùng 'discount on'."
+        },
+        {
+          "q": "TOEIC Practice Set 3 — Bán lẻ và khách hàng — blank (3): choose the best word or phrase.",
+          "options": [
+            "meets",
+            "meet",
+            "meeting",
+            "met"
+          ],
+          "answer": 0,
+          "explain": "Chủ ngữ 'the product' số ít, hiện tại đơn nên động từ thêm s: 'meets your needs'."
+        },
+        {
+          "q": "TOEIC Practice Set 3 — Bán lẻ và khách hàng — blank (4): choose the best word or phrase.",
+          "options": [
+            "serve",
+            "serving",
+            "served",
+            "serves"
+          ],
+          "answer": 1,
+          "explain": "Sau 'look forward to' dùng V-ing: 'serving'."
+        }
+      ]
+    },
+    {
+      "name": "Part 7 — Reading Comprehension",
+      "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
+      "passage": "ANNOUNCEMENT — City Bookstore\n\nCity Bookstore will hold a weekend book fair from Friday to Sunday. More than fifty publishers will display new titles on the second floor. Visitors who buy three or more books will receive a free cloth bag. On Saturday afternoon, children's author Thu Ha will read from her new storybook and sign copies for young readers. The fair opens at 9 a.m. each day and closes at 9 p.m. Admission is free, but seating for the reading session is limited, so families are advised to arrive early.",
+      "questions": [
+        {
+          "q": "How long will the book fair last?",
+          "options": [
+            "One day",
+            "Three days",
+            "One week",
+            "Two days"
+          ],
+          "answer": 1,
+          "explain": "Hội sách từ thứ Sáu đến Chủ nhật, tức ba ngày."
+        },
+        {
+          "q": "Where will new titles be displayed?",
+          "options": [
+            "At the entrance",
+            "In the children's section only",
+            "Outside the bookstore",
+            "On the second floor"
+          ],
+          "answer": 3,
+          "explain": "Bài ghi các nhà xuất bản trưng bày sách mới ở tầng hai."
+        },
+        {
+          "q": "What will visitors receive if they buy at least three books?",
+          "options": [
+            "A signed storybook",
+            "A free ticket",
+            "A free cloth bag",
+            "A discount card"
+          ],
+          "answer": 2,
+          "explain": "Mua ba cuốn trở lên được tặng túi vải miễn phí."
+        },
+        {
+          "q": "What will Thu Ha do on Saturday afternoon?",
+          "options": [
+            "Open the book fair",
+            "Sell cloth bags",
+            "Teach a writing class",
+            "Read from her book and sign copies"
+          ],
+          "answer": 3,
+          "explain": "Bài nói tác giả đọc sách mới và ký tặng cho độc giả nhỏ tuổi."
+        },
+        {
+          "q": "Why should families arrive early for the reading session?",
+          "options": [
+            "Seating is limited.",
+            "Admission costs more later.",
+            "The fair closes at noon.",
+            "Books may sell out in the morning."
+          ],
+          "answer": 0,
+          "explain": "Bài khuyên đến sớm vì chỗ ngồi buổi đọc sách có hạn."
+        },
+        {
+          "q": "What is the main purpose of the announcement?",
+          "options": [
+            "To hire bookstore staff",
+            "To promote a weekend book fair",
+            "To announce a store closing",
+            "To introduce a new publisher"
+          ],
+          "answer": 1,
+          "explain": "Thông báo giới thiệu hội sách cuối tuần và các hoạt động trong đó."
+        }
+      ]
+    }
+  ]
+}

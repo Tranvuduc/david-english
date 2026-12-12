@@ -1,0 +1,188 @@
+{
+  "track": "ielts",
+  "set": 5,
+  "title": "IELTS Reading Practice Set 5 — Giao thông đô thị",
+  "subtitle": "Luyện đọc học thuật tự biên soạn, không phải đề thi thật. Mục tiêu khoảng band 6.5.",
+  "minutes": 25,
+  "sections": [
+    {
+      "name": "Reading Passage",
+      "instructions": "Đọc bài viết học thuật tự biên soạn dưới đây và trả lời câu hỏi. Với câu True/False/Not Given: True = đúng với bài, False = trái với bài, Not given = bài không nói tới.",
+      "passage": "In Vietnam's largest cities, the motorbike is king. Millions of riders weave through streets in Hanoi and Ho Chi Minh City, carrying everything from schoolchildren to boxes of goods. Motorbikes are flexible and affordable, and they can pass through narrow alleys that cars cannot enter. Yet dependence on private vehicles brings serious costs: traffic congestion wastes time and fuel, exhaust fumes damage health, and road accidents remain a major cause of injury.\n\nPublic transport offers an alternative, but attracting passengers is not simply a matter of building bus routes or metro lines. Services must be frequent, reliable, and affordable, and stations need to be within easy walking distance of homes and workplaces. If a bus comes only twice an hour and is often late, commuters who own motorbikes will rarely choose it. Integration matters too: a single ticket or card that works across buses and trains makes journeys far more convenient.\n\nCities that have successfully reduced private vehicle use usually combine better public transport with measures that discourage driving. These may include higher parking fees in city centres, congestion charges at busy times, and streets reserved for pedestrians and cyclists. Such policies are often unpopular at first, particularly with drivers who feel they are being punished. However, when public transport improves at the same time, public opinion tends to shift.\n\nWalking and cycling also deserve more attention. In tropical climates, heat and heavy rain make long walks unpleasant, so shaded pavements, covered walkways, and safe crossings are essential. Short journeys, which make up a large share of urban trips, could often be walked or cycled if conditions were safer and more comfortable.\n\nTechnology is changing transport as well. Ride-hailing applications have made it easier to travel without owning a vehicle, while electric motorbikes and buses reduce local air pollution. Yet technology alone will not solve congestion if the total number of vehicles on the road keeps rising.\n\nThe future of urban transport in Vietnam will probably not involve removing motorbikes altogether. Instead, the goal is balance: giving residents real choices so that private vehicles are one option among several, rather than the only practical way to move around the city.",
+      "questions": [
+        {
+          "q": "Why are motorbikes popular in Vietnamese cities?",
+          "options": [
+            "They are flexible, affordable, and can use narrow alleys.",
+            "They never cause accidents.",
+            "They are required by law.",
+            "They produce no exhaust fumes."
+          ],
+          "answer": 0,
+          "explain": "Bài nêu xe máy linh hoạt, giá phải chăng và đi được hẻm hẹp."
+        },
+        {
+          "q": "What costs does dependence on private vehicles bring?",
+          "options": [
+            "Cheaper fuel and faster journeys",
+            "Congestion, pollution, and accidents",
+            "More walking and cycling",
+            "Lower parking fees"
+          ],
+          "answer": 1,
+          "explain": "Bài liệt kê tắc đường, khói thải hại sức khỏe và tai nạn."
+        },
+        {
+          "q": "True / False / Not Given: Building bus routes alone is enough to attract passengers.",
+          "options": [
+            "True",
+            "False",
+            "Not given",
+            "True if stations are far from homes"
+          ],
+          "answer": 1,
+          "explain": "Bài nói thu hút hành khách không chỉ là xây tuyến; cần tần suất, độ tin cậy, giá và vị trí trạm."
+        },
+        {
+          "q": "What makes public transport convenient, according to the passage?",
+          "options": [
+            "Buses twice an hour that are often late",
+            "Stations far from workplaces",
+            "Separate tickets for every vehicle",
+            "Frequent, reliable, affordable services with integrated tickets"
+          ],
+          "answer": 3,
+          "explain": "Bài nhấn mạnh dịch vụ thường xuyên, đúng giờ, giá hợp lý và vé tích hợp."
+        },
+        {
+          "q": "True / False / Not Given: Policies discouraging driving are often unpopular at first.",
+          "options": [
+            "True",
+            "False",
+            "Not given",
+            "True only for cyclists"
+          ],
+          "answer": 0,
+          "explain": "Bài nói các chính sách như phí đỗ xe, phí tắc đường thường không được ưa chuộng lúc đầu."
+        },
+        {
+          "q": "When does public opinion tend to shift?",
+          "options": [
+            "When parking becomes free",
+            "When public transport improves at the same time",
+            "When motorbikes are banned overnight",
+            "When fuel prices fall"
+          ],
+          "answer": 1,
+          "explain": "Bài ghi khi giao thông công cộng cải thiện cùng lúc, dư luận dần thay đổi."
+        },
+        {
+          "q": "True / False / Not Given: The passage gives the exact number of motorbikes in Ho Chi Minh City.",
+          "options": [
+            "True",
+            "False",
+            "Not given",
+            "False, because there are no motorbikes there"
+          ],
+          "answer": 2,
+          "explain": "Bài nói hàng triệu người đi xe nhưng không đưa con số chính xác."
+        },
+        {
+          "q": "Why are shaded pavements important in tropical cities?",
+          "options": [
+            "Pavements are used for parking.",
+            "Cyclists need shade for bicycles only.",
+            "Shops require covered walkways.",
+            "Heat and heavy rain make long walks unpleasant."
+          ],
+          "answer": 3,
+          "explain": "Bài nêu nắng nóng và mưa lớn khiến đi bộ dài khó chịu nên cần vỉa hè có bóng mát."
+        },
+        {
+          "q": "What limitation of technology is mentioned?",
+          "options": [
+            "Ride-hailing apps do not exist in Vietnam.",
+            "It will not solve congestion if vehicle numbers keep rising.",
+            "Electric buses increase air pollution.",
+            "Apps make journeys less convenient."
+          ],
+          "answer": 1,
+          "explain": "Bài cảnh báo công nghệ không giải quyết tắc đường nếu tổng số xe cứ tăng."
+        },
+        {
+          "q": "What goal does the writer propose for Vietnam?",
+          "options": [
+            "Balance, with real choices besides private vehicles",
+            "Removing all motorbikes immediately",
+            "Building only wider roads for cars",
+            "Banning walking in city centres"
+          ],
+          "answer": 0,
+          "explain": "Kết luận: mục tiêu là cân bằng, cho người dân lựa chọn thực sự."
+        }
+      ]
+    },
+    {
+      "name": "Vocabulary and Grammar in Context",
+      "instructions": "Chọn đáp án đúng nhất. Các câu này luyện từ vựng trong ngữ cảnh và ngữ pháp liên quan tới bài đọc.",
+      "passage": null,
+      "questions": [
+        {
+          "q": "In the passage, 'congestion' means:",
+          "options": [
+            "clean air in cities",
+            "a type of public transport",
+            "road construction",
+            "traffic that moves very slowly because roads are full"
+          ],
+          "answer": 3,
+          "explain": "'Congestion' là tắc nghẽn giao thông."
+        },
+        {
+          "q": "The word 'integration' in transport means:",
+          "options": [
+            "separate tickets for each journey",
+            "removing bus routes",
+            "different services working together smoothly",
+            "charging higher fares"
+          ],
+          "answer": 2,
+          "explain": "'Integration' là các dịch vụ kết nối trơn tru, như một vé dùng chung."
+        },
+        {
+          "q": "Choose the correct sentence (about public transport services):",
+          "options": [
+            "Services must is frequent and reliable.",
+            "Services must being frequent and reliable.",
+            "Services must frequent and reliable be.",
+            "Services must be frequent and reliable."
+          ],
+          "answer": 3,
+          "explain": "Sau 'must' dùng động từ nguyên mẫu 'be'."
+        },
+        {
+          "q": "In 'they feel they are being punished', 'they' refers to:",
+          "options": [
+            "cyclists",
+            "pedestrians",
+            "drivers",
+            "city planners"
+          ],
+          "answer": 2,
+          "explain": "'They' chỉ tài xế cảm thấy bị phạt bởi chính sách hạn chế lái xe."
+        },
+        {
+          "q": "Choose the correct form: 'Short journeys could often ______ if conditions were safer.'",
+          "options": [
+            "walk or cycle yesterday",
+            "walking or cycling of",
+            "be walked or cycled",
+            "is walk or cycle"
+          ],
+          "answer": 2,
+          "explain": "Cấu trúc bị động sau 'could' là 'be walked or cycled'."
+        }
+      ]
+    }
+  ]
+}

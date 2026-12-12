@@ -1,0 +1,195 @@
+{
+  "track": "pte",
+  "set": 1,
+  "title": "PTE Practice Set 1 — Giáo dục",
+  "subtitle": "Bài luyện tập tự biên soạn, không phải đề thi thật. Mục tiêu khoảng 50 điểm PTE.",
+  "minutes": 20,
+  "sections": [
+    {
+      "name": "Reading — Fill in the Blanks",
+      "instructions": "Đọc đoạn văn và chọn từ/cụm từ đúng nhất cho mỗi chỗ trống (1)–(5).",
+      "passage": "Learning a foreign language takes time and regular practice. Students who study a little every day usually make (1) ______ progress than those who study only once a week. Listening to songs and watching short videos can help learners become (2) ______ with natural pronunciation. It is also important to speak without fear of making (3) ______, because mistakes are a normal part of learning. Teachers can support students by giving clear feedback and (4) ______ achievable goals. With patience and steady effort, most learners can (5) ______ a good level of fluency.",
+      "questions": [
+        {
+          "q": "PTE Practice Set 1 — Giáo dục — blank (1): choose the best word or phrase.",
+          "options": [
+            "most",
+            "more",
+            "much",
+            "many"
+          ],
+          "answer": 1,
+          "explain": "So sánh hơn trước danh từ không đếm được 'progress' và có 'than' nên dùng 'more'."
+        },
+        {
+          "q": "PTE Practice Set 1 — Giáo dục — blank (2): choose the best word or phrase.",
+          "options": [
+            "familiarly",
+            "familiar",
+            "familiarity",
+            "familiarise"
+          ],
+          "answer": 1,
+          "explain": "Cụm 'become familiar with' nghĩa là trở nên quen thuộc với."
+        },
+        {
+          "q": "PTE Practice Set 1 — Giáo dục — blank (3): choose the best word or phrase.",
+          "options": [
+            "mistake",
+            "mistaking",
+            "mistaken",
+            "mistakes"
+          ],
+          "answer": 3,
+          "explain": "Cụm 'make mistakes' nghĩa là mắc lỗi; cần danh từ số nhiều."
+        },
+        {
+          "q": "PTE Practice Set 1 — Giáo dục — blank (4): choose the best word or phrase.",
+          "options": [
+            "setting",
+            "set",
+            "sets",
+            "setted"
+          ],
+          "answer": 0,
+          "explain": "Song song với 'giving' nên dùng 'setting achievable goals'."
+        },
+        {
+          "q": "PTE Practice Set 1 — Giáo dục — blank (5): choose the best word or phrase.",
+          "options": [
+            "reaching",
+            "reaches",
+            "reached",
+            "reach"
+          ],
+          "answer": 3,
+          "explain": "Sau 'can' dùng động từ nguyên mẫu 'reach'."
+        }
+      ]
+    },
+    {
+      "name": "Reading — Re-order Paragraphs (dạng trắc nghiệm rút gọn)",
+      "instructions": "Mỗi câu có 4 câu văn đánh số 1–4 bị xáo trộn. Chọn thứ tự đúng để tạo thành đoạn văn hợp lý. Đây là dạng rút gọn để luyện tập, không phải định dạng kéo-thả của bài thi thật.",
+      "passage": null,
+      "questions": [
+        {
+          "q": "Choose the correct order: (1) She practised speaking with a partner every evening. (2) Mai wanted to improve her English before studying abroad. (3) After six months, she could hold a conversation with confidence. (4) So she joined a local language club.",
+          "options": [
+            "2-4-1-3",
+            "2-1-4-3",
+            "4-2-1-3",
+            "2-4-3-1"
+          ],
+          "answer": 0,
+          "explain": "Mở đầu nêu mục tiêu của Mai, sau đó hành động tham gia câu lạc bộ, luyện tập, rồi kết quả sau sáu tháng."
+        },
+        {
+          "q": "Choose the correct order: (1) First, read the question carefully. (2) Finally, check your answers before submitting. (3) Then underline the key words. (4) Next, look for those words in the passage.",
+          "options": [
+            "1-4-3-2",
+            "3-1-4-2",
+            "1-3-2-4",
+            "1-3-4-2"
+          ],
+          "answer": 3,
+          "explain": "Trình tự làm bài: đọc câu hỏi, gạch từ khóa, tìm trong bài, cuối cùng kiểm tra."
+        },
+        {
+          "q": "Choose the correct order: (1) As a result, their test scores improved. (2) The school introduced daily reading time. (3) Students read books they chose themselves. (4) They began to enjoy reading more.",
+          "options": [
+            "2-3-4-1",
+            "2-4-3-1",
+            "3-2-4-1",
+            "2-3-1-4"
+          ],
+          "answer": 0,
+          "explain": "Trường giới thiệu giờ đọc, học sinh tự chọn sách, thích đọc hơn, kết quả điểm tăng."
+        },
+        {
+          "q": "Choose the correct order: (1) However, online courses require self-discipline. (2) Online courses allow students to study at home. (3) Without a timetable, some learners fall behind. (4) They also save travelling time.",
+          "options": [
+            "2-1-4-3",
+            "4-2-1-3",
+            "2-4-1-3",
+            "2-4-3-1"
+          ],
+          "answer": 2,
+          "explain": "Nêu lợi ích học tại nhà và tiết kiệm thời gian, rồi tương phản 'however' và hệ quả thiếu kỷ luật."
+        },
+        {
+          "q": "Choose the correct order: (1) Good teachers explain ideas clearly. (2) They also encourage questions from students. (3) This helps learners feel confident. (4) As a result, students participate more in class.",
+          "options": [
+            "2-1-3-4",
+            "1-3-2-4",
+            "1-2-3-4",
+            "1-2-4-3"
+          ],
+          "answer": 2,
+          "explain": "Giáo viên giải thích rõ, khuyến khích hỏi, học sinh tự tin hơn và tham gia nhiều hơn."
+        }
+      ]
+    },
+    {
+      "name": "Listening — Transcript Practice",
+      "instructions": "Đọc transcript bài giảng ngắn tự biên soạn dưới đây (transcript để luyện nghe đọc theo — bài này không có audio) và trả lời câu hỏi.",
+      "passage": "Transcript — Why Libraries Still Matter\n\nGood morning, everyone. Today I want to talk about public libraries. Some people think libraries are no longer needed because information is available online. But libraries offer much more than books. They provide free internet access, quiet study spaces, and help from trained librarians. For families with low incomes, libraries are especially important because children can borrow books and use computers without paying. Libraries also host community events, such as story time for children and job-search workshops for adults. In short, a library is not just a building full of books; it is a centre that supports learning for the whole community.",
+      "questions": [
+        {
+          "q": "What do some people wrongly think about libraries?",
+          "options": [
+            "They are too expensive to enter.",
+            "They are no longer needed because information is online.",
+            "They only lend books to children.",
+            "They have no trained staff."
+          ],
+          "answer": 1,
+          "explain": "Bài giảng nói một số người nghĩ thư viện không còn cần vì thông tin có trên mạng."
+        },
+        {
+          "q": "What free services do libraries provide?",
+          "options": [
+            "Free meals and transport",
+            "Paid computer courses only",
+            "Private offices for businesses",
+            "Internet access, study spaces, and librarian help"
+          ],
+          "answer": 3,
+          "explain": "Bài liệt kê internet miễn phí, chỗ học yên tĩnh và sự giúp đỡ của thủ thư."
+        },
+        {
+          "q": "Why are libraries especially important for low-income families?",
+          "options": [
+            "They provide free housing.",
+            "They replace schools completely.",
+            "Children can borrow books and use computers without paying.",
+            "They sell cheap computers."
+          ],
+          "answer": 2,
+          "explain": "Bài nêu trẻ em mượn sách và dùng máy tính không phải trả tiền."
+        },
+        {
+          "q": "What community events are mentioned?",
+          "options": [
+            "Sports competitions",
+            "Cooking classes only",
+            "Story time and job-search workshops",
+            "Music concerts every night"
+          ],
+          "answer": 2,
+          "explain": "Bài nhắc giờ kể chuyện cho trẻ và hội thảo tìm việc cho người lớn."
+        },
+        {
+          "q": "What is the speaker's main point?",
+          "options": [
+            "Libraries should close because of the internet.",
+            "Libraries support learning for the whole community.",
+            "Only children need libraries.",
+            "Librarians should work online only."
+          ],
+          "answer": 1,
+          "explain": "Kết luận: thư viện là trung tâm hỗ trợ học tập cho cả cộng đồng."
+        }
+      ]
+    }
+  ]
+}

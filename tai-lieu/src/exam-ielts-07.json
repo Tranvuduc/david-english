@@ -1,0 +1,188 @@
+{
+  "track": "ielts",
+  "set": 7,
+  "title": "IELTS Reading Practice Set 7 — Làm việc từ xa",
+  "subtitle": "Luyện đọc học thuật tự biên soạn, không phải đề thi thật. Mục tiêu khoảng band 7.0.",
+  "minutes": 25,
+  "sections": [
+    {
+      "name": "Reading Passage",
+      "instructions": "Đọc bài viết học thuật tự biên soạn dưới đây và trả lời câu hỏi. Với câu True/False/Not Given: True = đúng với bài, False = trái với bài, Not given = bài không nói tới.",
+      "passage": "Remote work was once a privilege enjoyed by a small number of technology employees. Within a few years, it became a normal arrangement for millions of office workers. Although many companies have since asked staff to return to the office for at least part of the week, the expectation that work can be done from anywhere has not disappeared.\n\nSupporters of remote work point first to time. Commuting in large cities can consume two hours a day, time that employees can instead spend with family, exercising, or resting. Companies, meanwhile, may save money on office space and can recruit talented staff who live far from headquarters,. Some studies of office tasks also suggest that people working from home complete more work in a day, partly because they face fewer interruptions.\n\nCritics raise different concerns. New employees may struggle to learn company culture and build relationships through a screen. Creative work that depends on spontaneous conversation can suffer when colleagues rarely meet in person. Managers may find it harder to notice when a team member is overloaded or unhappy. There is also a risk that the boundary between work and home disappears, so employees answer messages late into the evening and never fully switch off.\n\nThe experience of remote work also depends heavily on the home environment. A worker with a quiet spare room and fast internet faces a very different situation from one sharing a small apartment with children and elderly parents. If companies save money on offices but employees pay more for electricity, internet, and furniture, questions of fairness arise.\n\nFor these reasons, many organisations are settling on hybrid models, in which staff work at home for some days and in the office for others. The aim is to preserve focused time at home while keeping face-to-face contact for training, collaboration, and social connection. Whether hybrid work succeeds depends less on the number of days chosen than on how deliberately managers plan communication and measure results rather than hours spent at a desk.\n\nRemote work has not ended the office, but it has changed what the office is for. Increasingly, it is a place people visit to meet, learn, and create together, rather than simply the place where work happens.",
+      "questions": [
+        {
+          "q": "What expectation remained after companies recalled staff part-time?",
+          "options": [
+            "Offices would close completely.",
+            "Work can be done from anywhere.",
+            "Video meetings would be banned.",
+            "Commuting would become longer."
+          ],
+          "answer": 1,
+          "explain": "Bài nói kỳ vọng làm việc ở bất cứ đâu không biến mất."
+        },
+        {
+          "q": "What benefit do companies gain from remote work?",
+          "options": [
+            "Savings on office space and wider recruitment",
+            "No need for managers",
+            "Employees who never rest",
+            "Free internet for all staff"
+          ],
+          "answer": 0,
+          "explain": "Bài nêu tiết kiệm mặt bằng và tuyển người tài ở xa, kể cả thành phố nhỏ."
+        },
+        {
+          "q": "True / False / Not Given: Some studies suggest home workers complete more work due to fewer interruptions.",
+          "options": [
+            "False",
+            "True",
+            "Not given",
+            "True for all types of work"
+          ],
+          "answer": 1,
+          "explain": "Bài nói một số nghiên cứu về công việc văn phòng gợi ý điều này."
+        },
+        {
+          "q": "True / False / Not Given: New employees find it easy to learn company culture through a screen.",
+          "options": [
+            "True",
+            "Not given",
+            "False",
+            "Not given because new employees are not mentioned"
+          ],
+          "answer": 2,
+          "explain": "Bài nói nhân viên mới có thể khó học văn hóa công ty qua màn hình."
+        },
+        {
+          "q": "What risk arises when work and home boundaries disappear?",
+          "options": [
+            "Offices become too crowded.",
+            "Employees answer messages late and never fully switch off.",
+            "Commuting time increases.",
+            "Managers stop measuring results."
+          ],
+          "answer": 1,
+          "explain": "Bài cảnh báo nhân viên trả lời tin nhắn đến khuya, không nghỉ hẳn."
+        },
+        {
+          "q": "True / False / Not Given: All remote workers have a quiet spare room.",
+          "options": [
+            "True",
+            "Not given",
+            "True for technology employees",
+            "False"
+          ],
+          "answer": 3,
+          "explain": "Bài đối lập người có phòng riêng yên tĩnh với người ở căn hộ nhỏ cùng gia đình."
+        },
+        {
+          "q": "What fairness question is mentioned?",
+          "options": [
+            "Employees may pay more for electricity, internet, and furniture.",
+            "Companies pay for family holidays.",
+            "Remote workers earn double salaries.",
+            "Office staff receive no training."
+          ],
+          "answer": 0,
+          "explain": "Bài đặt câu hỏi công bằng khi công ty tiết kiệm còn nhân viên tốn thêm chi phí nhà."
+        },
+        {
+          "q": "True / False / Not Given: The passage states hybrid work succeeds mainly by choosing the right number of office days.",
+          "options": [
+            "False",
+            "True",
+            "Not given",
+            "Not given because hybrid work is not discussed"
+          ],
+          "answer": 0,
+          "explain": "Bài nói thành công phụ thuộc cách quản lý giao tiếp và đo kết quả hơn số ngày."
+        },
+        {
+          "q": "What is the office increasingly for, according to the writer?",
+          "options": [
+            "Storing filing cabinets",
+            "Avoiding all video meetings",
+            "Commuting every day",
+            "Meeting, learning, and creating together"
+          ],
+          "answer": 3,
+          "explain": "Kết luận: văn phòng là nơi gặp gỡ, học hỏi và sáng tạo cùng nhau."
+        },
+        {
+          "q": "True / False / Not Given: The passage gives the exact percentage of Vietnamese workers who work remotely.",
+          "options": [
+            "True",
+            "False",
+            "False, because remote work does not exist in Vietnam",
+            "Not given"
+          ],
+          "answer": 3,
+          "explain": "Bài không đưa tỷ lệ chính xác người lao động Việt Nam làm từ xa."
+        }
+      ]
+    },
+    {
+      "name": "Vocabulary and Grammar in Context",
+      "instructions": "Chọn đáp án đúng nhất. Các câu này luyện từ vựng trong ngữ cảnh và ngữ pháp liên quan tới bài đọc.",
+      "passage": null,
+      "questions": [
+        {
+          "q": "In the passage, 'spontaneous conversation' means:",
+          "options": [
+            "formal scheduled meetings",
+            "written reports",
+            "silent work",
+            "unplanned, natural discussion"
+          ],
+          "answer": 3,
+          "explain": "'Spontaneous' là tự phát, không lên kế hoạch trước."
+        },
+        {
+          "q": "The word 'overloaded' is closest in meaning to:",
+          "options": [
+            "highly paid",
+            "given too much work",
+            "well rested",
+            "newly promoted"
+          ],
+          "answer": 1,
+          "explain": "'Overloaded' nghĩa là quá tải công việc."
+        },
+        {
+          "q": "Choose the correct sentence (about hybrid work):",
+          "options": [
+            "Whether hybrid work succeed depend on management.",
+            "Whether hybrid work succeeding depends on management.",
+            "Whether hybrid work succeeds depends on management.",
+            "Whether hybrid work succeeds depend on management yesterday."
+          ],
+          "answer": 2,
+          "explain": "Mệnh đề 'whether...' làm chủ ngữ số ít nên động từ chính là 'depends'."
+        },
+        {
+          "q": "In 'it has changed what the office is for', 'it' refers to:",
+          "options": [
+            "the conference room",
+            "commuting",
+            "remote work",
+            "the filing cabinet"
+          ],
+          "answer": 2,
+          "explain": "'It' chỉ làm việc từ xa đã thay đổi vai trò văn phòng."
+        },
+        {
+          "q": "Choose the correct form: 'Managers may find it harder ______ when staff are unhappy.'",
+          "options": [
+            "to notice",
+            "notice",
+            "noticing",
+            "noticed"
+          ],
+          "answer": 0,
+          "explain": "Cấu trúc 'find it harder to do something' nên dùng 'to notice'."
+        }
+      ]
+    }
+  ]
+}

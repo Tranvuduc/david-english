@@ -1,0 +1,188 @@
+{
+  "track": "ielts",
+  "set": 8,
+  "title": "IELTS Reading Practice Set 8 — Quản lý nước",
+  "subtitle": "Luyện đọc học thuật tự biên soạn, không phải đề thi thật. Mục tiêu khoảng band 7.0.",
+  "minutes": 25,
+  "sections": [
+    {
+      "name": "Reading Passage",
+      "instructions": "Đọc bài viết học thuật tự biên soạn dưới đây và trả lời câu hỏi. Với câu True/False/Not Given: True = đúng với bài, False = trái với bài, Not given = bài không nói tới.",
+      "passage": "Water appears abundant in a country of rivers, monsoon rains, and a long coastline, yet managing it well is one of Vietnam's great challenges. The Mekong Delta, often called the country's rice bowl, depends on seasonal floods that bring fresh water and fertile sediment. At the same time, coastal areas face saltwater intrusion, in which seawater pushes into rivers and fields, making water unsuitable for drinking and damaging crops. Drought in the dry season and flooding in the wet season can affect the same province within a single year.\n\nUpstream dams on the Mekong add another layer of complexity. Dams generate electricity and can regulate water flow, but they also trap sediment that would otherwise nourish delta farms and hold back the seasonal flood pulse on which fisheries depend. Because the river passes through several countries, decisions made in one nation affect farmers and fishers far downstream. Cooperation between governments is therefore essential, though it is often difficult when each country prioritises its own energy and development needs.\n\nWithin Vietnam, water management involves balancing competing demands. Cities need clean drinking water, factories need water for production, and farmers need irrigation, especially for rice. Agriculture uses by far the largest share, so improving irrigation efficiency can save enormous quantities. Techniques such as alternate wetting and drying, in which rice fields are not kept permanently flooded, can reduce water use while maintaining yields and lowering methane emissions.\n\nProtecting water quality is equally important. Untreated wastewater from homes and factories pollutes rivers, raising the cost of making water safe to drink and harming aquatic life. Investing in treatment plants is expensive, but the cost of inaction, measured in illness and lost fisheries, is higher still.\n\nClimate change intensifies every one of these pressures. Rising seas push saltwater further inland, while more intense rainfall increases flood risk and longer dry periods deepen drought. Adaptation will require a combination of engineering, such as sluice gates and reservoirs, and nature-based solutions, such as restoring mangrove forests that protect coasts and store carbon.\n\nWater connects food, energy, health, and ecosystems. Managing it wisely is therefore not a narrow technical task but a central question for the country's future development.",
+      "questions": [
+        {
+          "q": "Why is water management challenging in Vietnam despite abundant water?",
+          "options": [
+            "Drought, flooding, and saltwater intrusion can affect the same areas.",
+            "There are no rivers in the south.",
+            "Rain never falls in the dry season anywhere.",
+            "Cities do not need drinking water."
+          ],
+          "answer": 0,
+          "explain": "Bài nêu hạn hán, lũ và xâm nhập mặn có thể ảnh hưởng cùng tỉnh trong một năm."
+        },
+        {
+          "q": "What do seasonal floods bring to the Mekong Delta?",
+          "options": [
+            "Saltwater for rice fields",
+            "Fresh water and fertile sediment",
+            "Electricity for factories",
+            "Wastewater for treatment"
+          ],
+          "answer": 1,
+          "explain": "Bài nói lũ mùa mang nước ngọt và phù sa màu mỡ."
+        },
+        {
+          "q": "True / False / Not Given: Upstream dams trap sediment that would nourish delta farms.",
+          "options": [
+            "False",
+            "True",
+            "Not given",
+            "True only for fisheries"
+          ],
+          "answer": 1,
+          "explain": "Bài nói đập giữ phù sa vốn nuôi đồng ruộng vùng đồng bằng."
+        },
+        {
+          "q": "True / False / Not Given: Decisions about the Mekong in one country do not affect other countries.",
+          "options": [
+            "True",
+            "Not given",
+            "False",
+            "Not given because the river is not named"
+          ],
+          "answer": 2,
+          "explain": "Bài nói quyết định ở một nước ảnh hưởng nông dân và ngư dân hạ lưu."
+        },
+        {
+          "q": "Which sector uses the largest share of water?",
+          "options": [
+            "Cities",
+            "Factories",
+            "Agriculture",
+            "Fisheries"
+          ],
+          "answer": 2,
+          "explain": "Bài ghi nông nghiệp dùng phần lớn nhất."
+        },
+        {
+          "q": "True / False / Not Given: Alternate wetting and drying keeps rice fields permanently flooded.",
+          "options": [
+            "True",
+            "Not given",
+            "False",
+            "True in the wet season only"
+          ],
+          "answer": 2,
+          "explain": "Kỹ thuật này không giữ ruộng ngập thường xuyên."
+        },
+        {
+          "q": "What benefits can alternate wetting and drying bring?",
+          "options": [
+            "Less water use, maintained yields, lower methane emissions",
+            "Higher saltwater intrusion",
+            "More untreated wastewater",
+            "Lower rice quality in all cases"
+          ],
+          "answer": 0,
+          "explain": "Bài liệt kê giảm nước, giữ năng suất và giảm phát thải methane."
+        },
+        {
+          "q": "True / False / Not Given: The passage gives the exact cost of building wastewater treatment plants in Vietnam.",
+          "options": [
+            "True",
+            "Not given",
+            "False",
+            "False, because treatment plants are free"
+          ],
+          "answer": 1,
+          "explain": "Bài nói đầu tư tốn kém nhưng không đưa chi phí chính xác."
+        },
+        {
+          "q": "How does climate change intensify water pressures?",
+          "options": [
+            "Less saltwater and no flooding",
+            "Stable seasons every year",
+            "Rising seas, intense rainfall, and longer dry periods",
+            "More sediment from dams"
+          ],
+          "answer": 2,
+          "explain": "Bài nêu nước biển dâng, mưa dữ dội hơn và khô hạn dài hơn."
+        },
+        {
+          "q": "What combination does adaptation require?",
+          "options": [
+            "Engineering and nature-based solutions",
+            "Only sluice gates",
+            "Only mangrove forests",
+            "Neither engineering nor nature"
+          ],
+          "answer": 0,
+          "explain": "Bài kết hợp công trình như cống, hồ chứa với giải pháp tự nhiên như rừng ngập mặn."
+        }
+      ]
+    },
+    {
+      "name": "Vocabulary and Grammar in Context",
+      "instructions": "Chọn đáp án đúng nhất. Các câu này luyện từ vựng trong ngữ cảnh và ngữ pháp liên quan tới bài đọc.",
+      "passage": null,
+      "questions": [
+        {
+          "q": "In the passage, 'saltwater intrusion' means:",
+          "options": [
+            "fresh water flowing to the sea",
+            "rain falling on coastal areas",
+            "building dams upstream",
+            "seawater pushing into rivers and fields"
+          ],
+          "answer": 3,
+          "explain": "'Saltwater intrusion' là xâm nhập mặn."
+        },
+        {
+          "q": "The word 'sediment' is closest in meaning to:",
+          "options": [
+            "electricity from dams",
+            "material carried and deposited by water",
+            "treated wastewater",
+            "salt in seawater"
+          ],
+          "answer": 1,
+          "explain": "'Sediment' là phù sa, vật chất do nước mang và lắng đọng."
+        },
+        {
+          "q": "Choose the correct sentence (about government cooperation):",
+          "options": [
+            "Cooperation between governments are essential.",
+            "Cooperation between governments be essential.",
+            "Cooperation between governments essential is yesterday.",
+            "Cooperation between governments is essential."
+          ],
+          "answer": 3,
+          "explain": "Chủ ngữ 'cooperation' không đếm được, số ít nên dùng 'is'."
+        },
+        {
+          "q": "In 'it is often difficult', 'it' refers to:",
+          "options": [
+            "cooperation between governments",
+            "the Mekong River",
+            "rice farming",
+            "electricity generation"
+          ],
+          "answer": 0,
+          "explain": "'It' chỉ sự hợp tác giữa các chính phủ thường khó khăn."
+        },
+        {
+          "q": "Choose the correct form: 'Investing in treatment plants is expensive, but inaction ______ more.'",
+          "options": [
+            "cost",
+            "costing",
+            "is cost yesterday",
+            "costs"
+          ],
+          "answer": 3,
+          "explain": "Chủ ngữ 'inaction' số ít nên dùng 'costs'."
+        }
+      ]
+    }
+  ]
+}

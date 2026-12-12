@@ -1,0 +1,188 @@
+{
+  "track": "ielts",
+  "set": 4,
+  "title": "IELTS Reading Practice Set 4 — Nhựa và tái chế",
+  "subtitle": "Luyện đọc học thuật tự biên soạn, không phải đề thi thật. Mục tiêu khoảng band 6.0–6.5.",
+  "minutes": 25,
+  "sections": [
+    {
+      "name": "Reading Passage",
+      "instructions": "Đọc bài viết học thuật tự biên soạn dưới đây và trả lời câu hỏi. Với câu True/False/Not Given: True = đúng với bài, False = trái với bài, Not given = bài không nói tới.",
+      "passage": "Plastic is one of the most useful materials ever invented. It is light, strong, cheap to produce, and can be shaped into almost anything, from water bottles to medical equipment. The same qualities that make plastic useful, however, also make it a serious environmental problem. Most plastic does not break down naturally for hundreds of years, so every bottle, bag, and wrapper ever thrown away still exists somewhere on the planet.\n\nMuch of this waste ends up in rivers and oceans. In Vietnam and other coastal countries, plastic carried by rivers reaches the sea, where it breaks into tiny pieces called microplastics. Sea animals may mistake these pieces for food, and the plastic can then enter the food chain. Plastic pollution also damages tourism, as visitors avoid beaches covered in rubbish, and it harms fishing communities whose nets and catches are affected.\n\nRecycling is often presented as the main solution, but the reality is more complicated. Different types of plastic must be separated before they can be recycled, and contaminated items, such as food packaging covered in oil, are difficult to process. As a result, only a small proportion of plastic waste is actually recycled worldwide. Recycling also uses energy and water, and recycled plastic is usually of lower quality than new plastic, so it can only be reused a limited number of times.\n\nFor these reasons, many environmental groups argue that reducing plastic use is more effective than recycling alone. Reusable bags, refillable bottles, and packaging made from paper or leaves can replace single-use items in many situations. Governments can help by charging for plastic bags, banning certain disposable products, and requiring companies to take responsibility for the packaging they produce.\n\nIndividual choices matter too, but they are not enough on their own. A shopper can refuse a plastic bag, yet still buy products wrapped in several layers of plastic. Real change requires action from governments, businesses, and consumers together.\n\nPlastic will probably remain part of modern life for a long time. The challenge is to use it where it is genuinely needed, such as in medicine, and to stop using it for items that are thrown away after a few minutes.",
+      "questions": [
+        {
+          "q": "Why is plastic an environmental problem?",
+          "options": [
+            "It does not break down for hundreds of years.",
+            "It is too expensive to produce.",
+            "It cannot be shaped easily.",
+            "It dissolves in seawater immediately."
+          ],
+          "answer": 0,
+          "explain": "Bài nói nhựa không phân hủy tự nhiên trong hàng trăm năm."
+        },
+        {
+          "q": "How does plastic reach the sea in coastal countries?",
+          "options": [
+            "Rivers carry it to the sea.",
+            "Fishing boats produce it.",
+            "Tourists bring it from abroad.",
+            "Rain creates it in the ocean."
+          ],
+          "answer": 0,
+          "explain": "Bài ghi nhựa theo sông ra biển."
+        },
+        {
+          "q": "True / False / Not Given: Microplastics can enter the food chain through sea animals.",
+          "options": [
+            "False",
+            "Not given",
+            "True only for fishing nets",
+            "True"
+          ],
+          "answer": 3,
+          "explain": "Bài nói động vật biển ăn nhầm vi nhựa và nhựa đi vào chuỗi thức ăn."
+        },
+        {
+          "q": "True / False / Not Given: Most plastic waste worldwide is recycled.",
+          "options": [
+            "True",
+            "False",
+            "Not given",
+            "Not given because recycling is not discussed"
+          ],
+          "answer": 1,
+          "explain": "Bài nói chỉ một tỷ lệ nhỏ rác nhựa thực sự được tái chế."
+        },
+        {
+          "q": "Why is some plastic difficult to recycle?",
+          "options": [
+            "Plastic is too light to collect.",
+            "Different types must be separated and contamination makes processing hard.",
+            "Recycling machines are banned.",
+            "Consumers refuse all recycled products."
+          ],
+          "answer": 1,
+          "explain": "Bài nêu phải phân loại và vật nhiễm bẩn như bao bì dính dầu khó xử lý."
+        },
+        {
+          "q": "True / False / Not Given: Recycled plastic is usually higher quality than new plastic.",
+          "options": [
+            "True",
+            "Not given",
+            "True after many reuses",
+            "False"
+          ],
+          "answer": 3,
+          "explain": "Bài nói nhựa tái chế thường chất lượng thấp hơn nhựa mới."
+        },
+        {
+          "q": "What do environmental groups argue?",
+          "options": [
+            "Plastic should be used for more packaging.",
+            "Governments should stop all recycling.",
+            "Reducing plastic use is more effective than recycling alone.",
+            "Consumers alone can solve the problem."
+          ],
+          "answer": 2,
+          "explain": "Bài ghi giảm sử dụng hiệu quả hơn chỉ tái chế."
+        },
+        {
+          "q": "True / False / Not Given: The passage names a specific Vietnamese law banning plastic bags.",
+          "options": [
+            "True",
+            "False",
+            "Not given",
+            "False, because Vietnam has no coastline"
+          ],
+          "answer": 2,
+          "explain": "Bài nhắc biện pháp chính phủ có thể làm, không nêu luật cụ thể của Việt Nam."
+        },
+        {
+          "q": "Why are individual choices not enough?",
+          "options": [
+            "Shoppers cannot refuse bags.",
+            "Businesses never produce packaging.",
+            "Governments have no role.",
+            "Products may still be wrapped in several layers of plastic."
+          ],
+          "answer": 3,
+          "explain": "Bài ví dụ người mua từ chối túi nhưng sản phẩm vẫn bọc nhiều lớp nhựa."
+        },
+        {
+          "q": "What challenge does the writer identify at the end?",
+          "options": [
+            "Use plastic where genuinely needed and stop single-use items.",
+            "Remove plastic from medicine immediately.",
+            "Recycle every item forever.",
+            "Ban all packaging of any kind."
+          ],
+          "answer": 0,
+          "explain": "Kết luận: dùng nhựa nơi thật cần như y tế, bỏ đồ dùng một lần."
+        }
+      ]
+    },
+    {
+      "name": "Vocabulary and Grammar in Context",
+      "instructions": "Chọn đáp án đúng nhất. Các câu này luyện từ vựng trong ngữ cảnh và ngữ pháp liên quan tới bài đọc.",
+      "passage": null,
+      "questions": [
+        {
+          "q": "In the passage, 'contaminated' means:",
+          "options": [
+            "made dirty by other substances",
+            "carefully separated",
+            "newly produced",
+            "brightly coloured"
+          ],
+          "answer": 0,
+          "explain": "'Contaminated' là bị nhiễm bẩn bởi chất khác."
+        },
+        {
+          "q": "The word 'disposable' is closest in meaning to:",
+          "options": [
+            "designed to last forever",
+            "made of paper only",
+            "designed to be thrown away after use",
+            "very expensive"
+          ],
+          "answer": 2,
+          "explain": "'Disposable' là dùng một lần rồi bỏ."
+        },
+        {
+          "q": "Choose the correct sentence (about plastic recycling):",
+          "options": [
+            "Only a small proportion of plastic waste are recycle.",
+            "Only a small proportion of plastic waste recycling.",
+            "Only a small proportion of plastic waste is recycled.",
+            "Only a small proportion of plastic waste be recycled yesterday."
+          ],
+          "answer": 2,
+          "explain": "Chủ ngữ 'a small proportion' số ít đi với 'is recycled'."
+        },
+        {
+          "q": "In 'they can only be reused a limited number of times', 'they' refers to:",
+          "options": [
+            "environmental groups",
+            "recycled plastics",
+            "governments",
+            "sea animals"
+          ],
+          "answer": 1,
+          "explain": "'They' chỉ nhựa tái chế chỉ tái dùng được số lần hạn chế."
+        },
+        {
+          "q": "Choose the correct form: 'Real change ______ action from everyone.'",
+          "options": [
+            "require",
+            "requires",
+            "requiring",
+            "is require"
+          ],
+          "answer": 1,
+          "explain": "Chủ ngữ số ít 'real change' đi với 'requires'."
+        }
+      ]
+    }
+  ]
+}

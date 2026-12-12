@@ -1,0 +1,250 @@
+{
+  "track": "toeic",
+  "set": 6,
+  "title": "TOEIC Practice Set 6 — Marketing và công nghệ",
+  "subtitle": "Bài luyện tập tự biên soạn, không phải đề thi thật. Mục tiêu khoảng 675 điểm TOEIC.",
+  "minutes": 25,
+  "sections": [
+    {
+      "name": "Part 5 — Incomplete Sentences",
+      "instructions": "Chọn đáp án đúng nhất để hoàn thành mỗi câu. Đây là bài luyện tập tự biên soạn, không phải đề thi thật.",
+      "passage": null,
+      "questions": [
+        {
+          "q": "The marketing team launched a campaign ______ at young professionals in Ho Chi Minh City.",
+          "options": [
+            "aiming",
+            "aim",
+            "aimed",
+            "aims"
+          ],
+          "answer": 2,
+          "explain": "Rút gọn bị động: chiến dịch hướng tới giới trẻ nên dùng 'aimed at'."
+        },
+        {
+          "q": "Website traffic increased ______ the company redesigned its homepage.",
+          "options": [
+            "despite",
+            "instead of",
+            "after",
+            "unless"
+          ],
+          "answer": 2,
+          "explain": "Lưu lượng tăng sau khi thiết kế lại trang chủ nên dùng 'after'."
+        },
+        {
+          "q": "Users can ______ the latest version of the app from our website.",
+          "options": [
+            "downloading",
+            "download",
+            "downloaded",
+            "downloads"
+          ],
+          "answer": 1,
+          "explain": "Sau 'can' dùng động từ nguyên mẫu 'download'."
+        },
+        {
+          "q": "The advertisement was ______ effective that sales doubled within a month.",
+          "options": [
+            "such",
+            "very",
+            "too",
+            "so"
+          ],
+          "answer": 3,
+          "explain": "Cấu trúc 'so + tính từ + that' nên dùng 'so effective that'."
+        },
+        {
+          "q": "Please update your password regularly to protect your account ______ hackers.",
+          "options": [
+            "from",
+            "of",
+            "with",
+            "at"
+          ],
+          "answer": 0,
+          "explain": "Cụm 'protect something from someone' nghĩa là bảo vệ khỏi."
+        },
+        {
+          "q": "Our software is compatible ______ both Windows and Mac computers.",
+          "options": [
+            "to",
+            "with",
+            "for",
+            "at"
+          ],
+          "answer": 1,
+          "explain": "Cụm 'compatible with' nghĩa là tương thích với."
+        },
+        {
+          "q": "The survey results suggest that customers value quality ______ price.",
+          "options": [
+            "over",
+            "above",
+            "than",
+            "among"
+          ],
+          "answer": 0,
+          "explain": "Cụm 'value A over B' nghĩa là coi trọng A hơn B."
+        },
+        {
+          "q": "Technical support is available ______ the clock for premium members.",
+          "options": [
+            "about",
+            "along",
+            "around",
+            "across"
+          ],
+          "answer": 2,
+          "explain": "Cụm 'around the clock' nghĩa là 24/24."
+        },
+        {
+          "q": "The engineer explained the problem in ______ terms so everyone could understand.",
+          "options": [
+            "simple",
+            "simply",
+            "simplify",
+            "simplicity"
+          ],
+          "answer": 0,
+          "explain": "Trước danh từ 'terms' cần tính từ 'simple'."
+        },
+        {
+          "q": "______ the new system is faster, some employees still prefer the old one.",
+          "options": [
+            "Despite",
+            "Because",
+            "Instead",
+            "Although"
+          ],
+          "answer": 3,
+          "explain": "Hai mệnh đề tương phản nên dùng 'Although'; 'despite/because of' cần cụm danh từ."
+        }
+      ]
+    },
+    {
+      "name": "Part 6 — Text Completion",
+      "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi chỗ trống (1)–(4).",
+      "passage": "Dear subscribers,\n\nWe are excited to introduce the latest update to our accounting software. The new version allows you to generate reports (1) ______ quickly and share them directly with your team. We have also improved security so that your financial data remains (2) ______ at all times. To install the update, simply open the application and follow the instructions (3) ______ the screen. If you experience any difficulties, our support team is available (4) ______ email or live chat.",
+      "questions": [
+        {
+          "q": "TOEIC Practice Set 6 — Marketing và công nghệ — blank (1): choose the best word or phrase.",
+          "options": [
+            "most",
+            "much",
+            "many",
+            "more"
+          ],
+          "answer": 3,
+          "explain": "So sánh hơn với trạng từ 'quickly' dùng 'more quickly'."
+        },
+        {
+          "q": "TOEIC Practice Set 6 — Marketing và công nghệ — blank (2): choose the best word or phrase.",
+          "options": [
+            "protect",
+            "protected",
+            "protecting",
+            "protection"
+          ],
+          "answer": 1,
+          "explain": "Sau 'remains' cần tính từ/phân từ 'protected' (được bảo vệ)."
+        },
+        {
+          "q": "TOEIC Practice Set 6 — Marketing và công nghệ — blank (3): choose the best word or phrase.",
+          "options": [
+            "in",
+            "at",
+            "on",
+            "with"
+          ],
+          "answer": 2,
+          "explain": "Hướng dẫn trên màn hình dùng 'on the screen'."
+        },
+        {
+          "q": "TOEIC Practice Set 6 — Marketing và công nghệ — blank (4): choose the best word or phrase.",
+          "options": [
+            "by",
+            "with",
+            "through",
+            "at"
+          ],
+          "answer": 0,
+          "explain": "Liên hệ qua email dùng 'by email'; 'through' cũng có thể nhưng không có trong lựa chọn đúng dạng."
+        }
+      ]
+    },
+    {
+      "name": "Part 7 — Reading Comprehension",
+      "instructions": "Đọc đoạn văn và chọn đáp án đúng nhất cho mỗi câu hỏi.",
+      "passage": "EMAIL\nFrom: Bright Media Agency\nTo: Ms. Thao Nguyen, Sunrise Cosmetics\nSubject: Social Media Campaign Results\n\nDear Ms. Nguyen,\n\nI am pleased to report that your spring campaign reached more than two million viewers in four weeks. Short videos featuring local beauty creators performed best, especially those posted in the evening. However, posts published on weekday mornings received far fewer comments. We recommend shifting more of the budget to evening video content and reducing spending on static images. A detailed report is attached. Please let me know if you would like to discuss the next campaign this week.\n\nBest regards,\nDavid Le, Account Manager",
+      "questions": [
+        {
+          "q": "How many viewers did the campaign reach?",
+          "options": [
+            "Four million",
+            "Two hundred thousand",
+            "Four weeks of viewers",
+            "More than two million"
+          ],
+          "answer": 3,
+          "explain": "Bài ghi chiến dịch tiếp cận hơn hai triệu người xem trong bốn tuần."
+        },
+        {
+          "q": "Which content performed best?",
+          "options": [
+            "Static images",
+            "Weekday morning posts",
+            "Short videos with local creators",
+            "Long articles"
+          ],
+          "answer": 2,
+          "explain": "Video ngắn với nhà sáng tạo địa phương hiệu quả nhất."
+        },
+        {
+          "q": "When were the best-performing videos posted?",
+          "options": [
+            "On weekday mornings",
+            "In the evening",
+            "At noon",
+            "On weekends only"
+          ],
+          "answer": 1,
+          "explain": "Bài nói video đăng buổi tối hiệu quả nhất."
+        },
+        {
+          "q": "What does the agency recommend?",
+          "options": [
+            "Stopping social media advertising",
+            "Posting more static images",
+            "Hiring more account managers",
+            "Spending more on evening videos"
+          ],
+          "answer": 3,
+          "explain": "Cơ quan đề xuất chuyển ngân sách sang video buổi tối và giảm ảnh tĩnh."
+        },
+        {
+          "q": "What is attached to the email?",
+          "options": [
+            "A budget invoice",
+            "A detailed report",
+            "A spring catalogue",
+            "A video file"
+          ],
+          "answer": 1,
+          "explain": "Bài ghi báo cáo chi tiết được đính kèm."
+        },
+        {
+          "q": "Why did David Le write the email?",
+          "options": [
+            "To report campaign results and suggest next steps",
+            "To ask for a job at Sunrise Cosmetics",
+            "To cancel the spring campaign",
+            "To complain about low comments"
+          ],
+          "answer": 0,
+          "explain": "Email báo cáo kết quả và đề xuất bước tiếp theo."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,195 @@
+{
+  "track": "pte",
+  "set": 3,
+  "title": "PTE Practice Set 3 — Môi trường",
+  "subtitle": "Bài luyện tập tự biên soạn, không phải đề thi thật. Mục tiêu khoảng 57 điểm PTE.",
+  "minutes": 20,
+  "sections": [
+    {
+      "name": "Reading — Fill in the Blanks",
+      "instructions": "Đọc đoạn văn và chọn từ/cụm từ đúng nhất cho mỗi chỗ trống (1)–(5).",
+      "passage": "Cities around the world are planting more trees to fight rising temperatures. Trees provide shade, absorb carbon dioxide, and (1) ______ air quality in crowded neighbourhoods. Studies of urban areas show that streets with mature trees can be several degrees (2) ______ than streets without them. Green spaces also give residents places to relax and exercise, which benefits both physical and mental (3) ______. However, planting trees is not enough on its own; young trees need water and protection until their roots are strong. Local communities can help by (4) ______ part in planting days and reporting damaged trees. When governments and residents work together, cities can become greener and more (5) ______ places to live.",
+      "questions": [
+        {
+          "q": "PTE Practice Set 3 — Môi trường — blank (1): choose the best word or phrase.",
+          "options": [
+            "improving",
+            "improves",
+            "improved",
+            "improve"
+          ],
+          "answer": 3,
+          "explain": "Song song với 'provide/absorb' nên dùng nguyên mẫu 'improve'."
+        },
+        {
+          "q": "PTE Practice Set 3 — Môi trường — blank (2): choose the best word or phrase.",
+          "options": [
+            "cooler",
+            "cool",
+            "coolest",
+            "coolly"
+          ],
+          "answer": 0,
+          "explain": "Có 'than' nên dùng so sánh hơn 'cooler'."
+        },
+        {
+          "q": "PTE Practice Set 3 — Môi trường — blank (3): choose the best word or phrase.",
+          "options": [
+            "healthy",
+            "healthily",
+            "health",
+            "heal"
+          ],
+          "answer": 2,
+          "explain": "Sau tính từ 'mental' cần danh từ 'health'."
+        },
+        {
+          "q": "PTE Practice Set 3 — Môi trường — blank (4): choose the best word or phrase.",
+          "options": [
+            "take",
+            "takes",
+            "took",
+            "taking"
+          ],
+          "answer": 3,
+          "explain": "Cụm 'take part in'; sau 'by' dùng V-ing 'taking'."
+        },
+        {
+          "q": "PTE Practice Set 3 — Môi trường — blank (5): choose the best word or phrase.",
+          "options": [
+            "pleasantly",
+            "pleasant",
+            "pleasure",
+            "please"
+          ],
+          "answer": 1,
+          "explain": "Trước danh từ 'places' cần tính từ 'pleasant'."
+        }
+      ]
+    },
+    {
+      "name": "Reading — Re-order Paragraphs (dạng trắc nghiệm rút gọn)",
+      "instructions": "Mỗi câu có 4 câu văn đánh số 1–4 bị xáo trộn. Chọn thứ tự đúng để tạo thành đoạn văn hợp lý. Đây là dạng rút gọn để luyện tập, không phải định dạng kéo-thả của bài thi thật.",
+      "passage": null,
+      "questions": [
+        {
+          "q": "Choose the correct order: (1) As a result, the river became cleaner. (2) Residents organised monthly clean-up days. (3) They removed plastic bottles and old tyres. (4) Local schools joined the effort too.",
+          "options": [
+            "2-4-3-1",
+            "3-2-4-1",
+            "2-3-4-1",
+            "2-3-1-4"
+          ],
+          "answer": 2,
+          "explain": "Cư dân tổ chức dọn dẹp, loại bỏ rác, trường học tham gia, sông sạch hơn."
+        },
+        {
+          "q": "Choose the correct order: (1) Solar panels convert sunlight into electricity. (2) This electricity can power homes and schools. (3) Unlike coal, solar power produces no air pollution. (4) For these reasons, it is increasingly popular.",
+          "options": [
+            "2-1-3-4",
+            "1-3-2-4",
+            "1-2-3-4",
+            "1-2-4-3"
+          ],
+          "answer": 2,
+          "explain": "Pin mặt trời tạo điện, cấp cho nhà/trường, không ô nhiễm, nên ngày càng phổ biến."
+        },
+        {
+          "q": "Choose the correct order: (1) However, recycling alone cannot solve the problem. (2) Recycling reduces the need for new materials. (3) Reducing consumption is even more effective. (4) It also saves energy.",
+          "options": [
+            "2-4-1-3",
+            "2-1-4-3",
+            "4-2-1-3",
+            "2-4-3-1"
+          ],
+          "answer": 0,
+          "explain": "Tái chế giảm nguyên liệu mới và tiết kiệm năng lượng, nhưng giảm tiêu dùng hiệu quả hơn."
+        },
+        {
+          "q": "Choose the correct order: (1) First, separate food waste from other rubbish. (2) Finally, use the compost in your garden. (3) Then place it in a compost bin. (4) Microorganisms will break it down over time.",
+          "options": [
+            "1-4-3-2",
+            "1-3-4-2",
+            "3-1-4-2",
+            "1-3-2-4"
+          ],
+          "answer": 1,
+          "explain": "Phân loại rác thực phẩm, cho vào thùng ủ, vi sinh phân hủy, cuối cùng dùng bón vườn."
+        },
+        {
+          "q": "Choose the correct order: (1) The village planted mangroves along the coast. (2) These trees protect the shore from storms. (3) They also provide homes for fish and crabs. (4) Within a few years, wildlife returned.",
+          "options": [
+            "2-1-3-4",
+            "1-3-2-4",
+            "1-2-4-3",
+            "1-2-3-4"
+          ],
+          "answer": 3,
+          "explain": "Trồng rừng ngập mặn, bảo vệ bờ khỏi bão, là nhà cho cá cua, động vật hoang trở lại."
+        }
+      ]
+    },
+    {
+      "name": "Listening — Transcript Practice",
+      "instructions": "Đọc transcript bài giảng ngắn tự biên soạn dưới đây (transcript để luyện nghe đọc theo — bài này không có audio) và trả lời câu hỏi.",
+      "passage": "Transcript — Saving Water at Home\n\nGood afternoon. In this short talk, I will suggest ways to save water at home. The bathroom is a good place to start. Turning off the tap while brushing your teeth can save several litres each day. Shorter showers also make a big difference, and fixing leaking taps is essential, because a single drip can waste a surprising amount of water over a month. In the kitchen, only run the washing machine when it is full. In the garden, watering plants early in the morning reduces evaporation. None of these actions is difficult, but together they can lower both water bills and pressure on local supplies.",
+      "questions": [
+        {
+          "q": "Where does the speaker suggest starting?",
+          "options": [
+            "The garden",
+            "The bathroom",
+            "The kitchen",
+            "The bedroom"
+          ],
+          "answer": 1,
+          "explain": "Bài nói phòng tắm là nơi tốt để bắt đầu tiết kiệm nước."
+        },
+        {
+          "q": "How can people save water while brushing teeth?",
+          "options": [
+            "Turn off the tap",
+            "Use hot water only",
+            "Brush for longer",
+            "Leave the shower running"
+          ],
+          "answer": 0,
+          "explain": "Tắt vòi khi đánh răng tiết kiệm vài lít mỗi ngày."
+        },
+        {
+          "q": "Why is fixing leaking taps essential?",
+          "options": [
+            "A single drip wastes much water over a month.",
+            "Leaks improve water pressure.",
+            "Taps are expensive to buy.",
+            "Drips make bathrooms cleaner."
+          ],
+          "answer": 0,
+          "explain": "Một giọt rò rỉ lãng phí lượng nước đáng kể trong một tháng."
+        },
+        {
+          "q": "When should the washing machine be run?",
+          "options": [
+            "Every morning",
+            "With hot water only",
+            "When the garden needs water",
+            "Only when it is full"
+          ],
+          "answer": 3,
+          "explain": "Chỉ chạy máy giặt khi đầy."
+        },
+        {
+          "q": "Why water plants early in the morning?",
+          "options": [
+            "Plants grow faster at night.",
+            "It reduces evaporation.",
+            "Water is cheaper then.",
+            "It prevents all insects."
+          ],
+          "answer": 1,
+          "explain": "Tưới sáng sớm giảm bốc hơi."
+        }
+      ]
+    }
+  ]
+}

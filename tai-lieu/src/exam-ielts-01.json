@@ -1,0 +1,188 @@
+{
+  "track": "ielts",
+  "set": 1,
+  "title": "IELTS Reading Practice Set 1 — Công viên trong thành phố",
+  "subtitle": "Luyện đọc học thuật tự biên soạn, không phải đề thi thật. Mục tiêu khoảng band 5.5.",
+  "minutes": 25,
+  "sections": [
+    {
+      "name": "Reading Passage",
+      "instructions": "Đọc bài viết học thuật tự biên soạn dưới đây và trả lời câu hỏi. Với câu True/False/Not Given: True = đúng với bài, False = trái với bài, Not given = bài không nói tới.",
+      "passage": "In many large cities, public parks are much more than places for recreation. They provide residents with space to exercise, meet neighbours, and escape the noise of traffic. In Vietnamese cities such as Hanoi and Ho Chi Minh City, parks are especially busy in the early morning, when groups of older people practise gentle exercise and young families walk with their children before the heat of the day begins.\n\nParks also play an important environmental role. Trees in urban parks absorb carbon dioxide and release oxygen, which helps to improve air quality. Their leaves provide shade, and this shade can lower the temperature of nearby streets. In addition, grass and soil allow rainwater to soak into the ground, reducing the risk of flooding after heavy rain. For these reasons, city planners increasingly treat parks as essential infrastructure rather than decoration.\n\nHowever, maintaining good parks is not always easy. As cities grow, land becomes more valuable, and there is pressure to use open spaces for housing or shopping centres. Parks also need regular care: trees must be trimmed, paths repaired, and rubbish collected. If local authorities do not provide enough money for maintenance, parks can quickly become dirty and unsafe, and residents will stop using them.\n\nSome cities have found creative ways to protect their parks. Local communities sometimes help by organising clean-up days or planting flowers. Businesses may sponsor benches or playground equipment in return for small signs showing their names. In other places, residents have successfully campaigned against plans to build on parkland, arguing that green space belongs to everyone.\n\nThe benefits of parks extend to mental health as well. Spending time among trees can reduce stress and improve mood, and people who live near green spaces often report feeling more satisfied with their neighbourhoods. Children who play outdoors regularly tend to be more active and may concentrate better at school.\n\nAs urban populations continue to rise, the question is not whether cities need parks, but how they can create and protect enough of them. A city that invests in its parks is investing in the health and happiness of its people.",
+      "questions": [
+        {
+          "q": "Why are parks in Vietnamese cities busy in the early morning?",
+          "options": [
+            "Shops in the parks open early.",
+            "Traffic is banned near parks in the morning.",
+            "People exercise and walk before the heat begins.",
+            "Schools hold classes in parks."
+          ],
+          "answer": 2,
+          "explain": "Bài nói người dân tập thể dục và đi dạo sáng sớm trước khi trời nóng."
+        },
+        {
+          "q": "According to the passage, how do trees help nearby streets?",
+          "options": [
+            "They block all traffic noise.",
+            "They produce rainwater.",
+            "They replace street lighting.",
+            "Their shade lowers street temperatures."
+          ],
+          "answer": 3,
+          "explain": "Bài ghi bóng cây giúp hạ nhiệt độ đường phố gần đó."
+        },
+        {
+          "q": "True / False / Not Given: Grass and soil in parks can reduce flooding after heavy rain.",
+          "options": [
+            "False",
+            "True",
+            "Not given",
+            "True only in winter"
+          ],
+          "answer": 1,
+          "explain": "Bài nói cỏ và đất giúp nước mưa thấm xuống, giảm nguy cơ ngập."
+        },
+        {
+          "q": "True / False / Not Given: All city parks in Vietnam receive enough money for maintenance.",
+          "options": [
+            "False",
+            "True",
+            "Not given",
+            "True for large parks only"
+          ],
+          "answer": 0,
+          "explain": "Bài nói nếu chính quyền không cấp đủ tiền bảo trì, công viên sẽ bẩn và không an toàn — trái với khẳng định mọi công viên đều đủ tiền."
+        },
+        {
+          "q": "What pressure do growing cities put on parkland?",
+          "options": [
+            "Land is wanted for housing and shopping centres.",
+            "Residents want more parking spaces.",
+            "Trees grow too quickly.",
+            "Parks attract too many tourists."
+          ],
+          "answer": 0,
+          "explain": "Bài nêu áp lực dùng đất trống cho nhà ở hoặc trung tâm mua sắm."
+        },
+        {
+          "q": "True / False / Not Given: Businesses sometimes sponsor park benches in return for small signs.",
+          "options": [
+            "False",
+            "Not given",
+            "True only for playgrounds",
+            "True"
+          ],
+          "answer": 3,
+          "explain": "Bài ghi doanh nghiệp tài trợ ghế hoặc thiết bị sân chơi đổi lấy biển tên nhỏ."
+        },
+        {
+          "q": "True / False / Not Given: The passage states exactly how many parks Hanoi has.",
+          "options": [
+            "Not given",
+            "True",
+            "False",
+            "False, because Hanoi has no parks"
+          ],
+          "answer": 0,
+          "explain": "Bài không đưa số lượng công viên ở Hà Nội nên là Not given."
+        },
+        {
+          "q": "How can parks benefit children, according to the passage?",
+          "options": [
+            "They learn to plant trees at school.",
+            "Active outdoor play may help them concentrate at school.",
+            "They spend less time with their families.",
+            "They avoid all illness."
+          ],
+          "answer": 1,
+          "explain": "Bài nói trẻ chơi ngoài trời thường năng động hơn và có thể tập trung tốt hơn ở trường."
+        },
+        {
+          "q": "What is the writer's main conclusion?",
+          "options": [
+            "Parks should be replaced by shopping centres.",
+            "Only older people need parks.",
+            "Cities should create and protect enough parks.",
+            "Parks are mainly decoration."
+          ],
+          "answer": 2,
+          "explain": "Kết luận: đầu tư vào công viên là đầu tư cho sức khỏe và hạnh phúc của người dân."
+        },
+        {
+          "q": "True / False / Not Given: People living near green spaces always feel satisfied with their neighbourhoods.",
+          "options": [
+            "True",
+            "False",
+            "Not given",
+            "Not given because no survey is named"
+          ],
+          "answer": 1,
+          "explain": "Bài nói 'often report' (thường), không phải 'always' (luôn luôn) nên khẳng định này sai."
+        }
+      ]
+    },
+    {
+      "name": "Vocabulary and Grammar in Context",
+      "instructions": "Chọn đáp án đúng nhất. Các câu này luyện từ vựng trong ngữ cảnh và ngữ pháp liên quan tới bài đọc.",
+      "passage": null,
+      "questions": [
+        {
+          "q": "In the passage, 'essential infrastructure' is closest in meaning to:",
+          "options": [
+            "luxury decoration",
+            "basic facilities that a city needs",
+            "private buildings",
+            "temporary equipment"
+          ],
+          "answer": 1,
+          "explain": "'Essential infrastructure' là cơ sở hạ tầng thiết yếu mà thành phố cần."
+        },
+        {
+          "q": "The word 'maintenance' in the passage means:",
+          "options": [
+            "building new parks",
+            "selling land",
+            "regular care and repair",
+            "organising campaigns"
+          ],
+          "answer": 2,
+          "explain": "'Maintenance' là việc bảo trì, chăm sóc và sửa chữa thường xuyên."
+        },
+        {
+          "q": "Choose the correct sentence (about trees in parks):",
+          "options": [
+            "Trees absorbs carbon dioxide and releases oxygen.",
+            "Trees absorbing carbon dioxide and release oxygen.",
+            "Trees absorb carbon dioxide and release oxygen.",
+            "Trees is absorb carbon dioxide."
+          ],
+          "answer": 2,
+          "explain": "Chủ ngữ số nhiều 'trees' đi với động từ nguyên mẫu 'absorb/release'."
+        },
+        {
+          "q": "In 'residents will stop using them', 'them' refers to:",
+          "options": [
+            "trees only",
+            "local authorities",
+            "shopping centres",
+            "parks"
+          ],
+          "answer": 3,
+          "explain": "'Them' thay cho công viên bị bẩn và không an toàn."
+        },
+        {
+          "q": "Choose the correct form: 'If authorities do not provide enough money, parks ______ dirty.'",
+          "options": [
+            "becomes yesterday",
+            "becoming",
+            "is become",
+            "can become"
+          ],
+          "answer": 3,
+          "explain": "Câu điều kiện loại 1 dùng 'can become' ở mệnh đề chính."
+        }
+      ]
+    }
+  ]
+}

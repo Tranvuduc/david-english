@@ -1,0 +1,195 @@
+{
+  "track": "pte",
+  "set": 8,
+  "title": "PTE Practice Set 8 — Kinh tế và xã hội",
+  "subtitle": "Bài luyện tập tự biên soạn, không phải đề thi thật. Mục tiêu khoảng 70 điểm PTE.",
+  "minutes": 20,
+  "sections": [
+    {
+      "name": "Reading — Fill in the Blanks",
+      "instructions": "Đọc đoạn văn và chọn từ/cụm từ đúng nhất cho mỗi chỗ trống (1)–(5).",
+      "passage": "Inflation affects households in ways that are not always obvious. When prices rise faster than wages, families find that their income buys (1) ______ than it did before, even if their salary has not changed. People on fixed incomes, such as pensioners, are particularly (2) ______ because their payments may not keep pace with rising costs. Central banks try to control inflation by adjusting interest rates; higher rates make borrowing more expensive and encourage saving, which tends to (3) ______ consumer spending. However, raising rates too sharply can slow economic growth and increase unemployment. Policymakers must therefore balance price stability (4) ______ the need to support jobs. Moderate, predictable inflation is generally considered (5) ______ for a healthy economy.",
+      "questions": [
+        {
+          "q": "PTE Practice Set 8 — Kinh tế và xã hội — blank (1): choose the best word or phrase.",
+          "options": [
+            "fewer",
+            "less",
+            "least",
+            "little"
+          ],
+          "answer": 1,
+          "explain": "Thu nhập mua được ít hơn dùng 'less' cho lượng không đếm được."
+        },
+        {
+          "q": "PTE Practice Set 8 — Kinh tế và xã hội — blank (2): choose the best word or phrase.",
+          "options": [
+            "vulnerably",
+            "vulnerable",
+            "vulnerability",
+            "vulnerabilities"
+          ],
+          "answer": 1,
+          "explain": "Sau 'are particularly' cần tính từ 'vulnerable'."
+        },
+        {
+          "q": "PTE Practice Set 8 — Kinh tế và xã hội — blank (3): choose the best word or phrase.",
+          "options": [
+            "reducing",
+            "reduces",
+            "reduce",
+            "reduced"
+          ],
+          "answer": 2,
+          "explain": "Sau 'tends to' dùng nguyên mẫu 'reduce'."
+        },
+        {
+          "q": "PTE Practice Set 8 — Kinh tế và xã hội — blank (4): choose the best word or phrase.",
+          "options": [
+            "with",
+            "among",
+            "between",
+            "against"
+          ],
+          "answer": 3,
+          "explain": "Cụm 'balance A against B' nghĩa là cân bằng A với B."
+        },
+        {
+          "q": "PTE Practice Set 8 — Kinh tế và xã hội — blank (5): choose the best word or phrase.",
+          "options": [
+            "normal",
+            "normally",
+            "normality",
+            "norm"
+          ],
+          "answer": 0,
+          "explain": "Sau 'considered' cần tính từ 'normal'."
+        }
+      ]
+    },
+    {
+      "name": "Reading — Re-order Paragraphs (dạng trắc nghiệm rút gọn)",
+      "instructions": "Mỗi câu có 4 câu văn đánh số 1–4 bị xáo trộn. Chọn thứ tự đúng để tạo thành đoạn văn hợp lý. Đây là dạng rút gọn để luyện tập, không phải định dạng kéo-thả của bài thi thật.",
+      "passage": null,
+      "questions": [
+        {
+          "q": "Choose the correct order: (1) As a result, exports became more competitive. (2) The currency weakened against the dollar. (3) Vietnamese goods became cheaper abroad. (4) Foreign orders increased.",
+          "options": [
+            "2-4-3-1",
+            "3-2-4-1",
+            "2-3-4-1",
+            "2-3-1-4"
+          ],
+          "answer": 2,
+          "explain": "Tiền tệ yếu đi, hàng Việt rẻ hơn ở nước ngoài, đơn hàng tăng, xuất khẩu cạnh tranh hơn."
+        },
+        {
+          "q": "Choose the correct order: (1) First, governments collect taxes from citizens and businesses. (2) This revenue funds public services. (3) Schools, hospitals, and roads depend on it. (4) Citizens therefore expect it to be spent transparently.",
+          "options": [
+            "2-1-3-4",
+            "1-3-2-4",
+            "1-2-4-3",
+            "1-2-3-4"
+          ],
+          "answer": 3,
+          "explain": "Chính phủ thu thuế, nguồn thu tài trợ dịch vụ công, trường/bệnh viện/đường phụ thuộc vào đó, dân kỳ vọng chi minh bạch."
+        },
+        {
+          "q": "Choose the correct order: (1) However, it can also widen inequality. (2) Globalisation has lifted millions out of poverty. (3) Skilled workers benefit more than unskilled ones. (4) Governments must help those left behind.",
+          "options": [
+            "2-1-3-4",
+            "2-3-1-4",
+            "1-2-3-4",
+            "2-1-4-3"
+          ],
+          "answer": 0,
+          "explain": "Toàn cầu hóa giảm nghèo, nhưng có thể tăng bất bình đẳng, lao động kỹ năng hưởng lợi hơn, chính phủ cần hỗ trợ người bị bỏ lại."
+        },
+        {
+          "q": "Choose the correct order: (1) Tourism creates jobs in hotels and restaurants. (2) It also brings income to rural communities. (3) Yet visitor numbers can overwhelm fragile environments. (4) Sustainable management is therefore essential.",
+          "options": [
+            "1-2-3-4",
+            "2-1-3-4",
+            "1-3-2-4",
+            "1-2-4-3"
+          ],
+          "answer": 0,
+          "explain": "Du lịch tạo việc làm và thu nhập nông thôn, nhưng lượng khách có thể quá tải môi trường nên cần quản lý bền vững."
+        },
+        {
+          "q": "Choose the correct order: (1) The population is ageing rapidly. (2) Fewer workers will support more pensioners. (3) Pension systems must therefore be reformed. (4) Later retirement ages are one possible response.",
+          "options": [
+            "2-1-3-4",
+            "1-3-2-4",
+            "1-2-3-4",
+            "1-2-4-3"
+          ],
+          "answer": 2,
+          "explain": "Dân số già hóa, ít lao động nuôi nhiều người hưu hơn, hệ thống hưu trí cần cải cách, tăng tuổi nghỉ hưu là một giải pháp."
+        }
+      ]
+    },
+    {
+      "name": "Listening — Transcript Practice",
+      "instructions": "Đọc transcript bài giảng ngắn tự biên soạn dưới đây (transcript để luyện nghe đọc theo — bài này không có audio) và trả lời câu hỏi.",
+      "passage": "Transcript — The Gig Economy\n\nWelcome to this week's economics lecture. Today we examine the gig economy, in which people work on short-term contracts or freelance tasks rather than permanent jobs. Delivery riders, ride-hailing drivers, and online freelancers are common examples. Supporters argue that gig work offers flexibility: workers choose their hours and can combine several income sources. Critics respond that this flexibility comes at a cost. Gig workers often lack sick pay, pensions, and protection against sudden loss of work. Their income can vary greatly from week to week, making it hard to plan or borrow money. Governments are now debating how to regulate platform companies so that workers gain basic protections without losing the flexibility many of them value.",
+      "questions": [
+        {
+          "q": "What is the gig economy?",
+          "options": [
+            "Permanent full-time employment only",
+            "Government jobs with pensions",
+            "Unpaid voluntary work",
+            "Work based on short-term contracts or freelance tasks"
+          ],
+          "answer": 3,
+          "explain": "Kinh tế gig là công việc hợp đồng ngắn hạn hoặc tự do thay vì việc cố định."
+        },
+        {
+          "q": "Which examples are given?",
+          "options": [
+            "Teachers and doctors",
+            "Delivery riders, ride-hailing drivers, and online freelancers",
+            "Factory managers only",
+            "Bank employees"
+          ],
+          "answer": 1,
+          "explain": "Bài giảng nêu tài xế giao hàng, lái xe công nghệ và freelancer trực tuyến."
+        },
+        {
+          "q": "What advantage do supporters claim?",
+          "options": [
+            "Flexibility in choosing hours and combining incomes",
+            "Guaranteed sick pay",
+            "Stable weekly income",
+            "Automatic pensions"
+          ],
+          "answer": 0,
+          "explain": "Người ủng hộ nêu linh hoạt giờ làm và kết hợp nhiều nguồn thu."
+        },
+        {
+          "q": "What protections do gig workers often lack?",
+          "options": [
+            "Flexible hours",
+            "Access to platforms",
+            "Sick pay, pensions, and protection against sudden job loss",
+            "Choice of tasks"
+          ],
+          "answer": 2,
+          "explain": "Họ thường thiếu lương ốm, hưu trí và bảo vệ khi mất việc đột ngột."
+        },
+        {
+          "q": "What are governments debating?",
+          "options": [
+            "How to ban all freelance work",
+            "How to regulate platforms to protect workers while keeping flexibility",
+            "How to remove worker protections",
+            "How to make gig work permanent for everyone"
+          ],
+          "answer": 1,
+          "explain": "Chính phủ tranh luận quy định nền tảng để bảo vệ lao động mà giữ linh hoạt."
+        }
+      ]
+    }
+  ]
+}

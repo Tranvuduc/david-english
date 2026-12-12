@@ -1,0 +1,188 @@
+{
+  "track": "ielts",
+  "set": 6,
+  "title": "IELTS Reading Practice Set 6 — Ong và nông nghiệp",
+  "subtitle": "Luyện đọc học thuật tự biên soạn, không phải đề thi thật. Mục tiêu khoảng band 6.5–7.0.",
+  "minutes": 25,
+  "sections": [
+    {
+      "name": "Reading Passage",
+      "instructions": "Đọc bài viết học thuật tự biên soạn dưới đây và trả lời câu hỏi. Với câu True/False/Not Given: True = đúng với bài, False = trái với bài, Not given = bài không nói tới.",
+      "passage": "Bees are small insects with an outsized importance. As they travel from flower to flower collecting nectar, they carry pollen that allows plants to produce seeds and fruit. Many of the foods humans enjoy, including apples, coffee, and almonds, depend partly or entirely on pollination by bees and other insects. Without pollinators, farmers would harvest far less, and some crops would disappear from supermarket shelves altogether.\n\nIn recent decades, however, bee populations have declined in many parts of the world. Several factors appear to be responsible. Pesticides used to kill crop pests can also harm bees, especially when sprayed while plants are flowering. The loss of wildflower meadows and hedgerows removes the food and shelter bees need. Diseases and parasites, particularly a mite that attacks honeybee colonies, add further pressure. Climate change complicates matters by shifting flowering times, so bees may emerge before or after the flowers they depend on are available.\n\nThe decline matters beyond farming. Wild plants also rely on pollinators, and they in turn provide food and habitat for birds and other animals. A landscape without bees would therefore be poorer in many ways, not only in crop yields.\n\nResponses to the problem operate at several levels. Farmers can reduce pesticide use, spray in the evening when bees are less active, and leave strips of wildflowers along field edges. Cities can plant pollinator-friendly flowers in parks and gardens and reduce mowing so that clover and other small flowers can bloom. Governments can restrict the most harmful chemicals and fund research into bee diseases.\n\nIndividuals can help as well, even in small spaces. A balcony pot of flowering herbs provides food for visiting bees, and avoiding insect sprays in home gardens protects them. Keeping a honeybee hive, by contrast, is not automatically helpful: in some areas, large numbers of managed hives compete with wild bees for limited flowers.\n\nProtecting bees is sometimes presented as a choice between farming and nature. In reality, productive farming depends on healthy pollinators. Supporting bees is therefore not an obstacle to food production but one of its foundations.",
+      "questions": [
+        {
+          "q": "Why are bees important for many foods?",
+          "options": [
+            "They protect crops from all pests.",
+            "They produce fertiliser for fields.",
+            "They pollinate plants so they produce seeds and fruit.",
+            "They carry water to plants."
+          ],
+          "answer": 2,
+          "explain": "Bài nói ong mang phấn giúp cây tạo hạt và quả."
+        },
+        {
+          "q": "Which crops are mentioned as depending on pollination?",
+          "options": [
+            "Rice, wheat, and maize only",
+            "Potatoes and onions",
+            "Tea and sugar cane only",
+            "Apples, coffee, and almonds"
+          ],
+          "answer": 3,
+          "explain": "Bài liệt kê táo, cà phê và hạnh nhân."
+        },
+        {
+          "q": "True / False / Not Given: Pesticides can harm bees, especially during flowering.",
+          "options": [
+            "False",
+            "Not given",
+            "True only in winter",
+            "True"
+          ],
+          "answer": 3,
+          "explain": "Bài nói thuốc trừ sâu hại ong, đặc biệt khi phun lúc cây ra hoa."
+        },
+        {
+          "q": "True / False / Not Given: Climate change has no effect on bees.",
+          "options": [
+            "True",
+            "Not given",
+            "Not given because climate is not mentioned",
+            "False"
+          ],
+          "answer": 3,
+          "explain": "Bài nói biến đổi khí hậu làm lệch thời gian ra hoa so với ong."
+        },
+        {
+          "q": "What else do bees lose when meadows and hedgerows disappear?",
+          "options": [
+            "Honey for farmers",
+            "Protection from all disease",
+            "Food and shelter",
+            "Access to supermarkets"
+          ],
+          "answer": 2,
+          "explain": "Bài ghi mất đồng hoa và hàng rào cây làm mất thức ăn và nơi trú ẩn."
+        },
+        {
+          "q": "True / False / Not Given: Keeping a honeybee hive always helps wild bees.",
+          "options": [
+            "True",
+            "Not given",
+            "False",
+            "True in all areas"
+          ],
+          "answer": 2,
+          "explain": "Bài cảnh báo nhiều tổ ong nuôi có thể cạnh tranh hoa với ong hoang."
+        },
+        {
+          "q": "How can cities help pollinators?",
+          "options": [
+            "Spray parks with insecticide",
+            "Remove clover from lawns",
+            "Ban balcony gardens",
+            "Plant suitable flowers and mow less often"
+          ],
+          "answer": 3,
+          "explain": "Bài gợi ý trồng hoa thân thiện với ong và giảm cắt cỏ."
+        },
+        {
+          "q": "True / False / Not Given: The passage states exactly how many bee species exist in Vietnam.",
+          "options": [
+            "True",
+            "Not given",
+            "False",
+            "False, because Vietnam has no bees"
+          ],
+          "answer": 1,
+          "explain": "Bài không đưa số loài ong ở Việt Nam."
+        },
+        {
+          "q": "Why does bee decline matter beyond farming?",
+          "options": [
+            "Bees produce most supermarket food directly.",
+            "Wild plants, birds, and other animals also depend on pollinators.",
+            "Farmers would need more pesticides.",
+            "Honey would become illegal."
+          ],
+          "answer": 1,
+          "explain": "Bài nói cây hoang và động vật khác cũng phụ thuộc vào côn trùng thụ phấn."
+        },
+        {
+          "q": "What is the writer's conclusion?",
+          "options": [
+            "Supporting bees is a foundation of food production.",
+            "Farming and nature are opposing choices.",
+            "Only governments can help bees.",
+            "Bees matter only for honey."
+          ],
+          "answer": 0,
+          "explain": "Kết luận: bảo vệ ong là nền tảng của sản xuất lương thực, không phải trở ngại."
+        }
+      ]
+    },
+    {
+      "name": "Vocabulary and Grammar in Context",
+      "instructions": "Chọn đáp án đúng nhất. Các câu này luyện từ vựng trong ngữ cảnh và ngữ pháp liên quan tới bài đọc.",
+      "passage": null,
+      "questions": [
+        {
+          "q": "In the passage, 'outsized importance' means:",
+          "options": [
+            "importance greater than their small size suggests",
+            "importance only for large farms",
+            "no real importance",
+            "importance measured by weight"
+          ],
+          "answer": 0,
+          "explain": "'Outsized' ở đây nghĩa là tầm quan trọng lớn hơn vẻ ngoài nhỏ bé."
+        },
+        {
+          "q": "The word 'declined' is closest in meaning to:",
+          "options": [
+            "increased rapidly",
+            "remained stable",
+            "decreased",
+            "moved away"
+          ],
+          "answer": 2,
+          "explain": "'Declined' nghĩa là suy giảm."
+        },
+        {
+          "q": "Choose the correct sentence (about foods and pollination):",
+          "options": [
+            "Many foods depend on pollination by insects.",
+            "Many foods depends on pollination by insects.",
+            "Many foods depending on pollination by insects.",
+            "Many foods is depend on pollination by insects."
+          ],
+          "answer": 0,
+          "explain": "Chủ ngữ số nhiều 'many foods' đi với 'depend'."
+        },
+        {
+          "q": "In 'they in turn provide food and habitat', 'they' refers to:",
+          "options": [
+            "wild plants",
+            "bees only",
+            "farmers",
+            "supermarkets"
+          ],
+          "answer": 0,
+          "explain": "'They' chỉ cây hoang cung cấp thức ăn và môi trường sống cho chim và động vật."
+        },
+        {
+          "q": "Choose the correct form: 'Without pollinators, farmers ______ far less.'",
+          "options": [
+            "harvests yesterday",
+            "would harvest",
+            "harvesting",
+            "is harvest"
+          ],
+          "answer": 1,
+          "explain": "Câu điều kiện giả định dùng 'would harvest'."
+        }
+      ]
+    }
+  ]
+}

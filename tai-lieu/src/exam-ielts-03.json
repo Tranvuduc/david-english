@@ -1,0 +1,188 @@
+{
+  "track": "ielts",
+  "set": 3,
+  "title": "IELTS Reading Practice Set 3 — Học trực tuyến",
+  "subtitle": "Luyện đọc học thuật tự biên soạn, không phải đề thi thật. Mục tiêu khoảng band 6.0.",
+  "minutes": 25,
+  "sections": [
+    {
+      "name": "Reading Passage",
+      "instructions": "Đọc bài viết học thuật tự biên soạn dưới đây và trả lời câu hỏi. Với câu True/False/Not Given: True = đúng với bài, False = trái với bài, Not given = bài không nói tới.",
+      "passage": "Over the past decade, online learning has moved from the edge of education to its centre. Universities now offer entire degrees through the internet, language learners practise with teachers on other continents, and workers update their skills through short courses on their phones. The pandemic accelerated this change, forcing schools and universities to teach remotely almost overnight. Even after classrooms reopened, many institutions kept some online elements because students valued the flexibility.\n\nThe advantages of learning online are clear. Students can study at times that suit their jobs and family responsibilities, and they save the time and money previously spent travelling to class. Recorded lessons can be watched again, which is particularly helpful for difficult topics or for learners studying in a second language. Online courses also give people in rural areas access to teachers and materials that would otherwise be unavailable locally.\n\nYet online learning is not suitable for everyone or every subject. It requires self-discipline: without a fixed timetable and a teacher in the room, some students postpone lessons until they fall far behind. Practical subjects such as medicine, engineering, and cooking are difficult to teach fully online because students need hands-on experience with real equipment and real people. In addition, students with slow internet connections or no quiet place to study are at a serious disadvantage.\n\nTeachers have also had to adapt. A good online lesson is not simply a recorded lecture; it needs interaction, feedback, and activities that keep learners engaged. Successful online teachers break content into short sections, ask frequent questions, and respond quickly to messages. They also design assessments carefully, since it is harder to prevent cheating when students take tests at home.\n\nThe future is likely to be a mixture of the two approaches, often called blended learning. Students might watch lectures online but attend campus for discussions, laboratory work, and examinations. This combination aims to keep the flexibility of online study while preserving the social and practical benefits of face-to-face education.\n\nOnline learning, then, is neither a complete replacement for traditional education nor a temporary trend. Used thoughtfully, it can widen access to knowledge; used carelessly, it can leave the most vulnerable learners behind.",
+      "questions": [
+        {
+          "q": "What accelerated the growth of online learning?",
+          "options": [
+            "Cheaper university buildings",
+            "The pandemic forced remote teaching.",
+            "A shortage of teachers worldwide",
+            "New examination rules"
+          ],
+          "answer": 1,
+          "explain": "Bài nói đại dịch buộc trường học dạy từ xa gần như qua đêm."
+        },
+        {
+          "q": "Why did many institutions keep online elements after classrooms reopened?",
+          "options": [
+            "Classrooms were demolished.",
+            "Teachers refused to return.",
+            "Online courses were always free.",
+            "Students valued the flexibility."
+          ],
+          "answer": 3,
+          "explain": "Bài ghi sinh viên coi trọng sự linh hoạt."
+        },
+        {
+          "q": "True / False / Not Given: Recorded lessons can be watched more than once.",
+          "options": [
+            "True",
+            "False",
+            "Not given",
+            "True only for language learners"
+          ],
+          "answer": 0,
+          "explain": "Bài nói bài ghi hình có thể xem lại, đặc biệt hữu ích cho chủ đề khó."
+        },
+        {
+          "q": "True / False / Not Given: Online learning suits every subject equally well.",
+          "options": [
+            "True",
+            "Not given",
+            "False",
+            "Not given because subjects are not named"
+          ],
+          "answer": 2,
+          "explain": "Bài nói môn thực hành như y, kỹ thuật, nấu ăn khó dạy hoàn toàn trực tuyến."
+        },
+        {
+          "q": "What disadvantage do some students face online?",
+          "options": [
+            "Too much teacher feedback",
+            "Lessons that are too short",
+            "Free materials",
+            "Slow internet or no quiet study space"
+          ],
+          "answer": 3,
+          "explain": "Bài nêu kết nối chậm hoặc không có chỗ yên tĩnh là bất lợi nghiêm trọng."
+        },
+        {
+          "q": "True / False / Not Given: A good online lesson is simply a recorded lecture.",
+          "options": [
+            "True",
+            "Not given",
+            "True for university degrees",
+            "False"
+          ],
+          "answer": 3,
+          "explain": "Bài nói bài học trực tuyến tốt không đơn thuần là bài giảng ghi hình; cần tương tác và phản hồi."
+        },
+        {
+          "q": "How do successful online teachers keep learners engaged?",
+          "options": [
+            "Long lectures without breaks",
+            "No assessments at all",
+            "Short sections, frequent questions, quick responses",
+            "Messages answered once a month"
+          ],
+          "answer": 2,
+          "explain": "Bài liệt kê chia nội dung ngắn, hỏi thường xuyên, trả lời nhanh."
+        },
+        {
+          "q": "True / False / Not Given: The passage predicts blended learning will combine online and face-to-face study.",
+          "options": [
+            "True",
+            "False",
+            "Not given",
+            "True only for medicine"
+          ],
+          "answer": 0,
+          "explain": "Bài dự đoán học kết hợp: giảng trực tuyến, thảo luận/thực hành trực tiếp."
+        },
+        {
+          "q": "True / False / Not Given: The passage states online courses are cheaper than all campus courses.",
+          "options": [
+            "True",
+            "False",
+            "Not given",
+            "False, because online courses are banned"
+          ],
+          "answer": 2,
+          "explain": "Bài nói tiết kiệm thời gian và tiền đi lại, không khẳng định học phí rẻ hơn mọi khóa trực tiếp."
+        },
+        {
+          "q": "What is the writer's overall view?",
+          "options": [
+            "Online learning can widen access if used thoughtfully.",
+            "Online learning should replace all schools.",
+            "Online learning was only a temporary trend.",
+            "Only rural students benefit from online learning."
+          ],
+          "answer": 0,
+          "explain": "Kết luận: dùng chu đáo thì mở rộng tiếp cận tri thức; dùng cẩu thả sẽ bỏ lại người yếu thế."
+        }
+      ]
+    },
+    {
+      "name": "Vocabulary and Grammar in Context",
+      "instructions": "Chọn đáp án đúng nhất. Các câu này luyện từ vựng trong ngữ cảnh và ngữ pháp liên quan tới bài đọc.",
+      "passage": null,
+      "questions": [
+        {
+          "q": "In the passage, 'flexibility' means:",
+          "options": [
+            "freedom to choose time and place",
+            "physical exercise",
+            "strict timetable",
+            "low price"
+          ],
+          "answer": 0,
+          "explain": "'Flexibility' là sự linh hoạt về thời gian và nơi học."
+        },
+        {
+          "q": "The word 'postpone' is closest in meaning to:",
+          "options": [
+            "finish early",
+            "repeat",
+            "record",
+            "delay"
+          ],
+          "answer": 3,
+          "explain": "'Postpone' nghĩa là trì hoãn."
+        },
+        {
+          "q": "Choose the correct sentence (about online students):",
+          "options": [
+            "Students with slow connections is at a disadvantage.",
+            "Students with slow connections are at a disadvantage.",
+            "Students with slow connections be at a disadvantage.",
+            "Students with slow connections at a disadvantage is."
+          ],
+          "answer": 1,
+          "explain": "Chủ ngữ số nhiều 'students' đi với 'are'."
+        },
+        {
+          "q": "In 'it can leave the most vulnerable learners behind', 'vulnerable' means:",
+          "options": [
+            "most confident",
+            "easily harmed or disadvantaged",
+            "richest",
+            "oldest"
+          ],
+          "answer": 1,
+          "explain": "'Vulnerable' là dễ bị tổn thương, yếu thế."
+        },
+        {
+          "q": "Choose the correct form: 'Without a timetable, some students ______ far behind.'",
+          "options": [
+            "falls yesterday",
+            "fall",
+            "falling",
+            "is fall"
+          ],
+          "answer": 1,
+          "explain": "Chủ ngữ số nhiều 'some students' đi với 'fall'."
+        }
+      ]
+    }
+  ]
+}

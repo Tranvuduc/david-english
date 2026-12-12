@@ -219,6 +219,9 @@ GA4_ID = "G-6WKB00FR9G"  # GA4 thật — property "David English", tạo 23/11 
 CRUMB_LABELS = {
     "/trinh-do/a1.html": "Trình độ A1",
     "/trinh-do/a2.html": "Trình độ A2",
+    "/luyen-thi/toeic.html": "Luyện thi TOEIC",
+    "/luyen-thi/ielts.html": "Luyện thi IELTS",
+    "/luyen-thi/pte.html": "Luyện thi PTE Academic",
 }
 
 # Hub trung gian cho breadcrumb JSON-LD, theo tiền tố đường dẫn.
@@ -2242,6 +2245,109 @@ LUYEN_THI_GUIDE_EXTRA = {
     "ielts": "<p>Đã có hướng dẫn: <a href=\"/sach/mindset-for-ielts.html\">Học IELTS với sách Mindset for IELTS</a> — chọn đúng cấp độ, học từng unit trong 7 ngày và kế hoạch theo tuần.</p>",
     "toeic": "<p>Đã có hướng dẫn: <a href=\"/sach/barrons-toeic.html\">Học TOEIC với sách Barron's</a> — chọn đúng cuốn, kế hoạch 8 tuần và cách luyện đề hiệu quả.</p>",
 }
+# Đề luyện tập tự biên soạn (Phase 2 stage 3): tai-lieu/src/exam-<track>-0N.json,
+# 8 đề mỗi kỳ thi TOEIC (20 câu) / IELTS (15 câu) / PTE (15 câu). Trang đề ở
+# /luyen-thi/<track>/de-0N.html, chấm bằng assets/exam-set.js (điểm thô x/y + %,
+# KHÔNG quy đổi ra band/điểm thi). Câu điền chỗ trống tham chiếu (1)–(4) trong
+# đoạn văn nên đoạn văn và câu hỏi render cùng một section; câu sắp xếp đoạn
+# của PTE nhúng các câu văn đánh số ngay trong đề bài.
+EXAM_TRACKS = [("toeic", "TOEIC"), ("ielts", "IELTS"), ("pte", "PTE")]
+EXAM_SETS = {}  # track -> [dict JSON + _src + _path + _target + _total]
+for _track, _tname in EXAM_TRACKS:
+    EXAM_SETS[_track] = []
+    for _n in range(1, 9):
+        _p = os.path.join(ROOT, "tai-lieu", "src", f"exam-{_track}-{_n:02d}.json")
+        with open(_p, encoding="utf-8") as _f:
+            _d = _json.load(_f)
+        _d["_src"] = _p
+        _d["_path"] = f"/luyen-thi/{_track}/de-{_n:02d}.html"
+        _d["_total"] = sum(len(s.get("questions", [])) for s in _d.get("sections", []))
+        _m = re.search(r"Mục tiêu khoảng ([^.]+)\.", _d.get("subtitle", ""))
+        _d["_target"] = _m.group(1) if _m else ""
+        EXAM_SETS[_track].append(_d)
+
+
+def _exam_sets_html(track, tname):
+    lis = "".join(
+        f'<li><a href="{d["_path"]}">Đề {d["set"]} — '
+        f'{_esc(d["title"].split(" — ", 1)[1] if " — " in d["title"] else d["title"])}</a>'
+        f' — mục tiêu khoảng {_esc(d["_target"])}, {d["_total"]} câu, '
+        f'khoảng {d["minutes"]} phút</li>'
+        for d in EXAM_SETS[track])
+    return (f'<h2 id="de-luyen-tap">8 đề luyện tập {tname} tự biên soạn</h2>\n'
+            f'<p>8 đề luyện tập do David English tự biên soạn theo dạng bài thi '
+            f'{tname}, xếp từ dễ tới khó dần — làm trực tiếp trên trang, bấm '
+            f'"Chấm bài" để xem điểm thô, đáp án và giải thích từng câu; câu sai '
+            f'tự vào <a href="/so-tay-loi-sai.html">sổ tay lỗi sai</a>. Đây là đề '
+            f'luyện tập, không phải đề thi thật, và điểm thô không được quy đổi '
+            f'ra điểm thi chính thức.</p>\n<ol>{lis}</ol>\n')
+
+
+def _exam_q_html(q, num):
+    # Câu sắp xếp đoạn (PTE): các câu văn đánh số (1)–(4) nằm trong đề bài —
+    # xuống dòng trước mỗi số cho dễ đọc; câu điền trống chỉ có (1) nên không đổi.
+    text = _esc(q["q"])
+    if "(1)" in q["q"] and "(2)" in q["q"] and "(4)" in q["q"]:
+        text = re.sub(r" \((\d)\) ", r"<br>(\1) ", text)
+    opts = "".join(
+        f'<label><input type="radio" name="q{num}" value="{j}"> '
+        f"{chr(65 + j)}. {_esc(o)}</label><br>"
+        for j, o in enumerate(q["options"]))
+    correct = f"{chr(65 + q['answer'])}. {_esc(q['options'][q['answer']])}"
+    return (f'<div class="fq-q" data-answer="{q["answer"]}">\n'
+            f"<p><strong>Câu {num + 1}.</strong> {text}</p>\n"
+            f"{opts}"
+            f'<p class="fq-explain" hidden>Đáp án: <strong>{correct}</strong> — '
+            f"{_esc(q.get('explain', ''))}</p></div>\n")
+
+
+def exam_set_body(d, track, tname):
+    secs = ""
+    num = 0
+    for s in d.get("sections", []):
+        paras = "".join(
+            f"<p>{_esc(p).replace(chr(10), '<br>')}</p>"
+            for p in (s.get("passage") or "").split("\n\n") if p.strip())
+        passage = (f'<div class="exam-passage">{paras}</div>\n' if paras else "")
+        qs = ""
+        for q in s.get("questions", []):
+            qs += _exam_q_html(q, num)
+            num += 1
+        secs += (f'<section class="section">\n'
+                 f'<div class="section-head"><h2>{_esc(s["name"])}</h2>'
+                 f'<p class="section-sub">{_esc(s.get("instructions", ""))}</p></div>\n'
+                 f"{passage}{qs}</section>\n")
+    prev_d = EXAM_SETS[track][d["set"] - 2] if d["set"] > 1 else None
+    next_d = EXAM_SETS[track][d["set"]] if d["set"] < 8 else None
+    nav = [f'<a href="/luyen-thi/{track}.html#de-luyen-tap">← 8 đề luyện tập {tname}</a>']
+    if prev_d:
+        nav.append(f'<a href="{prev_d["_path"]}">← Đề {prev_d["set"]}</a>')
+    if next_d:
+        nav.append(f'<a href="{next_d["_path"]}">Đề {next_d["set"]} →</a>')
+    return f"""
+<p class="lead">{_esc(d.get("subtitle", ""))}</p>
+<p><span class="chip chip-ai">AI, chưa duyệt</span> Đề luyện tập do AI soạn thảo, chưa được giáo viên duyệt — hãy đối chiếu với sách và giáo viên của bạn.</p>
+<p class="muted">Làm bài trong khoảng {d["minutes"]} phút, không tra cứu. Đề có {d["_total"]} câu trắc nghiệm; bấm "Chấm bài" để xem điểm thô, đáp án và giải thích từng câu — làm lại được không giới hạn số lần. Đây là đề luyện tập tự biên soạn, không phải đề thi thật; điểm thô không được quy đổi ra band hay điểm thi chính thức.</p>
+<style>
+.exam-passage{{border:1px solid var(--line,#d5e2dd);border-left:4px solid #0d5c57;border-radius:8px;padding:14px 18px;margin:14px 0;background:var(--card,#f4f8f7)}}
+.exam-passage p{{margin:0 0 10px}}
+.exam-passage p:last-child{{margin-bottom:0}}
+#exam-set .fq-q{{border:1px solid var(--line,#d5e2dd);border-radius:8px;padding:12px 16px;margin:12px 0}}
+#exam-set .fq-q label{{display:block;padding:3px 0;cursor:pointer}}
+#exam-set .fq-right{{border-color:#1e7d46;background:#eaf6ee}}
+#exam-set .fq-wrong{{border-color:#b23a3a;background:#fdf0f0}}
+#exam-result:empty{{display:none}}
+#exam-result{{border:1px solid var(--line,#d5e2dd);border-left:4px solid #0d5c57;border-radius:8px;padding:14px 18px;margin:16px 0}}
+</style>
+<div id="exam-set" data-track="{track}" data-set="{d["set"]}" data-total="{d["_total"]}" data-target="{_esc(d["_target"])}">
+{secs}<p><button type="button" class="btn btn-primary" id="exam-grade">Chấm bài</button> <button type="button" class="btn" id="exam-reset">Làm lại</button></p>
+<div id="exam-result" aria-live="polite"></div>
+</div>
+<p>{' · '.join(nav)}</p>
+<script src="/assets/exam-set.js" defer></script>
+"""
+
+
 TESTS = [
     ("ielts", "IELTS", "Luyện thi IELTS (Academic & General): 4 kỹ năng, thang điểm 1–9, đề thi thử và mẹo làm bài từng phần."),
     ("toeic", "TOEIC", "Luyện thi TOEIC (Listening & Reading, Speaking & Writing): thang điểm 10–990, đề thi thử và chiến thuật làm bài."),
@@ -2261,6 +2367,7 @@ add("/luyen-thi/index.html", "Luyện thi", "Luyện thi tiếng Anh",
     ) + """
 </div>
 </section>
+<p><strong>Đã có 24 đề luyện tập tự biên soạn</strong> — 8 đề cho mỗi kỳ thi, làm và chấm trực tiếp trên trang kèm giải thích từng câu: <a href="/luyen-thi/toeic.html#de-luyen-tap">8 đề TOEIC</a> (20 câu/đề, mục tiêu khoảng 450–750 điểm) · <a href="/luyen-thi/ielts.html#de-luyen-tap">8 đề IELTS Reading</a> (15 câu/đề, mục tiêu khoảng band 5.5–7.0) · <a href="/luyen-thi/pte.html#de-luyen-tap">8 đề PTE</a> (15 câu/đề, mục tiêu khoảng 50–70 điểm). Đây là đề luyện tập, không phải đề thi thật; điểm thô không được quy đổi ra điểm thi chính thức.</p>
 <p>Đã có hướng dẫn học với sách cho hai kỳ thi: <a href="/sach/barrons-toeic.html">học TOEIC với sách Barron's</a> · <a href="/sach/mindset-for-ielts.html">học IELTS với sách Mindset for IELTS</a>.</p>
 """, active="/", eyebrow="Luyện thi", desc="Luyện thi IELTS, TOEIC, PTE, TOEFL và VSTEP: bài tập tự biên soạn, mẹo làm bài từng phần, giải thích bằng tiếng Việt.")
 
@@ -2539,11 +2646,23 @@ for i, (slug, name, desc) in enumerate(TESTS):
     prev = (TESTS[i - 1][1], f"/luyen-thi/{TESTS[i - 1][0]}.html") if i > 0 else None
     next_ = (TESTS[i + 1][1], f"/luyen-thi/{TESTS[i + 1][0]}.html") if i < len(TESTS) - 1 else None
     extra = LUYEN_THI_GUIDE_EXTRA.get(slug, "")
+    _exam_track = dict(EXAM_TRACKS).get(slug)
+    _exam_html = (f'<section class="section">{_exam_sets_html(slug, _exam_track)}</section>\n'
+                  if _exam_track else "")
     add(f"/luyen-thi/{slug}.html", name, f"Luyện thi {name}",
-        guide_sections(TEST_BODIES[slug]) + (f"<section class=\"section\">{extra}</section>\n" if extra else "") + _exam_sources_html(slug) + _eta_html(f"/luyen-thi/{slug}.html") + _guide_nav(
+        guide_sections(TEST_BODIES[slug]) + (f"<section class=\"section\">{extra}</section>\n" if extra else "") + _exam_html + _exam_sources_html(slug) + _eta_html(f"/luyen-thi/{slug}.html") + _guide_nav(
             prev, next_, ("Tất cả kỳ thi", "/luyen-thi/"),
             f"Lộ trình luyện thi {name} như thế nào?"),
         active="/", eyebrow="Luyện thi", desc=desc)
+
+# Trang đề luyện tập TOEIC/IELTS/PTE (8 đề mỗi kỳ thi) — qua add() nên tự vào
+# sitemap; khối học thử/Zalo tự gắn cuối trang như mọi trang /luyen-thi/.
+for _track, _tname in EXAM_TRACKS:
+    for _d in EXAM_SETS[_track]:
+        add(_d["_path"], _d["title"], _d["title"],
+            exam_set_body(_d, _track, _tname),
+            active="/", eyebrow=f"Luyện thi {_tname}",
+            desc=_d.get("subtitle", ""), updated=_date_vn(_d["_src"]))
 
 # ---------------- Các mục còn lại ----------------
 add("/tre-em.html", "Trẻ em", "Tiếng Anh cho trẻ em",
@@ -3352,6 +3471,7 @@ if __name__ == "__main__":
         {"name": "Học với David (học 1 kèm 1)", "url": "/hoc-voi-david.html", "status": "available", "note": "lớp học 1 kèm 1 với David; học phí và lịch học trao đổi sau khi đánh giá trình độ"},
         {"name": "Theo kỹ năng (Nghe, Nói, Đọc, Viết)", "url": "/ky-nang/", "status": "available"},
         {"name": "Luyện thi (IELTS, TOEIC, PTE, TOEFL, VSTEP)", "url": "/luyen-thi/", "status": "available"},
+        {"name": "Đề luyện tập TOEIC/IELTS/PTE", "url": "/luyen-thi/", "status": "available", "note": "24 đề luyện tập tự biên soạn, 8 đề mỗi kỳ thi (TOEIC 20 câu/đề mục tiêu khoảng 450-750, IELTS Reading 15 câu/đề band 5.5-7.0, PTE 15 câu/đề mục tiêu khoảng 50-70) tại /luyen-thi/toeic/de-01.html tới de-08.html và tương tự cho ielts/pte; chấm điểm thô + giải thích trên trang, không phải đề thi thật, không quy đổi ra điểm thi chính thức"},
         {"name": "Trẻ em", "url": "/tre-em.html", "status": "available"},
         {"name": "Tiếng Anh công việc", "url": "/cong-viec.html", "status": "available"},
         {"name": "Du học", "url": "/du-hoc.html", "status": "available"},

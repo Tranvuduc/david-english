@@ -1,0 +1,195 @@
+{
+  "track": "pte",
+  "set": 6,
+  "title": "PTE Practice Set 6 — Thành phố",
+  "subtitle": "Bài luyện tập tự biên soạn, không phải đề thi thật. Mục tiêu khoảng 65 điểm PTE.",
+  "minutes": 20,
+  "sections": [
+    {
+      "name": "Reading — Fill in the Blanks",
+      "instructions": "Đọc đoạn văn và chọn từ/cụm từ đúng nhất cho mỗi chỗ trống (1)–(5).",
+      "passage": "As cities grow, the demand for housing increases, and rents in central areas often become (1) ______ for ordinary workers. Many people therefore move to suburbs, where housing is cheaper but journeys to work are longer. This pattern creates heavy traffic during rush hours and increases air (2) ______. Urban planners argue that cities should build homes near public transport stations, so residents can reach jobs without owning a car. Mixed neighbourhoods, where shops, schools, and offices exist (3) ______ homes, also reduce the need to travel. Protecting green spaces is equally important, because parks improve health and help cities (4) ______ with extreme heat. A well-planned city is one where people of different incomes can live, work, and (5) ______ their daily lives comfortably.",
+      "questions": [
+        {
+          "q": "PTE Practice Set 6 — Thành phố — blank (1): choose the best word or phrase.",
+          "options": [
+            "unaffordably",
+            "afford",
+            "affordability",
+            "unaffordable"
+          ],
+          "answer": 3,
+          "explain": "Sau 'become' cần tính từ 'unaffordable' (không đủ khả năng chi trả)."
+        },
+        {
+          "q": "PTE Practice Set 6 — Thành phố — blank (2): choose the best word or phrase.",
+          "options": [
+            "pollution",
+            "polluted",
+            "pollute",
+            "polluting"
+          ],
+          "answer": 0,
+          "explain": "Cụm 'air pollution' là ô nhiễm không khí, cần danh từ."
+        },
+        {
+          "q": "PTE Practice Set 6 — Thành phố — blank (3): choose the best word or phrase.",
+          "options": [
+            "alongside",
+            "along",
+            "among",
+            "between"
+          ],
+          "answer": 0,
+          "explain": "Cụm 'exist alongside homes' nghĩa là tồn tại bên cạnh nhà ở."
+        },
+        {
+          "q": "PTE Practice Set 6 — Thành phố — blank (4): choose the best word or phrase.",
+          "options": [
+            "coping",
+            "copes",
+            "cope",
+            "coped"
+          ],
+          "answer": 2,
+          "explain": "Sau 'help cities' dùng nguyên mẫu 'cope with'."
+        },
+        {
+          "q": "PTE Practice Set 6 — Thành phố — blank (5): choose the best word or phrase.",
+          "options": [
+            "enjoying",
+            "enjoys",
+            "enjoyed",
+            "enjoy"
+          ],
+          "answer": 3,
+          "explain": "Song song với 'live, work' sau 'can' nên dùng 'enjoy'."
+        }
+      ]
+    },
+    {
+      "name": "Reading — Re-order Paragraphs (dạng trắc nghiệm rút gọn)",
+      "instructions": "Mỗi câu có 4 câu văn đánh số 1–4 bị xáo trộn. Chọn thứ tự đúng để tạo thành đoạn văn hợp lý. Đây là dạng rút gọn để luyện tập, không phải định dạng kéo-thả của bài thi thật.",
+      "passage": null,
+      "questions": [
+        {
+          "q": "Choose the correct order: (1) As a result, fewer people drove to work. (2) The city opened a new metro line. (3) Stations were built near residential areas. (4) Fares were kept affordable.",
+          "options": [
+            "2-4-3-1",
+            "3-2-4-1",
+            "2-3-4-1",
+            "2-3-1-4"
+          ],
+          "answer": 2,
+          "explain": "Mở tuyến metro, trạm gần khu dân cư, giá vé phải chăng, ít người lái xe đi làm hơn."
+        },
+        {
+          "q": "Choose the correct order: (1) First, the council consulted local residents. (2) Then it redesigned the market square. (3) Benches and trees were added. (4) The square is now busy every evening.",
+          "options": [
+            "1-2-3-4",
+            "2-1-3-4",
+            "1-3-2-4",
+            "1-2-4-3"
+          ],
+          "answer": 0,
+          "explain": "Tham vấn cư dân, thiết kế lại quảng trường chợ, thêm ghế và cây, nay đông đúc mỗi tối."
+        },
+        {
+          "q": "Choose the correct order: (1) However, rents continued to rise. (2) New apartment blocks were built near the centre. (3) Demand from young professionals remained strong. (4) Many families moved further out.",
+          "options": [
+            "2-3-1-4",
+            "2-1-3-4",
+            "3-2-1-4",
+            "2-3-4-1"
+          ],
+          "answer": 0,
+          "explain": "Xây chung cư gần trung tâm, nhu cầu vẫn mạnh, nhưng giá thuê tiếp tục tăng nên gia đình chuyển xa hơn."
+        },
+        {
+          "q": "Choose the correct order: (1) Safe pavements encourage people to walk. (2) Walking reduces traffic and improves health. (3) Children can travel to school independently. (4) Cities therefore invest in pedestrian infrastructure.",
+          "options": [
+            "2-1-3-4",
+            "1-2-3-4",
+            "1-3-2-4",
+            "1-2-4-3"
+          ],
+          "answer": 1,
+          "explain": "Vỉa hè an toàn khuyến khích đi bộ, giảm giao thông và tốt sức khỏe, trẻ tự đến trường, thành phố đầu tư hạ tầng đi bộ."
+        },
+        {
+          "q": "Choose the correct order: (1) The old factory closed in 2010. (2) For years, the site stood empty. (3) Developers later converted it into offices and cafes. (4) The area has since become a creative hub.",
+          "options": [
+            "2-1-3-4",
+            "1-3-2-4",
+            "1-2-4-3",
+            "1-2-3-4"
+          ],
+          "answer": 3,
+          "explain": "Nhà máy đóng cửa, bỏ trống nhiều năm, chuyển thành văn phòng và quán cà phê, thành trung tâm sáng tạo."
+        }
+      ]
+    },
+    {
+      "name": "Listening — Transcript Practice",
+      "instructions": "Đọc transcript bài giảng ngắn tự biên soạn dưới đây (transcript để luyện nghe đọc theo — bài này không có audio) và trả lời câu hỏi.",
+      "passage": "Transcript — The Fifteen-Minute City\n\nHello everyone. Today we will examine the idea of the fifteen-minute city. In such a city, residents can reach work, schools, shops, and parks within fifteen minutes of home, either on foot or by bicycle. Supporters argue that this design saves time, reduces car use, and strengthens local communities because neighbours meet more often. Critics, however, worry that the idea is unrealistic in large cities where jobs are concentrated in central districts. They also note that some specialised services, such as major hospitals, cannot exist in every neighbourhood. Even so, many planners believe the principle is useful: bringing everyday services closer to homes makes urban life more convenient and sustainable.",
+      "questions": [
+        {
+          "q": "What defines a fifteen-minute city?",
+          "options": [
+            "Cars are banned everywhere.",
+            "All jobs are in one district.",
+            "Key places are within fifteen minutes on foot or by bicycle.",
+            "Hospitals exist in every street."
+          ],
+          "answer": 2,
+          "explain": "Người dân đến nơi làm, trường, cửa hàng, công viên trong 15 phút đi bộ hoặc xe đạp."
+        },
+        {
+          "q": "What benefits do supporters claim?",
+          "options": [
+            "Higher rents and more traffic",
+            "Fewer local shops",
+            "Saved time, less car use, stronger communities",
+            "Longer journeys to work"
+          ],
+          "answer": 2,
+          "explain": "Người ủng hộ nêu tiết kiệm thời gian, giảm xe hơi, cộng đồng gắn kết."
+        },
+        {
+          "q": "Why do critics find the idea unrealistic in large cities?",
+          "options": [
+            "Bicycles are too expensive.",
+            "Jobs are concentrated in central districts.",
+            "Neighbours never meet.",
+            "Parks cannot be built locally."
+          ],
+          "answer": 1,
+          "explain": "Việc làm tập trung ở trung tâm khiến ý tưởng khó thực tế ở thành phố lớn."
+        },
+        {
+          "q": "Which specialised service is mentioned?",
+          "options": [
+            "Local bakeries",
+            "Major hospitals",
+            "Primary schools",
+            "Small parks"
+          ],
+          "answer": 1,
+          "explain": "Bệnh viện lớn không thể có ở mọi khu dân cư."
+        },
+        {
+          "q": "What principle do many planners still support?",
+          "options": [
+            "Concentrating all services centrally",
+            "Removing local shops",
+            "Increasing car use",
+            "Bringing everyday services closer to homes"
+          ],
+          "answer": 3,
+          "explain": "Đưa dịch vụ hằng ngày gần nhà hơn làm cuộc sống đô thị tiện và bền vững."
+        }
+      ]
+    }
+  ]
+}
