@@ -220,7 +220,7 @@ def build(data, outpath):
                       for i, q in enumerate(quiz))
     story.append(Paragraph(f"<b>Trắc nghiệm:</b> {q_ans}", st["key"]))
     story.append(Spacer(1, 6 * mm))
-    story.append(Paragraph("Học thêm tại davidenglish.vercel.app — "
+    story.append(Paragraph("Học thêm tại david-english-5w4.pages.dev — "
                            "miễn phí, giải thích bằng tiếng Việt.",
                            st["body"]))
 

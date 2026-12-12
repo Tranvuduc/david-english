@@ -12,7 +12,7 @@ import re
 from urllib.parse import quote
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
-SITE_URL = "https://davidenglish.vercel.app"
+SITE_URL = "https://david-english-5w4.pages.dev"
 
 TAGLINE = "Học tiếng Anh miễn phí — giải thích bằng tiếng Việt"
 

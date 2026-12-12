@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://davidenglish.vercel.app/sitemap.xml
+Sitemap: https://david-english-5w4.pages.dev/sitemap.xml
