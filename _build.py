@@ -110,7 +110,7 @@ def tabbar_html(active):
     return ('<nav class="tabbar" aria-label="Điều hướng nhanh">\n'
             + "\n".join(items) + "\n</nav>")
 
-STYLE = "/assets/style.css?v=20261211-teal"  # versioned: busts stale phone caches (redesign teal 11/12)
+STYLE = "/assets/style.css?v=20261212-font"  # versioned: busts stale caches (font sans 12/12, trước là teal 11/12)
 CHAT_CSS = "/chat/de-chat.css"
 CHAT_JS = "/chat/de-chat.js"
 PROGRESS_JS = "/assets/progress.js"
@@ -1344,9 +1344,9 @@ def certificate_page_body():
     return """
 <p class="lead">Hoàn thành đủ 8 bài học và bài kiểm tra cuối cấp (đạt 12/15 trở lên) để nhận chứng chỉ — xác minh được bằng mã riêng. Ai có mã cũng xác minh được tại trang này.</p>
 <style>
-.cert-wrap{font-family:Georgia,'Times New Roman',serif}
+.cert-wrap{font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
 .cert-wrap .toolbar{max-width:900px;margin:0 auto 8px;font-family:system-ui,sans-serif;display:flex;gap:12px;flex-wrap:wrap;align-items:center}
-.cert-wrap .toolbar button{padding:10px 18px;border:0;border-radius:8px;background:#0d5c57;color:#fff;font-size:15px;cursor:pointer;font-family:Georgia,serif}
+.cert-wrap .toolbar button{padding:10px 18px;border:0;border-radius:8px;background:#0d5c57;color:#fff;font-size:15px;cursor:pointer;font-family:inherit}
 .cert-wrap .toolbar button:hover{background:#093f3c}
 .cert-wrap .toolbar a{color:#0d5c57;font-size:14px}
 .cert-wrap .cert{max-width:900px;margin:18px auto 40px;background:#f4f8f7;border:3px solid #0d5c57;outline:1px solid #ffd166;outline-offset:-12px;padding:56px 64px 44px;text-align:center;box-shadow:0 8px 30px rgba(0,0,0,.18)}

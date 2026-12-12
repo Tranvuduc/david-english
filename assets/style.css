@@ -1,8 +1,8 @@
 /* ==========================================================================
    David English — style.css (thiết kế v2, mobile-first)
    Không tracker, không font ngoài, không ảnh ngoài — mọi hiệu ứng bằng CSS
-   thuần + SVG data-URI. Font hiển thị dùng stack serif hệ thống (Georgia…)
-   nên dấu tiếng Việt hiển thị đúng trên mọi máy.
+   thuần + SVG data-URI. Font hiển thị dùng stack sans hệ thống (Segoe UI…) — Georgia serif
+   vỡ dấu chồng tiếng Việt (ố/ấ) trên Windows, đã bỏ 12/12/2026.
    ========================================================================== */
 :root {
   color-scheme: light;  /* trang chỉ thiết kế nền sáng — ngăn trình duyệt tự tối màu (lỗi David báo 24/11) */
@@ -46,7 +46,7 @@
   --line: #dfe3e8;
   --ok: #1a7f4b;
   /* --- Font --- */
-  --font-display: Georgia, 'Palatino Linotype', 'Book Antiqua', 'Times New Roman', serif;
+  --font-display: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;  /* sans: Georgia vỡ dấu chồng ố/ấ trên Windows (David báo 12/12) */
   --font-body: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
   /* --- Bóng --- */
   --shadow-card: 0 1px 2px rgba(9, 63, 60, 0.07), 0 4px 16px rgba(9, 63, 60, 0.08);
