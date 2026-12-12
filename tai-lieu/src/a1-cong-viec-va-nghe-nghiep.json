@@ -1,0 +1,320 @@
+{
+ "slug": "cong-viec-va-nghe-nghiep",
+ "title": "Công việc và nghề nghiệp — Jobs",
+ "title_en": "Jobs and Work",
+ "subtitle": "Bài 10 — Trình độ A1: nói về nghề nghiệp và hỏi về công việc.",
+ "level": "A1",
+ "objectives": [
+  "Nói nghề của mình và người khác với a/an.",
+  "Hỏi: What do you do? Where do you work?",
+  "Dùng thì hiện tại đơn để nói về công việc hằng ngày."
+ ],
+ "vocabulary": [
+  {
+   "word": "teacher",
+   "pos": "n.",
+   "ipa": "ˈtiːtʃər",
+   "vi": "giáo viên",
+   "ex": "She is a teacher."
+  },
+  {
+   "word": "doctor",
+   "pos": "n.",
+   "ipa": "ˈdɑːktər",
+   "vi": "bác sĩ",
+   "ex": "He is a doctor."
+  },
+  {
+   "word": "nurse",
+   "pos": "n.",
+   "ipa": "nɜːrs",
+   "vi": "y tá",
+   "ex": "My sister is a nurse."
+  },
+  {
+   "word": "farmer",
+   "pos": "n.",
+   "ipa": "ˈfɑːrmər",
+   "vi": "nông dân",
+   "ex": "My grandfather is a farmer."
+  },
+  {
+   "word": "driver",
+   "pos": "n.",
+   "ipa": "ˈdraɪvər",
+   "vi": "tài xế",
+   "ex": "He is a bus driver."
+  },
+  {
+   "word": "cook",
+   "pos": "n.",
+   "ipa": "kʊk",
+   "vi": "đầu bếp",
+   "ex": "She is a good cook."
+  },
+  {
+   "word": "engineer",
+   "pos": "n.",
+   "ipa": "ˌendʒɪˈnɪər",
+   "vi": "kỹ sư",
+   "ex": "My brother is an engineer."
+  },
+  {
+   "word": "office worker",
+   "pos": "n.",
+   "ipa": "ˈɔːfɪs ˈwɜːrkər",
+   "vi": "nhân viên văn phòng",
+   "ex": "I am an office worker."
+  },
+  {
+   "word": "shop assistant",
+   "pos": "n.",
+   "ipa": "ʃɑːp əˈsɪstənt",
+   "vi": "nhân viên bán hàng",
+   "ex": "She works as a shop assistant."
+  },
+  {
+   "word": "hospital",
+   "pos": "n.",
+   "ipa": "ˈhɑːspɪtəl",
+   "vi": "bệnh viện",
+   "ex": "The doctor works in a hospital."
+  },
+  {
+   "word": "office",
+   "pos": "n.",
+   "ipa": "ˈɔːfɪs",
+   "vi": "văn phòng",
+   "ex": "I work in an office."
+  },
+  {
+   "word": "farm",
+   "pos": "n.",
+   "ipa": "fɑːrm",
+   "vi": "nông trại",
+   "ex": "They work on a farm."
+  }
+ ],
+ "grammar": [
+  {
+   "title": "1. Nói nghề nghiệp với a/an",
+   "explain": "Nói nghề dùng be + a/an + nghề: I am a teacher. He is an engineer. Không bỏ a/an: không nói I am teacher. Hỏi nghề: What do you do? hoặc What is your job?",
+   "examples": [
+    "I am a teacher. — Tôi là giáo viên.",
+    "She is an engineer. — Cô ấy là kỹ sư.",
+    "What do you do? — Bạn làm nghề gì?",
+    "What is his job? — Anh ấy làm nghề gì?"
+   ]
+  },
+  {
+   "title": "2. Câu hỏi hiện tại đơn về công việc",
+   "explain": "Hỏi nơi làm việc: Where do you work? — I work in an office. Với he/she dùng does và động từ nguyên thể: Where does she work? — She works in a hospital. Chú ý: sau does, động từ không thêm s.",
+   "examples": [
+    "Where do you work? — Bạn làm việc ở đâu?",
+    "She works in a hospital. — Cô ấy làm việc trong bệnh viện.",
+    "Does he work on a farm? — Anh ấy làm việc ở nông trại phải không?"
+   ]
+  }
+ ],
+ "dialogue": {
+  "title": "Hội thoại mẫu: Bạn làm nghề gì?",
+  "lines": [
+   [
+    "Minh",
+    "What do you do, Tom?"
+   ],
+   [
+    "Tom",
+    "I am a teacher. I work in a school. And you?"
+   ],
+   [
+    "Minh",
+    "I am an office worker. I work in an office in Hanoi."
+   ],
+   [
+    "Tom",
+    "What does your sister do?"
+   ],
+   [
+    "Minh",
+    "She is a nurse. She works in a hospital."
+   ],
+   [
+    "Tom",
+    "Does your father work on a farm?"
+   ],
+   [
+    "Minh",
+    "No, he doesn't. He is a driver."
+   ],
+   [
+    "Tom",
+    "My mother is a cook. She works in a restaurant."
+   ]
+  ]
+ },
+ "exercises": [
+  {
+   "title": "Điền a hoặc an",
+   "instruction": "Điền a hoặc an vào chỗ trống.",
+   "questions": [
+    "She is ___ teacher.",
+    "He is ___ engineer.",
+    "I am ___ office worker.",
+    "My father is ___ farmer.",
+    "She is ___ nurse."
+   ],
+   "answers": [
+    "a",
+    "an",
+    "an",
+    "a",
+    "a"
+   ]
+  },
+  {
+   "title": "Chia động từ",
+   "instruction": "Chia động từ trong ngoặc ở thì hiện tại đơn.",
+   "questions": [
+    "Where ___ (do) you work?",
+    "She ___ (work) in a hospital.",
+    "Where ___ (do) he work?",
+    "They ___ (work) on a farm."
+   ],
+   "answers": [
+    "do",
+    "works",
+    "does",
+    "work"
+   ]
+  },
+  {
+   "title": "Dịch sang tiếng Anh",
+   "instruction": "Dịch các câu sau sang tiếng Anh.",
+   "questions": [
+    "Tôi là giáo viên.",
+    "Bạn làm nghề gì?",
+    "Cô ấy làm việc trong bệnh viện.",
+    "Anh ấy là kỹ sư."
+   ],
+   "answers": [
+    "I am a teacher.",
+    "What do you do?",
+    "She works in a hospital.",
+    "He is an engineer."
+   ]
+  }
+ ],
+ "common_mistakes": [
+  "Sai: I am teacher. Đúng: I am a teacher. (Nghề nghiệp số ít cần a/an.)",
+  "Sai: What do you job? Đúng: What do you do? / What is your job?",
+  "Sai: Where does she works? Đúng: Where does she work? (Sau does, động từ nguyên thể.)",
+  "Sai: He is a engineer. Đúng: He is an engineer. (engineer bắt đầu bằng âm nguyên âm.)"
+ ],
+ "quiz": [
+  {
+   "q": "She is ___ teacher.",
+   "options": [
+    "an",
+    "a",
+    "the",
+    "one of"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "He is ___ engineer.",
+   "options": [
+    "a",
+    "the",
+    "an",
+    "some"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "What ___ you do?",
+   "options": [
+    "do",
+    "does",
+    "are",
+    "is"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Where ___ she work?",
+   "options": [
+    "do",
+    "is",
+    "are",
+    "does"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "She ___ in a hospital.",
+   "options": [
+    "work",
+    "works",
+    "working",
+    "workes"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "\"Bạn làm nghề gì?\" là:",
+   "options": [
+    "What do you do?",
+    "What do you job?",
+    "Where are you job?",
+    "What is you do?"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "My grandfather works ___ a farm.",
+   "options": [
+    "in a",
+    "at the",
+    "on",
+    "to"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "I am ___ office worker.",
+   "options": [
+    "a",
+    "the",
+    "some",
+    "an"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Does he work here? — No, he ___.",
+   "options": [
+    "don't",
+    "isn't",
+    "doesn't",
+    "not"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "A doctor works in a ___.",
+   "options": [
+    "school",
+    "hospital",
+    "farm",
+    "office shop"
+   ],
+   "answer": 1
+  }
+ ],
+ "audio": "/tai-lieu/a1/audio/cong-viec-va-nghe-nghiep-dialogue.mp3",
+ "audio_duration_secs": 22,
+ "vocab_audio": "/tai-lieu/a1/audio/cong-viec-va-nghe-nghiep-vocab.mp3",
+ "vocab_audio_duration_secs": 30
+}

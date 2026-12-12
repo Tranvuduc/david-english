@@ -1,0 +1,12 @@
+teacher — She is a teacher.
+doctor — He is a doctor.
+nurse — My sister is a nurse.
+farmer — My grandfather is a farmer.
+driver — He is a bus driver.
+cook — She is a good cook.
+engineer — My brother is an engineer.
+office worker — I am an office worker.
+shop assistant — She works as a shop assistant.
+hospital — The doctor works in a hospital.
+office — I work in an office.
+farm — They work on a farm.

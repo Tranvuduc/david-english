@@ -60,7 +60,7 @@
   function setStep4(live, eligible) {
     if (!live) {
       setState(4, 'muted', 'Bước sau');
-      setNote(4, 'Cần xong 8 bài C1 + thi cuối cấp ≥80% để nhận chứng chỉ.');
+      setNote(4, 'Cần xong đủ bài của một cấp (A1–C2) + thi cuối cấp ≥12/15 để nhận chứng chỉ.');
       return;
     }
     if (eligible) {
@@ -68,7 +68,7 @@
       setNote(4, 'Bạn đã đủ điều kiện — nhận chứng chỉ ngay.');
     } else {
       setState(4, 'muted', 'Bước sau');
-      setNote(4, 'Cần xong 8 bài C1 + thi cuối cấp ≥80%.');
+      setNote(4, 'Cần xong đủ bài của một cấp (A1–C2) + thi cuối cấp ≥12/15.');
     }
   }
 

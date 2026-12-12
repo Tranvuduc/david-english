@@ -1,0 +1,322 @@
+{
+ "slug": "mao-tu-va-so-nhieu",
+ "title": "Mạo từ và số nhiều — Articles and Plurals",
+ "title_en": "Articles and Plurals",
+ "subtitle": "Bài 6 — Trình độ A1: dùng a, an, the và đổi danh từ sang số nhiều.",
+ "level": "A1",
+ "objectives": [
+  "Dùng đúng a và an trước danh từ số ít.",
+  "Dùng the cho vật đã biết hoặc duy nhất.",
+  "Đổi danh từ sang số nhiều, kể cả các dạng bất quy tắc thường gặp."
+ ],
+ "vocabulary": [
+  {
+   "word": "apple",
+   "pos": "n.",
+   "ipa": "ˈæpəl",
+   "vi": "quả táo",
+   "ex": "I eat an apple every day."
+  },
+  {
+   "word": "egg",
+   "pos": "n.",
+   "ipa": "eɡ",
+   "vi": "quả trứng",
+   "ex": "She wants an egg for breakfast."
+  },
+  {
+   "word": "book",
+   "pos": "n.",
+   "ipa": "bʊk",
+   "vi": "quyển sách",
+   "ex": "This is a good book."
+  },
+  {
+   "word": "umbrella",
+   "pos": "n.",
+   "ipa": "ʌmˈbrelə",
+   "vi": "cái ô, cái dù",
+   "ex": "Take an umbrella today."
+  },
+  {
+   "word": "hour",
+   "pos": "n.",
+   "ipa": "aʊər",
+   "vi": "giờ (60 phút)",
+   "ex": "We wait for an hour."
+  },
+  {
+   "word": "university",
+   "pos": "n.",
+   "ipa": "ˌjuːnɪˈvɜːrsəti",
+   "vi": "trường đại học",
+   "ex": "He studies at a university."
+  },
+  {
+   "word": "child",
+   "pos": "n.",
+   "ipa": "tʃaɪld",
+   "vi": "đứa trẻ",
+   "ex": "The child is happy."
+  },
+  {
+   "word": "children",
+   "pos": "n.",
+   "ipa": "ˈtʃɪldrən",
+   "vi": "những đứa trẻ",
+   "ex": "The children are in the garden."
+  },
+  {
+   "word": "box",
+   "pos": "n.",
+   "ipa": "bɑːks",
+   "vi": "cái hộp",
+   "ex": "Put the books in a box."
+  },
+  {
+   "word": "watch",
+   "pos": "n.",
+   "ipa": "wɑːtʃ",
+   "vi": "đồng hồ đeo tay",
+   "ex": "My watch is on the table."
+  },
+  {
+   "word": "city",
+   "pos": "n.",
+   "ipa": "ˈsɪti",
+   "vi": "thành phố",
+   "ex": "Hanoi is a big city."
+  },
+  {
+   "word": "knife",
+   "pos": "n.",
+   "ipa": "naɪf",
+   "vi": "con dao",
+   "ex": "Use a knife to cut the bread."
+  }
+ ],
+ "grammar": [
+  {
+   "title": "1. a, an và the",
+   "explain": "Dùng a trước âm phụ âm (a book, a university — university bắt đầu bằng âm /juː/) và an trước âm nguyên âm (an apple, an hour — h trong hour không đọc). Dùng the khi người nghe đã biết vật đó, hoặc vật đó là duy nhất: the sun, the book on the table. Không dùng a/an với danh từ số nhiều.",
+   "examples": [
+    "I have a pen. — Tôi có một cây bút.",
+    "She eats an orange. — Cô ấy ăn một quả cam.",
+    "The sun is hot today. — Hôm nay mặt trời nóng.",
+    "Open the door, please. — Làm ơn mở cửa ra."
+   ]
+  },
+  {
+   "title": "2. Danh từ số nhiều",
+   "explain": "Hầu hết danh từ thêm s: book thành books. Từ tận cùng bằng s, x, ch, sh thêm es: box thành boxes, watch thành watches. Từ tận cùng bằng phụ âm + y đổi y thành ies: city thành cities. Một số từ bất quy tắc: child thành children, man thành men, woman thành women, foot thành feet, tooth thành teeth.",
+   "examples": [
+    "Two books are on the table. — Hai quyển sách ở trên bàn.",
+    "Three boxes are in the room. — Ba cái hộp ở trong phòng.",
+    "The children are happy. — Những đứa trẻ vui vẻ."
+   ]
+  }
+ ],
+ "dialogue": {
+  "title": "Hội thoại mẫu: Trong lớp học",
+  "lines": [
+   [
+    "Minh",
+    "What is this, Tom?"
+   ],
+   [
+    "Tom",
+    "It is an umbrella. And that is a book."
+   ],
+   [
+    "Minh",
+    "Are the children in the garden?"
+   ],
+   [
+    "Tom",
+    "Yes, they are. Look at the boxes near the door."
+   ],
+   [
+    "Minh",
+    "How many watches are on the table?"
+   ],
+   [
+    "Tom",
+    "Two watches. One is mine."
+   ],
+   [
+    "Minh",
+    "Is Hanoi a big city?"
+   ],
+   [
+    "Tom",
+    "Yes, it is. It is the capital of Vietnam."
+   ]
+  ]
+ },
+ "exercises": [
+  {
+   "title": "Điền a, an hoặc the",
+   "instruction": "Điền a, an hoặc the vào chỗ trống.",
+   "questions": [
+    "I eat ___ apple every morning.",
+    "She is ___ teacher.",
+    "___ sun is very hot today.",
+    "He studies at ___ university.",
+    "Please close ___ door."
+   ],
+   "answers": [
+    "an",
+    "a",
+    "The",
+    "a",
+    "the"
+   ]
+  },
+  {
+   "title": "Viết dạng số nhiều",
+   "instruction": "Viết dạng số nhiều của các danh từ sau.",
+   "questions": [
+    "book",
+    "box",
+    "city",
+    "child",
+    "watch"
+   ],
+   "answers": [
+    "books",
+    "boxes",
+    "cities",
+    "children",
+    "watches"
+   ]
+  },
+  {
+   "title": "Dịch sang tiếng Anh",
+   "instruction": "Dịch các câu sau sang tiếng Anh.",
+   "questions": [
+    "Tôi có một cây bút.",
+    "Những đứa trẻ ở trong vườn.",
+    "Cô ấy ăn một quả trứng.",
+    "Ba cái hộp ở trong phòng."
+   ],
+   "answers": [
+    "I have a pen.",
+    "The children are in the garden.",
+    "She eats an egg.",
+    "Three boxes are in the room."
+   ]
+  }
+ ],
+ "common_mistakes": [
+  "Sai: I eat a apple. Đúng: I eat an apple. (apple bắt đầu bằng âm nguyên âm nên dùng an.)",
+  "Sai: two childs. Đúng: two children. (child là danh từ bất quy tắc.)",
+  "Sai: a hour. Đúng: an hour. (h trong hour không đọc, âm đầu là nguyên âm.)",
+  "Sai: I have a books. Đúng: I have books. (Không dùng a với danh từ số nhiều.)"
+ ],
+ "quiz": [
+  {
+   "q": "I eat ___ orange every day.",
+   "options": [
+    "a",
+    "an",
+    "the",
+    "some"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "She is ___ university student.",
+   "options": [
+    "an",
+    "the",
+    "a",
+    "one of"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "___ children are in the garden.",
+   "options": [
+    "The",
+    "A",
+    "An",
+    "One"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "What is the plural of \"box\"?",
+   "options": [
+    "boxs",
+    "boxies",
+    "box",
+    "boxes"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "What is the plural of \"city\"?",
+   "options": [
+    "citys",
+    "cities",
+    "cityes",
+    "citis"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "We wait for ___ hour.",
+   "options": [
+    "an",
+    "a",
+    "the",
+    "one"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Two ___ are on the table.",
+   "options": [
+    "watchs",
+    "watchies",
+    "watches",
+    "watch"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "What is the plural of \"man\"?",
+   "options": [
+    "mans",
+    "mens",
+    "manes",
+    "men"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Please open ___ door.",
+   "options": [
+    "a",
+    "an",
+    "the",
+    "some"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "What is the plural of \"foot\"?",
+   "options": [
+    "foots",
+    "feet",
+    "feets",
+    "footes"
+   ],
+   "answer": 1
+  }
+ ],
+ "audio": "/tai-lieu/a1/audio/mao-tu-va-so-nhieu-dialogue.mp3",
+ "audio_duration_secs": 21,
+ "vocab_audio": "/tai-lieu/a1/audio/mao-tu-va-so-nhieu-vocab.mp3",
+ "vocab_audio_duration_secs": 31
+}

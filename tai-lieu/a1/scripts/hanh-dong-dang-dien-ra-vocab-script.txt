@@ -1,0 +1,12 @@
+read — She is reading a book now.
+write — I am writing an email.
+listen — They are listening to music.
+watch — We are watching TV.
+eat — He is eating lunch now.
+drink — She is drinking tea.
+sleep — The baby is sleeping.
+work — My father is working today.
+study — I am studying English now.
+play football — The boys are playing football.
+rain — It is raining now.
+wait — We are waiting for the bus.

@@ -1,0 +1,197 @@
+{
+ "level": "B1",
+ "title": "Bài kiểm tra cuối cấp B1",
+ "subtitle": "15 câu — 5 ngữ pháp, 5 từ vựng/collocation, 5 đọc hiểu. Đạt 12/15 (80%) trở lên mới đủ điều kiện nhận chứng chỉ.",
+ "pass_score": 12,
+ "reading": {
+  "title": "Learning after work",
+  "paragraphs": [
+   "When Hoa started her job at a travel company, she spoke English well enough for simple emails, but she often felt nervous in meetings with foreign partners. She understood most of what people said, yet she needed time to find the right words. One evening, a colleague told her about free evening classes at the local library. Hoa decided to try them, although she was tired after work.",
+   "The class met twice a week and was taught by a retired teacher who believed that adults learn best by using the language for real tasks. Instead of only studying grammar rules, students practised giving short presentations, writing polite requests, and solving problems in small groups. Hoa enjoyed the lessons because the topics were connected to daily life: health, money, travel, and work. She also made friends with people from different jobs, which gave her more chances to speak.",
+   "After three months, Hoa noticed a clear change. She had learned how to prepare for meetings, and she no longer translated every sentence in her head. Her manager saw the improvement and asked her to welcome a group of visitors from Singapore. Hoa was nervous, but she prepared carefully and the visit went well. The visitors later wrote to thank the company for the warm welcome.",
+   "Hoa still attends the class once a week. She says the secret is not talent but regular practice and a supportive group. For her, learning English is not only about getting a better job. It is also about confidence: being able to explain her ideas, ask questions, and take part in conversations without fear."
+  ]
+ },
+ "questions": [
+  {
+   "q": "She has worked here ___ 2020.",
+   "options": [
+    "for",
+    "since",
+    "from",
+    "at"
+   ],
+   "answer": 1,
+   "explain": "since + mốc thời gian (2020); for + khoảng thời gian.",
+   "part": "grammar"
+  },
+  {
+   "q": "When I arrived, the meeting ___ already started.",
+   "options": [
+    "has",
+    "have",
+    "did",
+    "had"
+   ],
+   "answer": 3,
+   "explain": "Việc xảy ra trước một việc quá khứ khác dùng past perfect: had started.",
+   "part": "grammar"
+  },
+  {
+   "q": "The new office ___ last year.",
+   "options": [
+    "was built",
+    "built",
+    "builds",
+    "is build"
+   ],
+   "answer": 0,
+   "explain": "Câu bị động quá khứ: was built (được xây).",
+   "part": "grammar"
+  },
+  {
+   "q": "The woman ___ helped me was very kind.",
+   "options": [
+    "which",
+    "what",
+    "who",
+    "where"
+   ],
+   "answer": 2,
+   "explain": "who thay cho người (the woman) trong mệnh đề quan hệ.",
+   "part": "grammar"
+  },
+  {
+   "q": "If I ___ more time, I would travel more.",
+   "options": [
+    "have",
+    "had",
+    "will have",
+    "would have"
+   ],
+   "answer": 1,
+   "explain": "Điều kiện loại 2: If + quá khứ đơn, would + động từ nguyên thể.",
+   "part": "grammar"
+  },
+  {
+   "q": "We need to ___ a decision before Friday.",
+   "options": [
+    "do",
+    "give",
+    "have",
+    "make"
+   ],
+   "answer": 3,
+   "explain": "make a decision là cụm cố định (đưa ra quyết định).",
+   "part": "vocab"
+  },
+  {
+   "q": "She is ___ charge of the sales team.",
+   "options": [
+    "in",
+    "on",
+    "at",
+    "by"
+   ],
+   "answer": 0,
+   "explain": "in charge of nghĩa là phụ trách.",
+   "part": "vocab"
+  },
+  {
+   "q": "I am looking forward ___ you again.",
+   "options": [
+    "see",
+    "to see",
+    "to seeing",
+    "seeing to"
+   ],
+   "answer": 2,
+   "explain": "look forward to + động từ-ing: looking forward to seeing.",
+   "part": "vocab"
+  },
+  {
+   "q": "He had to ___ with a difficult problem.",
+   "options": [
+    "make",
+    "deal",
+    "take",
+    "give"
+   ],
+   "answer": 1,
+   "explain": "deal with nghĩa là xử lý, giải quyết.",
+   "part": "vocab"
+  },
+  {
+   "q": "Please take ___ for your own work.",
+   "options": [
+    "responsibility",
+    "responsible",
+    "responsibly",
+    "respond"
+   ],
+   "answer": 0,
+   "explain": "take responsibility for: chịu trách nhiệm về.",
+   "part": "vocab"
+  },
+  {
+   "q": "Why did Hoa feel nervous at work?",
+   "options": [
+    "She could not write emails at all.",
+    "Her manager did not like her.",
+    "She had no colleagues.",
+    "She needed time to find the right words in meetings."
+   ],
+   "answer": 3,
+   "explain": "Đoạn 1: Hoa cần thời gian tìm từ đúng trong các cuộc họp.",
+   "part": "reading"
+  },
+  {
+   "q": "How did the evening class teach English?",
+   "options": [
+    "Students only memorised grammar rules.",
+    "Students watched films all evening.",
+    "Students used English for real tasks in groups.",
+    "Students wrote tests every lesson."
+   ],
+   "answer": 2,
+   "explain": "Đoạn 2: học viên thực hành thuyết trình, viết yêu cầu lịch sự và giải quyết vấn đề theo nhóm.",
+   "part": "reading"
+  },
+  {
+   "q": "What change did Hoa notice after three months?",
+   "options": [
+    "She no longer translated every sentence in her head.",
+    "She stopped going to meetings.",
+    "She changed her job.",
+    "She spoke only English at home."
+   ],
+   "answer": 0,
+   "explain": "Đoạn 3 nói rõ sự thay đổi này.",
+   "part": "reading"
+  },
+  {
+   "q": "Why did Hoa's manager ask her to welcome visitors?",
+   "options": [
+    "Because nobody else was at work.",
+    "Because he saw her English had improved.",
+    "Because the visitors were her friends.",
+    "Because she asked for a holiday."
+   ],
+   "answer": 1,
+   "explain": "Đoạn 3: quản lý thấy sự tiến bộ nên giao việc đón khách.",
+   "part": "reading"
+  },
+  {
+   "q": "What does Hoa say is the secret to learning?",
+   "options": [
+    "Natural talent only.",
+    "Studying alone every night.",
+    "Buying expensive books.",
+    "Regular practice and a supportive group."
+   ],
+   "answer": 3,
+   "explain": "Đoạn 4: bí quyết là luyện tập đều đặn và nhóm hỗ trợ.",
+   "part": "reading"
+  }
+ ]
+}

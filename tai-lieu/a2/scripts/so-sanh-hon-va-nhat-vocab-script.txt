@@ -1,0 +1,12 @@
+tall — My brother is tall.
+short — This road is short.
+big — Hanoi is a big city.
+small — This room is small.
+fast — This train is fast.
+slow — The bus is slow today.
+expensive — This hotel is expensive.
+cheap — This shirt is cheap.
+beautiful — Da Lat is beautiful.
+interesting — This book is interesting.
+difficult — English is not difficult.
+easy — This exercise is easy.

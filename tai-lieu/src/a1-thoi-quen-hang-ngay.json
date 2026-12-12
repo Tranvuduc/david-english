@@ -1,0 +1,319 @@
+{
+ "slug": "thoi-quen-hang-ngay",
+ "title": "Thói quen hằng ngày — Daily Routine",
+ "title_en": "Daily Routine",
+ "subtitle": "Bài 9 — Trình độ A1: kể thói quen mỗi ngày bằng thì hiện tại đơn.",
+ "level": "A1",
+ "objectives": [
+  "Kể các hoạt động hằng ngày theo thứ tự thời gian.",
+  "Dùng đúng động từ thêm s với he/she/it.",
+  "Dùng always, usually, sometimes, never đúng vị trí."
+ ],
+ "vocabulary": [
+  {
+   "word": "get up",
+   "pos": "phr.",
+   "ipa": "ɡet ʌp",
+   "vi": "thức dậy",
+   "ex": "I get up at six every day."
+  },
+  {
+   "word": "brush my teeth",
+   "pos": "phr.",
+   "ipa": "brʌʃ maɪ tiːθ",
+   "vi": "đánh răng",
+   "ex": "I brush my teeth in the morning."
+  },
+  {
+   "word": "have breakfast",
+   "pos": "phr.",
+   "ipa": "hæv ˈbrekfəst",
+   "vi": "ăn sáng",
+   "ex": "We have breakfast at seven."
+  },
+  {
+   "word": "go to school",
+   "pos": "phr.",
+   "ipa": "ɡoʊ tə skuːl",
+   "vi": "đi học",
+   "ex": "She goes to school by bus."
+  },
+  {
+   "word": "go to work",
+   "pos": "phr.",
+   "ipa": "ɡoʊ tə wɜːrk",
+   "vi": "đi làm",
+   "ex": "My father goes to work at eight."
+  },
+  {
+   "word": "have lunch",
+   "pos": "phr.",
+   "ipa": "hæv lʌntʃ",
+   "vi": "ăn trưa",
+   "ex": "They have lunch at twelve."
+  },
+  {
+   "word": "do homework",
+   "pos": "phr.",
+   "ipa": "duː ˈhoʊmwɜːrk",
+   "vi": "làm bài tập về nhà",
+   "ex": "I do homework in the evening."
+  },
+  {
+   "word": "take a shower",
+   "pos": "phr.",
+   "ipa": "teɪk ə ˈʃaʊər",
+   "vi": "tắm vòi sen",
+   "ex": "He takes a shower at night."
+  },
+  {
+   "word": "go to bed",
+   "pos": "phr.",
+   "ipa": "ɡoʊ tə bed",
+   "vi": "đi ngủ",
+   "ex": "We go to bed at ten."
+  },
+  {
+   "word": "always",
+   "pos": "adv.",
+   "ipa": "ˈɔːlweɪz",
+   "vi": "luôn luôn",
+   "ex": "I always get up early."
+  },
+  {
+   "word": "usually",
+   "pos": "adv.",
+   "ipa": "ˈjuːʒuəli",
+   "vi": "thường thường",
+   "ex": "She usually walks to school."
+  },
+  {
+   "word": "never",
+   "pos": "adv.",
+   "ipa": "ˈnevər",
+   "vi": "không bao giờ",
+   "ex": "He never drinks coffee."
+  }
+ ],
+ "grammar": [
+  {
+   "title": "1. Thì hiện tại đơn: thói quen",
+   "explain": "Thì hiện tại đơn kể thói quen: I get up at six. Với he, she, it, động từ thêm s hoặc es: She gets up at six. He watches TV. go thành goes, do thành does, study thành studies. Các từ thường đi kèm: every day, in the morning, at night.",
+   "examples": [
+    "I get up at six every day. — Tôi thức dậy lúc sáu giờ mỗi ngày.",
+    "She goes to school by bus. — Cô ấy đi học bằng xe buýt.",
+    "He does homework in the evening. — Cậu ấy làm bài tập vào buổi tối."
+   ]
+  },
+  {
+   "title": "2. Trạng từ chỉ tần suất",
+   "explain": "always (luôn luôn), usually (thường thường), often (thường), sometimes (thỉnh thoảng), never (không bao giờ) đứng trước động từ thường: I always brush my teeth. Nhưng đứng sau động từ be: She is always happy.",
+   "examples": [
+    "I usually have breakfast at seven. — Tôi thường ăn sáng lúc bảy giờ.",
+    "He never drinks coffee. — Anh ấy không bao giờ uống cà phê.",
+    "She is always kind. — Cô ấy luôn tốt bụng."
+   ]
+  }
+ ],
+ "dialogue": {
+  "title": "Hội thoại mẫu: Một ngày của Minh",
+  "lines": [
+   [
+    "Tom",
+    "What time do you get up, Minh?"
+   ],
+   [
+    "Minh",
+    "I get up at six. I always brush my teeth and have breakfast."
+   ],
+   [
+    "Tom",
+    "How do you go to school?"
+   ],
+   [
+    "Minh",
+    "I usually go to school by bus."
+   ],
+   [
+    "Tom",
+    "What do you do in the evening?"
+   ],
+   [
+    "Minh",
+    "I do homework and have dinner with my family."
+   ],
+   [
+    "Tom",
+    "What time do you go to bed?"
+   ],
+   [
+    "Minh",
+    "I go to bed at ten. I never stay up late."
+   ]
+  ]
+ },
+ "exercises": [
+  {
+   "title": "Chia động từ ở hiện tại đơn",
+   "instruction": "Chia động từ trong ngoặc ở thì hiện tại đơn.",
+   "questions": [
+    "I ___ (get up) at six.",
+    "She ___ (go) to school by bus.",
+    "He ___ (watch) TV in the evening.",
+    "They ___ (have) lunch at twelve.",
+    "My mother ___ (cook) dinner every day."
+   ],
+   "answers": [
+    "get up",
+    "goes",
+    "watches",
+    "have",
+    "cooks"
+   ]
+  },
+  {
+   "title": "Điền trạng từ chỉ tần suất",
+   "instruction": "Điền always, usually hoặc never vào chỗ trống cho hợp nghĩa.",
+   "questions": [
+    "I ___ brush my teeth in the morning. (100%)",
+    "She ___ walks to school. (80%)",
+    "He ___ drinks coffee. (0%)",
+    "We ___ get up early on school days. (100%)"
+   ],
+   "answers": [
+    "always",
+    "usually",
+    "never",
+    "always"
+   ]
+  },
+  {
+   "title": "Dịch sang tiếng Anh",
+   "instruction": "Dịch các câu sau sang tiếng Anh.",
+   "questions": [
+    "Tôi thức dậy lúc sáu giờ.",
+    "Cô ấy đi học bằng xe buýt.",
+    "Tôi thường ăn sáng lúc bảy giờ.",
+    "Chúng tôi đi ngủ lúc mười giờ."
+   ],
+   "answers": [
+    "I get up at six.",
+    "She goes to school by bus.",
+    "I usually have breakfast at seven.",
+    "We go to bed at ten."
+   ]
+  }
+ ],
+ "common_mistakes": [
+  "Sai: She go to school. Đúng: She goes to school. (Với she, động từ thêm es.)",
+  "Sai: I gets up at six. Đúng: I get up at six. (Với I, động từ không thêm s.)",
+  "Sai: He always is happy. Đúng: He is always happy. (Trạng từ tần suất đứng sau be.)",
+  "Sai: I go to bed in ten. Đúng: I go to bed at ten. (Giờ dùng at.)"
+ ],
+ "quiz": [
+  {
+   "q": "She ___ to school by bus.",
+   "options": [
+    "go",
+    "goes",
+    "going",
+    "gos"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "I ___ at six every day.",
+   "options": [
+    "gets up",
+    "getting up",
+    "get up",
+    "am get up"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "He ___ TV in the evening.",
+   "options": [
+    "watches",
+    "watch",
+    "watching",
+    "watchs"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "I ___ brush my teeth. (100%)",
+   "options": [
+    "never",
+    "sometimes",
+    "usually not",
+    "always"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "They ___ lunch at twelve.",
+   "options": [
+    "has",
+    "have",
+    "having",
+    "haves"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "My father ___ to work at eight.",
+   "options": [
+    "goes",
+    "go",
+    "going",
+    "gos"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "She is ___ kind.",
+   "options": [
+    "always is",
+    "kind always",
+    "always",
+    "be always"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "We go to bed ___ ten.",
+   "options": [
+    "in",
+    "on",
+    "to",
+    "at"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "He ___ drinks coffee. (0%)",
+   "options": [
+    "always",
+    "usually",
+    "never",
+    "often"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "My mother ___ dinner every day.",
+   "options": [
+    "cook",
+    "cooks",
+    "cooking",
+    "cookis"
+   ],
+   "answer": 1
+  }
+ ],
+ "audio": "/tai-lieu/a1/audio/thoi-quen-hang-ngay-dialogue.mp3",
+ "audio_duration_secs": 23,
+ "vocab_audio": "/tai-lieu/a1/audio/thoi-quen-hang-ngay-vocab.mp3",
+ "vocab_audio_duration_secs": 35
+}

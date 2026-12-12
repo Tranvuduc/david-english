@@ -1,0 +1,319 @@
+{
+ "slug": "ke-chuyen-qua-khu",
+ "title": "Kể chuyện quá khứ — Past Simple Stories",
+ "title_en": "Past Simple Stories",
+ "subtitle": "Bài 6 — Trình độ A2: kể lại sự việc đã xảy ra bằng thì quá khứ đơn.",
+ "level": "A2",
+ "objectives": [
+  "Kể chuyện quá khứ với động từ có quy tắc thêm ed.",
+  "Dùng đúng các động từ bất quy tắc thường gặp.",
+  "Hỏi và phủ định với did/didn't."
+ ],
+ "vocabulary": [
+  {
+   "word": "yesterday",
+   "pos": "adv.",
+   "ipa": "ˈjestərdeɪ",
+   "vi": "hôm qua",
+   "ex": "I visited my friend yesterday."
+  },
+  {
+   "word": "last night",
+   "pos": "phr.",
+   "ipa": "læst naɪt",
+   "vi": "tối qua",
+   "ex": "We watched a film last night."
+  },
+  {
+   "word": "last week",
+   "pos": "phr.",
+   "ipa": "læst wiːk",
+   "vi": "tuần trước",
+   "ex": "She travelled last week."
+  },
+  {
+   "word": "ago",
+   "pos": "adv.",
+   "ipa": "əˈɡoʊ",
+   "vi": "trước đây",
+   "ex": "He came here two days ago."
+  },
+  {
+   "word": "happen",
+   "pos": "v.",
+   "ipa": "ˈhæpən",
+   "vi": "xảy ra",
+   "ex": "What happened yesterday?"
+  },
+  {
+   "word": "decide",
+   "pos": "v.",
+   "ipa": "dɪˈsaɪd",
+   "vi": "quyết định",
+   "ex": "We decided to stay home."
+  },
+  {
+   "word": "arrive",
+   "pos": "v.",
+   "ipa": "əˈraɪv",
+   "vi": "đến nơi",
+   "ex": "The train arrived late."
+  },
+  {
+   "word": "lose",
+   "pos": "v.",
+   "ipa": "luːz",
+   "vi": "làm mất, thua",
+   "ex": "I lost my keys yesterday."
+  },
+  {
+   "word": "find",
+   "pos": "v.",
+   "ipa": "faɪnd",
+   "vi": "tìm thấy",
+   "ex": "She found her bag."
+  },
+  {
+   "word": "buy",
+   "pos": "v.",
+   "ipa": "baɪ",
+   "vi": "mua",
+   "ex": "They bought a new house."
+  },
+  {
+   "word": "meet",
+   "pos": "v.",
+   "ipa": "miːt",
+   "vi": "gặp",
+   "ex": "I met an old friend."
+  },
+  {
+   "word": "tell",
+   "pos": "v.",
+   "ipa": "tel",
+   "vi": "kể, nói với",
+   "ex": "He told us a funny story."
+  }
+ ],
+ "grammar": [
+  {
+   "title": "1. Động từ có quy tắc và bất quy tắc",
+   "explain": "Động từ có quy tắc thêm ed: visit thành visited, watch thành watched, decide thành decided (chỉ thêm d), study thành studied. Động từ bất quy tắc đổi dạng: go thành went, buy thành bought, see thành saw, have thành had, meet thành met, lose thành lost, find thành found, tell thành told.",
+   "examples": [
+    "We visited Hue last year. — Năm ngoái chúng tôi thăm Huế.",
+    "She bought a new bag. — Cô ấy đã mua một chiếc túi mới.",
+    "I met an old friend yesterday. — Hôm qua tôi gặp một người bạn cũ."
+   ]
+  },
+  {
+   "title": "2. Câu hỏi và phủ định với did",
+   "explain": "Câu hỏi: Did you go? — Yes, I did. / No, I didn't. Phủ định: I didn't go. Sau did/didn't, động từ về nguyên thể: không nói Did you went? Các từ chỉ thời gian: yesterday, last night, last week, two days ago.",
+   "examples": [
+    "Did you see the film? — Bạn đã xem bộ phim chưa?",
+    "I didn't go to work yesterday. — Hôm qua tôi không đi làm.",
+    "What happened last night? — Tối qua chuyện gì đã xảy ra?"
+   ]
+  }
+ ],
+ "dialogue": {
+  "title": "Hội thoại mẫu: Cuối tuần trước",
+  "lines": [
+   [
+    "David",
+    "What did you do last weekend, Minh?"
+   ],
+   [
+    "Minh",
+    "I visited my grandparents in the countryside."
+   ],
+   [
+    "David",
+    "Did you go by bus?"
+   ],
+   [
+    "Minh",
+    "Yes, I did. The bus arrived late, but the trip was fine."
+   ],
+   [
+    "David",
+    "What happened there?"
+   ],
+   [
+    "Minh",
+    "I met my old friends and we cooked together."
+   ],
+   [
+    "David",
+    "Did you lose anything?"
+   ],
+   [
+    "Minh",
+    "I lost my keys, but my cousin found them."
+   ]
+  ]
+ },
+ "exercises": [
+  {
+   "title": "Chia động từ ở quá khứ đơn",
+   "instruction": "Chia động từ trong ngoặc ở thì quá khứ đơn.",
+   "questions": [
+    "Last week, we ___ (visit) Hue.",
+    "She ___ (buy) a new bag yesterday.",
+    "I ___ (meet) an old friend.",
+    "They ___ (watch) a film last night.",
+    "He ___ (lose) his keys."
+   ],
+   "answers": [
+    "visited",
+    "bought",
+    "met",
+    "watched",
+    "lost"
+   ]
+  },
+  {
+   "title": "Viết câu hỏi và phủ định",
+   "instruction": "Viết lại các câu sau theo yêu cầu.",
+   "questions": [
+    "You went to school yesterday. (câu hỏi)",
+    "She saw the film. (phủ định)",
+    "They arrived late. (câu hỏi)",
+    "He found his bag. (phủ định)"
+   ],
+   "answers": [
+    "Did you go to school yesterday?",
+    "She didn't see the film.",
+    "Did they arrive late?",
+    "He didn't find his bag."
+   ]
+  },
+  {
+   "title": "Dịch sang tiếng Anh",
+   "instruction": "Dịch các câu sau sang tiếng Anh.",
+   "questions": [
+    "Hôm qua tôi thăm bạn tôi.",
+    "Cô ấy đã mua một chiếc túi mới.",
+    "Bạn đã đi bằng xe buýt phải không?",
+    "Tối qua chuyện gì đã xảy ra?"
+   ],
+   "answers": [
+    "I visited my friend yesterday.",
+    "She bought a new bag.",
+    "Did you go by bus?",
+    "What happened last night?"
+   ]
+  }
+ ],
+ "common_mistakes": [
+  "Sai: Did you went? Đúng: Did you go? (Sau did, động từ nguyên thể.)",
+  "Sai: I didn't went. Đúng: I didn't go. (Sau didn't, động từ nguyên thể.)",
+  "Sai: Yesterday I go to school. Đúng: Yesterday I went to school. (yesterday là dấu hiệu quá khứ.)",
+  "Sai: She buyed a bag. Đúng: She bought a bag. (buy là động từ bất quy tắc.)"
+ ],
+ "quiz": [
+  {
+   "q": "Last week, we ___ Hue.",
+   "options": [
+    "visit",
+    "visited",
+    "visits",
+    "visiting"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "She ___ a new bag yesterday.",
+   "options": [
+    "buyed",
+    "buys",
+    "bought",
+    "buying"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Did you ___ by bus?",
+   "options": [
+    "go",
+    "went",
+    "goes",
+    "going"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "I ___ go to work yesterday.",
+   "options": [
+    "don't",
+    "wasn't",
+    "not",
+    "didn't"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "He ___ his keys last night.",
+   "options": [
+    "lose",
+    "lost",
+    "loses",
+    "losed"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "What ___ yesterday?",
+   "options": [
+    "happened",
+    "happen",
+    "happens",
+    "happening"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "I ___ an old friend two days ago.",
+   "options": [
+    "meet",
+    "meets",
+    "met",
+    "meeted"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Did she see the film? — Yes, she ___.",
+   "options": [
+    "does",
+    "saw",
+    "was",
+    "did"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "They ___ a film last night.",
+   "options": [
+    "watch",
+    "watches",
+    "watched",
+    "watching"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "She ___ her bag under the chair.",
+   "options": [
+    "find",
+    "found",
+    "finds",
+    "finded"
+   ],
+   "answer": 1
+  }
+ ],
+ "audio": "/tai-lieu/a2/audio/ke-chuyen-qua-khu-dialogue.mp3",
+ "audio_duration_secs": 22,
+ "vocab_audio": "/tai-lieu/a2/audio/ke-chuyen-qua-khu-vocab.mp3",
+ "vocab_audio_duration_secs": 32
+}

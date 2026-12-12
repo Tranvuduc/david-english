@@ -1,0 +1,319 @@
+{
+ "slug": "trai-nghiem-da-tung",
+ "title": "Trải nghiệm đã từng — Present Perfect: Ever and Never",
+ "title_en": "Present Perfect: Ever and Never",
+ "subtitle": "Bài 9 — Trình độ A2: nói về trải nghiệm trong đời bằng ever và never.",
+ "level": "A2",
+ "objectives": [
+  "Hỏi trải nghiệm: Have you ever...?",
+  "Trả lời với have/has + động từ phân từ hai.",
+  "Dùng never để nói chưa bao giờ làm việc gì."
+ ],
+ "vocabulary": [
+  {
+   "word": "ever",
+   "pos": "adv.",
+   "ipa": "ˈevər",
+   "vi": "đã từng (trong câu hỏi)",
+   "ex": "Have you ever been to Hue?"
+  },
+  {
+   "word": "never",
+   "pos": "adv.",
+   "ipa": "ˈnevər",
+   "vi": "chưa bao giờ",
+   "ex": "I have never eaten sushi."
+  },
+  {
+   "word": "been to",
+   "pos": "phr.",
+   "ipa": "bɪn tə",
+   "vi": "đã từng đến",
+   "ex": "She has been to Da Lat."
+  },
+  {
+   "word": "try",
+   "pos": "v.",
+   "ipa": "traɪ",
+   "vi": "thử",
+   "ex": "Have you ever tried this food?"
+  },
+  {
+   "word": "experience",
+   "pos": "n.",
+   "ipa": "ɪkˈspɪriəns",
+   "vi": "trải nghiệm, kinh nghiệm",
+   "ex": "It was a great experience."
+  },
+  {
+   "word": "abroad",
+   "pos": "adv.",
+   "ipa": "əˈbrɔːd",
+   "vi": "ở nước ngoài",
+   "ex": "He has never travelled abroad."
+  },
+  {
+   "word": "sushi",
+   "pos": "n.",
+   "ipa": "ˈsuːʃi",
+   "vi": "sushi (món ăn Nhật)",
+   "ex": "I have never eaten sushi."
+  },
+  {
+   "word": "climb a mountain",
+   "pos": "phr.",
+   "ipa": "klaɪm ə ˈmaʊntən",
+   "vi": "leo núi",
+   "ex": "Have you ever climbed a mountain?"
+  },
+  {
+   "word": "ride a horse",
+   "pos": "phr.",
+   "ipa": "raɪd ə hɔːrs",
+   "vi": "cưỡi ngựa",
+   "ex": "She has never ridden a horse."
+  },
+  {
+   "word": "win",
+   "pos": "v.",
+   "ipa": "wɪn",
+   "vi": "thắng, giành được",
+   "ex": "They have won three games."
+  },
+  {
+   "word": "lose",
+   "pos": "v.",
+   "ipa": "luːz",
+   "vi": "thua, làm mất",
+   "ex": "I have lost my keys."
+  },
+  {
+   "word": "already",
+   "pos": "adv.",
+   "ipa": "ɔːlˈredi",
+   "vi": "rồi, đã ... rồi",
+   "ex": "I have already eaten lunch."
+  }
+ ],
+ "grammar": [
+  {
+   "title": "1. have/has + phân từ hai (V3)",
+   "explain": "Thì hiện tại hoàn thành nói trải nghiệm trong đời, không nói rõ thời gian: I have visited Hue. She has visited Hue. Phân từ hai: visited, eaten (eat), been (be/go), seen (see), done (do), ridden (ride), won (win), lost (lose). Phủ định: have not / haven't, has not / hasn't.",
+   "examples": [
+    "I have been to Da Nang. — Tôi đã từng đến Đà Nẵng.",
+    "She has eaten sushi. — Cô ấy đã từng ăn sushi.",
+    "We have seen that film. — Chúng tôi đã xem bộ phim đó rồi."
+   ]
+  },
+  {
+   "title": "2. ever và never",
+   "explain": "Hỏi trải nghiệm dùng ever: Have you ever been abroad? Trả lời: Yes, I have. / No, I never have. never đứng giữa have/has và phân từ hai, câu mang nghĩa phủ định nên không thêm not: I have never ridden a horse.",
+   "examples": [
+    "Have you ever climbed a mountain? — Bạn đã từng leo núi chưa?",
+    "I have never travelled abroad. — Tôi chưa bao giờ đi nước ngoài.",
+    "Has she ever tried sushi? — Cô ấy đã từng thử sushi chưa?"
+   ]
+  }
+ ],
+ "dialogue": {
+  "title": "Hội thoại mẫu: Bạn đã từng... chưa?",
+  "lines": [
+   [
+    "David",
+    "Have you ever been to Da Lat, Minh?"
+   ],
+   [
+    "Minh",
+    "Yes, I have. I went there last year."
+   ],
+   [
+    "David",
+    "Have you ever eaten sushi?"
+   ],
+   [
+    "Minh",
+    "No, I have never eaten sushi. Have you?"
+   ],
+   [
+    "David",
+    "Yes, I have. It was a great experience."
+   ],
+   [
+    "Minh",
+    "Have you ever climbed a mountain?"
+   ],
+   [
+    "David",
+    "No, I never have. But I have ridden a horse."
+   ],
+   [
+    "Minh",
+    "I have never ridden a horse. I want to try."
+   ]
+  ]
+ },
+ "exercises": [
+  {
+   "title": "Chia động từ ở hiện tại hoàn thành",
+   "instruction": "Chia động từ trong ngoặc ở thì hiện tại hoàn thành.",
+   "questions": [
+    "I ___ (visit) Hue.",
+    "She ___ (eat) sushi.",
+    "We ___ (see) that film.",
+    "He ___ (be) to Da Lat.",
+    "They ___ (win) three games."
+   ],
+   "answers": [
+    "have visited",
+    "has eaten",
+    "have seen",
+    "has been",
+    "have won"
+   ]
+  },
+  {
+   "title": "Viết câu hỏi với ever",
+   "instruction": "Viết câu hỏi Have you ever...? từ các gợi ý sau.",
+   "questions": [
+    "be to Hue",
+    "eat sushi",
+    "climb a mountain",
+    "ride a horse"
+   ],
+   "answers": [
+    "Have you ever been to Hue?",
+    "Have you ever eaten sushi?",
+    "Have you ever climbed a mountain?",
+    "Have you ever ridden a horse?"
+   ]
+  },
+  {
+   "title": "Dịch sang tiếng Anh",
+   "instruction": "Dịch các câu sau sang tiếng Anh.",
+   "questions": [
+    "Tôi đã từng đến Đà Nẵng.",
+    "Tôi chưa bao giờ ăn sushi.",
+    "Bạn đã từng đi nước ngoài chưa?",
+    "Cô ấy chưa bao giờ cưỡi ngựa."
+   ],
+   "answers": [
+    "I have been to Da Nang.",
+    "I have never eaten sushi.",
+    "Have you ever travelled abroad?",
+    "She has never ridden a horse."
+   ]
+  }
+ ],
+ "common_mistakes": [
+  "Sai: I have went to Hue. Đúng: I have been to Hue. (Sau have dùng phân từ hai, không dùng went.)",
+  "Sai: Have you ever went abroad? Đúng: Have you ever been abroad?",
+  "Sai: I have not never eaten sushi. Đúng: I have never eaten sushi. (never đã mang nghĩa phủ định.)",
+  "Sai: She have visited Hue. Đúng: She has visited Hue. (She đi với has.)"
+ ],
+ "quiz": [
+  {
+   "q": "Have you ever ___ to Hue?",
+   "options": [
+    "went",
+    "been",
+    "go",
+    "goes"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "I have never ___ sushi.",
+   "options": [
+    "eat",
+    "ate",
+    "eaten",
+    "eats"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "She ___ visited Da Lat.",
+   "options": [
+    "has",
+    "have",
+    "is",
+    "does"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Have you ever climbed a mountain? — Yes, I ___.",
+   "options": [
+    "has",
+    "did climb",
+    "am",
+    "have"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "We have ___ that film.",
+   "options": [
+    "saw",
+    "seen",
+    "see",
+    "sees"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "He has never ___ a horse.",
+   "options": [
+    "ridden",
+    "rode",
+    "ride",
+    "rides"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "They ___ won three games.",
+   "options": [
+    "has",
+    "are",
+    "have",
+    "does"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "\"Tôi chưa bao giờ đi nước ngoài\" là:",
+   "options": [
+    "I have not never travelled abroad.",
+    "I never have travel abroad.",
+    "I have ever travelled abroad.",
+    "I have never travelled abroad."
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Has she ever ___ sushi?",
+   "options": [
+    "try",
+    "tries",
+    "tried",
+    "trying"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "I have already ___ lunch.",
+   "options": [
+    "eat",
+    "eaten",
+    "ate",
+    "eats"
+   ],
+   "answer": 1
+  }
+ ],
+ "audio": "/tai-lieu/a2/audio/trai-nghiem-da-tung-dialogue.mp3",
+ "audio_duration_secs": 22,
+ "vocab_audio": "/tai-lieu/a2/audio/trai-nghiem-da-tung-vocab.mp3",
+ "vocab_audio_duration_secs": 32
+}

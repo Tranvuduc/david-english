@@ -3,7 +3,7 @@
    - Xác minh (?id=DE-...): GET /api/verify?id= -> vẽ chứng chỉ thật, hoặc báo
      "không tìm thấy mã này".
    - Nhận chứng chỉ (không ?id=): kiểm tra điều kiện trên chính trình duyệt
-     (de-progress-v1: đủ 8 bài của cấp; de-quiz-v1: final quiz >= 80%),
+     (de-progress-v1: đủ bài của cấp; de-quiz-v1: final quiz >= 12/15),
      rồi POST /api/certificate. Máy chủ kiểm tra lại và cấp mã duy nhất
      DE-<LEVEL>-<NĂM>-<6 ký tự>; một email chỉ 1 mã mỗi cấp, xin lại trả mã cũ.
    Nếu Functions chưa chạy (fetch lỗi / 503), báo rõ ràng, không bịa mã.
@@ -15,7 +15,54 @@
 
   var SITE = 'https://david-english-5w4.pages.dev';
   var LIMIT = 'Chứng chỉ hoàn thành khóa học trên David English — không phải chứng chỉ chính thức của Cambridge, ETS hay Pearson.';
+  /* B1/B2 tạm thời: bài Kingdom English hiện có, tới khi general B1/B2 đến. */
   var LEVEL_LESSONS = {
+    a1: [
+      '/hoc/a1/chao-hoi-gioi-thieu.html',
+      '/hoc/a1/so-dem-ngay-gio.html',
+      '/hoc/a1/gia-dinh-cua-toi.html',
+      '/hoc/a1/mon-an-va-do-uong.html',
+      '/hoc/a1/nha-cua-toi.html',
+      '/hoc/a1/mao-tu-va-so-nhieu.html',
+      '/hoc/a1/kha-nang-voi-can.html',
+      '/hoc/a1/hanh-dong-dang-dien-ra.html',
+      '/hoc/a1/thoi-quen-hang-ngay.html',
+      '/hoc/a1/cong-viec-va-nghe-nghiep.html',
+    ],
+    a2: [
+      '/hoc/a2/everyday-english.html',
+      '/hoc/a2/mua-sam-hoi-gia.html',
+      '/hoc/a2/du-lich-va-ky-nghi.html',
+      '/hoc/a2/suc-khoe-va-co-the.html',
+      '/hoc/a2/thoi-tiet-va-mua.html',
+      '/hoc/a2/ke-chuyen-qua-khu.html',
+      '/hoc/a2/so-sanh-hon-va-nhat.html',
+      '/hoc/a2/ke-hoach-tuong-lai.html',
+      '/hoc/a2/trai-nghiem-da-tung.html',
+      '/hoc/a2/luat-le-va-loi-khuyen.html',
+    ],
+    b1: [
+      '/hoc/b1/b1-lesson-01-sermon-on-the-mount.html',
+      '/hoc/b1/b1-lesson-02-life-of-david.html',
+      '/hoc/b1/b1-lesson-03-prophets-isaiah.html',
+      '/hoc/b1/b1-lesson-04-wisdom-proverbs-psalms.html',
+      '/hoc/b1/b1-lesson-05-romans-justification.html',
+      '/hoc/b1/b1-lesson-06-parables-kingdom.html',
+      '/hoc/b1/b1-lesson-07-holy-spirit-acts.html',
+      '/hoc/b1/b1-lesson-08-prayer-worship.html',
+      '/hoc/b1/b1-lesson-09-church-one-body.html',
+      '/hoc/b1/b1-lesson-10-money-work-contentment.html',
+      '/hoc/b1/b1-lesson-11-mission-nations.html',
+      '/hoc/b1/b1-lesson-12-revelation-hope.html',
+    ],
+    b2: [
+      '/hoc/b2/b2-lesson-01-living-as-exiles.html',
+      '/hoc/b2/b2-lesson-02-suffering-and-hope.html',
+      '/hoc/b2/b2-lesson-03-wisdom-for-decisions.html',
+      '/hoc/b2/b2-lesson-04-the-christian-mind.html',
+      '/hoc/b2/b2-lesson-05-leadership-and-serving.html',
+      '/hoc/b2/b2-lesson-06-evangelism-in-a-pluralist-world.html',
+    ],
     c1: [
       '/hoc/c1/dam-phan-trong-cong-viec.html',
       '/hoc/c1/dan-dat-cuoc-hop.html',
@@ -37,8 +84,8 @@
       '/hoc/c2/on-tap-bai-noi-cuoi-cap.html'
     ]
   };
-  var LEVEL_NAMES = { c1: 'C1 — Nâng cao', c2: 'C2 — Thành thạo' };
-  var LEVEL_SUB = { c1: 'Advanced · CEFR C1', c2: 'Proficiency · CEFR C2' };
+  var LEVEL_NAMES = { a1: 'A1 — Khởi đầu', a2: 'A2 — Sơ cấp', b1: 'B1 — Trung cấp', b2: 'B2 — Trung cao cấp', c1: 'C1 — Nâng cao', c2: 'C2 — Thành thạo' };
+  var LEVEL_SUB = { a1: 'Beginner · CEFR A1', a2: 'Elementary · CEFR A2', b1: 'Intermediate · CEFR B1', b2: 'Upper-Intermediate · CEFR B2', c1: 'Advanced · CEFR C1', c2: 'Proficiency · CEFR C2' };
 
   function $(id) { return document.getElementById(id); }
   function esc(s) {
@@ -77,7 +124,7 @@
       + '<p class="label">Đã hoàn thành trình độ</p>'
       + '<p class="level"><b>' + esc(levelName) + '</b> '
       + '<span class="level-sub">(' + esc(sub) + ')</span></p>'
-      + '<p class="desc">Hoàn thành 8 bài học và bài kiểm tra cuối cấp (đạt '
+      + '<p class="desc">Hoàn thành ' + ((LEVEL_LESSONS[rec.level] || []).length || '') + ' bài học và bài kiểm tra cuối cấp (đạt '
       + esc(rec.score) + '/' + esc(rec.total) + ' — '
       + Math.round(rec.score / rec.total * 100)
       + '%), theo chương trình tiếng Anh miễn phí của David English, giải thích bằng tiếng Việt.</p>'
@@ -231,8 +278,8 @@
     var id = (params.get('id') || '').trim();
     if (id) { verifyMode(id); return; }
     // Chỉ mở các trình độ mà trang đang cung cấp (option trong <select> do
-    // _build.py sinh theo bài kiểm tra cuối cấp đã có — hiện chỉ C1; C2 mở ở
-    // giai đoạn 4). Không tin ?level= mù: level không có trong select thì
+    // _build.py sinh theo bài kiểm tra cuối cấp đã có — A1–C2).
+    // Không tin ?level= mù: level không có trong select thì
     // dùng option đầu tiên.
     var select = $('cert-level');
     var offered = select

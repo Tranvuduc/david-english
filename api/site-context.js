@@ -22,13 +22,13 @@ export const SITE_SECTIONS = [
     "name": "Trình độ A1",
     "url": "/trinh-do/a1.html",
     "status": "available",
-    "lessons": 5
+    "lessons": 10
   },
   {
     "name": "Trình độ A2",
     "url": "/trinh-do/a2.html",
     "status": "available",
-    "lessons": 5
+    "lessons": 10
   },
   {
     "name": "Trình độ B1",

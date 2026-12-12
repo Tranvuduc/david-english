@@ -1,0 +1,197 @@
+{
+ "level": "A1",
+ "title": "Bài kiểm tra cuối cấp A1",
+ "subtitle": "15 câu — 5 ngữ pháp, 5 từ vựng/collocation, 5 đọc hiểu. Đạt 12/15 (80%) trở lên mới đủ điều kiện nhận chứng chỉ.",
+ "pass_score": 12,
+ "reading": {
+  "title": "A day with Mai",
+  "paragraphs": [
+   "Mai is a student. She lives with her family in a small house in Hue. Her father is a driver and her mother is a teacher. Mai has one brother. His name is Nam, and he is ten years old. Their house has a kitchen, two bedrooms, and a small garden. Mai likes the garden because she can read books there in the afternoon.",
+   "Mai gets up at six every day. She brushes her teeth, has breakfast with her family, and goes to school by bus. She usually eats rice and an egg for breakfast. She does not like coffee, but she likes tea and fruit juice. At school, she studies English, maths, and science. She can speak English a little, and she can sing very well.",
+   "Today is Saturday, so Mai is not at school. Now she is in the kitchen with her mother. They are cooking lunch together. Her father is washing the car, and Nam is playing football in the garden. There are some vegetables on the table, but there is no meat. Mai and her mother are going to the market to buy chicken and fruit.",
+   "In the evening, the family has dinner together at seven. After dinner, Mai does her homework and reads a story to Nam. She always goes to bed at ten. Mai is happy because her family is kind and they spend time together every day. On Sunday, they often visit their grandparents, eat lunch together, and play games in the garden near their small house."
+  ]
+ },
+ "questions": [
+  {
+   "q": "She ___ a teacher.",
+   "options": [
+    "am",
+    "is",
+    "are",
+    "be"
+   ],
+   "answer": 1,
+   "explain": "Với she dùng is: She is a teacher. am đi với I, are đi với you/we/they.",
+   "part": "grammar"
+  },
+  {
+   "q": "This is ___ book. It is not your book.",
+   "options": [
+    "me",
+    "I",
+    "mine book",
+    "my"
+   ],
+   "answer": 3,
+   "explain": "Trước danh từ book dùng tính từ sở hữu my (của tôi).",
+   "part": "grammar"
+  },
+  {
+   "q": "___ two bedrooms in the house.",
+   "options": [
+    "There are",
+    "There is",
+    "It are",
+    "They is"
+   ],
+   "answer": 0,
+   "explain": "two bedrooms là số nhiều nên dùng There are.",
+   "part": "grammar"
+  },
+  {
+   "q": "Look! The children ___ football now.",
+   "options": [
+    "play every day",
+    "plays",
+    "are playing",
+    "is playing"
+   ],
+   "answer": 2,
+   "explain": "now và Look! cho thấy việc đang diễn ra: are playing (children là số nhiều).",
+   "part": "grammar"
+  },
+  {
+   "q": "He ___ to school by bus every day.",
+   "options": [
+    "go",
+    "goes",
+    "going",
+    "gos"
+   ],
+   "answer": 1,
+   "explain": "Với he ở hiện tại đơn, go thành goes.",
+   "part": "grammar"
+  },
+  {
+   "q": "My mother's sister is my ___.",
+   "options": [
+    "uncle",
+    "niece",
+    "grandmother",
+    "aunt"
+   ],
+   "answer": 3,
+   "explain": "Chị/em gái của mẹ là aunt (dì/cô).",
+   "part": "vocab"
+  },
+  {
+   "q": "I am hungry. I want some ___.",
+   "options": [
+    "rice",
+    "chair",
+    "book",
+    "shoe"
+   ],
+   "answer": 0,
+   "explain": "hungry là đói, nên cần thức ăn như rice (cơm/gạo).",
+   "part": "vocab"
+  },
+  {
+   "q": "We cook food in the ___.",
+   "options": [
+    "bedroom",
+    "bathroom",
+    "kitchen",
+    "living room"
+   ],
+   "answer": 2,
+   "explain": "Nấu ăn ở kitchen (nhà bếp).",
+   "part": "vocab"
+  },
+  {
+   "q": "What time is it? — It is half past ___. (6:30)",
+   "options": [
+    "sixty",
+    "six",
+    "sixteen",
+    "sixth"
+   ],
+   "answer": 1,
+   "explain": "6:30 nói là half past six.",
+   "part": "vocab"
+  },
+  {
+   "q": "A doctor works in a ___.",
+   "options": [
+    "hospital",
+    "school",
+    "farm",
+    "market"
+   ],
+   "answer": 0,
+   "explain": "Bác sĩ làm việc trong hospital (bệnh viện).",
+   "part": "vocab"
+  },
+  {
+   "q": "Where does Mai live?",
+   "options": [
+    "In a big house in Hanoi.",
+    "In a school in Hue.",
+    "In a flat with her friend.",
+    "In a small house in Hue."
+   ],
+   "answer": 3,
+   "explain": "Đoạn 1 nói Mai sống với gia đình trong một ngôi nhà nhỏ ở Huế.",
+   "part": "reading"
+  },
+  {
+   "q": "What does Mai's mother do?",
+   "options": [
+    "She is a driver.",
+    "She is a doctor.",
+    "She is a teacher.",
+    "She is a student."
+   ],
+   "answer": 2,
+   "explain": "Đoạn 1: mẹ Mai là giáo viên, bố là tài xế.",
+   "part": "reading"
+  },
+  {
+   "q": "How does Mai go to school?",
+   "options": [
+    "By bus.",
+    "By car.",
+    "On foot every day.",
+    "By train."
+   ],
+   "answer": 0,
+   "explain": "Đoạn 2 nói Mai đi học bằng xe buýt.",
+   "part": "reading"
+  },
+  {
+   "q": "What is Nam doing now?",
+   "options": [
+    "He is cooking lunch.",
+    "He is playing football in the garden.",
+    "He is washing the car.",
+    "He is doing homework."
+   ],
+   "answer": 1,
+   "explain": "Đoạn 3: Nam đang chơi bóng đá trong vườn.",
+   "part": "reading"
+  },
+  {
+   "q": "What time does Mai go to bed?",
+   "options": [
+    "At six.",
+    "At seven.",
+    "At nine.",
+    "At ten."
+   ],
+   "answer": 3,
+   "explain": "Đoạn 4 nói Mai luôn đi ngủ lúc mười giờ.",
+   "part": "reading"
+  }
+ ]
+}

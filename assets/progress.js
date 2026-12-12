@@ -13,7 +13,7 @@
 
   var KEY = 'de-progress-v1';
 
-  /* Thứ tự học thật: A1 Bài 1–5 → A2 Bài 1–5 → B1 Bài 1–12 → B2 Bài 1–6
+  /* Thứ tự học thật: A1 Bài 1–10 → A2 Bài 1–10 → B1 Bài 1–12 → B2 Bài 1–6
      → C1 Bài 1–8 → C2 Bài 1–8. Đường dẫn + tên bài lấy từ tai-lieu/src/*.json (không bịa slug). */
   var LESSON_ORDER = [
     { path: '/hoc/a1/chao-hoi-gioi-thieu.html', title: 'Chào hỏi và giới thiệu bản thân', level: 'a1' },
@@ -21,11 +21,21 @@
     { path: '/hoc/a1/gia-dinh-cua-toi.html', title: 'Gia đình của tôi — My Family', level: 'a1' },
     { path: '/hoc/a1/mon-an-va-do-uong.html', title: 'Món ăn và đồ uống — Food and Drink', level: 'a1' },
     { path: '/hoc/a1/nha-cua-toi.html', title: 'Nhà của tôi — My Home', level: 'a1' },
+    { path: '/hoc/a1/mao-tu-va-so-nhieu.html', title: 'Mạo từ và số nhiều — Articles and Plurals', level: 'a1' },
+    { path: '/hoc/a1/kha-nang-voi-can.html', title: 'Khả năng với can — Abilities with Can', level: 'a1' },
+    { path: '/hoc/a1/hanh-dong-dang-dien-ra.html', title: 'Hành động đang diễn ra — Present Continuous', level: 'a1' },
+    { path: '/hoc/a1/thoi-quen-hang-ngay.html', title: 'Thói quen hằng ngày — Daily Routine', level: 'a1' },
+    { path: '/hoc/a1/cong-viec-va-nghe-nghiep.html', title: 'Công việc và nghề nghiệp — Jobs', level: 'a1' },
     { path: '/hoc/a2/everyday-english.html', title: 'Everyday English — Tiếng Anh hằng ngày', level: 'a2' },
     { path: '/hoc/a2/mua-sam-hoi-gia.html', title: 'Đi mua sắm và hỏi giá', level: 'a2' },
     { path: '/hoc/a2/du-lich-va-ky-nghi.html', title: 'Du lịch và kỳ nghỉ — Travel and Holidays', level: 'a2' },
     { path: '/hoc/a2/suc-khoe-va-co-the.html', title: 'Sức khỏe và cơ thể — Health and Body', level: 'a2' },
     { path: '/hoc/a2/thoi-tiet-va-mua.html', title: 'Thời tiết và các mùa — Weather and Seasons', level: 'a2' },
+    { path: '/hoc/a2/ke-chuyen-qua-khu.html', title: 'Kể chuyện quá khứ — Past Simple Stories', level: 'a2' },
+    { path: '/hoc/a2/so-sanh-hon-va-nhat.html', title: 'So sánh hơn và nhất — Comparatives and Superlatives', level: 'a2' },
+    { path: '/hoc/a2/ke-hoach-tuong-lai.html', title: 'Kế hoạch tương lai — Going to and Will', level: 'a2' },
+    { path: '/hoc/a2/trai-nghiem-da-tung.html', title: 'Trải nghiệm đã từng — Present Perfect: Ever and Never', level: 'a2' },
+    { path: '/hoc/a2/luat-le-va-loi-khuyen.html', title: 'Luật lệ và lời khuyên — Must, Have to, Should', level: 'a2' },
     { path: '/hoc/b1/b1-lesson-01-sermon-on-the-mount.html', title: 'Bài 1: Bài Giảng Trên Núi', level: 'b1' },
     { path: '/hoc/b1/b1-lesson-02-life-of-david.html', title: 'Bài 2: Cuộc Đời Đa-vít', level: 'b1' },
     { path: '/hoc/b1/b1-lesson-03-prophets-isaiah.html', title: 'Bài 3: Các Tiên Tri: Ê-sai', level: 'b1' },
@@ -61,8 +71,8 @@
     { path: '/hoc/c2/van-ban-phuc-tap.html', title: 'Văn bản phức tạp', level: 'c2' },
     { path: '/hoc/c2/on-tap-bai-noi-cuoi-cap.html', title: 'Ôn tập và bài nói cuối cấp', level: 'c2' }
   ];
-  var TOTAL = LESSON_ORDER.length; /* 44 */
-  var LEVEL_TOTALS = { a1: 5, a2: 5, b1: 12, b2: 6, c1: 8, c2: 8 };
+  var TOTAL = LESSON_ORDER.length; /* 54 */
+  var LEVEL_TOTALS = { a1: 10, a2: 10, b1: 12, b2: 6, c1: 8, c2: 8 };
 
   function emptyState() {
     return { done: [], words: {}, streak: { last: null, days: 0 } };

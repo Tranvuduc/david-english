@@ -1,0 +1,197 @@
+{
+ "level": "A2",
+ "title": "Bài kiểm tra cuối cấp A2",
+ "subtitle": "15 câu — 5 ngữ pháp, 5 từ vựng/collocation, 5 đọc hiểu. Đạt 12/15 (80%) trở lên mới đủ điều kiện nhận chứng chỉ.",
+ "pass_score": 12,
+ "reading": {
+  "title": "A trip to the mountains",
+  "paragraphs": [
+   "Last month, Linh and her friends took a trip to Da Lat. They travelled by bus because the train tickets were more expensive. The journey took seven hours, but the road was beautiful. They stayed in a small hotel near the market. The hotel was cheaper than the big hotels in the centre, and the rooms were clean and quiet.",
+   "On the first day, the weather was sunny and cool. They visited a flower garden and took many photos. Linh bought a warm jacket at the market because the evenings were cold. Her friend Tuan tried a new kind of soup and said it was the best soup he had ever eaten. In the evening, they walked around the lake and drank hot tea.",
+   "The next day, it rained in the morning, so they changed their plan. They decided to visit a museum instead of climbing a mountain. Linh had never been to that museum before, and she learned many interesting things about the city. In the afternoon, the rain stopped, and they rode bicycles around the lake. Tuan fell off his bicycle, but he was not hurt badly. He only had a small pain in his leg.",
+   "On the last day, Linh promised herself that she would travel more in the future. She is going to visit Ha Long Bay next year with her family. She thinks travelling is a good way to learn new things, meet people, and rest after hard work. She also learned an important lesson: you should always check the weather and take a jacket when you go to the mountains."
+  ]
+ },
+ "questions": [
+  {
+   "q": "Last month, we ___ to Da Lat by bus.",
+   "options": [
+    "travel",
+    "travelled",
+    "travels",
+    "travelling"
+   ],
+   "answer": 1,
+   "explain": "last month là quá khứ nên dùng travelled.",
+   "part": "grammar"
+  },
+  {
+   "q": "The train ticket is ___ than the bus ticket.",
+   "options": [
+    "expensiver",
+    "most expensive",
+    "expensive than",
+    "more expensive"
+   ],
+   "answer": 3,
+   "explain": "expensive là tính từ dài, so sánh hơn dùng more expensive than.",
+   "part": "grammar"
+  },
+  {
+   "q": "We have tickets. We ___ travel on Friday.",
+   "options": [
+    "are going to",
+    "is going to",
+    "will to",
+    "going"
+   ],
+   "answer": 0,
+   "explain": "Kế hoạch đã định có vé rồi nên dùng are going to.",
+   "part": "grammar"
+  },
+  {
+   "q": "Have you ever ___ sushi?",
+   "options": [
+    "ate",
+    "eat",
+    "eaten",
+    "eats"
+   ],
+   "answer": 2,
+   "explain": "Sau have ever dùng phân từ hai eaten.",
+   "part": "grammar"
+  },
+  {
+   "q": "You ___ smoke in the hospital. It is not allowed.",
+   "options": [
+    "don't have to",
+    "mustn't",
+    "should",
+    "have to"
+   ],
+   "answer": 1,
+   "explain": "mustn't nghĩa là cấm; don't have to chỉ là không cần.",
+   "part": "grammar"
+  },
+  {
+   "q": "Don't forget your ___ when you travel abroad.",
+   "options": [
+    "ticket office",
+    "luggage bag",
+    "map book",
+    "passport"
+   ],
+   "answer": 3,
+   "explain": "Đi nước ngoài cần passport (hộ chiếu).",
+   "part": "vocab"
+  },
+  {
+   "q": "How much is this shirt? — It is 200,000 ___.",
+   "options": [
+    "dong",
+    "price",
+    "cheap",
+    "size"
+   ],
+   "answer": 0,
+   "explain": "Hỏi giá trả lời bằng số tiền: 200,000 dong.",
+   "part": "vocab"
+  },
+  {
+   "q": "I have a headache. I should take some ___.",
+   "options": [
+    "water bottle only",
+    "exercise book",
+    "medicine",
+    "food shop"
+   ],
+   "answer": 2,
+   "explain": "Đau đầu thì uống medicine (thuốc).",
+   "part": "vocab"
+  },
+  {
+   "q": "In winter, the weather is usually ___.",
+   "options": [
+    "hot",
+    "cold",
+    "sunny hot",
+    "warmest"
+   ],
+   "answer": 1,
+   "explain": "Mùa đông thời tiết thường lạnh (cold).",
+   "part": "vocab"
+  },
+  {
+   "q": "She gets up early and ___ breakfast at seven.",
+   "options": [
+    "has",
+    "have",
+    "having",
+    "haves"
+   ],
+   "answer": 0,
+   "explain": "Với she, have breakfast giữ nguyên has: she has breakfast.",
+   "part": "vocab"
+  },
+  {
+   "q": "Why did they travel by bus?",
+   "options": [
+    "Because there was no train.",
+    "Because the bus was faster.",
+    "Because Linh likes buses.",
+    "Because the train tickets were more expensive."
+   ],
+   "answer": 3,
+   "explain": "Đoạn 1 nói vé tàu đắt hơn nên họ đi xe buýt.",
+   "part": "reading"
+  },
+  {
+   "q": "Where did they stay?",
+   "options": [
+    "In a big hotel in the centre.",
+    "At Tuan's house.",
+    "In a small hotel near the market.",
+    "In a tent by the lake."
+   ],
+   "answer": 2,
+   "explain": "Đoạn 1: họ ở khách sạn nhỏ gần chợ.",
+   "part": "reading"
+  },
+  {
+   "q": "Why did they visit a museum on the second day?",
+   "options": [
+    "Because it rained in the morning.",
+    "Because the museum was free.",
+    "Because Tuan was sick.",
+    "Because the mountain was closed forever."
+   ],
+   "answer": 0,
+   "explain": "Đoạn 3: trời mưa buổi sáng nên họ đổi kế hoạch đi bảo tàng.",
+   "part": "reading"
+  },
+  {
+   "q": "What happened to Tuan?",
+   "options": [
+    "He lost his passport.",
+    "He fell off his bicycle and hurt his leg a little.",
+    "He bought a jacket.",
+    "He climbed a mountain alone."
+   ],
+   "answer": 1,
+   "explain": "Đoạn 3: Tuan ngã xe đạp, chân đau nhẹ.",
+   "part": "reading"
+  },
+  {
+   "q": "What is Linh going to do next year?",
+   "options": [
+    "Move to Da Lat.",
+    "Buy a hotel.",
+    "Travel abroad alone.",
+    "Visit Ha Long Bay with her family."
+   ],
+   "answer": 3,
+   "explain": "Đoạn 4: năm tới Linh sẽ thăm vịnh Hạ Long với gia đình.",
+   "part": "reading"
+  }
+ ]
+}

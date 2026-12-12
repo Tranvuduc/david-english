@@ -1,0 +1,319 @@
+{
+ "slug": "ke-hoach-tuong-lai",
+ "title": "Kế hoạch tương lai — Going to and Will",
+ "title_en": "Future Plans: Going to and Will",
+ "subtitle": "Bài 8 — Trình độ A2: nói kế hoạch và quyết định tương lai.",
+ "level": "A2",
+ "objectives": [
+  "Nói kế hoạch đã định bằng be going to.",
+  "Dùng will cho quyết định tức thời và lời hứa.",
+  "Phân biệt hai cách nói tương lai này."
+ ],
+ "vocabulary": [
+  {
+   "word": "plan",
+   "pos": "n.",
+   "ipa": "plæn",
+   "vi": "kế hoạch",
+   "ex": "We have a plan for Sunday."
+  },
+  {
+   "word": "tomorrow",
+   "pos": "adv.",
+   "ipa": "təˈmɑːroʊ",
+   "vi": "ngày mai",
+   "ex": "I will call you tomorrow."
+  },
+  {
+   "word": "next week",
+   "pos": "phr.",
+   "ipa": "nekst wiːk",
+   "vi": "tuần tới",
+   "ex": "We are going to travel next week."
+  },
+  {
+   "word": "tonight",
+   "pos": "adv.",
+   "ipa": "təˈnaɪt",
+   "vi": "tối nay",
+   "ex": "She is going to study tonight."
+  },
+  {
+   "word": "promise",
+   "pos": "v.",
+   "ipa": "ˈprɑːmɪs",
+   "vi": "hứa",
+   "ex": "I promise I will help you."
+  },
+  {
+   "word": "decide",
+   "pos": "v.",
+   "ipa": "dɪˈsaɪd",
+   "vi": "quyết định",
+   "ex": "We decided to leave early."
+  },
+  {
+   "word": "hope",
+   "pos": "v.",
+   "ipa": "hoʊp",
+   "vi": "hy vọng",
+   "ex": "I hope it will be sunny."
+  },
+  {
+   "word": "maybe",
+   "pos": "adv.",
+   "ipa": "ˈmeɪbi",
+   "vi": "có lẽ",
+   "ex": "Maybe we will stay home."
+  },
+  {
+   "word": "soon",
+   "pos": "adv.",
+   "ipa": "suːn",
+   "vi": "sớm, chẳng bao lâu",
+   "ex": "See you soon!"
+  },
+  {
+   "word": "buy a house",
+   "pos": "phr.",
+   "ipa": "baɪ ə haʊs",
+   "vi": "mua nhà",
+   "ex": "They are going to buy a house."
+  },
+  {
+   "word": "get married",
+   "pos": "phr.",
+   "ipa": "ɡet ˈmærid",
+   "vi": "kết hôn",
+   "ex": "She is going to get married next year."
+  },
+  {
+   "word": "move",
+   "pos": "v.",
+   "ipa": "muːv",
+   "vi": "chuyển nhà, di chuyển",
+   "ex": "We are going to move to Da Nang."
+  }
+ ],
+ "grammar": [
+  {
+   "title": "1. be going to: kế hoạch đã định",
+   "explain": "be going to + động từ nguyên thể nói kế hoạch đã quyết định trước: We are going to travel next week. Câu hỏi: Are you going to study tonight? Phủ định: I am not going to work tomorrow.",
+   "examples": [
+    "I am going to visit Hue next month. — Tháng tới tôi sẽ thăm Huế.",
+    "She is going to buy a house. — Cô ấy sắp mua nhà.",
+    "Are you going to come tonight? — Tối nay bạn có đến không?"
+   ]
+  },
+  {
+   "title": "2. will: quyết định tức thời, lời hứa, dự đoán",
+   "explain": "will + động từ nguyên thể dùng khi quyết định ngay lúc nói (The phone is ringing. I'll answer it.), khi hứa (I will help you.) và dự đoán (I think it will rain.). Viết tắt: I'll, you'll, he'll. Phủ định: won't.",
+   "examples": [
+    "I'll help you with that box. — Tôi sẽ giúp bạn cái hộp đó.",
+    "I promise I will call tomorrow. — Tôi hứa mai sẽ gọi.",
+    "I think it will be sunny. — Tôi nghĩ trời sẽ nắng."
+   ]
+  }
+ ],
+ "dialogue": {
+  "title": "Hội thoại mẫu: Kế hoạch cuối tuần",
+  "lines": [
+   [
+    "David",
+    "What are you going to do this weekend, Minh?"
+   ],
+   [
+    "Minh",
+    "I am going to visit my sister. We are going to cook together."
+   ],
+   [
+    "David",
+    "I am going to stay home and study."
+   ],
+   [
+    "Minh",
+    "Oh, the phone is ringing. I'll answer it."
+   ],
+   [
+    "David",
+    "Will you call me tomorrow?"
+   ],
+   [
+    "Minh",
+    "I promise I will call you tomorrow morning."
+   ],
+   [
+    "David",
+    "I hope it will be sunny on Sunday."
+   ],
+   [
+    "Minh",
+    "Maybe we will go to the park together."
+   ]
+  ]
+ },
+ "exercises": [
+  {
+   "title": "Điền be going to",
+   "instruction": "Điền dạng đúng của be going to + động từ trong ngoặc.",
+   "questions": [
+    "I ___ (visit) Hue next month.",
+    "She ___ (buy) a house.",
+    "We ___ (travel) next week.",
+    "They ___ (move) to Da Nang.",
+    "He ___ (study) tonight."
+   ],
+   "answers": [
+    "am going to visit",
+    "is going to buy",
+    "are going to travel",
+    "are going to move",
+    "is going to study"
+   ]
+  },
+  {
+   "title": "Điền will hoặc be going to",
+   "instruction": "Điền will hoặc be going to cho hợp nghĩa.",
+   "questions": [
+    "Watch out! You ___ drop the glass. (dự đoán ngay)",
+    "We have tickets. We ___ travel on Friday. (kế hoạch)",
+    "I promise I ___ help you.",
+    "She has a new job. She ___ move next month."
+   ],
+   "answers": [
+    "will",
+    "are going to",
+    "will",
+    "is going to"
+   ]
+  },
+  {
+   "title": "Dịch sang tiếng Anh",
+   "instruction": "Dịch các câu sau sang tiếng Anh.",
+   "questions": [
+    "Tuần tới chúng tôi sẽ đi du lịch.",
+    "Tôi hứa mai sẽ gọi cho bạn.",
+    "Tối nay cô ấy sẽ học bài.",
+    "Tôi nghĩ trời sẽ mưa."
+   ],
+   "answers": [
+    "We are going to travel next week.",
+    "I promise I will call you tomorrow.",
+    "She is going to study tonight.",
+    "I think it will rain."
+   ]
+  }
+ ],
+ "common_mistakes": [
+  "Sai: I going to travel. Đúng: I am going to travel. (Không bỏ động từ be.)",
+  "Sai: I will to help you. Đúng: I will help you. (Sau will không dùng to.)",
+  "Sai: She is going to buys a house. Đúng: She is going to buy a house. (Sau going to dùng nguyên thể.)",
+  "Sai: I won't to come. Đúng: I won't come. (won't = will not, sau đó dùng nguyên thể.)"
+ ],
+ "quiz": [
+  {
+   "q": "We ___ travel next week. We have tickets.",
+   "options": [
+    "is going to",
+    "are going to",
+    "going to",
+    "are go to"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "The phone is ringing. I ___ answer it.",
+   "options": [
+    "am going to answering",
+    "will to",
+    "will",
+    "going"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "She ___ buy a house next year.",
+   "options": [
+    "is going to",
+    "are going to",
+    "going to",
+    "is go to"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "I promise I ___ call you tomorrow.",
+   "options": [
+    "will to",
+    "am will",
+    "going",
+    "will"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Are you ___ study tonight?",
+   "options": [
+    "go to",
+    "going to",
+    "will to",
+    "goes to"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "I think it ___ rain.",
+   "options": [
+    "will",
+    "will to",
+    "is will",
+    "going"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "They ___ move to Da Nang. They have a plan.",
+   "options": [
+    "is going to",
+    "will to",
+    "are going to",
+    "going"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "I ___ come tomorrow. (phủ định của will)",
+   "options": [
+    "willn't",
+    "don't will",
+    "am not will",
+    "won't"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "He ___ visit Hue next month.",
+   "options": [
+    "are going to",
+    "going to",
+    "is going to",
+    "is go to"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "I'll ___ you with that box.",
+   "options": [
+    "helps",
+    "help",
+    "helping",
+    "to help"
+   ],
+   "answer": 1
+  }
+ ],
+ "audio": "/tai-lieu/a2/audio/ke-hoach-tuong-lai-dialogue.mp3",
+ "audio_duration_secs": 24,
+ "vocab_audio": "/tai-lieu/a2/audio/ke-hoach-tuong-lai-vocab.mp3",
+ "vocab_audio_duration_secs": 32
+}

@@ -1,0 +1,197 @@
+{
+ "level": "B2",
+ "title": "Bài kiểm tra cuối cấp B2",
+ "subtitle": "15 câu — 5 ngữ pháp, 5 từ vựng/collocation, 5 đọc hiểu. Đạt 12/15 (80%) trở lên mới đủ điều kiện nhận chứng chỉ.",
+ "pass_score": 12,
+ "reading": {
+  "title": "Working from home, working together",
+  "paragraphs": [
+   "Five years ago, most employees at Minh's software company worked in the same office every day. Then the company allowed staff to work from home two days a week. At first, some managers worried that people would be less productive without supervision. Others argued that long journeys to the office wasted time and energy. After a year, the results were mixed but generally positive: most teams finished their projects on time, and many employees reported lower stress.",
+   "However, the change also created new problems. New staff sometimes felt isolated because they had fewer chances to ask quick questions or learn from experienced colleagues. Meetings online were efficient for sharing information, but they were less successful for building trust or solving disagreements. In contrast, days in the office became more valuable, so teams began to plan workshops and social activities for those days instead of filling them with routine tasks.",
+   "The company responded by setting clearer expectations. Employees could choose their home days, but each team had to meet in person at least once a week. Managers were trained to judge work by results rather than by hours spent at a desk. They also learned to check in regularly with quieter team members, who might otherwise be overlooked. Although these measures did not solve every problem, they reduced complaints considerably.",
+   "Minh, who now leads a small team, believes the real lesson is about trust and communication. Technology makes it possible to work from almost anywhere, but it cannot replace clear goals or honest feedback. In his view, flexible work succeeds when companies give people freedom and, at the same time, create regular moments for them to think, plan, and solve problems together."
+  ]
+ },
+ "questions": [
+  {
+   "q": "She ___ for three hours when she finally took a break.",
+   "options": [
+    "has worked yesterday",
+    "had been working",
+    "works",
+    "is working yesterday"
+   ],
+   "answer": 1,
+   "explain": "Hành động kéo dài trước một mốc quá khứ: had been working.",
+   "part": "grammar"
+  },
+  {
+   "q": "If he had saved more money, he ___ under so much pressure now.",
+   "options": [
+    "won't be",
+    "wouldn't have been",
+    "isn't",
+    "wouldn't be"
+   ],
+   "answer": 3,
+   "explain": "Điều kiện hỗn hợp: điều kiện quá khứ, kết quả hiện tại (now) dùng would + động từ nguyên thể.",
+   "part": "grammar"
+  },
+  {
+   "q": "He must ___ the report already; it is on my desk.",
+   "options": [
+    "have finished",
+    "finishes",
+    "finished",
+    "be finishing yesterday"
+   ],
+   "answer": 0,
+   "explain": "Suy đoán về quá khứ: must have + phân từ hai.",
+   "part": "grammar"
+  },
+  {
+   "q": "Our house is being repaired. We are having it ___ this week.",
+   "options": [
+    "paint",
+    "to paint",
+    "painted",
+    "painting"
+   ],
+   "answer": 2,
+   "explain": "Cấu trúc have something done: having it painted.",
+   "part": "grammar"
+  },
+  {
+   "q": "___ the price was high, many people bought the tickets.",
+   "options": [
+    "Despite",
+    "Although",
+    "Because of",
+    "In spite of"
+   ],
+   "answer": 1,
+   "explain": "Although + mệnh đề; despite/in spite of + danh từ hoặc V-ing.",
+   "part": "grammar"
+  },
+  {
+   "q": "We must meet the ___; the client expects the report on Friday.",
+   "options": [
+    "appointment",
+    "timetable",
+    "calendar",
+    "deadline"
+   ],
+   "answer": 3,
+   "explain": "meet the deadline: kịp hạn chót.",
+   "part": "vocab"
+  },
+  {
+   "q": "The campaign aims to raise ___ of road safety.",
+   "options": [
+    "awareness",
+    "aware",
+    "knowing",
+    "information"
+   ],
+   "answer": 0,
+   "explain": "raise awareness of: nâng cao nhận thức về.",
+   "part": "vocab"
+  },
+  {
+   "q": "In the long ___, regular exercise saves money on health care.",
+   "options": [
+    "way",
+    "time",
+    "run",
+    "road"
+   ],
+   "answer": 2,
+   "explain": "in the long run: về lâu dài.",
+   "part": "vocab"
+  },
+  {
+   "q": "He keeps putting ___ his homework until Sunday night.",
+   "options": [
+    "away",
+    "off",
+    "out",
+    "up"
+   ],
+   "answer": 1,
+   "explain": "put off: trì hoãn.",
+   "part": "vocab"
+  },
+  {
+   "q": "Are you ___ of the risks involved?",
+   "options": [
+    "aware",
+    "awareness",
+    "knowing",
+    "understand"
+   ],
+   "answer": 0,
+   "explain": "be aware of: nhận thức được, biết rõ.",
+   "part": "vocab"
+  },
+  {
+   "q": "What worried some managers at first?",
+   "options": [
+    "That the office would close.",
+    "That journeys would become longer.",
+    "That staff would refuse to work.",
+    "That people would be less productive at home."
+   ],
+   "answer": 3,
+   "explain": "Đoạn 1: quản lý lo nhân viên kém hiệu quả khi không được giám sát.",
+   "part": "reading"
+  },
+  {
+   "q": "What problem did new staff face?",
+   "options": [
+    "They had too many meetings.",
+    "They could not use computers.",
+    "They felt isolated and had fewer chances to ask questions.",
+    "They worked longer hours than others."
+   ],
+   "answer": 2,
+   "explain": "Đoạn 2 nói nhân viên mới cảm thấy cô lập.",
+   "part": "reading"
+  },
+  {
+   "q": "How did the company respond?",
+   "options": [
+    "It set clearer expectations and weekly in-person team meetings.",
+    "It ended home working completely.",
+    "It hired more managers.",
+    "It closed the office."
+   ],
+   "answer": 0,
+   "explain": "Đoạn 3 mô tả các biện pháp này.",
+   "part": "reading"
+  },
+  {
+   "q": "How were managers trained to judge work?",
+   "options": [
+    "By the number of emails sent.",
+    "By results rather than hours at a desk.",
+    "By how early people arrived.",
+    "By online meeting attendance only."
+   ],
+   "answer": 1,
+   "explain": "Đoạn 3: đánh giá theo kết quả thay vì giờ ngồi bàn.",
+   "part": "reading"
+  },
+  {
+   "q": "What is Minh's main conclusion?",
+   "options": [
+    "Technology alone solves every problem.",
+    "Everyone should work at home every day.",
+    "Offices are no longer useful at all.",
+    "Flexible work needs freedom plus regular time together and clear communication."
+   ],
+   "answer": 3,
+   "explain": "Đoạn 4 tóm tắt bài học về niềm tin, giao tiếp và thời gian gặp nhau đều đặn.",
+   "part": "reading"
+  }
+ ]
+}

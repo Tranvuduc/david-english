@@ -13,6 +13,54 @@ const CROCKFORD = "0123456789ABCDEFGHJKMNPQRSTVWXYZ";
 /* Danh sách bài thật của từng cấp — PHẢI khớp assets/progress.js LESSON_ORDER.
    verify-de.py kiểm tra khớp này ở mỗi giai đoạn. */
 const LEVEL_LESSONS = {
+// B1/B2 tạm thời (interim): tính các bài Kingdom English hiện có cho tới
+// khi lộ trình general B1/B2 + final riêng Kingdom đến ở giai đoạn sau.
+  a1: [
+    "/hoc/a1/chao-hoi-gioi-thieu.html",
+    "/hoc/a1/so-dem-ngay-gio.html",
+    "/hoc/a1/gia-dinh-cua-toi.html",
+    "/hoc/a1/mon-an-va-do-uong.html",
+    "/hoc/a1/nha-cua-toi.html",
+    "/hoc/a1/mao-tu-va-so-nhieu.html",
+    "/hoc/a1/kha-nang-voi-can.html",
+    "/hoc/a1/hanh-dong-dang-dien-ra.html",
+    "/hoc/a1/thoi-quen-hang-ngay.html",
+    "/hoc/a1/cong-viec-va-nghe-nghiep.html",
+  ],
+  a2: [
+    "/hoc/a2/everyday-english.html",
+    "/hoc/a2/mua-sam-hoi-gia.html",
+    "/hoc/a2/du-lich-va-ky-nghi.html",
+    "/hoc/a2/suc-khoe-va-co-the.html",
+    "/hoc/a2/thoi-tiet-va-mua.html",
+    "/hoc/a2/ke-chuyen-qua-khu.html",
+    "/hoc/a2/so-sanh-hon-va-nhat.html",
+    "/hoc/a2/ke-hoach-tuong-lai.html",
+    "/hoc/a2/trai-nghiem-da-tung.html",
+    "/hoc/a2/luat-le-va-loi-khuyen.html",
+  ],
+  b1: [
+    "/hoc/b1/b1-lesson-01-sermon-on-the-mount.html",
+    "/hoc/b1/b1-lesson-02-life-of-david.html",
+    "/hoc/b1/b1-lesson-03-prophets-isaiah.html",
+    "/hoc/b1/b1-lesson-04-wisdom-proverbs-psalms.html",
+    "/hoc/b1/b1-lesson-05-romans-justification.html",
+    "/hoc/b1/b1-lesson-06-parables-kingdom.html",
+    "/hoc/b1/b1-lesson-07-holy-spirit-acts.html",
+    "/hoc/b1/b1-lesson-08-prayer-worship.html",
+    "/hoc/b1/b1-lesson-09-church-one-body.html",
+    "/hoc/b1/b1-lesson-10-money-work-contentment.html",
+    "/hoc/b1/b1-lesson-11-mission-nations.html",
+    "/hoc/b1/b1-lesson-12-revelation-hope.html",
+  ],
+  b2: [
+    "/hoc/b2/b2-lesson-01-living-as-exiles.html",
+    "/hoc/b2/b2-lesson-02-suffering-and-hope.html",
+    "/hoc/b2/b2-lesson-03-wisdom-for-decisions.html",
+    "/hoc/b2/b2-lesson-04-the-christian-mind.html",
+    "/hoc/b2/b2-lesson-05-leadership-and-serving.html",
+    "/hoc/b2/b2-lesson-06-evangelism-in-a-pluralist-world.html",
+  ],
   c1: [
     "/hoc/c1/dam-phan-trong-cong-viec.html",
     "/hoc/c1/dan-dat-cuoc-hop.html",
@@ -35,6 +83,10 @@ const LEVEL_LESSONS = {
   ],
 };
 const LEVEL_NAMES = {
+  a1: "A1 — Khởi đầu",
+  a2: "A2 — Sơ cấp",
+  b1: "B1 — Trung cấp",
+  b2: "B2 — Trung cao cấp",
   c1: "C1 — Nâng cao",
   c2: "C2 — Thành thạo",
 };
@@ -299,13 +351,13 @@ const AI_SITE_SECTIONS = [
     "name": "Trình độ A1",
     "url": "/trinh-do/a1.html",
     "status": "available",
-    "lessons": 5
+    "lessons": 10
   },
   {
     "name": "Trình độ A2",
     "url": "/trinh-do/a2.html",
     "status": "available",
-    "lessons": 5
+    "lessons": 10
   },
   {
     "name": "Trình độ B1",

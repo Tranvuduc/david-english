@@ -1,0 +1,12 @@
+rule — Follow the rules, please.
+must — You must wear a helmet.
+have to — I have to get up early.
+should — You should rest today.
+helmet — Wear a helmet on a motorbike.
+uniform — Students wear a uniform.
+quiet — Be quiet in the library.
+library — You must be quiet in the library.
+smoke — You mustn't smoke here.
+tired — You look tired. You should rest.
+healthy — Eat vegetables to stay healthy.
+advice — Thank you for your advice.

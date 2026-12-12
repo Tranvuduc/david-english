@@ -1,0 +1,318 @@
+{
+ "slug": "luat-le-va-loi-khuyen",
+ "title": "Luật lệ và lời khuyên — Must, Have to, Should",
+ "title_en": "Rules and Advice",
+ "subtitle": "Bài 10 — Trình độ A2: nói luật lệ, việc phải làm và lời khuyên.",
+ "level": "A2",
+ "objectives": [
+  "Dùng must/have to cho việc bắt buộc.",
+  "Phân biệt mustn't (cấm) và don't have to (không cần).",
+  "Đưa lời khuyên bằng should/shouldn't."
+ ],
+ "vocabulary": [
+  {
+   "word": "rule",
+   "pos": "n.",
+   "ipa": "ruːl",
+   "vi": "luật lệ, quy định",
+   "ex": "Follow the rules, please."
+  },
+  {
+   "word": "must",
+   "pos": "modal v.",
+   "ipa": "mʌst",
+   "vi": "phải",
+   "ex": "You must wear a helmet."
+  },
+  {
+   "word": "have to",
+   "pos": "phr.",
+   "ipa": "hæv tə",
+   "vi": "phải (do hoàn cảnh)",
+   "ex": "I have to get up early."
+  },
+  {
+   "word": "should",
+   "pos": "modal v.",
+   "ipa": "ʃʊd",
+   "vi": "nên",
+   "ex": "You should rest today."
+  },
+  {
+   "word": "helmet",
+   "pos": "n.",
+   "ipa": "ˈhelmət",
+   "vi": "mũ bảo hiểm",
+   "ex": "Wear a helmet on a motorbike."
+  },
+  {
+   "word": "uniform",
+   "pos": "n.",
+   "ipa": "ˈjuːnɪfɔːrm",
+   "vi": "đồng phục",
+   "ex": "Students wear a uniform."
+  },
+  {
+   "word": "quiet",
+   "pos": "adj.",
+   "ipa": "ˈkwaɪət",
+   "vi": "yên lặng",
+   "ex": "Be quiet in the library."
+  },
+  {
+   "word": "library",
+   "pos": "n.",
+   "ipa": "ˈlaɪbreri",
+   "vi": "thư viện",
+   "ex": "You must be quiet in the library."
+  },
+  {
+   "word": "smoke",
+   "pos": "v.",
+   "ipa": "smoʊk",
+   "vi": "hút thuốc",
+   "ex": "You mustn't smoke here."
+  },
+  {
+   "word": "tired",
+   "pos": "adj.",
+   "ipa": "ˈtaɪərd",
+   "vi": "mệt",
+   "ex": "You look tired. You should rest."
+  },
+  {
+   "word": "healthy",
+   "pos": "adj.",
+   "ipa": "ˈhelθi",
+   "vi": "khỏe mạnh",
+   "ex": "Eat vegetables to stay healthy."
+  },
+  {
+   "word": "advice",
+   "pos": "n.",
+   "ipa": "ədˈvaɪs",
+   "vi": "lời khuyên",
+   "ex": "Thank you for your advice."
+  }
+ ],
+ "grammar": [
+  {
+   "title": "1. must / have to và mustn't / don't have to",
+   "explain": "must và have to + động từ nguyên thể nói việc bắt buộc: You must wear a helmet. I have to get up early. Với he/she dùng has to. mustn't nghĩa là cấm: You mustn't smoke here. don't have to nghĩa là không cần: You don't have to come early.",
+   "examples": [
+    "You must be quiet in the library. — Bạn phải yên lặng trong thư viện.",
+    "She has to wear a uniform. — Cô ấy phải mặc đồng phục.",
+    "You mustn't smoke here. — Bạn không được hút thuốc ở đây.",
+    "You don't have to pay. — Bạn không cần trả tiền."
+   ]
+  },
+  {
+   "title": "2. should: lời khuyên",
+   "explain": "should + động từ nguyên thể đưa lời khuyên: You should rest. Phủ định shouldn't: You shouldn't stay up late. Hỏi lời khuyên: What should I do?",
+   "examples": [
+    "You look tired. You should rest. — Bạn trông mệt. Bạn nên nghỉ ngơi.",
+    "You shouldn't drink too much coffee. — Bạn không nên uống quá nhiều cà phê.",
+    "What should I do? — Tôi nên làm gì?"
+   ]
+  }
+ ],
+ "dialogue": {
+  "title": "Hội thoại mẫu: Luật lệ và lời khuyên",
+  "lines": [
+   [
+    "Minh",
+    "Do I have to wear a uniform at school?"
+   ],
+   [
+    "David",
+    "Yes, you do. Students must wear a uniform."
+   ],
+   [
+    "Minh",
+    "Can I talk in the library?"
+   ],
+   [
+    "David",
+    "No. You must be quiet, and you mustn't eat there."
+   ],
+   [
+    "Minh",
+    "I feel tired today."
+   ],
+   [
+    "David",
+    "You should rest and drink more water."
+   ],
+   [
+    "Minh",
+    "Do I have to come early tomorrow?"
+   ],
+   [
+    "David",
+    "No, you don't have to. But you shouldn't stay up late."
+   ]
+  ]
+ },
+ "exercises": [
+  {
+   "title": "Điền must, mustn't, have to hoặc should",
+   "instruction": "Điền từ phù hợp vào chỗ trống.",
+   "questions": [
+    "You ___ wear a helmet on a motorbike. (luật)",
+    "You ___ smoke in the hospital. (cấm)",
+    "You look tired. You ___ rest. (lời khuyên)",
+    "I ___ get up at five tomorrow. (bắt buộc)"
+   ],
+   "answers": [
+    "must",
+    "mustn't",
+    "should",
+    "have to"
+   ]
+  },
+  {
+   "title": "Chọn nghĩa đúng",
+   "instruction": "Viết lại các câu sau bằng tiếng Việt.",
+   "questions": [
+    "You mustn't park here.",
+    "You don't have to come early.",
+    "You should eat more vegetables.",
+    "She has to wear a uniform."
+   ],
+   "answers": [
+    "Bạn không được đậu xe ở đây.",
+    "Bạn không cần đến sớm.",
+    "Bạn nên ăn nhiều rau hơn.",
+    "Cô ấy phải mặc đồng phục."
+   ]
+  },
+  {
+   "title": "Dịch sang tiếng Anh",
+   "instruction": "Dịch các câu sau sang tiếng Anh.",
+   "questions": [
+    "Bạn phải đội mũ bảo hiểm.",
+    "Bạn không được hút thuốc ở đây.",
+    "Bạn nên nghỉ ngơi hôm nay.",
+    "Tôi phải dậy sớm ngày mai."
+   ],
+   "answers": [
+    "You must wear a helmet.",
+    "You mustn't smoke here.",
+    "You should rest today.",
+    "I have to get up early tomorrow."
+   ]
+  }
+ ],
+ "common_mistakes": [
+  "Sai: You must to wear a helmet. Đúng: You must wear a helmet. (Sau must không dùng to.)",
+  "Sai: She have to wear a uniform. Đúng: She has to wear a uniform. (She đi với has to.)",
+  "Sai: You don't have to smoke here (khi muốn nói cấm). Đúng: You mustn't smoke here. (don't have to chỉ là không cần.)",
+  "Sai: You should to rest. Đúng: You should rest. (Sau should không dùng to.)"
+ ],
+ "quiz": [
+  {
+   "q": "You ___ wear a helmet on a motorbike.",
+   "options": [
+    "must to",
+    "must",
+    "musts",
+    "are must"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "You ___ smoke in the hospital. It is not allowed.",
+   "options": [
+    "don't have to",
+    "should",
+    "mustn't",
+    "have to"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "You look tired. You ___ rest.",
+   "options": [
+    "should",
+    "mustn't",
+    "should to",
+    "are should"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "She ___ wear a uniform at school.",
+   "options": [
+    "have to",
+    "must to",
+    "shoulds",
+    "has to"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "You ___ come early. It is not necessary.",
+   "options": [
+    "mustn't",
+    "don't have to",
+    "shouldn't to",
+    "must not to"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "What ___ I do? I feel sick.",
+   "options": [
+    "should",
+    "should to",
+    "musts",
+    "are should"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Students ___ be quiet in the library.",
+   "options": [
+    "must to",
+    "musts",
+    "must",
+    "are must"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "You shouldn't ___ up late.",
+   "options": [
+    "stays",
+    "staying",
+    "to stay",
+    "stay"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "I ___ get up at five tomorrow.",
+   "options": [
+    "has to",
+    "must to",
+    "have to",
+    "shoulds"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "\"Bạn không được đậu xe ở đây\" là:",
+   "options": [
+    "You don't have to park here.",
+    "You mustn't park here.",
+    "You should park here.",
+    "You have to park here."
+   ],
+   "answer": 1
+  }
+ ],
+ "audio": "/tai-lieu/a2/audio/luat-le-va-loi-khuyen-dialogue.mp3",
+ "audio_duration_secs": 24,
+ "vocab_audio": "/tai-lieu/a2/audio/luat-le-va-loi-khuyen-vocab.mp3",
+ "vocab_audio_duration_secs": 32
+}

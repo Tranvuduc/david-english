@@ -1,0 +1,319 @@
+{
+ "slug": "so-sanh-hon-va-nhat",
+ "title": "So sánh hơn và nhất — Comparatives and Superlatives",
+ "title_en": "Comparatives and Superlatives",
+ "subtitle": "Bài 7 — Trình độ A2: so sánh hai người, hai vật và nói cái nhất.",
+ "level": "A2",
+ "objectives": [
+  "So sánh hơn với tính từ ngắn và dài.",
+  "Nói cái nhất với the ...-est / the most ...",
+  "Dùng các dạng bất quy tắc good, bad, far."
+ ],
+ "vocabulary": [
+  {
+   "word": "tall",
+   "pos": "adj.",
+   "ipa": "tɔːl",
+   "vi": "cao",
+   "ex": "My brother is tall."
+  },
+  {
+   "word": "short",
+   "pos": "adj.",
+   "ipa": "ʃɔːrt",
+   "vi": "thấp, ngắn",
+   "ex": "This road is short."
+  },
+  {
+   "word": "big",
+   "pos": "adj.",
+   "ipa": "bɪɡ",
+   "vi": "to, lớn",
+   "ex": "Hanoi is a big city."
+  },
+  {
+   "word": "small",
+   "pos": "adj.",
+   "ipa": "smɔːl",
+   "vi": "nhỏ",
+   "ex": "This room is small."
+  },
+  {
+   "word": "fast",
+   "pos": "adj.",
+   "ipa": "fæst",
+   "vi": "nhanh",
+   "ex": "This train is fast."
+  },
+  {
+   "word": "slow",
+   "pos": "adj.",
+   "ipa": "sloʊ",
+   "vi": "chậm",
+   "ex": "The bus is slow today."
+  },
+  {
+   "word": "expensive",
+   "pos": "adj.",
+   "ipa": "ɪkˈspensɪv",
+   "vi": "đắt",
+   "ex": "This hotel is expensive."
+  },
+  {
+   "word": "cheap",
+   "pos": "adj.",
+   "ipa": "tʃiːp",
+   "vi": "rẻ",
+   "ex": "This shirt is cheap."
+  },
+  {
+   "word": "beautiful",
+   "pos": "adj.",
+   "ipa": "ˈbjuːtɪfəl",
+   "vi": "đẹp",
+   "ex": "Da Lat is beautiful."
+  },
+  {
+   "word": "interesting",
+   "pos": "adj.",
+   "ipa": "ˈɪntrəstɪŋ",
+   "vi": "thú vị",
+   "ex": "This book is interesting."
+  },
+  {
+   "word": "difficult",
+   "pos": "adj.",
+   "ipa": "ˈdɪfɪkəlt",
+   "vi": "khó",
+   "ex": "English is not difficult."
+  },
+  {
+   "word": "easy",
+   "pos": "adj.",
+   "ipa": "ˈiːzi",
+   "vi": "dễ",
+   "ex": "This exercise is easy."
+  }
+ ],
+ "grammar": [
+  {
+   "title": "1. So sánh hơn: -er than / more ... than",
+   "explain": "Tính từ ngắn thêm er + than: taller than, bigger than (gấp đôi g), easier than (y thành ier). Tính từ dài dùng more: more expensive than, more beautiful than. Bất quy tắc: good thành better, bad thành worse, far thành farther.",
+   "examples": [
+    "My brother is taller than me. — Anh tôi cao hơn tôi.",
+    "This hotel is more expensive than that one. — Khách sạn này đắt hơn khách sạn kia.",
+    "Today is better than yesterday. — Hôm nay tốt hơn hôm qua."
+   ]
+  },
+  {
+   "title": "2. So sánh nhất: the -est / the most",
+   "explain": "Tính từ ngắn: the tallest, the biggest, the easiest. Tính từ dài: the most expensive, the most beautiful. Bất quy tắc: good thành the best, bad thành the worst. Thường đi với in + nơi chốn: the tallest boy in the class.",
+   "examples": [
+    "He is the tallest boy in the class. — Cậu ấy là cậu bé cao nhất lớp.",
+    "This is the most interesting book. — Đây là quyển sách thú vị nhất.",
+    "She is the best student. — Cô ấy là học sinh giỏi nhất."
+   ]
+  }
+ ],
+ "dialogue": {
+  "title": "Hội thoại mẫu: So sánh hai thành phố",
+  "lines": [
+   [
+    "Minh",
+    "Is Hanoi bigger than Hue, David?"
+   ],
+   [
+    "David",
+    "Yes, Hanoi is bigger and busier than Hue."
+   ],
+   [
+    "Minh",
+    "Which city is more beautiful?"
+   ],
+   [
+    "David",
+    "I think Da Lat is the most beautiful city."
+   ],
+   [
+    "Minh",
+    "Is the train faster than the bus?"
+   ],
+   [
+    "David",
+    "Yes, the train is faster, but it is more expensive."
+   ],
+   [
+    "Minh",
+    "What is the best season to travel?"
+   ],
+   [
+    "David",
+    "Autumn is the best. The weather is cooler than summer."
+   ]
+  ]
+ },
+ "exercises": [
+  {
+   "title": "Viết dạng so sánh hơn",
+   "instruction": "Viết dạng so sánh hơn của các tính từ sau.",
+   "questions": [
+    "tall",
+    "big",
+    "easy",
+    "expensive",
+    "good"
+   ],
+   "answers": [
+    "taller",
+    "bigger",
+    "easier",
+    "more expensive",
+    "better"
+   ]
+  },
+  {
+   "title": "Điền so sánh hơn hoặc nhất",
+   "instruction": "Điền dạng đúng của tính từ trong ngoặc.",
+   "questions": [
+    "My brother is ___ (tall) than me.",
+    "This is the ___ (big) city in Vietnam.",
+    "English is ___ (easy) than I thought.",
+    "She is the ___ (good) student in the class."
+   ],
+   "answers": [
+    "taller",
+    "biggest",
+    "easier",
+    "best"
+   ]
+  },
+  {
+   "title": "Dịch sang tiếng Anh",
+   "instruction": "Dịch các câu sau sang tiếng Anh.",
+   "questions": [
+    "Anh tôi cao hơn tôi.",
+    "Đây là quyển sách thú vị nhất.",
+    "Khách sạn này đắt hơn khách sạn kia.",
+    "Cô ấy là học sinh giỏi nhất lớp."
+   ],
+   "answers": [
+    "My brother is taller than me.",
+    "This is the most interesting book.",
+    "This hotel is more expensive than that one.",
+    "She is the best student in the class."
+   ]
+  }
+ ],
+ "common_mistakes": [
+  "Sai: more taller. Đúng: taller. (Không dùng cả more và -er.)",
+  "Sai: the most tallest. Đúng: the tallest. (Không dùng cả most và -est.)",
+  "Sai: gooder than. Đúng: better than. (good là tính từ bất quy tắc.)",
+  "Sai: He is taller then me. Đúng: He is taller than me. (than viết với a, không phải then.)"
+ ],
+ "quiz": [
+  {
+   "q": "My brother is ___ than me.",
+   "options": [
+    "more tall",
+    "taller",
+    "tallest",
+    "tall"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "This hotel is ___ than that one.",
+   "options": [
+    "expensiver",
+    "most expensive",
+    "more expensive",
+    "expensive than"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "She is the ___ student in the class.",
+   "options": [
+    "best",
+    "better",
+    "goodest",
+    "most good"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Hanoi is ___ than Hue.",
+   "options": [
+    "more big",
+    "biggest",
+    "biger",
+    "bigger"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "This exercise is ___ than that one.",
+   "options": [
+    "more easy",
+    "easier",
+    "easiest",
+    "easyer"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Today is ___ than yesterday.",
+   "options": [
+    "better",
+    "gooder",
+    "best",
+    "more good"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Da Lat is the ___ city.",
+   "options": [
+    "beautifullest",
+    "more beautiful",
+    "most beautiful",
+    "beautifulest"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "The train is ___ than the bus.",
+   "options": [
+    "fastest",
+    "more fast",
+    "fast",
+    "faster"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "This is the ___ book I know.",
+   "options": [
+    "interestinger",
+    "more interesting",
+    "most interesting",
+    "interestingest"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "His English is ___ than mine.",
+   "options": [
+    "badder",
+    "worse",
+    "worst",
+    "more bad"
+   ],
+   "answer": 1
+  }
+ ],
+ "audio": "/tai-lieu/a2/audio/so-sanh-hon-va-nhat-dialogue.mp3",
+ "audio_duration_secs": 27,
+ "vocab_audio": "/tai-lieu/a2/audio/so-sanh-hon-va-nhat-vocab.mp3",
+ "vocab_audio_duration_secs": 30
+}

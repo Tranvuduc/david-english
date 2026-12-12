@@ -1,0 +1,320 @@
+{
+ "slug": "kha-nang-voi-can",
+ "title": "Khả năng với can — Abilities with Can",
+ "title_en": "Abilities with Can",
+ "subtitle": "Bài 7 — Trình độ A1: nói về khả năng và xin phép bằng can và can't.",
+ "level": "A1",
+ "objectives": [
+  "Nói điều mình làm được và không làm được bằng can/can't.",
+  "Hỏi khả năng của người khác: Can you...?",
+  "Xin phép lịch sự bằng Can I...?"
+ ],
+ "vocabulary": [
+  {
+   "word": "swim",
+   "pos": "v.",
+   "ipa": "swɪm",
+   "vi": "bơi",
+   "ex": "I can swim very well."
+  },
+  {
+   "word": "sing",
+   "pos": "v.",
+   "ipa": "sɪŋ",
+   "vi": "hát",
+   "ex": "She can sing beautifully."
+  },
+  {
+   "word": "dance",
+   "pos": "v.",
+   "ipa": "dæns",
+   "vi": "nhảy, khiêu vũ",
+   "ex": "They can dance together."
+  },
+  {
+   "word": "drive",
+   "pos": "v.",
+   "ipa": "draɪv",
+   "vi": "lái xe",
+   "ex": "My father can drive a car."
+  },
+  {
+   "word": "cook",
+   "pos": "v.",
+   "ipa": "kʊk",
+   "vi": "nấu ăn",
+   "ex": "My mother can cook well."
+  },
+  {
+   "word": "play the guitar",
+   "pos": "phr.",
+   "ipa": "pleɪ ðə ɡɪˈtɑːr",
+   "vi": "chơi đàn ghi-ta",
+   "ex": "He can play the guitar."
+  },
+  {
+   "word": "speak English",
+   "pos": "phr.",
+   "ipa": "spiːk ˈɪŋɡlɪʃ",
+   "vi": "nói tiếng Anh",
+   "ex": "We can speak English a little."
+  },
+  {
+   "word": "ride a bike",
+   "pos": "phr.",
+   "ipa": "raɪd ə baɪk",
+   "vi": "đi xe đạp",
+   "ex": "The boy can ride a bike."
+  },
+  {
+   "word": "draw",
+   "pos": "v.",
+   "ipa": "drɔː",
+   "vi": "vẽ",
+   "ex": "She can draw animals."
+  },
+  {
+   "word": "run fast",
+   "pos": "phr.",
+   "ipa": "rʌn fæst",
+   "vi": "chạy nhanh",
+   "ex": "He can run fast."
+  },
+  {
+   "word": "climb",
+   "pos": "v.",
+   "ipa": "klaɪm",
+   "vi": "leo, trèo",
+   "ex": "Cats can climb trees."
+  },
+  {
+   "word": "help",
+   "pos": "v.",
+   "ipa": "help",
+   "vi": "giúp đỡ",
+   "ex": "Can you help me, please?"
+  }
+ ],
+ "grammar": [
+  {
+   "title": "1. can và can't: khả năng",
+   "explain": "can + động từ nguyên thể nói về khả năng: I can swim. Phủ định là can't (cannot): I can't swim. can không đổi theo chủ ngữ: He can, They can. Sau can không dùng to: nói I can swim, không nói I can to swim.",
+   "examples": [
+    "I can speak English. — Tôi nói được tiếng Anh.",
+    "She can't drive a car. — Cô ấy không lái được ô tô.",
+    "Birds can fly. — Chim bay được.",
+    "Fish can't walk. — Cá không đi được."
+   ]
+  },
+  {
+   "title": "2. Câu hỏi với can và xin phép",
+   "explain": "Hỏi khả năng: Can you swim? — Yes, I can. / No, I can't. Xin phép: Can I sit here? — Yes, of course. Nhờ giúp đỡ: Can you help me, please?",
+   "examples": [
+    "Can you play the guitar? — Bạn chơi được đàn ghi-ta không?",
+    "Can I open the window? — Tôi mở cửa sổ được không?",
+    "Can you help me, please? — Bạn giúp tôi được không?"
+   ]
+  }
+ ],
+ "dialogue": {
+  "title": "Hội thoại mẫu: Bạn làm được gì?",
+  "lines": [
+   [
+    "Tom",
+    "Can you swim, Minh?"
+   ],
+   [
+    "Minh",
+    "Yes, I can. I swim every Sunday. Can you cook?"
+   ],
+   [
+    "Tom",
+    "No, I can't cook, but I can play the guitar."
+   ],
+   [
+    "Minh",
+    "Great! My sister can sing very well."
+   ],
+   [
+    "Tom",
+    "Can she dance too?"
+   ],
+   [
+    "Minh",
+    "Yes, she can. Can I sit here?"
+   ],
+   [
+    "Tom",
+    "Of course. Can you help me with this box?"
+   ],
+   [
+    "Minh",
+    "Sure, I can help you."
+   ]
+  ]
+ },
+ "exercises": [
+  {
+   "title": "Điền can hoặc can't",
+   "instruction": "Điền can hoặc can't vào chỗ trống.",
+   "questions": [
+    "Birds ___ fly.",
+    "Fish ___ walk.",
+    "I ___ speak English a little.",
+    "She ___ drive. She is only ten years old.",
+    "Cats ___ climb trees."
+   ],
+   "answers": [
+    "can",
+    "can't",
+    "can",
+    "can't",
+    "can"
+   ]
+  },
+  {
+   "title": "Sắp xếp thành câu đúng",
+   "instruction": "Sắp xếp các từ sau thành câu đúng.",
+   "questions": [
+    "swim / can / I / well.",
+    "you / can / sing?",
+    "can't / he / drive / a car.",
+    "help / can / you / me?"
+   ],
+   "answers": [
+    "I can swim well.",
+    "Can you sing?",
+    "He can't drive a car.",
+    "Can you help me?"
+   ]
+  },
+  {
+   "title": "Dịch sang tiếng Anh",
+   "instruction": "Dịch các câu sau sang tiếng Anh.",
+   "questions": [
+    "Tôi bơi được.",
+    "Cô ấy không lái được ô tô.",
+    "Bạn hát được không?",
+    "Tôi ngồi đây được không?"
+   ],
+   "answers": [
+    "I can swim.",
+    "She can't drive a car.",
+    "Can you sing?",
+    "Can I sit here?"
+   ]
+  }
+ ],
+ "common_mistakes": [
+  "Sai: I can to swim. Đúng: I can swim. (Sau can dùng động từ nguyên thể, không có to.)",
+  "Sai: He cans sing. Đúng: He can sing. (can không thêm s.)",
+  "Sai: I don't can cook. Đúng: I can't cook. (Phủ định của can là can't.)",
+  "Sai: Can you to help me? Đúng: Can you help me? (Sau can không dùng to.)"
+ ],
+ "quiz": [
+  {
+   "q": "I ___ swim very well.",
+   "options": [
+    "cans",
+    "can",
+    "am can",
+    "can to"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "She ___ drive a car. She is ten.",
+   "options": [
+    "can",
+    "cans",
+    "can't",
+    "is can"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "___ you play the guitar?",
+   "options": [
+    "Can",
+    "Do can",
+    "Are can",
+    "Cans"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "He can ___ fast.",
+   "options": [
+    "runs",
+    "running",
+    "to run",
+    "run"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Birds ___ fly.",
+   "options": [
+    "cans",
+    "can",
+    "can to",
+    "are can"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "Can I ___ here?",
+   "options": [
+    "sit",
+    "sits",
+    "sitting",
+    "to sit"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "They can't ___ English well.",
+   "options": [
+    "speaks",
+    "speaking",
+    "speak",
+    "to speak"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "\"Tôi không nấu ăn được\" là:",
+   "options": [
+    "I can cook.",
+    "I don't can cook.",
+    "I am not cook.",
+    "I can't cook."
+   ],
+   "answer": 3
+  },
+  {
+   "q": "Can you help me? — Yes, I ___.",
+   "options": [
+    "am",
+    "do",
+    "can",
+    "help"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Cats can ___ trees.",
+   "options": [
+    "climbs",
+    "climb",
+    "climbing",
+    "to climb"
+   ],
+   "answer": 1
+  }
+ ],
+ "audio": "/tai-lieu/a1/audio/kha-nang-voi-can-dialogue.mp3",
+ "audio_duration_secs": 21,
+ "vocab_audio": "/tai-lieu/a1/audio/kha-nang-voi-can-vocab.mp3",
+ "vocab_audio_duration_secs": 30
+}

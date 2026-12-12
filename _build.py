@@ -512,8 +512,8 @@ add("/", "Học tiếng Anh miễn phí", "Học tiếng Anh miễn phí, từ �
     <span class="de-step-num" aria-hidden="true">3</span>
     <div class="de-step-body">
       <h3><a href="/hoc/c1/kiem-tra-cuoi-cap.html">Thi cuối cấp</a></h3>
-      <p>Bài kiểm tra cuối cấp C1 — đạt 12/15 trở lên để đủ điều kiện nhận chứng chỉ.</p>
-      <p class="de-step-note" data-step-note="3">Mở khi bạn học xong 8 bài C1.</p>
+      <p>Bài kiểm tra cuối cấp từng cấp (A1–C2) — đạt 12/15 trở lên để đủ điều kiện nhận chứng chỉ.</p>
+      <p class="de-step-note" data-step-note="3">Mở khi bạn học xong đủ bài của cấp đó.</p>
     </div>
     <span class="de-step-state muted" data-step-state="3">Bước sau</span>
   </li>
@@ -522,7 +522,7 @@ add("/", "Học tiếng Anh miễn phí", "Học tiếng Anh miễn phí, từ �
     <div class="de-step-body">
       <h3><a href="/chung-chi/">Nhận chứng chỉ</a></h3>
       <p>Chứng chỉ hoàn thành khóa học — có mã xác minh, in hoặc lưu PDF được.</p>
-      <p class="de-step-note" data-step-note="4">Cần xong 8 bài C1 + thi cuối cấp ≥80%.</p>
+      <p class="de-step-note" data-step-note="4">Cần xong đủ bài của một cấp (A1–C2) + thi cuối cấp ≥12/15.</p>
     </div>
     <span class="de-step-state badge badge-soon" data-step-state="4">Bước sau</span>
   </li>
@@ -595,11 +595,21 @@ LESSON_FILES = [
     ("a1", "a1-gia-dinh-cua-toi.json"),
     ("a1", "a1-mon-an-va-do-uong.json"),
     ("a1", "a1-nha-cua-toi.json"),
+    ("a1", "a1-mao-tu-va-so-nhieu.json"),
+    ("a1", "a1-kha-nang-voi-can.json"),
+    ("a1", "a1-hanh-dong-dang-dien-ra.json"),
+    ("a1", "a1-thoi-quen-hang-ngay.json"),
+    ("a1", "a1-cong-viec-va-nghe-nghiep.json"),
     ("a2", "a2-everyday-english.json"),
     ("a2", "a2-mua-sam-hoi-gia.json"),
     ("a2", "a2-du-lich-va-ky-nghi.json"),
     ("a2", "a2-suc-khoe-va-co-the.json"),
     ("a2", "a2-thoi-tiet-va-mua.json"),
+    ("a2", "a2-ke-chuyen-qua-khu.json"),
+    ("a2", "a2-so-sanh-hon-va-nhat.json"),
+    ("a2", "a2-ke-hoach-tuong-lai.json"),
+    ("a2", "a2-trai-nghiem-da-tung.json"),
+    ("a2", "a2-luat-le-va-loi-khuyen.json"),
 ]
 LESSONS = []  # mỗi mục: dict JSON + level + path + pdf_href
 LESSONS_BY_LEVEL = {"a1": [], "a2": [], "b1": [], "b2": []}
@@ -1285,7 +1295,7 @@ for _i, _d in enumerate(C2_LESSONS):
         desc=_d.get("subtitle", ""), updated=_date_vn(_d["_src"]))
 
 
-# ---------------- Bài kiểm tra cuối cấp C1/C2 ----------------
+# ---------------- Bài kiểm tra cuối cấp A1–C2 ----------------
 # JSON: tai-lieu/src/<level>-final-quiz.json (15 câu: 5 ngữ pháp, 5 từ vựng,
 # 5 đọc hiểu). Chấm bằng assets/final-quiz.js, lưu de-quiz-v1, đạt 12/15.
 
@@ -1334,7 +1344,7 @@ def final_quiz_body(d, level):
 """
 
 
-for _lv in ("c1", "c2"):
+for _lv in ("a1", "a2", "b1", "b2", "c1", "c2"):
     _fq = _load_final_quiz(_lv)
     if _fq:
         add(f"/hoc/{_lv}/kiem-tra-cuoi-cap.html", _fq["title"], _fq["title"],
@@ -1344,20 +1354,22 @@ for _lv in ("c1", "c2"):
 
 
 # ---------------- Trang chứng chỉ /chung-chi/ ----------------
-# Nhận chứng chỉ (đủ 8 bài + final quiz >= 80%) và xác minh mã (?id=).
+# Nhận chứng chỉ (đủ bài của cấp + final quiz >= 12/15) và xác minh mã (?id=).
 # Logic ở assets/certificate.js; cấp/xác minh ở _worker.js (KV, DE_CERTS).
 # Mẫu thiết kế: mau-chung-chi-c1.html, đã đổi sang identity teal.
 
 def certificate_page_body():
-    # Chỉ mở chứng chỉ cho cấp đã có bài kiểm tra cuối cấp (hiện chỉ C1;
-    # C2 tự mở ở giai đoạn 4 khi c2-final-quiz.json xuất hiện).
-    _cert_levels = [lv for lv in ("c1", "c2") if _load_final_quiz(lv)]
+    # Chỉ mở chứng chỉ cho cấp đã có bài kiểm tra cuối cấp (A1–C2).
+    _cert_names = {"a1": "Khởi đầu", "a2": "Sơ cấp", "b1": "Trung cấp",
+                   "b2": "Trung cao cấp", "c1": "Nâng cao", "c2": "Thành thạo"}
+    _cert_levels = [lv for lv in ("a1", "a2", "b1", "b2", "c1", "c2")
+                    if _load_final_quiz(lv)]
     _opts = "".join(
-        f'<option value="{lv}">{lv.upper()} — '
-        f"{'Nâng cao' if lv == 'c1' else 'Thành thạo'}</option>"
+        f'<option value="{lv}">{lv.upper()} — {_cert_names[lv]}</option>'
         for lv in _cert_levels)
     return """
-<p class="lead">Hoàn thành đủ 8 bài học và bài kiểm tra cuối cấp (đạt 12/15 trở lên) để nhận chứng chỉ — xác minh được bằng mã riêng. Ai có mã cũng xác minh được tại trang này.</p>
+<p class="lead">Hoàn thành đủ bài học của cấp (A1/A2: 10 bài, B1: 12 bài Kingdom English, B2: 6 bài Kingdom English, C1/C2: 8 bài) và bài kiểm tra cuối cấp (đạt 12/15 trở lên) để nhận chứng chỉ — xác minh được bằng mã riêng. Ai có mã cũng xác minh được tại trang này.</p>
+<p class="muted">Lưu ý B1/B2 (tạm thời): hiện chứng chỉ B1/B2 tính các bài Kingdom English đã có (B1 12 bài, B2 6 bài) cùng bài kiểm tra cuối cấp chung (track-neutral). Lộ trình B1/B2 general và bài kiểm tra cuối cấp riêng cho Kingdom English sẽ đến ở các giai đoạn sau.</p>
 <style>
 .cert-wrap{font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
 .cert-wrap .toolbar{max-width:900px;margin:0 auto 8px;font-family:system-ui,sans-serif;display:flex;gap:12px;flex-wrap:wrap;align-items:center}
@@ -1428,7 +1440,7 @@ __CERT_OPTIONS__
 add("/chung-chi/index.html", "Chứng chỉ hoàn thành khóa học", "Chứng chỉ hoàn thành khóa học",
     certificate_page_body(),
     active="/", eyebrow="Chứng chỉ",
-    desc="Nhận chứng chỉ hoàn thành khóa học C1/C2 và xác minh mã chứng chỉ.")
+    desc="Nhận chứng chỉ hoàn thành khóa học A1–C2 và xác minh mã chứng chỉ.")
 
 
 def c_hub_lessons_html(level, lessons, final_quiz_path, final_quiz_title):
@@ -1443,6 +1455,7 @@ def c_hub_lessons_html(level, lessons, final_quiz_path, final_quiz_title):
 <p>Tổng cộng: {len(lessons)} bài · {total_vocab} collocation. Học theo thứ tự từ Bài 1 tới Bài {len(lessons)}.</p>
 <ol>{items}</ol>
 <p><strong>Bài kiểm tra cuối cấp:</strong> <a href="{final_quiz_path}">{final_quiz_title}</a> — 15 câu, đạt 12/15 (80%) trở lên mới đủ điều kiện nhận chứng chỉ {level.upper()}.</p>
+<p><a href="/chung-chi/?level={level}">Nhận chứng chỉ {level.upper()} →</a></p>
 <p>{LEVEL_CHECK_LINE}</p>
 </section>
 """
@@ -1464,6 +1477,8 @@ def b2_hub_lessons_html():
 <p>Tổng cộng: 6 bài · {total_vocab} từ vựng · {_mmss(total_secs)} bài nghe. Học theo thứ tự từ Bài 1 tới Bài 6 — tiếp nối mạch B1 (từ Bài Giảng Trên Núi tới Khải Huyền và Hy Vọng) ở mức sâu hơn: sống như khách lạ, đau khổ và hy vọng, khôn ngoan khi quyết định, đổi mới tâm trí, lãnh đạo phục vụ, và truyền giáo trong thế giới đa nguyên. Giọng đọc: Casper (người dẫn) và Aria (đối thoại).</p>
 <ol>{items}</ol>
 <p><strong>Lộ trình gợi ý:</strong> 1 bài/tuần trong 6 tuần (mỗi buổi 45–60 phút). Mỗi bài: học từ vựng → nghe 2 lần (lần 1 không nhìn transcript, lần 2 đối chiếu) → làm bài tập trong PDF → học thuộc câu ghi nhớ.</p>
+<p><strong>Bài kiểm tra cuối cấp:</strong> <a href="/hoc/b2/kiem-tra-cuoi-cap.html">Bài kiểm tra cuối cấp B2</a> — 15 câu, đạt 12/15 (80%) trở lên. Đây là bài kiểm tra chung (track-neutral), không riêng cho Kingdom English; bài kiểm tra cuối cấp riêng cho Kingdom English sẽ đến ở giai đoạn sau.</p>
+<p><a href="/chung-chi/?level=b2">Nhận chứng chỉ B2 →</a> (tạm thời tính 6 bài Kingdom English ở trên + bài kiểm tra cuối cấp chung).</p>
 <p>{LEVEL_CHECK_LINE}</p>
 </section>
 """
@@ -1486,6 +1501,8 @@ def b1_hub_lessons_html():
 <p>Tổng cộng: 12 bài · {total_vocab} từ vựng · {_mmss(total_secs)} bài nghe. Học theo thứ tự từ Bài 1 tới Bài 12 — Bài 12 là bài tổng kết toàn khóa. Giọng đọc: Casper (người dẫn) và Aria (đối thoại).</p>
 <ol>{items}</ol>
 <p><strong>Lộ trình gợi ý:</strong> 1 bài/tuần trong 12 tuần (mỗi buổi 45–60 phút). Mỗi bài: học từ vựng → nghe 2 lần (lần 1 không nhìn transcript, lần 2 đối chiếu) → làm bài tập trong PDF → học thuộc câu ghi nhớ.</p>
+<p><strong>Bài kiểm tra cuối cấp:</strong> <a href="/hoc/b1/kiem-tra-cuoi-cap.html">Bài kiểm tra cuối cấp B1</a> — 15 câu, đạt 12/15 (80%) trở lên. Đây là bài kiểm tra chung (track-neutral), không riêng cho Kingdom English; bài kiểm tra cuối cấp riêng cho Kingdom English sẽ đến ở giai đoạn sau.</p>
+<p><a href="/chung-chi/?level=b1">Nhận chứng chỉ B1 →</a> (tạm thời tính 12 bài Kingdom English ở trên + bài kiểm tra cuối cấp chung).</p>
 <p>{LEVEL_CHECK_LINE}</p>
 </section>
 """
@@ -1500,13 +1517,13 @@ def level_cards():
     for slug, name, desc in LEVELS:
         if slug in ("a1", "a2"):
             badge = ""
-            note = " Đã có 5 bài học và tài liệu PDF miễn phí."
+            note = " Đã có 10 bài học, tài liệu PDF miễn phí và bài kiểm tra cuối cấp."
         elif slug == "b1":
             badge = ""
-            note = " Đã có 12 bài học Kingdom English kèm PDF + audio miễn phí."
+            note = " Đã có 12 bài học Kingdom English kèm PDF + audio miễn phí và bài kiểm tra cuối cấp chung."
         elif slug == "b2":
             badge = ""
-            note = " Đã có 6 bài học Kingdom English kèm PDF + audio miễn phí."
+            note = " Đã có 6 bài học Kingdom English kèm PDF + audio miễn phí và bài kiểm tra cuối cấp chung."
         elif slug == "c1":
             badge = ""
             note = (" Đã có 8 bài học kèm bài kiểm tra cuối cấp."
@@ -1529,8 +1546,8 @@ def level_cards():
 def level_hub_body(slug, name, desc):
     lessons = LESSONS_BY_LEVEL[slug]
     items = "".join(
-        f'<li><a href="{l["_path"]}">{l["title"]}</a> — {l["subtitle"]}</li>'
-        for l in lessons)
+        f'<li><a href="{l["_path"]}">Bài {i}: {l["title"]}</a> — {l["subtitle"]}</li>'
+        for i, l in enumerate(lessons, 1))
     pdfs = "".join(
         f'<li><a href="{l["_pdf"]}">{l["title"]} (PDF, miễn phí)</a></li>'
         for l in lessons)
@@ -1572,7 +1589,12 @@ def level_hub_body(slug, name, desc):
 <div class="section-head"><h2>Tài liệu PDF miễn phí</h2></div>
 <ul>{pdfs}</ul>
 </section>
-{extra}<p>{LEVEL_CHECK_LINE}</p>
+{extra}<section class="section">
+<div class="section-head"><h2>Bài kiểm tra cuối cấp &amp; chứng chỉ</h2></div>
+<p><strong>Bài kiểm tra cuối cấp:</strong> <a href="/hoc/{slug}/kiem-tra-cuoi-cap.html">Bài kiểm tra cuối cấp {slug.upper()}</a> — 15 câu, đạt 12/15 (80%) trở lên, sau khi học đủ {len(lessons)} bài {slug.upper()} ở trên.</p>
+<p><a href="/chung-chi/?level={slug}">Nhận chứng chỉ {slug.upper()} →</a></p>
+</section>
+<p>{LEVEL_CHECK_LINE}</p>
 <p><a href="{nxt[1]}">{nxt[0]} →</a> · <a href="/trinh-do/">← Tất cả trình độ</a> · <a href="/tro-choi/english-level-check.html">Làm bài English Level Check →</a> · <a href="/tro-chuyen-ai.html?q={quote(f"Cho tôi lộ trình học tiếng Anh trình độ {slug.upper()}.", safe="")}">Hỏi AI về lộ trình học →</a></p>
 """
 

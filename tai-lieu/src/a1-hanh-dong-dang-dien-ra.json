@@ -1,0 +1,322 @@
+{
+ "slug": "hanh-dong-dang-dien-ra",
+ "title": "Hành động đang diễn ra — Present Continuous",
+ "title_en": "Present Continuous",
+ "subtitle": "Bài 8 — Trình độ A1: nói về việc đang xảy ra ngay lúc này.",
+ "level": "A1",
+ "objectives": [
+  "Dùng am/is/are + động từ thêm ing cho việc đang diễn ra.",
+  "Hỏi và trả lời: What are you doing?",
+  "Phân biệt việc đang diễn ra với thói quen hằng ngày."
+ ],
+ "vocabulary": [
+  {
+   "word": "read",
+   "pos": "v.",
+   "ipa": "riːd",
+   "vi": "đọc",
+   "ex": "She is reading a book now."
+  },
+  {
+   "word": "write",
+   "pos": "v.",
+   "ipa": "raɪt",
+   "vi": "viết",
+   "ex": "I am writing an email."
+  },
+  {
+   "word": "listen",
+   "pos": "v.",
+   "ipa": "ˈlɪsən",
+   "vi": "nghe",
+   "ex": "They are listening to music."
+  },
+  {
+   "word": "watch",
+   "pos": "v.",
+   "ipa": "wɑːtʃ",
+   "vi": "xem",
+   "ex": "We are watching TV."
+  },
+  {
+   "word": "eat",
+   "pos": "v.",
+   "ipa": "iːt",
+   "vi": "ăn",
+   "ex": "He is eating lunch now."
+  },
+  {
+   "word": "drink",
+   "pos": "v.",
+   "ipa": "drɪŋk",
+   "vi": "uống",
+   "ex": "She is drinking tea."
+  },
+  {
+   "word": "sleep",
+   "pos": "v.",
+   "ipa": "sliːp",
+   "vi": "ngủ",
+   "ex": "The baby is sleeping."
+  },
+  {
+   "word": "work",
+   "pos": "v.",
+   "ipa": "wɜːrk",
+   "vi": "làm việc",
+   "ex": "My father is working today."
+  },
+  {
+   "word": "study",
+   "pos": "v.",
+   "ipa": "ˈstʌdi",
+   "vi": "học",
+   "ex": "I am studying English now."
+  },
+  {
+   "word": "play football",
+   "pos": "phr.",
+   "ipa": "pleɪ ˈfʊtbɔːl",
+   "vi": "chơi bóng đá",
+   "ex": "The boys are playing football."
+  },
+  {
+   "word": "rain",
+   "pos": "v.",
+   "ipa": "reɪn",
+   "vi": "mưa",
+   "ex": "It is raining now."
+  },
+  {
+   "word": "wait",
+   "pos": "v.",
+   "ipa": "weɪt",
+   "vi": "chờ đợi",
+   "ex": "We are waiting for the bus."
+  }
+ ],
+ "grammar": [
+  {
+   "title": "1. am/is/are + động từ-ing",
+   "explain": "Thì hiện tại tiếp diễn nói về việc đang xảy ra lúc nói: I am reading. She is reading. They are reading. Thêm ing vào động từ: read thành reading, write thành writing (bỏ e), run thành running (gấp đôi phụ âm cuối), swim thành swimming.",
+   "examples": [
+    "I am studying now. — Bây giờ tôi đang học.",
+    "She is cooking dinner. — Cô ấy đang nấu bữa tối.",
+    "It is raining. — Trời đang mưa.",
+    "They are playing football. — Họ đang chơi bóng đá."
+   ]
+  },
+  {
+   "title": "2. Câu hỏi và câu phủ định",
+   "explain": "Câu hỏi: What are you doing? — I am reading. Are you listening? — Yes, I am. / No, I'm not. Phủ định thêm not sau be: He is not sleeping. He is working. Các từ thường đi kèm: now, right now, today, Look!, Listen!",
+   "examples": [
+    "What is she doing? — Cô ấy đang làm gì?",
+    "Are they watching TV? — Họ đang xem ti vi phải không?",
+    "I am not sleeping. I am reading. — Tôi không ngủ. Tôi đang đọc sách."
+   ]
+  }
+ ],
+ "dialogue": {
+  "title": "Hội thoại mẫu: Bây giờ bạn đang làm gì?",
+  "lines": [
+   [
+    "Minh",
+    "Hello, Tom. What are you doing now?"
+   ],
+   [
+    "Tom",
+    "I am reading a book. And you?"
+   ],
+   [
+    "Minh",
+    "I am studying English. Is it raining there?"
+   ],
+   [
+    "Tom",
+    "Yes, it is raining now. My sister is cooking."
+   ],
+   [
+    "Minh",
+    "Are the children playing outside?"
+   ],
+   [
+    "Tom",
+    "No, they aren't. They are watching TV."
+   ],
+   [
+    "Minh",
+    "I am waiting for the bus. See you soon!"
+   ],
+   [
+    "Tom",
+    "See you! I am drinking tea and reading."
+   ]
+  ]
+ },
+ "exercises": [
+  {
+   "title": "Chia động từ ở hiện tại tiếp diễn",
+   "instruction": "Chia động từ trong ngoặc ở thì hiện tại tiếp diễn.",
+   "questions": [
+    "I ___ (study) English now.",
+    "She ___ (cook) dinner.",
+    "They ___ (play) football.",
+    "It ___ (rain) today.",
+    "He ___ (write) an email."
+   ],
+   "answers": [
+    "am studying",
+    "is cooking",
+    "are playing",
+    "is raining",
+    "is writing"
+   ]
+  },
+  {
+   "title": "Điền dạng -ing đúng",
+   "instruction": "Viết dạng -ing của các động từ sau.",
+   "questions": [
+    "read",
+    "write",
+    "run",
+    "swim",
+    "listen"
+   ],
+   "answers": [
+    "reading",
+    "writing",
+    "running",
+    "swimming",
+    "listening"
+   ]
+  },
+  {
+   "title": "Dịch sang tiếng Anh",
+   "instruction": "Dịch các câu sau sang tiếng Anh.",
+   "questions": [
+    "Bây giờ tôi đang học tiếng Anh.",
+    "Cô ấy đang đọc sách.",
+    "Trời đang mưa.",
+    "Họ đang xem ti vi."
+   ],
+   "answers": [
+    "I am studying English now.",
+    "She is reading a book.",
+    "It is raining.",
+    "They are watching TV."
+   ]
+  }
+ ],
+ "common_mistakes": [
+  "Sai: I reading now. Đúng: I am reading now. (Không bỏ động từ be.)",
+  "Sai: She is writeing. Đúng: She is writing. (Động từ tận cùng bằng e thì bỏ e rồi thêm ing.)",
+  "Sai: They is playing. Đúng: They are playing. (They đi với are.)",
+  "Sai: He is runing. Đúng: He is running. (run gấp đôi n trước ing.)"
+ ],
+ "quiz": [
+  {
+   "q": "I ___ English now.",
+   "options": [
+    "studying",
+    "am studying",
+    "is studying",
+    "studies"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "She ___ dinner now.",
+   "options": [
+    "cooking",
+    "are cooking",
+    "is cooking",
+    "cooks now"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "What ___ you doing?",
+   "options": [
+    "are",
+    "is",
+    "am",
+    "do"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "It ___ now.",
+   "options": [
+    "raining",
+    "are raining",
+    "rain",
+    "is raining"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "They ___ football.",
+   "options": [
+    "is playing",
+    "are playing",
+    "playing",
+    "plays"
+   ],
+   "answer": 1
+  },
+  {
+   "q": "He is ___ an email.",
+   "options": [
+    "writing",
+    "writeing",
+    "writes",
+    "writting"
+   ],
+   "answer": 0
+  },
+  {
+   "q": "Look! The baby ___.",
+   "options": [
+    "sleeping",
+    "are sleeping",
+    "is sleeping",
+    "sleeps now"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "Are you listening? — Yes, I ___.",
+   "options": [
+    "are",
+    "do",
+    "is",
+    "am"
+   ],
+   "answer": 3
+  },
+  {
+   "q": "We ___ for the bus now.",
+   "options": [
+    "is waiting",
+    "waiting",
+    "are waiting",
+    "waits"
+   ],
+   "answer": 2
+  },
+  {
+   "q": "She is ___ fast.",
+   "options": [
+    "runing",
+    "running",
+    "runs",
+    "run"
+   ],
+   "answer": 1
+  }
+ ],
+ "audio": "/tai-lieu/a1/audio/hanh-dong-dang-dien-ra-dialogue.mp3",
+ "audio_duration_secs": 23,
+ "vocab_audio": "/tai-lieu/a1/audio/hanh-dong-dang-dien-ra-vocab.mp3",
+ "vocab_audio_duration_secs": 30
+}
