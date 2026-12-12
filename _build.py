@@ -274,12 +274,7 @@ CONSENT_HEAD = """<script>
   gtag('consent', 'default', {'analytics_storage': 'denied'});
 </script>"""
 
-COOKIE_STYLE = """<style>
-.cookie-banner{position:fixed;left:0;right:0;bottom:0;z-index:100;background:#fff;color:#1a1a1a;border-top:3px solid #0d5c57;box-shadow:0 -4px 24px rgba(0,0,0,.18);padding:16px 0}
-.cookie-banner p{margin:0 0 12px}
-.cookie-actions{display:flex;gap:12px;flex-wrap:wrap}
-.cookie-actions .btn{flex:1 1 160px;margin-top:0}
-</style>"""
+COOKIE_STYLE = '<link rel="stylesheet" href="/assets/cookie-banner.css">'  # Phase 1: CSS dùng chung
 
 # CSS riêng cho trang chủ tối giản (lộ trình 4 bước + link nhỏ dưới hero).
 # Chỉ chèn vào <head> của trang chủ (page() khi path == "/") — style.css
@@ -314,57 +309,7 @@ COOKIE_BANNER = """<div id="cookie-banner" class="cookie-banner" role="dialog" a
   </div>
 </div>"""
 
-COOKIE_SCRIPT = """<script>
-(function(){
-  var KEY='de-consent';
-  var banner=document.getElementById('cookie-banner');
-  function loadGA(){
-    if(document.querySelector('script[src*="googletagmanager.com/gtag/js"]')){return;}
-    var s=document.createElement('script');
-    s.async=true;
-    s.src='https://www.googletagmanager.com/gtag/js?id=__GA4_ID__';
-    document.head.appendChild(s);
-    gtag('js', new Date());
-    gtag('config', '__GA4_ID__');
-  }
-  function eraseGaCookies(){
-    document.cookie.split(';').forEach(function(c){
-      var name=c.split('=')[0].trim();
-      if(name.indexOf('_ga')===0){
-        document.cookie=name+'=;expires=Thu, 01 Jan 1970 00:00:00 GMT;path=/';
-      }
-    });
-  }
-  function showBanner(){banner.hidden=false;}
-  function hideBanner(){banner.hidden=true;}
-  function accept(){
-    try{localStorage.setItem(KEY,'granted');}catch(e){}
-    gtag('consent','update',{'analytics_storage':'granted'});
-    loadGA();
-    hideBanner();
-  }
-  function decline(){
-    try{localStorage.setItem(KEY,'denied');}catch(e){}
-    gtag('consent','update',{'analytics_storage':'denied'});
-    eraseGaCookies();
-    hideBanner();
-  }
-  document.getElementById('cookie-accept').addEventListener('click',accept);
-  document.getElementById('cookie-decline').addEventListener('click',decline);
-  var settings=document.getElementById('cookie-settings');
-  if(settings){settings.addEventListener('click',function(e){e.preventDefault();showBanner();});}
-  var stored=null;
-  try{stored=localStorage.getItem(KEY);}catch(e){}
-  if(stored==='granted'){
-    gtag('consent','update',{'analytics_storage':'granted'});
-    loadGA();
-  }else if(stored==='denied'){
-    /* Da tu choi: khong tai gtag.js, khong hien lai banner. */
-  }else{
-    showBanner();
-  }
-})();
-</script>"""
+COOKIE_SCRIPT = '<script src="/assets/cookie-consent.js"></script>'  # Phase 1: JS dùng chung (GA4 id nằm trong file)
 
 
 def page(path, title, h1, body_html, active="/", desc=None, eyebrow=None, hero=None, noindex=False, updated=None, slim_footer=False):
@@ -377,7 +322,7 @@ def page(path, title, h1, body_html, active="/", desc=None, eyebrow=None, hero=N
     updated_html = (f'    <p class="muted">Cập nhật lần cuối: {updated}</p>\n'
                     if updated else "")
     breadcrumb = _breadcrumb_jsonld(path, title, active)
-    cookie_script = COOKIE_SCRIPT.replace("__GA4_ID__", GA4_ID)
+    cookie_script = COOKIE_SCRIPT
     # Chân trang gọn cho trang chủ tối giản: chỉ brand + quyền riêng tư +
     # cài đặt cookie (bỏ hàng 8 link). Các trang khác giữ nguyên.
     footer_links = ('<p><a href="/quyen-rieng-tu.html">Quyền riêng tư</a> · '
