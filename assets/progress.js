@@ -125,6 +125,34 @@
   ];
   var TOTAL = LESSON_ORDER.length; /* 106 */
   var LEVEL_TOTALS = { a1: 20, a2: 20, b1: 20, b2: 14, c1: 16, c2: 16 };
+  /* Mỗi cấp có hai lộ trình; chứng chỉ tính theo MỘT lộ trình (không cộng
+     dồn), nên tiến độ và bài tiếp theo phải tính theo từng lộ trình:
+     tổng quát 10/10/8/8/8/8 = 52, Kingdom 10/10/12/6/8/8 = 54. */
+  var LEVELS = ['a1', 'a2', 'b1', 'b2', 'c1', 'c2'];
+  var TRACK_TOTALS = {
+    a1: { general: 10, kingdom: 10 }, a2: { general: 10, kingdom: 10 },
+    b1: { general: 8, kingdom: 12 }, b2: { general: 8, kingdom: 6 },
+    c1: { general: 8, kingdom: 8 }, c2: { general: 8, kingdom: 8 }
+  };
+
+  /* Kingdom: /hoc/kingdom-<cấp>/… và B1/B2 gốc /hoc/b1|b2/… (bài tổng quát
+     B1/B2 nằm ở /hoc/b1-tong-quat/ và /hoc/b2-tong-quat/). */
+  function trackOf(lesson) {
+    return (lesson.path.indexOf('/hoc/kingdom-') === 0 ||
+            lesson.path.indexOf('/hoc/b1/') === 0 ||
+            lesson.path.indexOf('/hoc/b2/') === 0) ? 'kingdom' : 'general';
+  }
+
+  function perLevelTrack(done) {
+    var out = {};
+    LEVELS.forEach(function (lv) { out[lv] = { general: 0, kingdom: 0 }; });
+    LESSON_ORDER.forEach(function (lesson) {
+      if (done.indexOf(lesson.path) !== -1) {
+        out[lesson.level][trackOf(lesson)] += 1;
+      }
+    });
+    return out;
+  }
 
   function emptyState() {
     return { done: [], words: {}, streak: { last: null, days: 0 } };
@@ -227,11 +255,45 @@
     return nowDone;
   }
 
+  /* Bài tiếp theo theo MỘT lộ trình mỗi cấp (không bắt học cả hai):
+     - neo vào cấp của bài vừa đánh dấu xong gần nhất (cuối mảng done),
+       đi lên các cấp trên rồi mới vòng xuống cấp dưới; chưa học gì thì A1;
+     - trong một cấp: lộ trình đã bắt đầu mà chưa xong thì học tiếp lộ
+       trình đó (cả hai đều dở thì lộ trình làm nhiều bài hơn, hòa thì
+       tổng quát); chưa bắt đầu lộ trình nào thì tổng quát trước;
+     - một lộ trình của cấp đã xong thì sang cấp kế, không quay lại bắt
+       học lộ trình còn lại của cấp đó;
+     - xong một lộ trình ở mọi cấp (52 hoặc 54 bài) thì trả null. */
   function nextLesson() {
     var state = load();
-    for (var i = 0; i < LESSON_ORDER.length; i++) {
-      if (state.done.indexOf(LESSON_ORDER[i].path) === -1) {
-        return LESSON_ORDER[i];
+    var done = state.done;
+    var counts = perLevelTrack(done);
+    var start = 0;
+    for (var i = done.length - 1; i >= 0; i--) {
+      var anchor = null;
+      for (var j = 0; j < LESSON_ORDER.length; j++) {
+        if (LESSON_ORDER[j].path === done[i]) { anchor = LESSON_ORDER[j]; break; }
+      }
+      if (anchor) { start = LEVELS.indexOf(anchor.level); break; }
+    }
+    for (var k = 0; k < LEVELS.length; k++) {
+      var lv = LEVELS[(start + k) % LEVELS.length];
+      var c = counts[lv], t = TRACK_TOTALS[lv];
+      if (c.general >= t.general || c.kingdom >= t.kingdom) { continue; }
+      var track;
+      if (c.general > 0 && c.kingdom > 0) {
+        track = c.kingdom > c.general ? 'kingdom' : 'general';
+      } else if (c.kingdom > 0) {
+        track = 'kingdom';
+      } else {
+        track = 'general'; /* chưa bắt đầu, hoặc đang dở tổng quát */
+      }
+      for (var m = 0; m < LESSON_ORDER.length; m++) {
+        var lesson = LESSON_ORDER[m];
+        if (lesson.level === lv && trackOf(lesson) === track &&
+            done.indexOf(lesson.path) === -1) {
+          return lesson;
+        }
       }
     }
     return null;
@@ -249,7 +311,11 @@
     });
     return {
       totalDone: totalDone,
+      total: TOTAL,
       perLevel: perLevel,
+      perLevelTrack: perLevelTrack(state.done),
+      levelTotals: LEVEL_TOTALS,
+      trackTotals: TRACK_TOTALS,
       streakDays: state.streak.days || 0,
       streakLast: state.streak.last || null,
       nextLesson: nextLesson()
@@ -300,13 +366,13 @@
     if (stats.totalDone === 0 && stats.streakDays === 0) {
       html += '<p>Chưa có tiến độ — đánh dấu bài đã học để theo dõi.</p>';
     }
-    html += '<p>Đã học xong ' + stats.totalDone + '/' + TOTAL + ' bài'
-      + ' · A1 ' + stats.perLevel.a1 + '/' + LEVEL_TOTALS.a1
-      + ' · A2 ' + stats.perLevel.a2 + '/' + LEVEL_TOTALS.a2
-      + ' · B1 ' + stats.perLevel.b1 + '/' + LEVEL_TOTALS.b1
-      + ' · B2 ' + stats.perLevel.b2 + '/' + LEVEL_TOTALS.b2
-      + ' · C1 ' + stats.perLevel.c1 + '/' + LEVEL_TOTALS.c1
-      + ' · C2 ' + stats.perLevel.c2 + '/' + LEVEL_TOTALS.c2 + '</p>';
+    html += '<p>Đã học xong ' + stats.totalDone + '/' + TOTAL
+      + ' bài (cả hai lộ trình; chứng chỉ chỉ cần một lộ trình mỗi cấp)</p>';
+    html += '<p>' + LEVELS.map(function (lv) {
+      var c = stats.perLevelTrack[lv], t = TRACK_TOTALS[lv];
+      return lv.toUpperCase() + ': tổng quát ' + c.general + '/' + t.general
+        + ', Kingdom ' + c.kingdom + '/' + t.kingdom;
+    }).join(' · ') + '</p>';
     var pct = Math.round(stats.totalDone / TOTAL * 100);
     html += '<div class="de-progress-bar" role="progressbar" aria-valuenow="'
       + stats.totalDone + '" aria-valuemin="0" aria-valuemax="' + TOTAL
@@ -334,8 +400,13 @@
       html += '<p><a class="btn-highlight" href="' + esc(stats.nextLesson.path) + '">Học tiếp: '
         + esc(stats.nextLesson.level.toUpperCase()) + ' — '
         + esc(stats.nextLesson.title) + ' →</a></p>';
-    } else {
+    } else if (stats.totalDone >= TOTAL) {
       html += '<p>Bạn đã học xong tất cả ' + TOTAL + ' bài!</p>';
+    } else {
+      html += '<p>Bạn đã học xong một lộ trình đầy đủ A1–C2 ('
+        + stats.totalDone + '/' + TOTAL + ' bài cả hai lộ trình) — '
+        + 'làm bài kiểm tra cuối cấp của lộ trình đó để nhận chứng chỉ, '
+        + 'hoặc học thêm lộ trình còn lại ở <a href="/trinh-do/">trang trình độ</a>.</p>';
     }
     html += '<p><a href="/lo-trinh.html">Xem lộ trình học →</a></p>';
     for (var i = 0; i < boxes.length; i++) {

@@ -2904,7 +2904,7 @@ add("/cong-cu/tu-vung.html", "Tra từ bằng AI", "Tra từ bằng AI",
     """
 <p class="lead">Gõ một từ hoặc cụm từ tiếng Anh — AI giải nghĩa bằng tiếng Việt, kèm ví dụ, cách phát âm và từ đồng nghĩa.</p>
 <section class="section" id="de-dict"><div class="section-head"><h2>Tra nhanh trong kho từ của trang</h2></div>
-<p>Kho từ lấy từ tất cả bài học A1–B2 — tra ngay, không cần chờ AI. Từ chưa có trong kho thì dùng công cụ AI bên dưới.</p>
+<p>Kho từ lấy từ 28 bài học A1–B2 (A1/A2 tổng quát bài 1–5 và Kingdom English B1–B2) — tra ngay, không cần chờ AI. Từ chưa có trong kho thì dùng công cụ AI bên dưới.</p>
 <input class="mode-input" id="dictQ" type="search" placeholder="Gõ từ tiếng Anh hoặc nghĩa tiếng Việt…" aria-label="Tra từ" style="width:100%;box-sizing:border-box;padding:14px;font-size:1.05rem;border:2px solid #c7ddd8;border-radius:10px;margin:10px 0">
 <div id="dictRes"></div></section>
 <script>
@@ -3382,7 +3382,7 @@ TRO_CHOI = [
     ("bible-english-adventure", "Bible English Adventure", "book",
      "Học tiếng Anh sơ cấp qua các đoạn Kinh Thánh ngắn: từ vựng, ngữ pháp, viết."),
     ("flashcards", "Flashcards — Ôn từ vựng", "tool",
-     "Ôn từ vựng các bài học A1–B2 bằng thẻ lật: lật thẻ xem nghĩa, đánh dấu đã biết hay chưa biết, ôn lại từ chưa biết."),
+     "Ôn từ vựng của 36 bài học (A1–C1, 664 từ) bằng thẻ lật: lật thẻ xem nghĩa, đánh dấu đã biết hay chưa biết, ôn lại từ chưa biết."),
     ("toeic-mini-mock", "TOEIC Mini-Mock", "exam",
      "Đề thi thử TOEIC mini 20 câu, 20 phút: ngữ pháp, hội thoại và cụm từ — chép từ ngân hàng câu hỏi TOEIC Arcade."),
     ("class-quiz-games", "Class Quiz Games", "tool",
@@ -3502,10 +3502,8 @@ if __name__ == "__main__":
         {"name": "Trình độ A2", "url": "/trinh-do/a2.html", "status": "available", "lessons": len(LESSONS_BY_LEVEL["a2"]) + len(KINGDOM_LESSONS["ka2"]), "note": "hai lộ trình: 10 bài A2 tổng quát + 10 bài Kingdom English (chuyên đề), mỗi lộ trình có bài kiểm tra cuối cấp riêng"},
         {"name": "Trình độ B1", "url": "/trinh-do/b1.html", "status": "available", "lessons": len(B1_LESSONS) + len(B1G_LESSONS), "note": "hai lộ trình: 8 bài B1 tổng quát + 12 bài Kingdom English (chuyên đề)"},
         {"name": "Trình độ B2", "url": "/trinh-do/b2.html", "status": "available", "lessons": len(B2_LESSONS) + len(B2G_LESSONS), "note": "hai lộ trình: 8 bài B2 tổng quát + 6 bài Kingdom English (chuyên đề)"},
-        {"name": "Trình độ C1", "url": "/trinh-do/c1.html", "status": "available", "lessons": len(C1_LESSONS) + len(KINGDOM_LESSONS["kc1"]), "note": "hai lộ trình: 8 bài C1 tổng quát + 8 bài Kingdom English (chuyên đề), mỗi lộ trình có bài kiểm tra cuối cấp riêng"} if C1_LESSONS else
-        {"name": "Trình độ C1 (hướng dẫn học)", "url": "/trinh-do/c1.html", "status": "available", "note": "hướng dẫn học, chưa có bài học theo bài"},
-        {"name": "Trình độ C2", "url": "/trinh-do/c2.html", "status": "available", "lessons": len(C2_LESSONS) + len(KINGDOM_LESSONS["kc2"]), "note": "hai lộ trình: 8 bài C2 tổng quát + 8 bài Kingdom English (chuyên đề), mỗi lộ trình có bài kiểm tra cuối cấp riêng"} if C2_LESSONS else
-        {"name": "Trình độ C2 (hướng dẫn học)", "url": "/trinh-do/c2.html", "status": "available", "note": "hướng dẫn học, chưa có bài học theo bài"},
+        {"name": "Trình độ C1", "url": "/trinh-do/c1.html", "status": "available", "lessons": len(C1_LESSONS) + len(KINGDOM_LESSONS["kc1"]), "note": "hai lộ trình: 8 bài C1 tổng quát + 8 bài Kingdom English (chuyên đề), mỗi lộ trình có bài kiểm tra cuối cấp riêng"},
+        {"name": "Trình độ C2", "url": "/trinh-do/c2.html", "status": "available", "lessons": len(C2_LESSONS) + len(KINGDOM_LESSONS["kc2"]), "note": "hai lộ trình: 8 bài C2 tổng quát + 8 bài Kingdom English (chuyên đề), mỗi lộ trình có bài kiểm tra cuối cấp riêng"},
         {"name": "Lộ trình học (bắt đầu ở đây)", "url": "/lo-trinh.html", "status": "available", "note": "trang bắt đầu duy nhất: kiểm tra trình độ, bắt đầu đúng cấp, thứ tự học A1-C2 và theo dõi tiến độ"},
         {"name": "Học với David (học 1 kèm 1)", "url": "/hoc-voi-david.html", "status": "available", "note": "lớp học 1 kèm 1 với David; học phí và lịch học trao đổi sau khi đánh giá trình độ"},
         {"name": "Theo kỹ năng (Nghe, Nói, Đọc, Viết)", "url": "/ky-nang/", "status": "available"},

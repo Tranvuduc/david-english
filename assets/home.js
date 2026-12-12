@@ -9,8 +9,57 @@
 (function () {
   'use strict';
 
-  var QUIZ_PASS = 12; /* C1: 12/15 = 80% */
-  var C1_TOTAL = 8;
+  var QUIZ_PASS = 12; /* mọi cấp: 12/15 = 80% */
+  /* Chứng chỉ A1–C2, tính theo MỘT trong hai lộ trình mỗi cấp (tổng quát
+     hoặc Kingdom English) + bài kiểm tra cuối cấp của chính lộ trình đó
+     (de-quiz-v1[level] cho tổng quát, de-quiz-v1['k'+level] cho Kingdom). */
+  var LEVELS = ['a1', 'a2', 'b1', 'b2', 'c1', 'c2'];
+  var TRACK_TOTALS = {
+    a1: { general: 10, kingdom: 10 }, a2: { general: 10, kingdom: 10 },
+    b1: { general: 8, kingdom: 12 }, b2: { general: 8, kingdom: 6 },
+    c1: { general: 8, kingdom: 8 }, c2: { general: 8, kingdom: 8 }
+  };
+  var FINAL_PATH = {
+    general: { a1: '/hoc/a1/kiem-tra-cuoi-cap.html', a2: '/hoc/a2/kiem-tra-cuoi-cap.html',
+               b1: '/hoc/b1/kiem-tra-cuoi-cap.html', b2: '/hoc/b2/kiem-tra-cuoi-cap.html',
+               c1: '/hoc/c1/kiem-tra-cuoi-cap.html', c2: '/hoc/c2/kiem-tra-cuoi-cap.html' },
+    kingdom: { a1: '/hoc/kingdom-a1/kiem-tra-cuoi-cap.html', a2: '/hoc/kingdom-a2/kiem-tra-cuoi-cap.html',
+               b1: '/hoc/kingdom-b1/kiem-tra-cuoi-cap.html', b2: '/hoc/kingdom-b2/kiem-tra-cuoi-cap.html',
+               c1: '/hoc/kingdom-c1/kiem-tra-cuoi-cap.html', c2: '/hoc/kingdom-c2/kiem-tra-cuoi-cap.html' }
+  };
+
+  function quizOf(quiz, level, track) {
+    return (track === 'kingdom' ? quiz['k' + level] : quiz[level]) || {};
+  }
+  function quizPassed(q) {
+    return typeof q.score === 'number' && q.score >= QUIZ_PASS &&
+      (q.total === undefined || q.total === 15);
+  }
+  /* Cấp/lộ trình đầu tiên đủ điều kiện chứng chỉ, hoặc lộ trình đã học
+     xong bài nhưng chưa đạt bài kiểm tra cuối cấp (để gợi ý thi). */
+  function certStatus(stats, quiz) {
+    var perTrack = stats.perLevelTrack || {};
+    var totals = stats.trackTotals || TRACK_TOTALS;
+    var readyToTest = null;
+    for (var i = 0; i < LEVELS.length; i++) {
+      var lv = LEVELS[i];
+      var tracks = ['general', 'kingdom'];
+      for (var j = 0; j < tracks.length; j++) {
+        var track = tracks[j];
+        var doneCount = (perTrack[lv] && perTrack[lv][track]) || 0;
+        if (doneCount < totals[lv][track]) { continue; }
+        var q = quizOf(quiz, lv, track);
+        if (quizPassed(q)) {
+          return { eligible: { level: lv, track: track, quiz: q }, readyToTest: null };
+        }
+        if (!readyToTest) { readyToTest = { level: lv, track: track }; }
+      }
+    }
+    return { eligible: null, readyToTest: readyToTest };
+  }
+  function trackLabel(track) {
+    return track === 'kingdom' ? 'Kingdom English' : 'tổng quát';
+  }
 
   function loadJSON(key) {
     try {
@@ -97,10 +146,8 @@
     var stats = DP ? DP.getStats() : { totalDone: 0, perLevel: {}, nextLesson: null, streakDays: 0 };
     var quiz = loadJSON('de-quiz-v1');
     var placement = placementResult();
-    var c1Done = (stats.perLevel && stats.perLevel.c1) || 0;
-    var c1Quiz = quiz.c1 || {};
-    var c1Passed = typeof c1Quiz.score === 'number' && c1Quiz.score >= QUIZ_PASS;
-    var certEligible = c1Done >= C1_TOTAL && c1Passed;
+    var cert = certStatus(stats, quiz);
+    var certEligible = !!cert.eligible;
 
     /* Nút hero: có tiến độ thì "Học tiếp", hết bài thì thi/chứng chỉ. */
     var cta = document.getElementById('hero-cta');
@@ -116,9 +163,9 @@
         if (certEligible) {
           cta.textContent = 'Nhận chứng chỉ';
           cta.setAttribute('href', '/chung-chi/');
-        } else if (c1Done >= C1_TOTAL) {
-          cta.textContent = 'Thi cuối cấp C1';
-          cta.setAttribute('href', '/hoc/c1/kiem-tra-cuoi-cap.html');
+        } else if (cert.readyToTest) {
+          cta.textContent = 'Thi cuối cấp ' + cert.readyToTest.level.toUpperCase();
+          cta.setAttribute('href', FINAL_PATH[cert.readyToTest.track][cert.readyToTest.level]);
         } else {
           cta.textContent = 'Xem tất cả trình độ';
           cta.setAttribute('href', '/trinh-do/');
@@ -157,13 +204,18 @@
       setState(2, 'muted', 'Bước sau');
     }
 
-    /* Bước 3 — Thi cuối cấp (C1). */
-    if (c1Passed) {
+    /* Bước 3 — Thi cuối cấp (cấp/lộ trình nào đủ bài trước thì thi cấp đó). */
+    if (cert.eligible) {
       setState(3, 'chip-ok', '✓ Xong');
-      setNote(3, 'Đã đạt ' + c1Quiz.score + '/' + (c1Quiz.total || 15) + ' — đủ điều kiện nhận chứng chỉ.');
-    } else if (c1Done >= C1_TOTAL) {
+      setNote(3, 'Đã đạt ' + cert.eligible.quiz.score + '/'
+        + (cert.eligible.quiz.total || 15) + ' ở bài kiểm tra cuối cấp '
+        + cert.eligible.level.toUpperCase() + ' (' + trackLabel(cert.eligible.track)
+        + ') — đủ điều kiện nhận chứng chỉ.');
+    } else if (cert.readyToTest) {
       setState(3, 'chip-new', 'Bước hiện tại');
-      setNote(3, 'Bạn đã học xong 8 bài C1 — làm bài kiểm tra ngay.');
+      setNote(3, 'Bạn đã học xong đủ bài ' + cert.readyToTest.level.toUpperCase()
+        + ' (' + trackLabel(cert.readyToTest.track)
+        + ') — làm bài kiểm tra cuối cấp ngay.');
     } else {
       setState(3, 'muted', 'Bước sau');
     }
