@@ -434,42 +434,42 @@ const AI_SITE_SECTIONS = [
     "url": "/trinh-do/a1.html",
     "status": "available",
     "lessons": 20,
-    "note": "hai lộ trình: 10 bài A1 tổng quát + 10 bài Kingdom English (chuyên đề), mỗi lộ trình có bài kiểm tra cuối cấp riêng"
+    "note": "hai lộ trình: 10 bài A1 tổng quát + 10 bài Kingdom English (học qua Kinh Thánh), mỗi lộ trình có bài kiểm tra cuối cấp riêng"
   },
   {
     "name": "Trình độ A2",
     "url": "/trinh-do/a2.html",
     "status": "available",
     "lessons": 20,
-    "note": "hai lộ trình: 10 bài A2 tổng quát + 10 bài Kingdom English (chuyên đề), mỗi lộ trình có bài kiểm tra cuối cấp riêng"
+    "note": "hai lộ trình: 10 bài A2 tổng quát + 10 bài Kingdom English (học qua Kinh Thánh), mỗi lộ trình có bài kiểm tra cuối cấp riêng"
   },
   {
     "name": "Trình độ B1",
     "url": "/trinh-do/b1.html",
     "status": "available",
     "lessons": 20,
-    "note": "hai lộ trình: 8 bài B1 tổng quát + 12 bài Kingdom English (chuyên đề)"
+    "note": "hai lộ trình: 8 bài B1 tổng quát + 12 bài Kingdom English (học qua Kinh Thánh)"
   },
   {
     "name": "Trình độ B2",
     "url": "/trinh-do/b2.html",
     "status": "available",
     "lessons": 14,
-    "note": "hai lộ trình: 8 bài B2 tổng quát + 6 bài Kingdom English (chuyên đề)"
+    "note": "hai lộ trình: 8 bài B2 tổng quát + 6 bài Kingdom English (học qua Kinh Thánh)"
   },
   {
     "name": "Trình độ C1",
     "url": "/trinh-do/c1.html",
     "status": "available",
     "lessons": 16,
-    "note": "hai lộ trình: 8 bài C1 tổng quát + 8 bài Kingdom English (chuyên đề), mỗi lộ trình có bài kiểm tra cuối cấp riêng"
+    "note": "hai lộ trình: 8 bài C1 tổng quát + 8 bài Kingdom English (học qua Kinh Thánh), mỗi lộ trình có bài kiểm tra cuối cấp riêng"
   },
   {
     "name": "Trình độ C2",
     "url": "/trinh-do/c2.html",
     "status": "available",
     "lessons": 16,
-    "note": "hai lộ trình: 8 bài C2 tổng quát + 8 bài Kingdom English (chuyên đề), mỗi lộ trình có bài kiểm tra cuối cấp riêng"
+    "note": "hai lộ trình: 8 bài C2 tổng quát + 8 bài Kingdom English (học qua Kinh Thánh), mỗi lộ trình có bài kiểm tra cuối cấp riêng"
   },
   {
     "name": "Lộ trình học (bắt đầu ở đây)",

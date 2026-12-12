@@ -1,5 +1,0 @@
-/* CSS cookie banner dùng chung (Phase 1 mục 8). */
-.cookie-banner{position:fixed;left:0;right:0;bottom:0;z-index:100;background:#fff;color:#1d2733;border-top:3px solid #0d5c57;box-shadow:0 -4px 24px rgba(0,0,0,.18);padding:16px 0}
-.cookie-banner p{margin:0 0 12px}
-.cookie-actions{display:flex;gap:12px;flex-wrap:wrap}
-.cookie-actions .btn{flex:1 1 160px;margin-top:0}

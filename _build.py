@@ -124,7 +124,7 @@ def guide_sections(body_html):
 # được qua thẻ trang chủ, trang hub và liên kết chân trang.
 NAV = [
     ("Học", "/"),
-    ("Ôn tập", "/tro-choi/flashcards.html"),
+    ("Luyện thi", "/luyen-thi/"),
     ("Công cụ AI", "/cong-cu/viet.html"),
     ("Gia sư", "/hoc-voi-david.html"),
 ]
@@ -213,7 +213,7 @@ def _pretty_url(path):
     return path
 
 
-GA4_ID = "G-6WKB00FR9G"  # GA4 thật — property "David English", tạo 23/11 dưới reformedvn@gmail.com.
+# GA4 đã gỡ 2026-12-12 theo quyết định của David (skip GA4): không banner, không gtag.
 
 # Nhãn breadcrumb cho trang trung gian không có trong NAV (vd /trinh-do/a1.html).
 CRUMB_LABELS = {
@@ -271,13 +271,9 @@ def _breadcrumb_jsonld(path, title, active):
 
 # Consent Mode v2 (basic): mặc định analytics_storage: denied; gtag.js CHỈ
 # tải/chạy sau khi khách bấm "Đồng ý". Xem PLAN.md §6.
-CONSENT_HEAD = """<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('consent', 'default', {'analytics_storage': 'denied'});
-</script>"""
+CONSENT_HEAD = ""  # GA đã gỡ — không còn consent/gtag
 
-COOKIE_STYLE = '<link rel="stylesheet" href="/assets/cookie-banner.css">'  # Phase 1: CSS dùng chung
+COOKIE_STYLE = ""  # GA đã gỡ
 
 # CSS riêng cho trang chủ tối giản (lộ trình 4 bước + link nhỏ dưới hero).
 # Chỉ chèn vào <head> của trang chủ (page() khi path == "/") — style.css
@@ -299,20 +295,14 @@ HOME_STYLE = """
 .hero-link{margin:14px 0 0}
 .hero-link a{color:#dbe6f2}
 .hero-link a:hover{color:#fff}
+.hero-strip{margin:16px 0 0;padding:10px 14px;background:rgba(255,255,255,.12);border-radius:9px;color:#fff;font-weight:600}
+.hero-strip a{color:#ffd166}
 @media (max-width:480px){.de-step{padding:14px}.de-step-num{flex-basis:32px;width:32px;height:32px;font-size:16px}}
 </style>"""
 
-COOKIE_BANNER = """<div id="cookie-banner" class="cookie-banner" role="dialog" aria-label="Thông báo về cookie" hidden>
-  <div class="wrap">
-    <p>Trang này dùng Google Analytics để biết nội dung nào hữu ích cho bạn — chỉ khi bạn đồng ý. Không có cookie quảng cáo, không bán dữ liệu. Bạn có thể đổi ý bất cứ lúc nào qua “Cài đặt cookie” ở chân trang. Xem <a href="/quyen-rieng-tu.html">Chính sách quyền riêng tư</a>.</p>
-    <div class="cookie-actions">
-      <button type="button" id="cookie-accept" class="btn">Đồng ý</button>
-      <button type="button" id="cookie-decline" class="btn">Từ chối</button>
-    </div>
-  </div>
-</div>"""
+COOKIE_BANNER = ""  # GA đã gỡ — không banner cookie
 
-COOKIE_SCRIPT = '<script src="/assets/cookie-consent.js"></script>'  # Phase 1: JS dùng chung (GA4 id nằm trong file)
+COOKIE_SCRIPT = ""  # GA đã gỡ
 
 
 def page(path, title, h1, body_html, active="/", desc=None, eyebrow=None, hero=None, noindex=False, updated=None, slim_footer=False, extra_scripts=()):
@@ -328,10 +318,9 @@ def page(path, title, h1, body_html, active="/", desc=None, eyebrow=None, hero=N
     cookie_script = COOKIE_SCRIPT
     # Chân trang gọn cho trang chủ tối giản: chỉ brand + quyền riêng tư +
     # cài đặt cookie (bỏ hàng 8 link). Các trang khác giữ nguyên.
-    footer_links = ('<p><a href="/quyen-rieng-tu.html">Quyền riêng tư</a> · '
-                    '<a href="#" id="cookie-settings">Cài đặt cookie</a></p>'
+    footer_links = ('<p><a href="/quyen-rieng-tu.html">Quyền riêng tư</a></p>'
                     if slim_footer else
-                    '<p><a href="/">Trang chủ</a> · <a href="/tro-chuyen-ai.html">Trò chuyện AI</a> · <a href="/bai-xep-lop.html">Bài xếp lớp</a> · <a href="/lo-trinh.html">Lộ trình học</a> · <a href="/sach/">Sách &amp; tài nguyên</a> · <a href="/so-tay-loi-sai.html">Sổ tay lỗi sai</a> · <a href="/cong-cu/tu-vung.html">Tra từ</a> · <a href="/cong-cu/viet.html">Chữa bài viết</a> · <a href="/quyen-rieng-tu.html">Quyền riêng tư</a> · <a href="#" id="cookie-settings">Cài đặt cookie</a></p>\n'
+                    '<p><a href="/">Trang chủ</a> · <a href="/tro-chuyen-ai.html">Trò chuyện AI</a> · <a href="/bai-xep-lop.html">Bài xếp lớp</a> · <a href="/lo-trinh.html">Lộ trình học</a> · <a href="/sach/">Sách &amp; tài nguyên</a> · <a href="/so-tay-loi-sai.html">Sổ tay lỗi sai</a> · <a href="/cong-cu/tu-vung.html">Tra từ</a> · <a href="/cong-cu/viet.html">Chữa bài viết</a> · <a href="/quyen-rieng-tu.html">Quyền riêng tư</a></p>\n'
                     '    <p class="muted">Bài học, trò chơi và sách học miễn phí — nội dung mới thêm dần.</p>')
     if hero is not None:
         # Hero full-bleed, con trực tiếp của <main class="wrap">.
@@ -344,6 +333,7 @@ def page(path, title, h1, body_html, active="/", desc=None, eyebrow=None, hero=N
                         f'{hero["cta_secondary"][0]}</a>')
         link_row = (f'<p class="hero-link"><a href="{hero["cta_link"][1]}">'
                     f'{hero["cta_link"][0]} →</a></p>') if hero.get("cta_link") else ""
+        strip_row = (f'<p class="hero-strip">{hero["strip"]}</p>') if hero.get("strip") else ""
         head_html = (
             '<section class="hero"><div class="wrap">'
             f'<p class="hero-eyebrow">{hero["eyebrow"]}</p>'
@@ -352,7 +342,7 @@ def page(path, title, h1, body_html, active="/", desc=None, eyebrow=None, hero=N
             '<div class="hero-cta">'
             + cta_row +
             "</div>"
-            + link_row +
+            + link_row + strip_row +
             "</div></section>"
         )
     else:
@@ -423,7 +413,7 @@ def page(path, title, h1, body_html, active="/", desc=None, eyebrow=None, hero=N
 <footer class="site-footer">
   <div class="wrap">
     <p><strong>David English</strong> — Học tiếng Anh miễn phí cho người Việt.</p>
-    <p>Mọi câu trả lời của AI đều ghi rõ “AI, chưa duyệt” — chưa được giáo viên duyệt.</p>
+    <p>Nội dung ghi “AI, chưa duyệt” nghĩa là bài do AI soạn, giáo viên chưa duyệt từng dòng — học miễn phí, và hãy đối chiếu khi cần chắc chắn.</p>
     {footer_links}
 {updated_html}  </div>
 </footer>
@@ -492,6 +482,16 @@ def add(path, title, h1, body, active="/", desc=None, eyebrow=None, hero=None, n
 add("/", "Học tiếng Anh miễn phí", "Học tiếng Anh miễn phí, từ đầu tới giỏi",
     f"""
 <div class="de-progress-box" data-de-progress-box></div>
+<section class="section" id="ban-muon-gi">
+<div class="section-head"><h2>Bạn muốn gì?</h2><p class="section-sub">Chọn mục tiêu của bạn — mỗi lối đi đều bắt đầu được ngay hôm nay.</p></div>
+<div class="cards">
+<article class="card card-work"><h3>Giao tiếp &amp; công việc</h3><p>Nói tự tin trong đời sống và công việc, học 1 kèm 1 qua Zoom — từ 200.000đ/giờ, học thử miễn phí 2 buổi.</p><p><a href="/hoc-voi-david.html">Học với David →</a></p></article>
+<article class="card card-exam"><h3>IELTS · TOEIC · PTE</h3><p>24 bộ đề luyện thi miễn phí (400 câu, giải thích tiếng Việt) và lớp luyện thi 1 kèm 1 — 300.000đ/giờ.</p><p><a href="/luyen-thi/">Luyện thi ngay →</a></p></article>
+<article class="card card-skill"><h3>Tự học miễn phí + AI</h3><p>106 bài học A1–C2 giải thích bằng tiếng Việt, viết bài được AI chấm ngay, không cần đăng ký.</p><p><a href="/trinh-do/">Bắt đầu tự học →</a></p></article>
+</div>
+<p class="muted">Hai lộ trình tự học: <strong>General</strong> — tiếng Anh tổng quát cho đời sống, công việc và luyện thi. <strong>Kingdom English</strong> — học tiếng Anh qua Kinh Thánh, cho người muốn học cùng đức tin.</p>
+</section>
+{TRIAL_CTA}
 <section class="section" id="lo-trinh">
 <div class="section-head"><h2>Lộ trình của bạn</h2><p class="section-sub">Học từng bước một — xong bước này rồi tới bước sau, không cần nghĩ xem học gì tiếp.</p></div>
 <ol class="de-path">
@@ -499,7 +499,7 @@ add("/", "Học tiếng Anh miễn phí", "Học tiếng Anh miễn phí, từ �
     <span class="de-step-num" aria-hidden="true">1</span>
     <div class="de-step-body">
       <h3><a href="/tro-choi/english-level-check.html">Kiểm tra trình độ</a></h3>
-      <p>Bài kiểm tra tự thích ứng khoảng 15 phút — biết mình đang ở đâu rồi mới học.</p>
+      <p>Bài kiểm tra tự thích ứng ~15 phút, hoặc học thử bài đầu tiên trong 5 phút.</p>
       <p class="de-step-note" data-step-note="1">Chưa biết mình ở trình độ nào? Làm bài kiểm tra trước.</p>
     </div>
     <span class="de-step-state chip-new" data-step-state="1">Bước hiện tại</span>
@@ -508,7 +508,7 @@ add("/", "Học tiếng Anh miễn phí", "Học tiếng Anh miễn phí, từ �
     <span class="de-step-num" aria-hidden="true">2</span>
     <div class="de-step-body">
       <h3><a href="/trinh-do/">Học từng bài</a></h3>
-      <p>Đi theo cấp A1 → C2, mỗi lần một bài — đọc, từ vựng, ngữ pháp, phát âm rồi luyện nói, viết.</p>
+      <p>106 bài A1 → C2, mỗi lần một bài: đọc, từ vựng, ngữ pháp, phát âm, nói, viết.</p>
       <p class="de-step-note" data-step-note="2">Học từng bài theo thứ tự A1 → C2, mỗi lần một bài.</p>
     </div>
     <span class="de-step-state muted" data-step-state="2">Bước sau</span>
@@ -517,7 +517,7 @@ add("/", "Học tiếng Anh miễn phí", "Học tiếng Anh miễn phí, từ �
     <span class="de-step-num" aria-hidden="true">3</span>
     <div class="de-step-body">
       <h3><a href="/hoc/c1/kiem-tra-cuoi-cap.html">Thi cuối cấp</a></h3>
-      <p>Bài kiểm tra cuối cấp từng cấp (A1–C2) — đạt 12/15 trở lên để đủ điều kiện nhận chứng chỉ.</p>
+      <p>Thi cuối cấp từng cấp A1–C2, đạt 12/15 trở lên.</p>
       <p class="de-step-note" data-step-note="3">Mở khi bạn học xong đủ bài của cấp đó.</p>
     </div>
     <span class="de-step-state muted" data-step-state="3">Bước sau</span>
@@ -526,22 +526,23 @@ add("/", "Học tiếng Anh miễn phí", "Học tiếng Anh miễn phí, từ �
     <span class="de-step-num" aria-hidden="true">4</span>
     <div class="de-step-body">
       <h3><a href="/chung-chi/">Nhận chứng chỉ</a></h3>
-      <p>Chứng chỉ hoàn thành khóa học — có mã xác minh, in hoặc lưu PDF được.</p>
+      <p>Chứng chỉ hoàn thành khóa học có mã xác minh (không phải chứng chỉ Cambridge/ETS/Pearson).</p>
       <p class="de-step-note" data-step-note="4">Cần xong đủ bài của một cấp (A1–C2) + thi cuối cấp ≥12/15.</p>
     </div>
     <span class="de-step-state badge badge-soon" data-step-state="4">Bước sau</span>
   </li>
 </ol>
 </section>
-{TRIAL_CTA}
 {TRUST_COMPACT}<script src="/assets/home.js" defer></script>
-""", desc="David English đang xây dựng thư viện học tiếng Anh miễn phí cho người Việt, giải thích bằng tiếng Việt — đã có bài học A1–C2, trò chơi và sách học; các mục còn lại đang được xây dựng dần.",
+""", desc="Học tiếng Anh miễn phí cho người Việt: 106 bài A1–C2, luyện IELTS/TOEIC/PTE, AI chấm bài viết, học 1 kèm 1 qua Zoom từ 200.000đ/giờ, học thử miễn phí 2 buổi.",
     hero={
         "eyebrow": TAGLINE,
         "title_html": "Học tiếng Anh <strong>miễn phí</strong>, từ đầu tới giỏi",
-        "lead": "Thư viện học tiếng Anh miễn phí cho người Việt — không cần đăng ký, giải thích bằng tiếng Việt. Đã có bài học A1–C2 kèm PDF + audio, trò chơi, công cụ AI và sách học.",
-        "cta_primary": ("Kiểm tra trình độ", "/tro-choi/english-level-check.html"),
+        "lead": "Cho người đi làm, người luyện IELTS/TOEIC và người tự học: 106 bài A1–C2 giải thích bằng tiếng Việt, AI chấm bài viết, luyện thi miễn phí — không cần đăng ký.",
+        "cta_primary": ("Học thử bài đầu tiên (5 phút)", "/hoc/a1/chao-hoi-gioi-thieu.html"),
+        "cta_secondary": ("Kiểm tra trình độ", "/tro-choi/english-level-check.html"),
         "cta_link": ("Xem tất cả trình độ", "/trinh-do/"),
+        "strip": "Học thử miễn phí 2 buổi × 60 phút qua Zoom · từ 200.000đ/giờ · <a href=\"https://zalo.me/0902821991\" target=\"_blank\" rel=\"noopener\">Zalo 0902821991</a>",
     }, slim_footer=True)
 
 # ---------------- Bài xếp lớp (stub tương tác) ----------------
@@ -1560,20 +1561,20 @@ def level_cards():
     for slug, name, desc in LEVELS:
         if slug in ("a1", "a2"):
             badge = ""
-            note = f" Hai lộ trình: 10 bài {slug.upper()} tổng quát và 10 bài Kingdom English (chuyên đề), đều kèm PDF + audio miễn phí và bài kiểm tra cuối cấp riêng."
+            note = f" Hai lộ trình: 10 bài {slug.upper()} tổng quát và 10 bài Kingdom English (học qua Kinh Thánh), đều kèm PDF + audio miễn phí và bài kiểm tra cuối cấp riêng."
         elif slug == "b1":
             badge = ""
-            note = " Hai lộ trình: 8 bài B1 tổng quát và 12 bài Kingdom English (chuyên đề), đều kèm PDF + audio miễn phí và bài kiểm tra cuối cấp."
+            note = " Hai lộ trình: 8 bài B1 tổng quát và 12 bài Kingdom English (học qua Kinh Thánh), đều kèm PDF + audio miễn phí và bài kiểm tra cuối cấp."
         elif slug == "b2":
             badge = ""
-            note = " Hai lộ trình: 8 bài B2 tổng quát và 6 bài Kingdom English (chuyên đề), đều kèm PDF + audio miễn phí và bài kiểm tra cuối cấp."
+            note = " Hai lộ trình: 8 bài B2 tổng quát và 6 bài Kingdom English (học qua Kinh Thánh), đều kèm PDF + audio miễn phí và bài kiểm tra cuối cấp."
         elif slug == "c1":
             badge = ""
-            note = (" Hai lộ trình: 8 bài C1 tổng quát và 8 bài Kingdom English (chuyên đề), đều kèm PDF + audio miễn phí và bài kiểm tra cuối cấp riêng."
+            note = (" Hai lộ trình: 8 bài C1 tổng quát và 8 bài Kingdom English (học qua Kinh Thánh), đều kèm PDF + audio miễn phí và bài kiểm tra cuối cấp riêng."
                     if C1_LESSONS else " Đã có hướng dẫn học đầy đủ.")
         elif slug == "c2":
             badge = ""
-            note = (" Hai lộ trình: 8 bài C2 tổng quát và 8 bài Kingdom English (chuyên đề), đều kèm PDF + audio miễn phí và bài kiểm tra cuối cấp riêng."
+            note = (" Hai lộ trình: 8 bài C2 tổng quát và 8 bài Kingdom English (học qua Kinh Thánh), đều kèm PDF + audio miễn phí và bài kiểm tra cuối cấp riêng."
                     if C2_LESSONS else " Chưa có bài học theo bài — đã có hướng dẫn tự học.")
         else:
             badge = ""
@@ -1647,6 +1648,7 @@ add("/trinh-do/index.html", "Theo trình độ", "Học theo trình độ (A1–
     """
 <p class="lead">Chọn trình độ của bạn để đi đúng lộ trình — mỗi cấp độ sẽ có từ vựng, ngữ pháp, bài đọc, bài nghe và bài tập riêng.</p>
 <p>Chưa biết mình ở trình độ nào? Làm bài <a href="/tro-choi/english-level-check.html">English Level Check</a> — bài kiểm tra tự thích ứng, ước lượng trình độ A1–C2 (có ngữ pháp, từ vựng, đọc hiểu, nghe và một số bài viết ngắn được AI chấm; chưa có nói).</p>
+<p>Mỗi cấp có hai lộ trình, học lộ trình nào cũng được chứng chỉ của cấp đó: <strong>General</strong> — tiếng Anh tổng quát cho đời sống, công việc và luyện thi. <strong>Kingdom English</strong> — học tiếng Anh qua Kinh Thánh: từ vựng, câu chuyện và câu gốc Kinh Thánh tiếng Anh, cho người muốn học cùng đức tin.</p>
 <div class="de-progress-box" data-de-progress-box></div>
 <p><a href="/lo-trinh.html">Xem lộ trình học từ đầu →</a>.</p>
 <section class="section">
@@ -1669,7 +1671,8 @@ add("/trinh-do/index.html", "Theo trình độ", "Học theo trình độ (A1–
 # ---------------- Học với David (học 1 kèm 1) ----------------
 # Trang giới thiệu lớp học 1 kèm 1 với David — KHÔNG thay trang chủ (thư viện
 # tự học miễn phí vẫn là cửa chính). Chỉ ghi sự thật đã kiểm chứng: 10 năm dạy,
-# TOEFL iBT 97, trình độ A1–B1, học 1 kèm 1 online (Zoom).
+# TOEFL iBT 97, học 1 kèm 1 online (Zoom). IELTS 7.0 equivalence + giảm giá
+# đã gỡ 2026-12-12 (chưa kiểm chứng, David ordered fix all).
 # Đã kiểm chứng (David 24/11): TESOL + du học Mỹ đúng; học phí 200k (giao tiếp/
 # công việc) + 300k (IELTS)/giờ; Zalo 0902821991; lịch trao đổi qua Zalo.
 # Học 1 kèm 1, KHÔNG "tối đa 3 học viên". Khoảng trắng giữa </b> và <span>
@@ -1677,20 +1680,20 @@ add("/trinh-do/index.html", "Theo trình độ", "Học theo trình độ (A1–
 # chữ vẫn phải đọc được (lỗi David báo 24/11: "10 nămKinh nghiệm").
 add("/hoc-voi-david.html", "Học với David", "Học tiếng Anh 1 kèm 1 với David",
     guide_sections(f"""
-<p class="lead">Trang này là lớp học 1 kèm 1 với David — khác với thư viện tự học miễn phí của trang web. Bạn học trực tiếp với giáo viên, theo lộ trình riêng của mình, trình độ A1–B1, online qua Zoom.</p>
+<p class="lead">Trang này là lớp học 1 kèm 1 với David — khác với thư viện tự học miễn phí của trang web. Bạn học trực tiếp với giáo viên, theo lộ trình riêng của mình — giao tiếp, tiếng Anh công việc hoặc luyện thi IELTS/TOEIC — online qua Zoom.</p>
 <div class="tutor-trust">
 <div class="tutor-trust-item"><b>10 năm</b> <span>Kinh nghiệm<br>giảng dạy tiếng Anh</span></div>
-<div class="tutor-trust-item"><b>TOEFL 97</b> <span>TOEFL iBT 97/120<br>tương đương IELTS 7.0</span></div>
+<div class="tutor-trust-item"><b>TOEFL 97</b> <span>TOEFL iBT 97/120</span></div>
 <div class="tutor-trust-item"><b>1 kèm 1</b> <span>Học riêng với giáo viên<br>không học theo lớp đông</span></div>
-<div class="tutor-trust-item"><b>A1–B1</b> <span>Trình độ học viên<br>học 1 kèm 1</span></div>
+<div class="tutor-trust-item"><b>TESOL</b> <span>Chứng chỉ giảng dạy<br>du học tại Hoa Kỳ</span></div>
 </div>
 <h2>Học cùng ai</h2>
-<p>David — 10 năm kinh nghiệm giảng dạy tiếng Anh, chứng chỉ TESOL, TOEFL iBT 97/120 (tương đương IELTS 7.0), và từng du học tại Hoa Kỳ. Dạy học viên trình độ A1–B1, học 1 kèm 1, online qua Zoom. Phương pháp tập trung vào sự rõ ràng, thực hành và tiến bộ bền vững.</p>
+<p>David — 10 năm kinh nghiệm giảng dạy tiếng Anh, chứng chỉ TESOL, TOEFL iBT 97/120, và từng du học tại Hoa Kỳ. Dạy giao tiếp, tiếng Anh công việc và luyện thi IELTS/TOEIC, học 1 kèm 1, online qua Zoom. Phương pháp tập trung vào sự rõ ràng, thực hành và tiến bộ bền vững.</p>
 <p class="tutor-chips"><span>10 năm kinh nghiệm</span> <span>TESOL</span> <span>TOEFL iBT 97</span> <span>Du học Hoa Kỳ</span></p>
 <h2>Chọn mục tiêu của bạn</h2>
 <p>Không học dàn trải. Tập trung vào kỹ năng và mục tiêu bạn cần sử dụng.</p>
 <div class="cards">
-<article class="card card-skill">{card_icon("chat")}<h3>Giao tiếp tiếng Anh</h3><p>Xây nền tảng nghe — nói và phản xạ trong những tình huống đời sống.</p><ul><li>Trình độ A1 đến B1</li><li>Phát âm và phản xạ</li><li>Chủ đề đời sống hằng ngày</li></ul></article>
+<article class="card card-skill">{card_icon("chat")}<h3>Giao tiếp tiếng Anh</h3><p>Xây nền tảng nghe — nói và phản xạ trong những tình huống đời sống.</p><ul><li>Từ nền tảng tới nâng cao</li><li>Phát âm và phản xạ</li><li>Chủ đề đời sống hằng ngày</li></ul></article>
 <article class="card card-work">{card_icon("work")}<h3>English for Work</h3><p>Dùng tiếng Anh tự tin hơn trong môi trường làm việc và giao tiếp chuyên nghiệp.</p><ul><li>Email và trao đổi công việc</li><li>Họp và thuyết trình</li><li>Tình huống nghề nghiệp</li></ul></article>
 <article class="card card-exam">{card_icon("exam")}<h3>IELTS / TOEIC</h3><p>Ôn luyện có chiến lược, củng cố nền tảng và luyện kỹ năng theo mục tiêu.</p><ul><li>Đánh giá đầu vào</li><li>Chiến lược làm bài</li><li>Bài tập và phản hồi</li></ul></article>
 </div>
@@ -1706,16 +1709,16 @@ add("/hoc-voi-david.html", "Học với David", "Học tiếng Anh 1 kèm 1 vớ
 <h2>Lịch học</h2>
 <p>Lịch học trao đổi qua Zalo — sau khi đánh giá trình độ và thống nhất mục tiêu, bạn và David xếp lịch phù hợp với thời gian của bạn. Không có khung giờ cố định chung.</p>
 <h2>Học phí minh bạch</h2>
-<p>Học phí tính theo giờ học và mỗi học viên. Ưu đãi áp dụng theo thời lượng đăng ký.</p>
+<p>Học phí tính theo giờ học và mỗi học viên, ghi rõ dưới đây — không phí ẩn.</p>
 <div class="cards">
-<article class="card"><h3>Giao tiếp &amp; tiếng Anh công việc</h3><p class="tutor-amount">200.000đ <small>/ giờ / học viên</small></p><p>Học 1 kèm 1.</p><ul><li>Giảm 10% khi đăng ký 3 tháng</li><li>Giảm 15% khi đăng ký 6 tháng</li><li>Giáo trình Oxford &amp; Cambridge phù hợp trình độ</li></ul></article>
+<article class="card"><h3>Giao tiếp &amp; tiếng Anh công việc</h3><p class="tutor-amount">200.000đ <small>/ giờ / học viên</small></p><p>Học 1 kèm 1.</p><ul><li>Học thử miễn phí 2 buổi × 60 phút</li><li>Lộ trình riêng theo mục tiêu của bạn</li><li>Giáo trình Oxford &amp; Cambridge phù hợp trình độ</li></ul></article>
 <article class="card tutor-featured"><h3>IELTS / TOEIC</h3><p class="tutor-amount">300.000đ <small>/ giờ / học viên</small></p><p>Lộ trình luyện thi theo trình độ và mục tiêu.</p><ul><li>Đánh giá đầu vào và định hướng</li><li>Luyện kỹ năng có chiến lược</li><li>Phản hồi và bài tập theo tiến độ</li></ul></article>
 </div>
 <h2>Câu hỏi thường gặp</h2>
 <div class="tutor-faq">
 <details><summary>Lớp học có bao nhiêu học viên?</summary><p>Học 1 kèm 1 — chỉ có bạn và giáo viên, để đảm bảo thời gian thực hành và phản hồi cho từng buổi học.</p></details>
 <details><summary>Tôi chưa biết trình độ của mình thì sao?</summary><p>Làm bài <a href="/tro-choi/english-level-check.html">English Level Check</a> trước để được đánh giá trình độ, rồi trao đổi về lớp phù hợp.</p></details>
-<details><summary>Học bao lâu thì đạt A2, B1 hoặc IELTS 6.5?</summary><p>Thời gian phụ thuộc trình độ đầu vào, thời lượng tự học, mức độ tham gia và năng lực từng người. Các mốc trình độ là mục tiêu tham khảo, không phải cam kết kết quả. Với học viên A1–B1, phần IELTS bắt đầu từ củng cố nền tảng trước khi luyện dạng đề.</p></details>
+<details><summary>Học bao lâu thì đạt A2, B1 hoặc IELTS 6.5?</summary><p>Thời gian phụ thuộc trình độ đầu vào, thời lượng tự học, mức độ tham gia và năng lực từng người. Các mốc trình độ là mục tiêu tham khảo, không phải cam kết kết quả. Phần IELTS bắt đầu từ củng cố nền tảng rồi mới luyện dạng đề, theo trình độ đầu vào của bạn.</p></details>
 <details><summary>Lớp học diễn ra ở đâu?</summary><p>Học online qua Zoom. Lịch học cụ thể được thống nhất sau khi đánh giá trình độ.</p></details>
 </div>
 {TRUST_BLOCK}
@@ -1728,7 +1731,7 @@ add("/hoc-voi-david.html", "Học với David", "Học tiếng Anh 1 kèm 1 vớ
 </div>
 <p><a href="/trinh-do/">← Tự học miễn phí theo trình độ</a> · <a href="/lo-trinh.html">Xem lộ trình học →</a> · <a href="/">← Về trang chủ</a></p>
 """), active="/hoc-voi-david.html", eyebrow="Học 1 kèm 1",
-    desc="Học tiếng Anh 1 kèm 1 với David — giao tiếp, tiếng Anh công việc, IELTS / TOEIC, trình độ A1–B1, học online qua Zoom. Bắt đầu bằng bài English Level Check.",
+    desc="Học tiếng Anh 1 kèm 1 với David — giao tiếp và công việc 200.000đ/giờ, IELTS/TOEIC 300.000đ/giờ, học thử miễn phí 2 buổi qua Zoom.",
     hero={
         "eyebrow": "Học 1 kèm 1 · Online qua Zoom",
         "title_html": "Tiếng Anh thực tế.<br><span class=\"tutor-lime\">Tiến bộ có định hướng.</span>",
@@ -3419,21 +3422,8 @@ add("/quyen-rieng-tu.html", "Quyền riêng tư", "Quyền riêng tư",
     f"""
 <p class="lead">Trang này giải thích David English thu thập dữ liệu gì, dùng để làm gì, và cách bạn kiểm soát dữ liệu của mình.</p>
 <section class="section">
-<div class="section-head"><h2>Chúng tôi dùng Google Analytics (GA4)</h2></div>
-<p>David English dùng Google Analytics 4 (GA4) — công cụ phân tích của Google — để biết nội dung nào hữu ích: ví dụ trang nào được đọc nhiều, bài học nào được mở tới cuối. GA4 chỉ chạy khi bạn bấm “Đồng ý” trên banner cookie. Nếu bạn bấm “Từ chối” hoặc chưa chọn gì, GA4 không chạy và không thu thập gì cả. Theo Luật Bảo vệ dữ liệu cá nhân 91/2025/QH15, chúng tôi chỉ thu thập dữ liệu phân tích khi bạn đồng ý rõ ràng. Mã đo lường (Measurement ID) của trang là {GA4_ID}.</p>
-</section>
-<section class="section section-alt">
-<div class="section-head"><h2>GA4 thu thập gì</h2></div>
-<p>Khi bạn đã đồng ý, GA4 thu thập: trang bạn xem, thời gian xem, loại thiết bị và trình duyệt bạn dùng, và khu vực chung (quốc gia/thành phố) suy ra từ địa chỉ IP. Địa chỉ IP của bạn được Google ẩn danh mặc định — chúng tôi không thấy địa chỉ IP đầy đủ của bạn.</p>
-<p>GA4 không thu thập tên, email, số điện thoại hay bất kỳ thông tin nào cho biết bạn là ai. Trang này không dùng cookie quảng cáo và không bán dữ liệu cho bất kỳ ai.</p>
-</section>
-<section class="section">
-<div class="section-head"><h2>Dùng để làm gì</h2></div>
-<p>Dữ liệu phân tích chỉ dùng để cải thiện nội dung: viết thêm bài học ở chủ đề được đọc nhiều, sửa bài học ít người đọc tới cuối. Dữ liệu được xem ở dạng tổng hợp (ví dụ: “500 lượt xem trang này trong tháng”), không theo dõi từng người.</p>
-</section>
-<section class="section section-alt">
-<div class="section-head"><h2>Lưu trữ bao lâu</h2></div>
-<p>Dữ liệu phân tích trong GA4 được lưu tối đa 14 tháng rồi tự xóa. Cookie GA4 trên trình duyệt của bạn (_ga) có hạn tối đa 2 năm, nhưng sẽ bị xóa ngay khi bạn rút lại sự đồng ý (xem bên dưới).</p>
+<div class="section-head"><h2>Trang này không dùng Google Analytics</h2></div>
+<p>David English không dùng Google Analytics, không đặt cookie theo dõi và không có banner cookie. Trang không dùng cookie quảng cáo và không bán dữ liệu cho bất kỳ ai. Tiến độ học của bạn chỉ lưu trong trình duyệt của bạn (localStorage) — xóa dữ liệu trình duyệt là xóa luôn.</p>
 </section>
 <section class="section">
 <div class="section-head"><h2>Trò chuyện AI và chữa bài viết: dữ liệu gửi cho nhà cung cấp AI</h2></div>
@@ -3454,16 +3444,15 @@ add("/quyen-rieng-tu.html", "Quyền riêng tư", "Quyền riêng tư",
 </section>
 <section class="section">
 <div class="section-head"><h2>Rút lại sự đồng ý và xóa dữ liệu</h2></div>
-<p>Bạn có thể rút lại sự đồng ý bất cứ lúc nào: bấm liên kết “Cài đặt cookie” ở chân trang, rồi bấm “Từ chối”. Thao tác này xóa cookie Google Analytics khỏi trình duyệt của bạn và dừng mọi thu thập tiếp theo ngay lập tức. Dữ liệu đã gửi trước đó được ẩn danh và tự xóa sau tối đa 14 tháng.</p>
-<p>Ngoài GA4 và hồ sơ chứng chỉ nêu ở mục dưới, tiến độ bài học (bài nào bạn đã đánh dấu học xong), chuỗi ngày học, sổ tay lỗi sai (câu trả lời sai để ôn lại), từ vựng đã biết/chưa biết, mục tiêu học, tiến độ trò chơi và bài kiểm tra được lưu trong trình duyệt của bạn (localStorage), không gửi về máy chủ của chúng tôi. Xóa dữ liệu trình duyệt là xóa luôn các dữ liệu này.</p>
+<p>Vì trang không dùng Google Analytics hay cookie theo dõi, không có gì để rút lại: không dữ liệu phân tích nào được thu thập từ bạn.</p>
+<p>Ngoài hồ sơ chứng chỉ nêu ở trên, tiến độ bài học (bài nào bạn đã đánh dấu học xong), chuỗi ngày học, sổ tay lỗi sai (câu trả lời sai để ôn lại), từ vựng đã biết/chưa biết, mục tiêu học, tiến độ trò chơi và bài kiểm tra được lưu trong trình duyệt của bạn (localStorage), không gửi về máy chủ của chúng tôi. Xóa dữ liệu trình duyệt là xóa luôn các dữ liệu này.</p>
 </section>
 <section class="section section-alt">
 <div class="section-head"><h2>Yêu cầu xóa dữ liệu</h2></div>
-<p>Cách nhanh nhất để yêu cầu dừng và xóa dữ liệu phân tích liên quan tới bạn là dùng liên kết “Cài đặt cookie” ở chân trang như hướng dẫn ở trên — có hiệu lực ngay, không cần chờ ai xử lý.</p>
-<p>Nếu bạn muốn gửi yêu cầu xóa dữ liệu hoặc hỏi về quyền riêng tư, hãy viết thư tới <a href="mailto:david.english.min@gmail.com">david.english.min@gmail.com</a> với tiêu đề “Yêu cầu xóa dữ liệu”. Chúng tôi sẽ xác nhận đã nhận thư và xử lý yêu cầu của bạn; dữ liệu phân tích đã gửi trước đó được ẩn danh và tự xóa sau tối đa 14 tháng như nêu ở trên.</p>
+<p>Nếu bạn muốn gửi yêu cầu xóa dữ liệu hoặc hỏi về quyền riêng tư, hãy viết thư tới <a href="mailto:david.english.min@gmail.com">david.english.min@gmail.com</a> với tiêu đề “Yêu cầu xóa dữ liệu”. Chúng tôi sẽ xác nhận đã nhận thư và xử lý yêu cầu của bạn.</p>
 </section>
 """, active="/", eyebrow="David English",
-    desc="Chính sách quyền riêng tư của David English: Google Analytics thu thập gì, dữ liệu gửi cho nhà cung cấp AI (Groq, Google Gemini) gồm những gì, lưu bao lâu, và cách rút lại sự đồng ý.")
+    desc="Chính sách quyền riêng tư của David English: trang không dùng Google Analytics hay cookie theo dõi; dữ liệu gửi cho nhà cung cấp AI và hồ sơ chứng chỉ được xử lý ra sao.")
 
 if __name__ == "__main__":
     for path, title, h1, body, active, desc, eyebrow, hero, noindex, updated, slim_footer, extra_scripts in PAGES:
@@ -3498,12 +3487,12 @@ if __name__ == "__main__":
         {"name": "Trang chủ", "url": "/", "status": "available"},
         {"name": "Bài xếp lớp", "url": "/bai-xep-lop.html", "status": "available", "note": "giới thiệu và dẫn vào bài kiểm tra trình độ thật"},
         {"name": "English Level Check — kiểm tra trình độ", "url": "/tro-choi/english-level-check.html", "status": "available"},
-        {"name": "Trình độ A1", "url": "/trinh-do/a1.html", "status": "available", "lessons": len(LESSONS_BY_LEVEL["a1"]) + len(KINGDOM_LESSONS["ka1"]), "note": "hai lộ trình: 10 bài A1 tổng quát + 10 bài Kingdom English (chuyên đề), mỗi lộ trình có bài kiểm tra cuối cấp riêng"},
-        {"name": "Trình độ A2", "url": "/trinh-do/a2.html", "status": "available", "lessons": len(LESSONS_BY_LEVEL["a2"]) + len(KINGDOM_LESSONS["ka2"]), "note": "hai lộ trình: 10 bài A2 tổng quát + 10 bài Kingdom English (chuyên đề), mỗi lộ trình có bài kiểm tra cuối cấp riêng"},
-        {"name": "Trình độ B1", "url": "/trinh-do/b1.html", "status": "available", "lessons": len(B1_LESSONS) + len(B1G_LESSONS), "note": "hai lộ trình: 8 bài B1 tổng quát + 12 bài Kingdom English (chuyên đề)"},
-        {"name": "Trình độ B2", "url": "/trinh-do/b2.html", "status": "available", "lessons": len(B2_LESSONS) + len(B2G_LESSONS), "note": "hai lộ trình: 8 bài B2 tổng quát + 6 bài Kingdom English (chuyên đề)"},
-        {"name": "Trình độ C1", "url": "/trinh-do/c1.html", "status": "available", "lessons": len(C1_LESSONS) + len(KINGDOM_LESSONS["kc1"]), "note": "hai lộ trình: 8 bài C1 tổng quát + 8 bài Kingdom English (chuyên đề), mỗi lộ trình có bài kiểm tra cuối cấp riêng"},
-        {"name": "Trình độ C2", "url": "/trinh-do/c2.html", "status": "available", "lessons": len(C2_LESSONS) + len(KINGDOM_LESSONS["kc2"]), "note": "hai lộ trình: 8 bài C2 tổng quát + 8 bài Kingdom English (chuyên đề), mỗi lộ trình có bài kiểm tra cuối cấp riêng"},
+        {"name": "Trình độ A1", "url": "/trinh-do/a1.html", "status": "available", "lessons": len(LESSONS_BY_LEVEL["a1"]) + len(KINGDOM_LESSONS["ka1"]), "note": "hai lộ trình: 10 bài A1 tổng quát + 10 bài Kingdom English (học qua Kinh Thánh), mỗi lộ trình có bài kiểm tra cuối cấp riêng"},
+        {"name": "Trình độ A2", "url": "/trinh-do/a2.html", "status": "available", "lessons": len(LESSONS_BY_LEVEL["a2"]) + len(KINGDOM_LESSONS["ka2"]), "note": "hai lộ trình: 10 bài A2 tổng quát + 10 bài Kingdom English (học qua Kinh Thánh), mỗi lộ trình có bài kiểm tra cuối cấp riêng"},
+        {"name": "Trình độ B1", "url": "/trinh-do/b1.html", "status": "available", "lessons": len(B1_LESSONS) + len(B1G_LESSONS), "note": "hai lộ trình: 8 bài B1 tổng quát + 12 bài Kingdom English (học qua Kinh Thánh)"},
+        {"name": "Trình độ B2", "url": "/trinh-do/b2.html", "status": "available", "lessons": len(B2_LESSONS) + len(B2G_LESSONS), "note": "hai lộ trình: 8 bài B2 tổng quát + 6 bài Kingdom English (học qua Kinh Thánh)"},
+        {"name": "Trình độ C1", "url": "/trinh-do/c1.html", "status": "available", "lessons": len(C1_LESSONS) + len(KINGDOM_LESSONS["kc1"]), "note": "hai lộ trình: 8 bài C1 tổng quát + 8 bài Kingdom English (học qua Kinh Thánh), mỗi lộ trình có bài kiểm tra cuối cấp riêng"},
+        {"name": "Trình độ C2", "url": "/trinh-do/c2.html", "status": "available", "lessons": len(C2_LESSONS) + len(KINGDOM_LESSONS["kc2"]), "note": "hai lộ trình: 8 bài C2 tổng quát + 8 bài Kingdom English (học qua Kinh Thánh), mỗi lộ trình có bài kiểm tra cuối cấp riêng"},
         {"name": "Lộ trình học (bắt đầu ở đây)", "url": "/lo-trinh.html", "status": "available", "note": "trang bắt đầu duy nhất: kiểm tra trình độ, bắt đầu đúng cấp, thứ tự học A1-C2 và theo dõi tiến độ"},
         {"name": "Học với David (học 1 kèm 1)", "url": "/hoc-voi-david.html", "status": "available", "note": "lớp học 1 kèm 1 với David; học phí và lịch học trao đổi sau khi đánh giá trình độ"},
         {"name": "Theo kỹ năng (Nghe, Nói, Đọc, Viết)", "url": "/ky-nang/", "status": "available"},
