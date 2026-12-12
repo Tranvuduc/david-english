@@ -411,7 +411,7 @@ def page(path, title, h1, body_html, active="/", desc=None, eyebrow=None, hero=N
     </nav>
   </div>
 </header>
-<main class="wrap">
+<main class="wrap" id="main">
 {head_html}
 {body_html}
 </main>
