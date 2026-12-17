@@ -318,9 +318,9 @@ def page(path, title, h1, body_html, active="/", desc=None, eyebrow=None, hero=N
     cookie_script = COOKIE_SCRIPT
     # Chân trang gọn cho trang chủ tối giản: chỉ brand + quyền riêng tư +
     # cài đặt cookie (bỏ hàng 8 link). Các trang khác giữ nguyên.
-    footer_links = ('<p><a href="/quyen-rieng-tu.html">Quyền riêng tư</a></p>'
+    footer_links = ('<p><a href="/bai-xep-lop.html">Bài xếp lớp</a> · <a href="/ky-nang/luyen-noi.html">Luyện nói shadowing</a> · <a href="/quyen-rieng-tu.html">Quyền riêng tư</a></p>'
                     if slim_footer else
-                    '<p><a href="/">Trang chủ</a> · <a href="/tro-chuyen-ai.html">Trò chuyện AI</a> · <a href="/bai-xep-lop.html">Bài xếp lớp</a> · <a href="/lo-trinh.html">Lộ trình học</a> · <a href="/sach/">Sách &amp; tài nguyên</a> · <a href="/so-tay-loi-sai.html">Sổ tay lỗi sai</a> · <a href="/cong-cu/tu-vung.html">Tra từ</a> · <a href="/cong-cu/viet.html">Chữa bài viết</a> · <a href="/quyen-rieng-tu.html">Quyền riêng tư</a></p>\n'
+                    '<p><a href="/">Trang chủ</a> · <a href="/tro-chuyen-ai.html">Trò chuyện AI</a> · <a href="/bai-xep-lop.html">Bài xếp lớp</a> · <a href="/lo-trinh.html">Lộ trình học</a> · <a href="/ky-nang/luyen-noi.html">Luyện nói shadowing</a> · <a href="/sach/">Sách &amp; tài nguyên</a> · <a href="/so-tay-loi-sai.html">Sổ tay lỗi sai</a> · <a href="/cong-cu/tu-vung.html">Tra từ</a> · <a href="/cong-cu/viet.html">Chữa bài viết</a> · <a href="/quyen-rieng-tu.html">Quyền riêng tư</a></p>\n'
                     '    <p class="muted">Bài học, trò chơi và sách học miễn phí — nội dung mới thêm dần.</p>')
     if hero is not None:
         # Hero full-bleed, con trực tiếp của <main class="wrap">.

@@ -225,12 +225,20 @@
       levelBox.innerHTML =
         '<p>Trình độ ước lượng của bạn: <strong>' + esc(level) + '</strong> '
         + '<span class="muted">(' + esc(detected && detected.source ? detected.source : 'theo lựa chọn của bạn') + ')</span></p>'
-        + '<p>Bắt đầu học tại: <a href="' + esc(first) + '"><strong>'
+        + '<p><strong>Lộ trình gợi ý cho bạn:</strong></p>'
+        + '<ol class="de-funnel-path">'
+        + '<li>Bắt đầu ngay: <a href="' + esc(first) + '"><strong>'
         + esc(firstTitle) + '</strong></a>'
         + (kingdom ? ' <span class="muted">(lộ trình Kingdom English theo chủ đề Kinh Thánh)</span>' : '')
-        + '</p>'
-        + '<p><a href="/lo-trinh.html#' + esc(anchor) + '">Xem lộ trình cấp '
-        + esc(level) + ' →</a> · <a href="' + LEVEL_CHECK_URL + '">Làm lại bài xếp lớp</a></p>'
+        + '</li>'
+        + '<li>Học theo thứ tự: <a href="/lo-trinh.html#' + esc(anchor)
+        + '">lộ trình cấp ' + esc(level) + '</a> — làm lần lượt từng bài, '
+        + 'đừng nhảy cóc; cuối cấp có bài kiểm tra và chứng chỉ.</li>'
+        + '<li>Luyện nói mỗi ngày 10 phút: <a href="/ky-nang/luyen-noi.html">'
+        + 'luyện nói shadowing</a> — chọn bài gần cấp ' + esc(level)
+        + ', nghe giọng mẫu, ghi âm và so sánh ngay trên trình duyệt.</li>'
+        + '</ol>'
+        + '<p><a href="' + LEVEL_CHECK_URL + '">Làm lại bài xếp lớp</a></p>'
         + '<p class="muted">Kết quả là khoảng ước lượng, không phải chứng chỉ chính thức. '
         + 'Thấy cấp này chưa đúng với bạn? Chọn lại:</p>'
         + levelSelectHtml(level);
