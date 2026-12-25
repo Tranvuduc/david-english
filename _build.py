@@ -144,7 +144,7 @@ def tabbar_html(active, current=None):
     return ('<nav class="tabbar" aria-label="Điều hướng nhanh">\n'
             + "\n".join(items) + "\n</nav>")
 
-STYLE = "/assets/style.css?v=20261212-phase1"  # versioned: busts stale caches (font sans 12/12, trước là teal 11/12)
+STYLE = "/assets/style.css?v=20261225-9of10"  # versioned: busts stale caches (font sans 12/12, trước là teal 11/12)
 CHAT_CSS = "/chat/de-chat.css"
 CHAT_JS = "/chat/de-chat.js"
 PROGRESS_JS = "/assets/progress.js"
@@ -211,6 +211,10 @@ def _pretty_url(path):
         return "/"
     if path.endswith("/index.html"):
         return path[: -len("index.html")]
+    if path.endswith(".html"):
+        # Cloudflare Pages 308-redirects .html -> clean URL; canonical/sitemap
+        # must point at the final clean URL, not the redirecting .html form.
+        return path[: -len(".html")]
     return path
 
 

@@ -4,9 +4,9 @@
 <meta property="og:title" content="English Level Check">
 <meta property="og:description" content="Bài kiểm tra trình độ tiếng Anh (A1–C2) rồi gợi ý công cụ luyện phù hợp.">
 <meta property="og:type" content="website">
-<meta property="og:url" content="https://david-english-5w4.pages.dev/tro-choi/english-level-check.html">
+<meta property="og:url" content="https://david-english-5w4.pages.dev/tro-choi/english-level-check">
 <meta property="og:image" content="https://david-english-5w4.pages.dev/assets/og-default.png">
-<link rel="canonical" href="https://david-english-5w4.pages.dev/tro-choi/english-level-check.html">
+<link rel="canonical" href="https://david-english-5w4.pages.dev/tro-choi/english-level-check">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/favicon.svg">
 <link rel="stylesheet" href="/assets/games-shared.css">
@@ -715,7 +715,7 @@ function showResult(){
   h+='<p class="note">With about '+(T.hasWriting?"19":"18")+' questions'+(T.hasWriting?" and one short piece of writing":"")+', the estimate can be off by a wide margin, which is why a range is shown. Difficulty adapts to your answers, guessing is accounted for, and listening uses your browser’s speech voice. Confirm with an official practice test.</p>';
   h+='<div class="nav" style="justify-content:flex-start;gap:10px"><button class="primary" id="re">Take this test again</button><button class="ghost" id="sw">Choose a different test</button></div></div>';
   if(!pending)h+=studyPlan(T,f.comb,wr);
-  h+='<aside class="de-cta" style="max-width:960px;margin:28px auto;padding:22px;border-radius:14px;background:#093f3c;color:#fff;font-family:system-ui,-apple-system,\'Segoe UI\',Roboto,\'Helvetica Neue\',Arial,sans-serif;line-height:1.55">\n<p style="margin:0 0 6px;font-size:20px"><strong>Học thử miễn phí 2 buổi × 60 phút qua Zoom</strong></p>\n<p style="margin:0 0 14px;color:#d7e8e4">Học 1 kèm 1 với David — giáo viên 10 năm kinh nghiệm, chứng chỉ TESOL, TOEFL iBT 97. Nhắn Zalo để xếp lịch học thử, không cần cam kết học tiếp.</p>\n<p style="margin:0"><a href="https://zalo.me/0902821991" target="_blank" rel="noopener" style="display:inline-block;background:#ffd166;color:#093f3c;font-weight:700;padding:11px 18px;border-radius:9px;text-decoration:none">Nhắn Zalo · 0902821991</a> <a href="/hoc-voi-david.html" style="color:#ffd166">Xem chi tiết học với David →</a></p>\n</aside>';
+  h+='<aside class="de-cta" style="box-sizing:border-box;max-width:min(960px,calc(100% - 32px));margin:28px auto;padding:22px;overflow-wrap:anywhere;border-radius:14px;background:#093f3c;color:#fff;font-family:system-ui,-apple-system,\'Segoe UI\',Roboto,\'Helvetica Neue\',Arial,sans-serif;line-height:1.55">\n<p style="margin:0 0 6px;font-size:20px"><strong>Muốn kiểm chứng trình độ bằng một buổi nói thật?</strong></p>\n<p style="margin:0 0 14px;color:#d7e8e4">Học thử miễn phí 2 buổi × 60 phút qua Zoom với David: đánh giá nói trực tiếp, phản hồi cụ thể và lộ trình riêng theo mục tiêu của bạn. Không cần cam kết học tiếp. Giao tiếp &amp; công việc 200.000đ/giờ · IELTS/TOEIC 300.000đ/giờ.</p>\n<p style="margin:0 0 12px"><a href="https://zalo.me/0902821991" target="_blank" rel="noopener" style="display:inline-block;background:#ffd166;color:#093f3c;font-weight:700;padding:11px 18px;border-radius:9px;text-decoration:none">Nhắn Zalo đặt học thử miễn phí</a> <a href="/hoc-voi-david.html#hoc-thu" style="color:#ffd166">Xem học phí và cách học thử</a></p>\n<p style="margin:0;color:#d7e8e4;font-size:14px">Em vừa làm bài xếp lớp trên David English, kết quả ước lượng ___ ạ. Em muốn đặt học thử miễn phí. Mục tiêu: [giao tiếp / công việc / IELTS / TOEIC]. Giờ em rảnh (giờ Việt Nam): [__] · Zalo 0902821991</p>\n</aside>';
   h+='<div class="card"><h2>Review your answers</h2>';
   st.log.forEach(function(e){var q=e.item,ok=e.ok,g=e.sel;
     h+='<div class="rev"><span class="tag '+(ok?"ok":"no")+'">'+(ok?"Correct":g==null?"Not answered":"Incorrect")+'</span><b>'+esc(q.q)+'</b>'+

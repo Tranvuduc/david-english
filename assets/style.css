@@ -477,3 +477,57 @@ tbody tr:nth-child(even) td { background: #f2f7f6; }
 .de-notebook-wrong { color: #9b1c1c; }
 .de-notebook-right { color: #14532d; font-weight: 600; }
 .de-notebook-done { margin-left: 8px; }
+
+.trial-offer{font-weight:700;margin:14px 0 6px}
+.trial-offer small{display:block;font-weight:600;opacity:.85;margin-top:2px}
+.trial-micro{font-size:14px;opacity:.85;margin:8px 0 0}
+.trial-sticky{display:none}
+@media (max-width:720px){
+  body.page-tutor .tabbar{display:none}
+  .trial-sticky{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:71;align-items:center;gap:12px;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:var(--card,#fff);border-top:1px solid var(--line,#ddd);box-shadow:0 -2px 12px rgba(9,63,60,.12)}
+  .trial-sticky span{font-weight:700;flex:1}
+  .trial-sticky a{min-height:44px;display:inline-flex;align-items:center}
+  body.page-tutor{padding-bottom:76px}
+}
+
+@media (max-width:720px){
+  body.page-tutor .de-chat-fab{bottom:86px !important}
+  body.page-tutor .de-chat-panel{z-index:80 !important}
+}
+
+/* 2026-12-25 overflow fix (David phone screenshot): trial template pre must wrap */
+html,body{overflow-x:hidden;max-width:100%}
+pre,.trial-template{box-sizing:border-box;max-width:100%;white-space:pre-wrap;overflow-wrap:anywhere;word-break:break-word;overflow-x:hidden}
+@media (max-width:720px){pre,.trial-template{font-size:13px;line-height:1.55;padding:12px}}
+img,video,iframe,table{max-width:100%}
+
+/* ==========================================================================
+   2026-12-25 — 9/10 pass: mobile tap targets, safe-area, CTA dùng chung.
+   ========================================================================== */
+img{height:auto}
+summary{min-height:44px;display:flex;align-items:center;cursor:pointer}
+.de-cta{box-sizing:border-box;max-width:min(960px,100%);margin:28px auto;padding:22px;border-radius:14px;background:#093f3c;color:#fff;line-height:1.55}
+.de-cta p{margin:0 0 12px;color:#d7e8e4}
+.de-cta p:first-child{margin:0 0 6px;font-size:20px;color:#fff}
+.de-cta p:last-child{margin-bottom:0}
+.de-cta .de-cta-btn{display:inline-block;background:#ffd166;color:#093f3c;font-weight:700;padding:12px 18px;min-height:44px;border-radius:9px;text-decoration:none}
+.de-cta .de-cta-btn:hover{background:#ffe08a;color:#093f3c;text-decoration:none}
+.de-cta a:not(.de-cta-btn){color:#ffd166}
+@media (max-width:720px){
+  .hero{padding-top:32px;padding-bottom:36px}
+  .hero-cta .btn,.hero-cta .btn-primary,.hero-cta .btn-ghost{flex:1 1 100%;text-align:center}
+  .tabbar{padding-bottom:env(safe-area-inset-bottom)}
+  .tabbar a{min-height:48px;display:flex;align-items:center;justify-content:center;padding:8px 2px;font-size:13px;line-height:1.25}
+  body{padding-bottom:calc(48px + env(safe-area-inset-bottom))}
+  body.page-tutor{padding-bottom:calc(76px + env(safe-area-inset-bottom))}
+  .de-cta{padding:18px}
+  .de-cta .de-cta-btn{display:flex;align-items:center;justify-content:center;text-align:center}
+  .tutor-amount{font-size:28px}
+  .section{padding:22px 0}
+}
+@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+@media (max-width:720px){
+  /* Chat FAB must clear the 48px tabbar (+safe-area), not sit on CTAs/tabbar */
+  .de-chat-fab{bottom:calc(62px + env(safe-area-inset-bottom)) !important}
+  body.page-tutor .de-chat-fab{bottom:calc(92px + env(safe-area-inset-bottom)) !important}
+}
