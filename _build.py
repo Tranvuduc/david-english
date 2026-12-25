@@ -127,6 +127,7 @@ NAV = [
     ("Luyện thi", "/luyen-thi/"),
     ("Công cụ AI", "/cong-cu/viet.html"),
     ("Gia sư", "/hoc-voi-david.html"),
+    ("Learn Vietnamese", "/learn-vietnamese.html"),
 ]
 
 
