@@ -28,6 +28,7 @@
 .tutor-form input,.tutor-form select,.tutor-form textarea{width:100%;padding:11px;border:1px solid #b9cbc8;border-radius:9px;font:inherit;box-sizing:border-box}
 .tutor-form textarea[readonly]{background:#f4f8f7}
 @media(max-width:720px){.hero-grid{grid-template-columns:1fr}.hero-photo{width:180px;height:180px}}
+.qa-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin:14px 0}.qa-item{background:var(--card,#fff);border:1px solid var(--line,#dfe3e8);border-radius:12px;padding:14px 16px}.qa-item b{display:block;margin-bottom:4px}.contrast{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}.contrast span{border:1.5px solid #0d5c57;color:#0d5c57;border-radius:999px;padding:6px 12px;font-weight:700;font-size:14px}.ladder{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:14px 0}.rung{border-top:5px solid #0d5c57;background:var(--card,#fff);border-radius:0 0 12px 12px;padding:14px 16px;box-shadow:0 2px 10px rgba(9,63,60,.08)}.rung b{font-size:20px;color:#0d5c57}.steps-line{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:14px 0}.step-line{background:var(--card,#fff);border:1px solid var(--line,#dfe3e8);border-radius:12px;padding:14px}.step-line b{display:block;color:#0d5c57;margin-bottom:4px}@media(max-width:720px){.qa-grid,.ladder,.steps-line{grid-template-columns:1fr}}
 </style>
 <script type="application/ld+json">
 [{"@context":"https://schema.org","@type":"Service","name":"B1–C2 Speaking + Paraphrase 1 kèm 1 qua Zoom — David Learning","provider":{"@type":"Person","name":"David"},"areaServed":"VN","availableLanguage":"vi","offers":[{"@type":"Offer","name":"Giao tiếp & tiếng Anh công việc B1–C2","price":"200000","priceCurrency":"VND","description":"Học 1 kèm 1 qua Zoom, học thử miễn phí 2 buổi × 60 phút"},{"@type":"Offer","name":"IELTS / TOEIC","price":"300000","priceCurrency":"VND","description":"Học 1 kèm 1 qua Zoom, học thử miễn phí 2 buổi × 60 phút"}]},{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Mình chưa biết trình độ của mình thì sao?","acceptedAnswer":{"@type":"Answer","text":"Bạn làm bài English Level Check khoảng 15 phút, hoặc để David đánh giá trong buổi học thử. Lớp này tập trung B1–C2; chưa tới B1, David sẽ nói thật và gợi ý hướng tự học miễn phí trước."}},{"@type":"Question","name":"Có gói học tối thiểu không? Gói 8/12 buổi thế nào?","acceptedAnswer":{"@type":"Answer","text":"Không bắt buộc mua gói và không khóa hợp đồng dài hạn. Học theo giờ: giao tiếp & công việc 200.000đ/giờ, IELTS/TOEIC 300.000đ/giờ. Nếu muốn chốt lịch theo chặng: gói 8 buổi giao tiếp 1.600.000đ, 12 buổi 2.400.000đ; IELTS/TOEIC 8 buổi 2.400.000đ, 12 buổi 3.600.000đ. Không giảm giá mập mờ — giá theo giờ giữ nguyên."}},{"@type":"Question","name":"Thanh toán bằng cách nào, khi nào?","acceptedAnswer":{"@type":"Answer","text":"Bạn chuyển khoản trước theo tuần cho các buổi học trong tuần. David gửi thông tin chuyển khoản qua Zalo sau khi hai bên thống nhất lịch. Trang web không thu thanh toán trực tuyến và không yêu cầu thông tin thẻ."}},{"@type":"Question","name":"Lịch học có linh hoạt không? Đổi lịch thì sao?","acceptedAnswer":{"@type":"Answer","text":"Lịch học trao đổi qua Zalo theo thời gian của bạn, học online qua Zoom. Cần đổi lịch, bạn báo trước ít nhất 12 giờ; buổi học được xếp lại theo lịch trống của hai bên. Vắng mặt không báo trước, buổi đó được tính là đã học; với buổi học thử, vắng không báo trước sẽ mất buổi thử đó."}},{"@type":"Question","name":"Đang học mà muốn tạm dừng hoặc dừng hẳn thì sao? Có hoàn phí không?","acceptedAnswer":{"@type":"Answer","text":"Bạn nhắn Zalo để tạm dừng hoặc dừng học. Giờ đã học không hoàn lại. Giờ đã thanh toán nhưng chưa học được bảo lưu 30 ngày để xếp lại; quá 30 ngày, số giờ bảo lưu hết hạn. Nếu David phải hủy buổi đã thanh toán mà không xếp lại được lịch phù hợp, bạn được hoàn lại số tiền của buổi đó."}}]}]
@@ -62,11 +63,11 @@
 <!-- 1. Hero -->
 <section class="hero"><div class="wrap hero-grid"><div>
 <p class="hero-eyebrow">Học 1 kèm 1 · Online qua Zoom</p>
-<h1 class="hero-title">B1–C2 Speaking + Paraphrase, <span class="tutor-lime">1 kèm 1 với David</span></h1>
-<p class="hero-lead">Nói tự nhiên hơn trong họp, phỏng vấn và IELTS Speaking — paraphrase một ý theo 3 cách, chọn từ đúng sắc thái, trả lời mạch lạc.</p>
-<p class="trial-offer">Học thử miễn phí 2 buổi × 60 phút qua Zoom<small>Giao tiếp &amp; công việc 200.000đ/giờ · IELTS/TOEIC 300.000đ/giờ</small></p>
+<h1 class="hero-title">Biết tiếng Anh mà nói vẫn bí từ? <span class="tutor-lime">B1–C2 Speaking + Paraphrase, 1 kèm 1 với David</span></h1>
+<p class="hero-lead">Đọc hiểu được nhưng mở miệng là ngập ngừng, dịch từng chữ, bí cách diễn đạt lại? Học cách nói tự nhiên hơn trong họp, phỏng vấn và IELTS Speaking — paraphrase một ý theo 3 cách, chọn từ đúng sắc thái, trả lời mạch lạc.</p>
+<p class="trial-offer">Học thử miễn phí 2 buổi × 60 phút qua Zoom — nhận đánh giá trình độ + hướng học cụ thể<small>Giao tiếp &amp; công việc 200.000đ/giờ · IELTS/TOEIC 300.000đ/giờ · Không hợp thì dừng, không phí ẩn</small></p>
 <div class="hero-cta"><a class="btn btn-primary" href="#booking-form">Đặt học thử miễn phí</a><a class="btn btn-ghost" href="/tro-choi/english-level-check.html">Test trình độ 15 phút</a></div>
-<p class="trial-micro">Học trực tiếp với David · Không cần cam kết học tiếp · <a href="#gia">Xem giá và gói học ↓</a></p>
+<p class="trial-micro">Học trực tiếp với David · Không cần cam kết học tiếp · Không hợp đồng dài hạn · <a href="#gia">Xem giá và gói học ↓</a></p>
 </div><img class="hero-photo" src="/assets/david-hero.webp" width="640" height="640" alt="David — giáo viên dạy B1–C2 Speaking 1 kèm 1" fetchpriority="high"></div></section>
 
 <!-- 2. Trust + mục tiêu -->
@@ -77,6 +78,9 @@
 <div class="tutor-trust-item"><b>1 kèm 1</b> <span>Học riêng với David<br>không học lớp đông</span></div>
 <div class="tutor-trust-item"><b>TESOL</b> <span>Chứng chỉ giảng dạy<br>du học tại Hoa Kỳ</span></div>
 </div>
+<div class="section-head"><h2>Trả lời nhanh</h2></div>
+<div class="qa-grid"><div class="qa-item"><b>Học thử được gì?</b>2 buổi × 60 phút miễn phí qua Zoom với David: đánh giá trình độ và hướng học cụ thể cho mục tiêu của bạn. Không hợp thì dừng.</div><div class="qa-item"><b>Giá bao nhiêu?</b>Giao tiếp &amp; công việc 200.000đ/giờ · IELTS/TOEIC 300.000đ/giờ. Giá công khai, học theo giờ vẫn được, không bắt buộc mua gói.</div><div class="qa-item"><b>Ai dạy?</b>David dạy trực tiếp mọi buổi — cùng một giáo viên, không trợ giảng, không AI, không đổi giáo viên giữa chừng. Cần thì giải thích bằng tiếng Việt.</div><div class="qa-item"><b>Có bị khóa hợp đồng không?</b>Không hợp đồng dài hạn, không tự động trừ thẻ: chuyển khoản trước theo tuần, đổi lịch báo trước 12 giờ, giờ đã trả chưa học bảo lưu 30 ngày.</div></div>
+<div class="contrast" aria-label="Điểm khác biệt"><span>Cùng 1 giáo viên: David</span><span>Giải thích bằng tiếng Việt khi cần</span><span>Giá công khai theo giờ</span><span>Không tự động gia hạn / trừ thẻ</span><span>Thử 2 buổi miễn phí trước</span></div>
 <div class="section-head"><h2>Chọn mục tiêu của bạn</h2></div>
 <div class="cards">
 <article class="card card-skill"><h3>Giao tiếp B1–C2</h3><p>Nói tự nhiên, hết bí từ trong đời sống và công việc.</p><ul><li>Paraphrase, collocation, register</li><li>Phát âm và phản xạ</li><li>200.000đ/giờ</li></ul></article>
@@ -96,6 +100,11 @@
 </div>
 </section>
 
+<div class="section-head"><h2>Lộ trình kết quả B1 → B2 → C1</h2></div>
+<p>Mục tiêu hướng tới theo từng chặng — tốc độ thật tùy điểm bắt đầu và luyện tập của bạn, David đánh giá lại trong buổi học thử:</p>
+<div class="ladder"><div class="rung"><b>B1</b><p>Nói mạch lạc về việc quen thuộc, paraphrase đơn giản thay vì bí từ, trả lời theo cấu trúc ý chính → lý do → ví dụ.</p></div><div class="rung"><b>B2</b><p>Họp và phỏng vấn tự tin hơn: trình bày quan điểm, paraphrase tự nhiên, dùng collocation đúng ngữ cảnh công việc.</p></div><div class="rung"><b>C1</b><p>Chọn từ đúng sắc thái và register: nói trang trọng hay thân mật tùy người nghe, diễn đạt ý phức tạp gọn và rõ.</p></div></div>
+<div class="section-head"><h2>Một buổi học diễn ra thế nào?</h2></div>
+<div class="steps-line"><div class="step-line"><b>1 · Đặt lịch qua Zalo</b>Điền form dưới đây hoặc nhắn Zalo, David xác nhận giờ học.</div><div class="step-line"><b>2 · Học thử 2 buổi</b>2 × 60 phút qua Zoom: đánh giá trình độ, sửa câu bạn nói thật, nhận hướng học cụ thể.</div><div class="step-line"><b>3 · Học theo giờ hoặc gói</b>Theo giờ hoặc gói 8/12 buổi — giá theo giờ giữ nguyên, không giảm giá mập mờ.</div><div class="step-line"><b>4 · Linh hoạt lịch</b>Đổi lịch báo trước 12 giờ; giờ đã thanh toán chưa học được bảo lưu 30 ngày.</div></div>
 <!-- 4. Giá -->
 <section class="section" id="gia">
 <div class="section-head"><h2>Giá rõ ràng — theo giờ hoặc gói 8/12 buổi</h2></div>
@@ -104,7 +113,7 @@
 <article class="card tutor-featured"><h3>Giao tiếp &amp; công việc B1–C2</h3><p class="tutor-amount">200.000đ <small>/ giờ</small></p><ul><li>Gói 8 buổi: <strong>1.600.000đ</strong></li><li>Gói 12 buổi: <strong>2.400.000đ</strong></li><li>Học thử miễn phí 2 buổi × 60 phút trước</li></ul></article>
 <article class="card"><h3>IELTS / TOEIC</h3><p class="tutor-amount">300.000đ <small>/ giờ</small></p><ul><li>Gói 8 buổi: <strong>2.400.000đ</strong></li><li>Gói 12 buổi: <strong>3.600.000đ</strong></li><li>Học thử miễn phí 2 buổi × 60 phút trước</li></ul></article>
 </div>
-<p class="trial-micro">Chuyển khoản trước theo tuần; giờ đã thanh toán chưa học được bảo lưu 30 ngày.</p>
+<p class="trial-micro"><strong>Cam kết rõ ràng:</strong> không bắt buộc mua gói, không khóa hợp đồng dài hạn, không tự động trừ thẻ. Chuyển khoản trước theo tuần; đổi lịch báo trước ít nhất 12 giờ; giờ đã thanh toán chưa học được bảo lưu 30 ngày. Chi tiết ở mục Câu hỏi thường gặp bên dưới.</p>
 </section>
 
 <!-- 5. Proof -->
@@ -190,6 +199,6 @@ document.getElementById('fix1-form').addEventListener('submit', function (e) {
 <a href="/cong-cu/viet.html">AI</a>
 <a href="/hoc-voi-david.html" class="active" aria-current="page">Gia sư</a>
 </nav>
-<div class="trial-sticky"><span>Học thử miễn phí · 200k/giờ</span><a class="btn btn-primary" href="#booking-form">Đặt học thử</a></div>
+<div class="trial-sticky"><span>Học thử miễn phí 2 buổi · từ 200k/giờ</span><a class="btn btn-primary" href="https://zalo.me/0902821991">Nhắn Zalo đặt thử</a></div>
 </body>
 </html>
