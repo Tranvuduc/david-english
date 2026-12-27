@@ -955,6 +955,14 @@ async function handleQuizGenerate(request, env) {
 export default {
   async fetch(request, env, ctx) {
     const url = new URL(request.url);
+    // Canonical host: old Pages subdomain -> davidlearning.com (exact host only,
+    // so preview deployments on other *.pages.dev hosts are unaffected).
+    if (url.hostname === "david-english-5w4.pages.dev") {
+      url.protocol = "https:";
+      url.hostname = "davidlearning.com";
+      url.port = "";
+      return Response.redirect(url.toString(), 301);
+    }
     const path = url.pathname;
     if (path === "/api/ping") {
       if (request.method !== "GET") {

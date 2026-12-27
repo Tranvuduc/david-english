@@ -1669,8 +1669,8 @@ add("/trinh-do/index.html", "Theo trình độ", "Học theo trình độ (A1–
 <article class="card"><h3>Speaking có cấu trúc</h3><p>Trả lời theo khung rõ ràng: ý chính → lý do → ví dụ → chốt. Hết bí từ, hết nói vòng.</p></article>
 <article class="card"><h3>Sửa từng câu</h3><p>David nghe bạn nói, sửa đúng câu bạn vừa nói, và cho bạn nói lại ngay trong buổi học.</p></article>
 </div>
-<h3>Quà miễn phí: test 5 phút + sửa 1 câu</h3>
-<p>Làm <a href="/tro-choi/english-level-check.html">English Level Check khoảng 5 phút</a> để biết trình độ, rồi gửi David <strong>1 câu tiếng Anh bạn hay nói</strong> — David sửa miễn phí và gợi ý cách nói hay hơn.</p>
+<h3>Quà miễn phí: test 15 phút + sửa 1 câu</h3>
+<p>Làm <a href="/tro-choi/english-level-check.html">English Level Check khoảng 15 phút</a> để biết trình độ, rồi gửi David <strong>1 câu tiếng Anh bạn hay nói</strong> — David sửa miễn phí và gợi ý cách nói hay hơn.</p>
 <form id="fix1-form" style="display:grid;gap:12px;max-width:560px;margin:16px 0">
 <label>Câu tiếng Anh bạn muốn sửa<br><textarea id="fix1-sentence" rows="3" placeholder="Ví dụ: I am very like my job because it is interesting." style="width:100%;padding:11px;border:1px solid #b9cbc8;border-radius:9px;font:inherit"></textarea></label>
 <label>Bạn dùng câu này ở đâu?<br><select id="fix1-context" style="width:100%;padding:11px;border:1px solid #b9cbc8;border-radius:9px;font:inherit"><option>Họp / công việc</option><option>Phỏng vấn</option><option>IELTS Speaking</option><option>Giao tiếp hằng ngày</option></select></label>
@@ -3015,7 +3015,7 @@ document.getElementById('dictQ').addEventListener('input',function(){
 </form>
 <div id="vocabResult" class="result" hidden></div>
 </section>
-<p class="muted">Nếu công cụ chưa sẵn sàng, trang sẽ báo “đang được chuẩn bị” — bạn thử lại sau.</p>
+<p class="muted">Công cụ đang hoạt động miễn phí, không cần đăng ký. Kết quả do AI tạo, chưa được giáo viên duyệt — nếu hết lượt miễn phí trong ngày, trang sẽ báo rõ và bạn quay lại sau 0:00 giờ.</p>
 <script>
 (function () {
   var form = document.getElementById('vocabForm');
@@ -3071,7 +3071,7 @@ add("/cong-cu/viet.html", "Chữa bài viết bằng AI", "Chữa bài viết b�
 <div id="writingResult" class="result" hidden></div>
 <button type="button" class="btn ghost" id="copyWriting" hidden>Sao chép kết quả</button>
 </section>
-<p class="muted">Nếu công cụ chưa sẵn sàng, trang sẽ báo “đang được chuẩn bị” — bạn thử lại sau.</p>
+<p class="muted">Công cụ đang hoạt động miễn phí, không cần đăng ký. Kết quả do AI tạo, chưa được giáo viên duyệt — nếu hết lượt miễn phí trong ngày, trang sẽ báo rõ và bạn quay lại sau 0:00 giờ.</p>
 <script>
 (function () {
   var form = document.getElementById('writingForm');
