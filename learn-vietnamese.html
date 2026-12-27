@@ -75,6 +75,12 @@ summary{font-weight:700;cursor:pointer;color:var(--navy-dark)}
 footer{padding:28px 0;color:var(--muted);font-size:14px;text-align:center}
 .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:36px;align-items:center}
 .hero-img{width:100%;height:auto;border-radius:18px;box-shadow:0 18px 44px rgba(0,0,0,.35);display:block}
+.hero-fig{position:relative;margin:0}
+.hero-overlay{position:absolute;left:6%;top:50%;transform:translateY(-50%);max-width:52%;color:#073b38;text-shadow:0 1px 0 rgba(255,255,255,.55)}
+.hero-overlay .hi{font-size:clamp(22px,4.2vw,42px);line-height:1.05;font-weight:900;letter-spacing:-.02em}
+.hero-overlay .sub{margin-top:10px;font-size:clamp(13px,2vw,19px);line-height:1.35;font-weight:700;color:#0d5c57}
+.hero-overlay .pill{display:inline-block;margin-top:14px;background:#073b38;color:#fff;border-radius:999px;padding:8px 14px;font-size:clamp(12px,1.8vw,16px);font-weight:800;text-shadow:none}
+@media(max-width:560px){.hero-overlay{left:5%;max-width:54%}.hero-overlay .sub{margin-top:6px}.hero-overlay .pill{margin-top:8px;padding:6px 10px}}
 .figcap{font-size:12px;opacity:.75;margin-top:8px;text-align:right}
 .btn-wa{display:inline-block;background:#0e7a3d;color:#fff;font-weight:800;padding:14px 24px;border-radius:999px;text-decoration:none;font-size:17px;margin-left:10px}
 .btn-ms{display:inline-block;background:#0068ff;color:#fff;font-weight:800;padding:14px 24px;border-radius:999px;text-decoration:none;font-size:17px}
@@ -124,7 +130,7 @@ body{padding-bottom:88px}}
 <a class="btn-ms" href="https://m.me/61597769231695">Messenger</a>
 <a class="btn2" href="#prices">See prices</a></div>
 <p class="hero-note">1-on-1: <strong>250,000đ/hour</strong> · Small group (up to 4): <strong>200,000đ/hour per person</strong> · Southern or Northern dialect — your choice · Free trial lesson · Learn from anywhere in Vietnam — or anywhere in the world.</p>
-</div><figure style="margin:0"><img class="hero-img" src="/assets/learn-vietnamese-hero.webp" width="1600" height="900" alt="David in a navy ao dai, your Vietnamese teacher" fetchpriority="high"><figcaption class="figcap">David — learn Vietnamese online</figcaption></figure>
+</div><figure class="hero-fig"><img class="hero-img" src="/assets/learn-vietnamese-hero.webp" width="1600" height="900" alt="David in a navy ao dai, your Vietnamese teacher" fetchpriority="high"><div class="hero-overlay"><div class="hi">Xin chào!<br>Learn Vietnamese<br>with David</div><div class="sub">Speak from day one —<br>Southern or Northern</div><span class="pill">Free trial lesson</span></div><figcaption class="figcap">David — learn Vietnamese online</figcaption></figure>
 </div></div>
 
 <section class="alt"><div class="wrap">
