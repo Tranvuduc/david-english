@@ -85,7 +85,46 @@
 <article class="card"><h3>03 · Thực hành chủ động</h3><p>Thời lượng học dành cho giao tiếp, bài tập và phản hồi — vì chỉ có một học viên, bạn được nói nhiều.</p></article>
 <article class="card"><h3>04 · Theo dõi tiến bộ</h3><p>Đánh giá định kỳ theo tiến độ của bạn; kết quả tùy nền tảng đầu vào và mức độ luyện tập.</p></article>
 </div>
+</section><section class="section">
+<div class="section-head"><h2>Bằng chứng thật, nói thật</h2></div>
+<p>Trang này không đăng nhận xét học viên bịa, không khoe điểm số của người khác. Những gì kiểm chứng được thì ghi rõ:</p>
+<div class="cards">
+<article class="card"><h3>Giáo viên thật</h3><p>David dạy tiếng Anh 10 năm, có chứng chỉ TESOL, TOEFL iBT 97/120, từng du học tại Hoa Kỳ. Học 1 kèm 1 trực tiếp với David qua Zoom, không phải trợ giảng hay AI.</p></article>
+<article class="card"><h3>Xem cách dạy trước</h3><p>Bài học B1–C2 trên trang này mở miễn phí. Đọc thử, làm thử bài tập, rồi quyết định có hợp cách dạy của David không: <a href="/trinh-do/">bài học theo trình độ</a> · <a href="/tro-choi/english-level-check.html">English Level Check</a>.</p></article>
+<article class="card"><h3>Chưa có lời khen đăng sẵn</h3><p>David chưa đăng nhận xét của học viên lên trang vì chưa xin phép từng người bằng văn bản. Khi có học viên đồng ý, nhận xét thật kèm tên thật sẽ được đăng tại đây — không sửa chữ, không thêm thắt.</p></article>
+<article class="card"><h3>Thử trước, trả sau</h3><p>2 buổi học thử miễn phí, mỗi buổi 60 phút. Sau buổi thử bạn nhận đánh giá trình độ và hướng học cụ thể. Không hợp thì dừng, không cần cam kết, không phí ẩn.</p></article>
+</div>
+<p>Bạn từng học với David và muốn chia sẻ trải nghiệm? Nhắn qua Zalo, David sẽ xin phép bạn trước khi đăng bất cứ dòng nào.</p>
 </section><section class="section section-alt">
+<div class="section-head"><h2>Đặt lịch học thử miễn phí</h2></div>
+<p>Điền nhanh bên dưới, trang sẽ soạn sẵn tin nhắn. Bấm nút để sao chép tin nhắn và mở Zalo — bạn dán vào và gửi cho David. Ngày giờ bạn chọn là giờ đề xuất; David xác nhận lại trong Zalo thì lịch mới chốt.</p>
+<form id="booking-form" style="display:grid;gap:12px;max-width:560px;margin:16px 0">
+<label>Tên của bạn<br><input id="bk-name" type="text" autocomplete="name" placeholder="Ví dụ: Lan" style="width:100%;padding:11px;border:1px solid #b9cbc8;border-radius:9px;font:inherit"></label>
+<label>Trình độ hiện tại<br><select id="bk-level" style="width:100%;padding:11px;border:1px solid #b9cbc8;border-radius:9px;font:inherit"><option>Chưa rõ, cần đánh giá</option><option>B1</option><option>B2</option><option>C1</option><option>C2</option><option>Dưới B1</option></select></label>
+<label>Mục tiêu học<br><select id="bk-goal" style="width:100%;padding:11px;border:1px solid #b9cbc8;border-radius:9px;font:inherit"><option>Giao tiếp tự tin hơn</option><option>Tiếng Anh công việc</option><option>IELTS</option><option>TOEIC</option><option>Khác</option></select></label>
+<label>Ngày muốn học thử<br><input id="bk-date" type="date" style="width:100%;padding:11px;border:1px solid #b9cbc8;border-radius:9px;font:inherit"></label>
+<label>Giờ muốn học thử (giờ Việt Nam)<br><input id="bk-time" type="time" style="width:100%;padding:11px;border:1px solid #b9cbc8;border-radius:9px;font:inherit"></label>
+<label>Ghi chú thêm (không bắt buộc)<br><textarea id="bk-note" rows="3" placeholder="Ví dụ: mình hay bí từ khi họp với sếp" style="width:100%;padding:11px;border:1px solid #b9cbc8;border-radius:9px;font:inherit"></textarea></label>
+<p style="margin:0"><button class="btn btn-primary" type="submit">Soạn tin nhắn và mở Zalo</button></p>
+<label>Tin nhắn đã soạn (sao chép nếu cần)<br><textarea id="bk-msg" rows="6" readonly style="width:100%;padding:11px;border:1px solid #b9cbc8;border-radius:9px;font:inherit;background:#f4f8f7"></textarea></label>
+</form>
+<script>
+document.getElementById('booking-form').addEventListener('submit', function (e) {
+  e.preventDefault();
+  var v = function (id) { return document.getElementById(id).value.trim(); };
+  var lines = ['Chào David, mình muốn đặt lịch học thử miễn phí.',
+    'Tên: ' + (v('bk-name') || '(chưa ghi)'),
+    'Trình độ: ' + v('bk-level'),
+    'Mục tiêu: ' + v('bk-goal'),
+    'Ngày giờ đề xuất: ' + (v('bk-date') || '(linh hoạt)') + ' ' + (v('bk-time') || '') + ' (giờ Việt Nam)'];
+  if (v('bk-note')) lines.push('Ghi chú: ' + v('bk-note'));
+  var msg = lines.join('\n');
+  document.getElementById('bk-msg').value = msg;
+  if (navigator.clipboard) navigator.clipboard.writeText(msg);
+  window.open('https://zalo.me/0902821991', '_blank');
+});
+</script>
+</section><section class="section">
 <div class="section-head"><h2 id="hoc-thu">Học thử trước khi quyết định</h2></div>
 
 <p>Chưa chắc lớp có phù hợp? Bạn có thể học thử miễn phí <strong>2 buổi, mỗi buổi 60 phút, online qua Zoom</strong> để làm quen với cách dạy và được đánh giá trình độ trước khi đăng ký chính thức. Học thử miễn phí áp dụng cho cả giao tiếp/công việc và IELTS/TOEIC. Nhắn Zalo 0902821991, David sẽ trao đổi lịch học thử phù hợp với bạn.</p><p><a class="btn btn-primary" href="https://zalo.me/0902821991" target="_blank" rel="noopener">Nhắn Zalo đặt học thử miễn phí</a></p><p class="trial-micro">Zalo 0902821991 · Giao tiếp &amp; công việc 200.000đ/giờ · IELTS/TOEIC 300.000đ/giờ</p><pre class="trial-template">Em muốn đặt học thử miễn phí ạ.
