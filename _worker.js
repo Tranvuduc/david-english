@@ -320,7 +320,7 @@ async function handleCertificatePost(request, env) {
   const from = env.SENDGRID_FROM || env.Sendgridfrom;
   if (apiKey && from) {
     try {
-      const verifyUrl = `https://david-english-5w4.pages.dev/chung-chi/?id=${code}`;
+      const verifyUrl = `https://davidlearning.com/chung-chi/?id=${code}`;
       const res = await fetch("https://api.sendgrid.com/v3/mail/send", {
         method: "POST",
         headers: {

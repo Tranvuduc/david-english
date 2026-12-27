@@ -225,7 +225,7 @@ def build(data, outpath):
     story.append(Spacer(1, 4 * mm))
     story.append(Paragraph(esc(ESV_NOTE), st["small"]))
     story.append(Paragraph(
-        "Học thêm tại david-english-5w4.pages.dev — miễn phí, "
+        "Học thêm tại davidlearning.com — miễn phí, "
         "giải thích bằng tiếng Việt.", st["body"]))
 
     doc.build(story, onFirstPage=footer, onLaterPages=footer)

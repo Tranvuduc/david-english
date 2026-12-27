@@ -224,7 +224,7 @@ def build(data, outpath):
         s.append(Spacer(1, 4 * mm))
         s += key_block("Ôn tập kiểm tra", rc.get("questions", []), st)
     s.append(Spacer(1, 6 * mm))
-    s.append(Paragraph("Học thêm tại david-english-5w4.pages.dev — miễn phí, "
+    s.append(Paragraph("Học thêm tại davidlearning.com — miễn phí, "
                        "giải thích bằng tiếng Việt.", st["body"]))
 
     doc.build(s, onFirstPage=footer, onLaterPages=footer)

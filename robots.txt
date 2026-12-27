@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://david-english-5w4.pages.dev/sitemap.xml
+Sitemap: https://davidlearning.com/sitemap.xml

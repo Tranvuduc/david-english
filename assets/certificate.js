@@ -13,7 +13,7 @@
 (function () {
   'use strict';
 
-  var SITE = 'https://david-english-5w4.pages.dev';
+  var SITE = 'https://davidlearning.com';
   var LIMIT = 'Chứng chỉ hoàn thành khóa học trên David English — không phải chứng chỉ chính thức của Cambridge, ETS hay Pearson.';
   /* Mọi cấp A1–C2: {anyOf: [[lộ trình 1], [lộ trình 2]]} + LEVEL_TRACKS.
      Chứng chỉ: đủ bài một lộ trình + bài kiểm tra cuối cấp của chính lộ

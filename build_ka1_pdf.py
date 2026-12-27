@@ -228,7 +228,7 @@ def build(data, outpath, repo_root):
     s += qa_key("Câu hỏi nghe hiểu", data.get("listening_questions", []), st)
     s += qa_key("Câu hỏi đọc hiểu", data.get("reading_comprehension", []), st)
     s.append(Spacer(1, 6 * mm))
-    s.append(Paragraph("Học thêm tại david-english-5w4.pages.dev — miễn phí, "
+    s.append(Paragraph("Học thêm tại davidlearning.com — miễn phí, "
                        "giải thích bằng tiếng Việt.", st["body"]))
 
     doc.build(s, onFirstPage=footer, onLaterPages=footer)

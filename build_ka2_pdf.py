@@ -203,7 +203,7 @@ def build(data, outpath):
         s.append(Paragraph(f"{esc(item['q'])}<br/><b>{esc(item['a'])}</b>", st["key"]))
     s.append(Spacer(1, 6 * mm))
     s.append(Paragraph(esc(ESV_NOTE), st["small"]))
-    s.append(Paragraph("Học thêm tại david-english-5w4.pages.dev — miễn phí, "
+    s.append(Paragraph("Học thêm tại davidlearning.com — miễn phí, "
                        "giải thích bằng tiếng Việt.", st["body"]))
 
     doc.build(s, onFirstPage=footer, onLaterPages=footer)
