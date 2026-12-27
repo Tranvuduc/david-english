@@ -1,4 +1,4 @@
-# _build.py — sinh khung sườn HTML cho David English (v1, skeleton).
+# _build.py — sinh khung sườn HTML cho David Learning (v1, skeleton).
 # Chạy: python3 _build.py  (ghi đè các file HTML trong thư mục này)
 # KHÔNG đưa nội dung bài học nào vào đây — chỉ khung + mô tả "sắp có".
 # Markup theo design system v2 (xem DESIGN-SYSTEM.md): hero, page-head,
@@ -36,7 +36,7 @@ TRUST_BLOCK = """
 <ul>
 <li><strong>Giáo viên thật, thông tin kiểm chứng được:</strong> David — 10 năm kinh nghiệm giảng dạy tiếng Anh, chứng chỉ TESOL, từng du học tại Hoa Kỳ, TOEFL iBT 97/120.</li>
 <li><strong>Học phí ghi rõ, không mập mờ:</strong> giao tiếp &amp; tiếng Anh công việc 200.000đ/giờ, IELTS/TOEIC 300.000đ/giờ, học 1 kèm 1 qua Zoom. Học thử miễn phí 2 buổi × 60 phút trước khi quyết định, không cần cam kết học tiếp.</li>
-<li><strong>Chứng chỉ có mã xác minh:</strong> học xong một cấp và đạt bài kiểm tra cuối cấp, bạn nhận chứng chỉ hoàn thành khóa học kèm mã xác minh — ai cũng kiểm tra được mã tại <a href="/chung-chi/">trang chứng chỉ</a>. Đây là chứng chỉ hoàn thành khóa học trên David English, không phải chứng chỉ chính thức của Cambridge, ETS hay Pearson.</li>
+<li><strong>Chứng chỉ có mã xác minh:</strong> học xong một cấp và đạt bài kiểm tra cuối cấp, bạn nhận chứng chỉ hoàn thành khóa học kèm mã xác minh — ai cũng kiểm tra được mã tại <a href="/chung-chi/">trang chứng chỉ</a>. Đây là chứng chỉ hoàn thành khóa học trên David Learning, không phải chứng chỉ chính thức của Cambridge, ETS hay Pearson.</li>
 <li><strong>Nội dung AI ghi rõ nhãn:</strong> bài học và câu trả lời do AI soạn đều ghi “AI, chưa duyệt” — nghĩa là AI soạn thảo và giáo viên chưa duyệt từng dòng. Khi giáo viên duyệt xong, nhãn sẽ được gỡ. Trong lúc chờ duyệt, hãy đối chiếu với sách và giáo viên của bạn; thấy chỗ nào sai, nhắn Zalo để trang sửa.</li>
 </ul>
 <!-- SLOT: nhận xét học viên thật (có phép) chèn tại đây -->
@@ -245,7 +245,7 @@ def _breadcrumb_jsonld(path, title, active):
     trang trung gian (nếu có) → trang hiện tại. Trang chủ không cần."""
     if path == "/":
         data = {"@context": "https://schema.org", "@type": "WebSite",
-                "name": "David English", "url": SITE_URL, "inLanguage": "vi"}
+                "name": "David Learning", "url": SITE_URL, "inLanguage": "vi"}
         return ('<script type="application/ld+json">\n'
                 + json.dumps(data, ensure_ascii=False) + '\n</script>')
     pretty = _pretty_url(path)
@@ -378,15 +378,15 @@ def page(path, title, h1, body_html, active="/", desc=None, eyebrow=None, hero=N
 {CONSENT_HEAD}
 {breadcrumb}
 {COOKIE_STYLE}{HOME_STYLE if path == "/" else ""}
-<title>{title_esc} | David English</title>
+<title>{title_esc} | David Learning</title>
 <meta name="description" content="{desc_esc}">
-{robots_meta}<meta property="og:title" content="{title_esc} | David English">
+{robots_meta}<meta property="og:title" content="{title_esc} | David Learning">
 <meta property="og:description" content="{desc_esc}">
 <meta property="og:type" content="website">
 <meta property="og:url" content="{SITE_URL}{pretty}">
 <meta property="og:image" content="{SITE_URL}/assets/og-default.png">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="{title_esc} | David English">
+<meta name="twitter:title" content="{title_esc} | David Learning">
 <meta name="twitter:image" content="{SITE_URL}/assets/og-default.png">
 <link rel="canonical" href="{SITE_URL}{pretty}">
 <meta name="theme-color" content="#0d5c57">
@@ -398,7 +398,7 @@ def page(path, title, h1, body_html, active="/", desc=None, eyebrow=None, hero=N
 <a class="skip-link" href="#main">Bỏ qua tới nội dung chính</a>
 <header class="site-header">
   <div class="wrap">
-    <a class="brand" href="/">DAVID <span>ENGLISH</span></a>
+    <a class="brand" href="/">DAVID <span>LEARNING</span></a>
     <p class="tagline">{TAGLINE}</p>
     <details class="nav-toggle">
       <summary>☰ Danh mục</summary>
@@ -417,7 +417,7 @@ def page(path, title, h1, body_html, active="/", desc=None, eyebrow=None, hero=N
 </main>
 <footer class="site-footer">
   <div class="wrap">
-    <p><strong>David English</strong> — Học tiếng Anh miễn phí cho người Việt.</p>
+    <p><strong>David Learning</strong> — Học tiếng Anh miễn phí cho người Việt.</p>
     <p>Nội dung ghi “AI, chưa duyệt” nghĩa là bài do AI soạn, giáo viên chưa duyệt từng dòng — học miễn phí, và hãy đối chiếu khi cần chắc chắn.</p>
     {footer_links}
 {updated_html}  </div>
@@ -1107,7 +1107,7 @@ def c_lesson_body(d, prev_lesson, next_lesson):
         qs = "".join(f"<li>{_esc(q)}</li>" for q in reading.get("questions", []))
         reading_html = (f'<section class="section section-alt">\n'
                         f"<div class=\"section-head\"><h2>1. Đọc — {_esc(reading.get('title', ''))}</h2>"
-                        f"<p class=\"section-sub\">Đọc đoạn văn dưới đây (do David English tự viết). "
+                        f"<p class=\"section-sub\">Đọc đoạn văn dưới đây (do David Learning tự viết). "
                         f"Sau đó trả lời các câu hỏi bên dưới bằng lời của bạn.</p></div>\n"
                         f"{paras}<h3>Hiểu bài đọc</h3>\n<ol>{qs}</ol></section>\n")
     pron = d.get("pronunciation") or {}
@@ -1319,7 +1319,7 @@ def final_quiz_body(d, level, hub_level=None):
 {AI_NOTE}
 <p class="muted">Làm bài trong khoảng 20 phút, không tra cứu. Bấm "Chấm bài" để xem điểm ngay — làm lại được không giới hạn số lần, chỉ lưu lần làm gần nhất.</p>
 <section class="section section-alt">
-<div class="section-head"><h2>Đọc hiểu — { _esc(reading.get('title', ''))}</h2><p class="section-sub">Đọc đoạn văn dưới đây (do David English tự viết), rồi làm 5 câu đọc hiểu (câu 11–15).</p></div>
+<div class="section-head"><h2>Đọc hiểu — { _esc(reading.get('title', ''))}</h2><p class="section-sub">Đọc đoạn văn dưới đây (do David Learning tự viết), rồi làm 5 câu đọc hiểu (câu 11–15).</p></div>
 {paras}</section>
 <div id="final-quiz" data-level="{level}" data-pass="{d.get('pass_score', 12)}" data-total="{len(d.get('questions', []))}">
 <section class="section">
@@ -1432,8 +1432,8 @@ __CERT_OPTIONS__
 </div>
 <div id="cert-result" hidden></div>
 </div>
-<p class="limit-note">Chứng chỉ hoàn thành khóa học trên David English — không phải chứng chỉ chính thức của Cambridge, ETS hay Pearson. Chứng chỉ này xác nhận người học đã hoàn thành các bài học và bài kiểm tra cuối cấp của chính trang David English; không có giá trị thi cử hay tuyển dụng chính thức.</p>
-<p class="muted">Chứng chỉ do David Tran, giáo viên, David English ký và cấp — mỗi mã chứng chỉ xác minh được tại trang này.</p>
+<p class="limit-note">Chứng chỉ hoàn thành khóa học trên David Learning — không phải chứng chỉ chính thức của Cambridge, ETS hay Pearson. Chứng chỉ này xác nhận người học đã hoàn thành các bài học và bài kiểm tra cuối cấp của chính trang David Learning; không có giá trị thi cử hay tuyển dụng chính thức.</p>
+<p class="muted">Chứng chỉ do David Tran, giáo viên, David Learning ký và cấp — mỗi mã chứng chỉ xác minh được tại trang này.</p>
 <p><a href="/">← Về trang chủ</a></p>
 <script src="/assets/certificate.js" defer></script>
 """.replace("__CERT_OPTIONS__", _opts)
@@ -2391,7 +2391,7 @@ def _exam_sets_html(track, tname):
         f'khoảng {d["minutes"]} phút</li>'
         for d in EXAM_SETS[track])
     return (f'<h2 id="de-luyen-tap">8 đề luyện tập {tname} tự biên soạn</h2>\n'
-            f'<p>8 đề luyện tập do David English tự biên soạn theo dạng bài thi '
+            f'<p>8 đề luyện tập do David Learning tự biên soạn theo dạng bài thi '
             f'{tname}, xếp từ dễ tới khó dần — làm trực tiếp trên trang, bấm '
             f'"Chấm bài" để xem điểm thô, đáp án và giải thích từng câu; câu sai '
             f'tự vào <a href="/so-tay-loi-sai.html">sổ tay lỗi sai</a>. Đây là đề '
@@ -3193,7 +3193,7 @@ add("/sach/index.html", "Sách học", "Hướng dẫn sử dụng sách học",
 <li><a href="https://usalearns.org" target="_blank" rel="noopener">USA Learns</a>: khóa học tiếng Anh miễn phí cho người mới bắt đầu, có bài học theo chủ đề đời sống.</li>
 <li><a href="https://learningenglish.voanews.com" target="_blank" rel="noopener">VOA Learning English</a>: tin tức và câu chuyện đọc chậm, rõ chữ — tốt cho luyện nghe.</li>
 </ul>
-<p class="muted">Các trang trên là của tổ chức bên ngoài; David English chỉ giới thiệu, không chịu trách nhiệm về nội dung của họ.</p>
+<p class="muted">Các trang trên là của tổ chức bên ngoài; David Learning chỉ giới thiệu, không chịu trách nhiệm về nội dung của họ.</p>
 """, active="/", eyebrow="Sách học",
     desc="Hướng dẫn tự học với các sách tiếng Anh phổ biến: Global Success, American English File, Barron's TOEIC, Mindset for IELTS.")
 add("/sach/global-success.html", "Hướng dẫn học với sách Global Success", "Học tiếng Anh với sách Global Success",
@@ -3499,10 +3499,10 @@ add("/so-tay-loi-sai.html", "Sổ tay lỗi sai", "Sổ tay lỗi sai của bạ
     desc="Sổ tay lỗi sai: câu trả lời sai trong bài tập được lưu trên trình duyệt kèm đáp án đúng và liên kết bài học để ôn lại.")
 add("/quyen-rieng-tu.html", "Quyền riêng tư", "Quyền riêng tư",
     f"""
-<p class="lead">Trang này giải thích David English thu thập dữ liệu gì, dùng để làm gì, và cách bạn kiểm soát dữ liệu của mình.</p>
+<p class="lead">Trang này giải thích David Learning thu thập dữ liệu gì, dùng để làm gì, và cách bạn kiểm soát dữ liệu của mình.</p>
 <section class="section">
 <div class="section-head"><h2>Trang này không dùng Google Analytics</h2></div>
-<p>David English không dùng Google Analytics, không đặt cookie theo dõi và không có banner cookie. Trang không dùng cookie quảng cáo và không bán dữ liệu cho bất kỳ ai. Tiến độ học của bạn chỉ lưu trong trình duyệt của bạn (localStorage) — xóa dữ liệu trình duyệt là xóa luôn.</p>
+<p>David Learning không dùng Google Analytics, không đặt cookie theo dõi và không có banner cookie. Trang không dùng cookie quảng cáo và không bán dữ liệu cho bất kỳ ai. Tiến độ học của bạn chỉ lưu trong trình duyệt của bạn (localStorage) — xóa dữ liệu trình duyệt là xóa luôn.</p>
 </section>
 <section class="section">
 <div class="section-head"><h2>Trò chuyện AI và chữa bài viết: dữ liệu gửi cho nhà cung cấp AI</h2></div>
@@ -3530,8 +3530,8 @@ add("/quyen-rieng-tu.html", "Quyền riêng tư", "Quyền riêng tư",
 <div class="section-head"><h2>Yêu cầu xóa dữ liệu</h2></div>
 <p>Nếu bạn muốn gửi yêu cầu xóa dữ liệu hoặc hỏi về quyền riêng tư, hãy viết thư tới <a href="mailto:david.english.min@gmail.com">david.english.min@gmail.com</a> với tiêu đề “Yêu cầu xóa dữ liệu”. Chúng tôi sẽ xác nhận đã nhận thư và xử lý yêu cầu của bạn.</p>
 </section>
-""", active="/", eyebrow="David English",
-    desc="Chính sách quyền riêng tư của David English: trang không dùng Google Analytics hay cookie theo dõi; dữ liệu gửi cho nhà cung cấp AI và hồ sơ chứng chỉ được xử lý ra sao.")
+""", active="/", eyebrow="David Learning",
+    desc="Chính sách quyền riêng tư của David Learning: trang không dùng Google Analytics hay cookie theo dõi; dữ liệu gửi cho nhà cung cấp AI và hồ sơ chứng chỉ được xử lý ra sao.")
 
 if __name__ == "__main__":
     for path, title, h1, body, active, desc, eyebrow, hero, noindex, updated, slim_footer, extra_scripts in PAGES:
@@ -3589,7 +3589,7 @@ if __name__ == "__main__":
         {"name": "Tra từ bằng AI", "url": "/cong-cu/tu-vung.html", "status": "available"},
         {"name": "Chữa bài viết bằng AI", "url": "/cong-cu/viet.html", "status": "available"},
     ]
-    manifest = {"site": "David English", "sections": manifest_sections}
+    manifest = {"site": "David Learning", "sections": manifest_sections}
     with open(os.path.join(ROOT, "site-manifest.json"), "w", encoding="utf-8") as f:
         f.write(_json.dumps(manifest, ensure_ascii=False, indent=2) + "\n")
     # _worker.js: đồng bộ AI_SITE_SECTIONS giữa hai marker (AI chat context).
