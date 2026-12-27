@@ -1661,6 +1661,43 @@ add("/trinh-do/index.html", "Theo trình độ", "Học theo trình độ (A1–
 """ + level_cards() + """
 </div>
 </section>
+<section class="section section-alt" id="b1-c2">
+<div class="section-head"><h2>Chuyên sâu B1–C2: Speaking + Paraphrase</h2></div>
+<p>David tập trung một ngách rõ: giúp người học <strong>B1–C2 nói tự nhiên hơn</strong> — paraphrase một ý theo 3 cách, chọn từ đúng sắc thái (collocation, register), và trả lời mạch lạc trong họp, phỏng vấn, IELTS Speaking. Không dạy dàn trải A1/A2 cơ bản trên kênh này.</p>
+<div class="cards">
+<article class="card"><h3>Paraphrase 3 cách</h3><p>Một câu, ba cách nói: đơn giản — tự nhiên — trang trọng. Ví dụ: “I need more time to think” → “Let me think for a moment” → “I’d like a moment to consider that.”</p></article>
+<article class="card"><h3>Speaking có cấu trúc</h3><p>Trả lời theo khung rõ ràng: ý chính → lý do → ví dụ → chốt. Hết bí từ, hết nói vòng.</p></article>
+<article class="card"><h3>Sửa từng câu</h3><p>David nghe bạn nói, sửa đúng câu bạn vừa nói, và cho bạn nói lại ngay trong buổi học.</p></article>
+</div>
+<h3>Quà miễn phí: test 5 phút + sửa 1 câu</h3>
+<p>Làm <a href="/tro-choi/english-level-check.html">English Level Check khoảng 5 phút</a> để biết trình độ, rồi gửi David <strong>1 câu tiếng Anh bạn hay nói</strong> — David sửa miễn phí và gợi ý cách nói hay hơn.</p>
+<form id="fix1-form" style="display:grid;gap:12px;max-width:560px;margin:16px 0">
+<label>Câu tiếng Anh bạn muốn sửa<br><textarea id="fix1-sentence" rows="3" placeholder="Ví dụ: I am very like my job because it is interesting." style="width:100%;padding:11px;border:1px solid #b9cbc8;border-radius:9px;font:inherit"></textarea></label>
+<label>Bạn dùng câu này ở đâu?<br><select id="fix1-context" style="width:100%;padding:11px;border:1px solid #b9cbc8;border-radius:9px;font:inherit"><option>Họp / công việc</option><option>Phỏng vấn</option><option>IELTS Speaking</option><option>Giao tiếp hằng ngày</option></select></label>
+<p style="margin:0"><button class="btn btn-primary" type="submit">Gửi câu, David sửa miễn phí</button></p>
+<label>Tin nhắn đã soạn (sao chép nếu cần)<br><textarea id="fix1-msg" rows="4" readonly style="width:100%;padding:11px;border:1px solid #b9cbc8;border-radius:9px;font:inherit;background:#f4f8f7"></textarea></label>
+</form>
+<script>
+document.getElementById('fix1-form').addEventListener('submit', function (e) {
+  e.preventDefault();
+  var s = document.getElementById('fix1-sentence').value.trim() || '(chưa ghi câu)';
+  var c = document.getElementById('fix1-context').value;
+  var msg = 'Chào David, mình gửi 1 câu nhờ sửa miễn phí.\nCâu: ' + s + '\nNgữ cảnh: ' + c;
+  document.getElementById('fix1-msg').value = msg;
+  if (navigator.clipboard) navigator.clipboard.writeText(msg);
+  window.open('https://zalo.me/0902821991', '_blank');
+});
+</script>
+<h3>Gói học rõ giá — 8 hoặc 12 buổi</h3>
+<p>Giá theo giờ giữ nguyên, không giảm giá mập mờ: gói chỉ là cách chốt lịch và mục tiêu theo chặng. Không bắt buộc mua gói — học theo giờ vẫn được.</p>
+<div class="cards">
+<article class="card"><h3>Giao tiếp &amp; công việc</h3><p class="tutor-amount">200.000đ <small>/ giờ</small></p><ul><li>Gói 8 buổi: <strong>1.600.000đ</strong></li><li>Gói 12 buổi: <strong>2.400.000đ</strong></li><li>Học thử miễn phí 2 buổi × 60 phút trước</li></ul></article>
+<article class="card tutor-featured"><h3>IELTS / TOEIC</h3><p class="tutor-amount">300.000đ <small>/ giờ</small></p><ul><li>Gói 8 buổi: <strong>2.400.000đ</strong></li><li>Gói 12 buổi: <strong>3.600.000đ</strong></li><li>Học thử miễn phí 2 buổi × 60 phút trước</li></ul></article>
+</div>
+<p class="trial-micro">Thanh toán chuyển khoản trước theo tuần như hiện tại; giờ đã thanh toán chưa học được bảo lưu 30 ngày. Chi tiết ở mục câu hỏi bên dưới.</p>
+<h3>Series “Nói hay hơn” + cộng đồng sửa câu</h3>
+<p>David đang chuẩn bị series ngắn <strong>“Nói hay hơn”</strong> cho B1–C2: mỗi tập một câu nói chưa hay → cách nói tự nhiên hơn → bài tập nhỏ cho bạn. Trong lúc chờ series, bạn cứ gửi 1 câu ở ô trên hoặc comment câu của bạn dưới bài đăng của David — David sửa câu, không sửa người.</p>
+</section>
 <section class="section section-alt">
 <div class="section-head"><h2>Sách học theo trình độ</h2><p class="section-sub">Hai bộ sách có hướng dẫn tự học chi tiết trên trang này:</p></div>
 <ul>
