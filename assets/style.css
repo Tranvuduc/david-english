@@ -486,7 +486,7 @@ tbody tr:nth-child(even) td { background: #f2f7f6; }
   body.page-tutor .tabbar{display:none}
   .trial-sticky{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:71;align-items:center;gap:12px;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:var(--card,#fff);border-top:1px solid var(--line,#ddd);box-shadow:0 -2px 12px rgba(9,63,60,.12)}
   .trial-sticky span{font-weight:700;flex:1}
-  .trial-sticky a{min-height:44px;display:inline-flex;align-items:center}
+  .trial-sticky a{min-height:44px;display:inline-flex;align-items:center;white-space:nowrap;flex:none}.trial-sticky span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
   body.page-tutor{padding-bottom:76px}
 }
 
@@ -531,3 +531,5 @@ summary{min-height:44px;display:flex;align-items:center;cursor:pointer}
   .de-chat-fab{bottom:calc(62px + env(safe-area-inset-bottom)) !important}
   body.page-tutor .de-chat-fab{bottom:calc(92px + env(safe-area-inset-bottom)) !important}
 }
+
+@media(max-width:720px){.dl-hero-photo img{max-height:240px;width:100%;object-fit:cover;object-position:top}.dl-hero-grid{gap:14px}.hero{padding-top:18px}}
