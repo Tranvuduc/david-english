@@ -532,4 +532,4 @@ summary{min-height:44px;display:flex;align-items:center;cursor:pointer}
   body.page-tutor .de-chat-fab{bottom:calc(92px + env(safe-area-inset-bottom)) !important}
 }
 
-@media(max-width:720px){.dl-hero-photo img{max-height:240px;width:100%;object-fit:cover;object-position:top}.dl-hero-grid{gap:14px}.hero{padding-top:18px}}
+@media(max-width:720px){.dl-hero-photo{order:-1;margin:0}.dl-hero-photo img{max-height:200px;width:100%;object-fit:cover;object-position:top}.dl-hero-grid{gap:14px}.hero{padding-top:18px}}
